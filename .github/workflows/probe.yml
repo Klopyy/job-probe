@@ -9,7 +9,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - name: Install a real browser
@@ -17,82 +17,104 @@ jobs:
           pip install playwright
           python3 -m playwright install --with-deps chromium
           sudo apt-get install -y xvfb
-      - name: Write the test script
+      - name: Write the capture script
         run: |
-          cat > probe3.py <<'PY'
-          import json, re, time, html, urllib.request, urllib.error
+          cat > probe4.py <<'PY'
+          import json, re, os, time, html, urllib.request, urllib.error
           UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-          SOURCES = [["Amazon", "https://www.amazon.jobs/en/search.json?normalized_country_code[]=EGY&sort=recent&result_limit=100&offset=0"], ["e&", "https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en"], ["Orascom", "https://fa-esco-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1,limit=25,sortBy=POSTING_DATES_DESC"], ["Vodafone", "https://jobs.vodafone.com/careers?location=Egypt"], ["Microsoft", "https://apply.careers.microsoft.com/careers?query=&location=Egypt&sort_by=timestamp"], ["PwC ETIC", "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers?q=Cairo"], ["Deloitte", "https://middleeastjobs.deloitte.com/careersME/SearchJobs/Egypt?pipelineRecordsPerPage=6&pipelineOffset=0"], ["Valeo", "https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs?locationCountry=d865e83093ad42319653b08e61f7db49"], ["IBM", "https://www.ibm.com/careers/search?field_keyword_05[0]=Egypt"], ["SAP", "https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc"], ["Orange Business", "https://orange.jobs/gb/en/egypt-business-results"], ["P&G", "https://www.pgcareers.com/global/en/search-results?qcountry=Egypt"], ["Talabat", "https://careers.deliveryhero.com/talabat-jobs"], ["Rabbit", "https://www.rabbitmart.com/careers/"], ["Breadfast", "https://www.breadfast.com/en/careers"], ["PayTabs", "https://ai.paytabs.com/en/career/"], ["Odoo", "https://www.odoo.com/jobs?all_countries=1"], ["Canonical", "https://canonical.com/careers/all"], ["Google", "https://www.google.com/about/careers/applications/jobs/results/?location=Egypt&sort_by=date"], ["Vertextech", "https://vertextech-eg.com/vacancies"], ["Buckhill", "https://www.buckhill.co.uk/about/careers/departments-and-positions"], ["EY", "https://careers.ey.com/ey/search/?q=&locationsearch=Egypt"], ["Careem", "https://job-boards.greenhouse.io/careem"], ["Luciq", "https://www.luciq.ai/careers"], ["Noon", "https://joinnoon.com/jobs?search=&department=&country=&city=Cairo&employment_type="], ["Capgemini Egypt", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=100"], ["Oracle", "https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_45001,limit=25,locationId=300000000106827,sortBy=POSTING_DATES_DESC"], ["Mastercard Cairo", "https://careers.mastercard.com/us/en/search-results?qcountry=Egypt"], ["Unilever Egypt", "https://careers.unilever.com/en/search-jobs/Egypt/34155/2/357994/27/30/50/12"], ["Dell Technologies", "https://enterpriseplatform.dell.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1001,limit=25,keyword=Egypt,sortBy=POSTING_DATES_DESC"], ["valU", "https://careers.smartrecruiters.com/ValU1"], ["Vezeeta", "https://vezeetacareers.zenats.com/"], ["MNT-Halan", "https://jobs.halan.com/"], ["Fawry", "https://www.fawry.com/jobs/"], ["Nestle", "https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc"], ["Accenture", "https://www.accenture.com/sa-en/careers/jobsearch?ct=Cairo"], ["KPMG Egypt", "https://kpmg.com/eg/en/careers/job-search.html"]]
-          JOBWORDS = re.compile(r"posted|ago|apply|egypt|cairo|giza|engineer|analyst|manager|specialist|officer|developer|intern|graduate|associate|product", re.I)
+          SOURCES = [["Amazon", "https://www.amazon.jobs/en/search.json?normalized_country_code[]=EGY&sort=recent&result_limit=100&offset=0"], ["e&", "https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en"], ["Orascom", "https://fa-esco-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1,limit=25,sortBy=POSTING_DATES_DESC"], ["Vodafone", "https://jobs.vodafone.com/careers?location=Egypt"], ["Microsoft", "https://apply.careers.microsoft.com/careers?query=&location=Egypt&sort_by=timestamp"], ["PwC ETIC", "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers?q=Cairo"], ["Deloitte", "https://middleeastjobs.deloitte.com/careersME/SearchJobs/Egypt?pipelineRecordsPerPage=6&pipelineOffset=0"], ["Valeo", "https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs?locationCountry=d865e83093ad42319653b08e61f7db49"], ["IBM", "https://www.ibm.com/careers/search?field_keyword_05[0]=Egypt"], ["SAP", "https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc"], ["Orange Business", "https://orange.jobs/gb/en/egypt-business-results"], ["P&G", "https://www.pgcareers.com/global/en/search-results?qcountry=Egypt"], ["Talabat", "https://careers.deliveryhero.com/talabat-jobs"], ["Rabbit", "https://www.rabbitmart.com/careers/"], ["Breadfast", "https://www.breadfast.com/en/careers"], ["PayTabs", "https://ai.paytabs.com/en/career/"], ["Odoo", "https://www.odoo.com/jobs?all_countries=1"], ["Canonical", "https://canonical.com/careers/all"], ["Google", "https://www.google.com/about/careers/applications/jobs/results?has_remote=true&location=Cairo%2C%20Egypt&location=Egypt"], ["Vertextech", "https://vertextech-eg.com/vacancies"], ["Buckhill", "https://www.buckhill.co.uk/about/careers/departments-and-positions"], ["Careem", "https://job-boards.greenhouse.io/careem"], ["Luciq", "https://www.luciq.ai/careers"], ["Noon", "https://joinnoon.com/jobs?page=1&search=&department=&country=eg&city=&employment_type=#open-positions"], ["Capgemini Egypt", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=100"], ["Oracle", "https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_45001,limit=25,locationId=300000000106827,sortBy=POSTING_DATES_DESC"], ["Mastercard Cairo", "https://careers.mastercard.com/us/en/search-results?qcountry=Egypt"], ["Unilever Egypt", "https://careers.unilever.com/en/search-jobs/Egypt/34155/2/357994/27/30/50/12"], ["Dell Technologies", "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?mode=location"], ["valU", "https://careers.smartrecruiters.com/ValU1"], ["Vezeeta", "https://vezeetacareers.zenats.com/"], ["MNT-Halan", "https://jobs.halan.com/"], ["Fawry", "https://www.fawry.com/jobs/"], ["Nestle", "https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc"], ["Accenture", "https://www.accenture.com/sa-en/careers/jobsearch?ct=Cairo"], ["KPMG Egypt", "https://kpmg.com/eg/en/careers/job-search.html"], ["Google Cairo", "https://www.google.com/about/careers/applications/jobs/results/?location=Cairo%2C%20Egypt&sort_by=date"], ["Google Egypt english", "https://www.google.com/about/careers/applications/jobs/results?location=Egypt&hl=en_US"], ["Noon page 2", "https://joinnoon.com/jobs?page=2&search=&department=&country=eg&city=&employment_type=#open-positions"], ["EY retest", "https://careers.ey.com/ey/search/?q=&locationsearch=Egypt"], ["Nestle page 2", "https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc&startrow=10"], ["Orange page 2", "https://orange.jobs/gb/en/egypt-business-results?from=10"], ["Deloitte offset 6", "https://middleeastjobs.deloitte.com/careersME/SearchJobs/Egypt?pipelineRecordsPerPage=6&pipelineOffset=6"], ["LinkedIn product owner 24h", "https://www.linkedin.com/jobs/search?keywords=product%20owner&location=Egypt&f_TPR=r86400"], ["LinkedIn ai product 24h", "https://www.linkedin.com/jobs/search?keywords=ai%20product&location=Egypt&f_TPR=r86400"], ["LinkedIn product owner week entry", "https://www.linkedin.com/jobs/search?keywords=product%20owner&location=Egypt&f_TPR=r604800&f_E=1%2C2"], ["LinkedIn product manager week entry", "https://www.linkedin.com/jobs/search?keywords=product%20manager&location=Egypt&f_TPR=r604800&f_E=1%2C2"], ["LinkedIn business analyst week entry", "https://www.linkedin.com/jobs/search?keywords=business%20analyst&location=Egypt&f_TPR=r604800&f_E=1%2C2"], ["LinkedIn product owner remote week", "https://www.linkedin.com/jobs/search?keywords=product%20owner&location=Egypt&f_WT=2&f_TPR=r604800"]]
+          APIS = [["amazon_p1", "https://www.amazon.jobs/en/search.json?normalized_country_code[]=EGY&sort=recent&result_limit=100&offset=0", null], ["capgemini_p1", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=100", null], ["capgemini_p2", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=2&size=100", null], ["orascom", "https://fa-esco-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1,limit=25,sortBy=POSTING_DATES_DESC", null], ["oracle_eeho", "https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_45001,limit=25,locationId=300000000106827,sortBy=POSTING_DATES_DESC", null], ["dell", "https://enterpriseplatform.dell.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1001,limit=25,keyword=Egypt,sortBy=POSTING_DATES_DESC", null], ["vodafone_s0", "https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=&location=Egypt&start=0", null], ["vodafone_s10", "https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=&location=Egypt&start=10", null], ["microsoft_s0", "https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Egypt&start=0&sort_by=timestamp", null], ["pwc_workday", "https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs", {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "Cairo"}], ["valeo_workday", "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs", {"appliedFacets": {"locationCountry": ["d865e83093ad42319653b08e61f7db49"]}, "limit": 20, "offset": 0, "searchText": ""}], ["valu_smartrecruiters", "https://api.smartrecruiters.com/v1/companies/ValU1/postings?limit=100", null], ["careem_greenhouse", "https://boards-api.greenhouse.io/v1/boards/careem/jobs", null], ["canonical_greenhouse", "https://boards-api.greenhouse.io/v1/boards/canonical/jobs", null], ["dell_facets", "https://enterpriseplatform.dell.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,flexFieldsFacet.values&finder=findReqs;siteNumber=CX_1001,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BTITLES%3BCATEGORIES,limit=1", null], ["dell_all_first", "https://enterpriseplatform.dell.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1001,limit=25,sortBy=POSTING_DATES_DESC", null]]
+          os.makedirs("snap", exist_ok=True)
 
-          def plain(url):
-              req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
+          def slug(s):
+              return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
+
+          def api(name, url, payload):
+              h = {"User-Agent": UA, "Accept": "application/json,*/*"}
+              data = None
+              if payload is not None:
+                  data = json.dumps(payload).encode()
+                  h["Content-Type"] = "application/json"
               try:
-                  with urllib.request.urlopen(req, timeout=20) as r:
-                      return r.status
+                  with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h), timeout=30) as r:
+                      status, body = r.status, r.read().decode("utf-8", "replace")
               except urllib.error.HTTPError as e:
-                  return e.code
+                  status, body = e.code, e.read().decode("utf-8", "replace")
               except Exception as e:
-                  return "err:" + repr(e)[:60]
+                  status, body = 0, repr(e)
+              json.dump({"url": url, "status": status, "body": body[:350000]}, open("snap/api_%s.json" % name, "w"))
+              print("api", name, status, len(body), flush=True)
+              time.sleep(1)
 
-          rows = []
+          for name, url, payload in APIS:
+              api(name, url, payload)
+
+          MORE_RE = re.compile(r"^\s*(load more|show more|see more|view more|next|more jobs|show all|load more jobs|see more jobs)\s*$", re.I)
+          STRIP = re.compile(r"<(script|style|svg|noscript)\b.*?</\1>", re.S | re.I)
+          LINKJS = "els => els.map(e => [(e.innerText||'').trim().replace(/\\s+/g,' ').slice(0,160), e.href])"
+
+          def snapshot(pg, stem):
+              text = pg.inner_text("body")
+              page_html = STRIP.sub("", pg.content())
+              links = pg.eval_on_selector_all("a[href]", LINKJS)
+              open("snap/%s.txt" % stem, "w").write(text[:250000])
+              open("snap/%s.html" % stem, "w").write(page_html[:900000])
+              json.dump([l for l in links if l[0]][:1500], open("snap/%s.links.json" % stem, "w"))
+              return len(text), len(links), len(page_html), pg.url
+
           from playwright.sync_api import sync_playwright
+          summary = []
           with sync_playwright() as p:
               b = p.chromium.launch(headless=False, args=["--disable-blink-features=AutomationControlled"])
               ctx = b.new_context(user_agent=UA, viewport={"width": 1366, "height": 850}, locale="en-US")
               for name, url in SOURCES:
-                  t = time.time()
-                  row = dict(site=name, url=url[:90], plain=plain(url), verdict="", text_len=0, joblike=0, links=0, sample=[], note="")
+                  s = slug(name)
+                  is_li = "linkedin.com" in url
+                  row = dict(site=name, url=url, snapshots=0, clicks=0, text_len=0, links=0, html_len=0, final_url="", note="")
+                  pg = None
                   try:
                       pg = ctx.new_page()
-                      if url.endswith(".json") or "/search.json" in url or "wp-json" in url or "hcmRestApi" in url:
-                          pg.goto(url, wait_until="domcontentloaded", timeout=40000)
-                      else:
-                          pg.goto(url, wait_until="domcontentloaded", timeout=40000)
-                          pg.wait_for_timeout(5000)
-                      for _ in range(6):
-                          if "Just a moment" in pg.title() or "Attention Required" in pg.title():
-                              pg.wait_for_timeout(2000)
-                          else:
+                      pg.goto(url, wait_until="domcontentloaded", timeout=45000)
+                      pg.wait_for_timeout(5000)
+                      for _ in range(6 if is_li else 3):
+                          pg.mouse.wheel(0, 6000)
+                          pg.wait_for_timeout(1500)
+                      tl, nl, hl, fu = snapshot(pg, s)
+                      row.update(snapshots=1, text_len=tl, links=nl, html_len=hl, final_url=fu[:120], note="title: " + pg.title()[:60])
+                      for i in range(1, 5 if is_li else 4):
+                          btn = pg.locator("button, a, [role=button]").filter(has_text=MORE_RE).first
+                          try:
+                              if btn.count() == 0 or not btn.is_visible():
+                                  break
+                              btn.click(timeout=3000)
+                          except Exception:
                               break
-                      title = pg.title()
-                      text = pg.inner_text("body")
-                      row["links"] = pg.locator("a").count()
-                      lines = [re.sub(r"\s+", " ", l).strip() for l in text.split("\n") if l.strip()]
-                      job = [l for l in lines if JOBWORDS.search(l) and 8 < len(l) < 140]
-                      row["text_len"], row["joblike"], row["sample"] = len(text), len(job), [l[:70] for l in job[:4]]
-                      if "Just a moment" in title or "Attention Required" in title or "Access Denied" in title:
-                          row["verdict"] = "BLOCKED"
-                      elif len(text) < 400:
-                          row["verdict"] = "EMPTY PAGE"
-                      elif len(job) == 0:
-                          row["verdict"] = "LOADED, NO JOB LINES"
-                      else:
-                          row["verdict"] = "LOADS"
-                      row["note"] = "title: " + title[:50]
-                      pg.close()
+                          pg.wait_for_timeout(3000)
+                          for _ in range(2):
+                              pg.mouse.wheel(0, 6000)
+                              pg.wait_for_timeout(1000)
+                          snapshot(pg, "%s__c%d" % (s, i))
+                          row["clicks"] += 1
+                          row["snapshots"] += 1
                   except Exception as e:
-                      msg = repr(e)
-                      row["verdict"] = "SSL ERROR" if "CERT" in msg or "SSL" in msg else "ERROR"
-                      row["note"] = msg[:130]
-                  row["seconds"] = round(time.time() - t, 1)
-                  rows.append(row)
-                  print(row["site"], row["verdict"], row["plain"], row["joblike"], flush=True)
-                  json.dump(rows, open("probe3-results.json", "w"), indent=1)
+                      row["note"] = "ERROR " + repr(e)[:150]
+                  try:
+                      if pg:
+                          pg.close()
+                  except Exception:
+                      pass
+                  summary.append(row)
+                  json.dump(summary, open("snap/_summary.json", "w"), indent=1)
+                  print(name, row["snapshots"], row["clicks"], row["text_len"], row["links"], row["note"][:70], flush=True)
               b.close()
-
-          md = ["# Probe 3: all sources", "", "Run time (UTC): " + time.strftime("%Y-%m-%d %H:%M"), "", "| Source | Plain HTTP | Browser verdict | Job-like lines | Sample or note |", "|---|---|---|---|---|"]
-          for r in rows:
-              md.append("| %s | %s | %s | %s | %s |" % (r["site"], r["plain"], r["verdict"], r["joblike"], ("; ".join(r["sample"][:2]) or r["note"]).replace("|", "/")))
-          open("probe3-results.md", "w").write("\n".join(md) + "\n")
           PY
-      - name: Test all sources
-        run: xvfb-run -a python3 probe3.py
-      - name: Save results
+      - name: Capture all sources
+        run: xvfb-run -a python3 probe4.py
+      - name: Save snapshots
         if: always()
         run: |
           git config user.name "probe-bot"
           git config user.email "probe-bot@users.noreply.github.com"
-          git add probe3-results.md probe3-results.json || true
-          git commit -m "probe 3 results" || echo "nothing new"
+          git add -A snap || true
+          git commit -m "snapshots" || echo "nothing new"
           git push
