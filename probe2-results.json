@@ -1,0 +1,117 @@
+[
+ {
+  "site": "LinkedIn guest API (geoId Egypt)",
+  "status": 404,
+  "seconds": 0.2,
+  "count": null,
+  "sample": [],
+  "verdict": "ERROR",
+  "head": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html lang=\"en\" class=\"ie ie6 lte9 lte8 lte7\"> <![endif]-->\n<!--[if IE 7]> <html lang=\"en\" class=\"ie ie7 lte9 lte8 l"
+ },
+ {
+  "site": "LinkedIn guest API (location text, www)",
+  "status": 404,
+  "seconds": 0.1,
+  "count": null,
+  "sample": [],
+  "verdict": "ERROR",
+  "head": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html lang=\"en\" class=\"ie ie6 lte9 lte8 lte7\"> <![endif]-->\n<!--[if IE 7]> <html lang=\"en\" class=\"ie ie7 lte9 lte8 l"
+ },
+ {
+  "site": "LinkedIn guest API (eg subdomain)",
+  "status": 404,
+  "seconds": 0.1,
+  "count": null,
+  "sample": [],
+  "verdict": "ERROR",
+  "head": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html lang=\"en\" class=\"ie ie6 lte9 lte8 lte7\"> <![endif]-->\n<!--[if IE 7]> <html lang=\"en\" class=\"ie ie7 lte9 lte8 l"
+ },
+ {
+  "site": "Vodafone Eightfold (pcsx)",
+  "status": 200,
+  "seconds": 0.6,
+  "count": 10,
+  "sample": [
+   "VOIS EG Work Experience Programme 2027 - HR Operations - French Speaker",
+   "VOIS EG Work Experience Programme 2027 - HR Operations - Portuguese Speaker",
+   "VOIS EG Work Experience Programme 2027 - HR Operations - Greek Speaker"
+  ],
+  "verdict": "WORKS",
+  "head": ""
+ },
+ {
+  "site": "Workday CXS NVIDIA (no filter, method check)",
+  "status": 200,
+  "seconds": 1.2,
+  "count": 2000,
+  "sample": [
+   "Manager, Data Operations",
+   "Senior Software Engineer, Core Infrastructure Services - DGX Cloud",
+   "ASIC Verification Engineer"
+  ],
+  "verdict": "WORKS",
+  "head": ""
+ },
+ {
+  "site": "Greenhouse API (Stripe, method check)",
+  "status": 200,
+  "seconds": 0.1,
+  "count": 765,
+  "sample": [
+   "Abuse Investigator",
+   "Account Executive, AI Sales",
+   "Account Executive, AI Sales"
+  ],
+  "verdict": "WORKS",
+  "head": ""
+ },
+ {
+  "site": "SmartRecruiters API (Bosch, Egypt)",
+  "status": 200,
+  "seconds": 0.3,
+  "count": 0,
+  "sample": [],
+  "verdict": "ANSWERS BUT 0 JOBS PARSED",
+  "head": ""
+ },
+ {
+  "site": "Wuzzuf, real Chromium (headless)",
+  "status": 403,
+  "seconds": 16.9,
+  "count": 0,
+  "sample": [],
+  "verdict": "BLOCKED (challenge)",
+  "head": "final url: https://wuzzuf.net/search/jobs/?a=hpb&q=%22product%20owner%22&filters%5Bcareer_level%5D%5B0%5D=Entry"
+ },
+ {
+  "site": "LinkedIn public page, real Chromium (headless)",
+  "status": 200,
+  "seconds": 2.6,
+  "count": 0,
+  "sample": [],
+  "verdict": "LOADED BUT 0 JOBS (title: Log In or Sign Up | LinkedIn)",
+  "head": "final url: https://www.linkedin.com/"
+ },
+ {
+  "site": "Wuzzuf, real Chromium (headed)",
+  "status": 403,
+  "seconds": 17.5,
+  "count": 0,
+  "sample": [],
+  "verdict": "BLOCKED (challenge)",
+  "head": "final url: https://wuzzuf.net/search/jobs/?a=hpb&q=%22product%20owner%22&filters%5Bcareer_level%5D%5B0%5D=Entry"
+ },
+ {
+  "site": "LinkedIn public page, real Chromium (headed)",
+  "status": 200,
+  "seconds": 3.5,
+  "count": 32,
+  "sample": [
+   "Product Analyst - Procurement",
+   "Principal AI Technical Product Manager - Synopsys ICV",
+   "ETIC, Agile Delivery Manager - Manager"
+  ],
+  "verdict": "WORKS",
+  "head": "final url: https://www.linkedin.com/jobs/search?keywords=product%20owner&location=Egypt&f_TPR=r86400&position=1"
+ }
+]
