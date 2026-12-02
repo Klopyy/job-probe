@@ -1,0 +1,601 @@
+[
+ {
+  "site": "Amazon",
+  "url": "https://www.amazon.jobs/en/search.json?normalized_country_code[]=EGY&sort=recent&result_li",
+  "plain": 200,
+  "verdict": "LOADED, NO JOB LINES",
+  "text_len": 588383,
+  "joblike": 0,
+  "links": 0,
+  "sample": [],
+  "note": "title: ",
+  "seconds": 2.4
+ },
+ {
+  "site": "e&",
+  "url": "https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 6621,
+  "joblike": 79,
+  "links": 126,
+  "sample": [
+   "A / Manager Upper Egypt Region",
+   "Account Manager",
+   "Acting Chief Business Officer",
+   "Acting Chief HR Officer"
+  ],
+  "note": "title: Careers",
+  "seconds": 7.1
+ },
+ {
+  "site": "Orascom",
+  "url": "https://fa-esco-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingC",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 19879,
+  "joblike": 73,
+  "links": 0,
+  "sample": [
+   "\"Title\" : \"VDC/ BIM Engineer\",",
+   "\"PostedDate\" : \"2026-11-24\",",
+   "\"ManagerLevel\" : null,",
+   "\"InternationalTravelRequired\" : null,"
+  ],
+  "note": "title: ",
+  "seconds": 1.6
+ },
+ {
+  "site": "Vodafone",
+  "url": "https://jobs.vodafone.com/careers?location=Egypt",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 9572,
+  "joblike": 34,
+  "links": 52,
+  "sample": [
+   "Posted 3 months ago",
+   "Posted 18 hours ago",
+   "Posted 18 hours ago",
+   "Posted 15 hours ago"
+  ],
+  "note": "title: Careers at Vodafone | Vodafone",
+  "seconds": 6.6
+ },
+ {
+  "site": "Microsoft",
+  "url": "https://apply.careers.microsoft.com/careers?query=&location=Egypt&sort_by=timestamp",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 11603,
+  "joblike": 42,
+  "links": 105,
+  "sample": [
+   "Cloud & AI Solution Area Specialist - Arabic Speaking",
+   "Posted 6 days ago",
+   "Egypt, Cairo, Cairo",
+   "Posted 13 days ago"
+  ],
+  "note": "title: Cloud & AI Solution Area Specialist - Arabic Speak",
+  "seconds": 6.3
+ },
+ {
+  "site": "PwC ETIC",
+  "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers?q=Cairo",
+  "plain": 429,
+  "verdict": "LOADS",
+  "text_len": 2528,
+  "joblike": 40,
+  "links": 14,
+  "sample": [
+   "Search: \"Cairo\"",
+   "ETIC, Project Manager - Senior Manager",
+   "Cairo - ETIC",
+   "posted on"
+  ],
+  "note": "title: Search for Jobs",
+  "seconds": 6.5
+ },
+ {
+  "site": "Deloitte",
+  "url": "https://middleeastjobs.deloitte.com/careersME/SearchJobs/Egypt?pipelineRecordsPerPage=6&pi",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 2166,
+  "joblike": 18,
+  "links": 70,
+  "sample": [
+   "Associate | Audit & Assurance | Business Support Service | Project Sup",
+   "Egypt | Posted on 17-Nov-2026",
+   "Apply Now",
+   "Deloitte Innovation Hub I Frontend Developer Senior Technical lead, Ca"
+  ],
+  "note": "title: Job Search | Deloitte Global",
+  "seconds": 9.7
+ },
+ {
+  "site": "Valeo",
+  "url": "https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs?locationCountry=d865e83093ad42319653b",
+  "plain": 429,
+  "verdict": "LOADS",
+  "text_len": 3487,
+  "joblike": 54,
+  "links": 29,
+  "sample": [
+   "posted on",
+   "Posted 6 Days Ago",
+   "posted on",
+   "Posted 6 Days Ago"
+  ],
+  "note": "title: Search for Jobs",
+  "seconds": 6.0
+ },
+ {
+  "site": "IBM",
+  "url": "https://www.ibm.com/careers/search?field_keyword_05[0]=Egypt",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 4086,
+  "joblike": 13,
+  "links": 165,
+  "sample": [
+   "Egypt (22)",
+   "Location: Egypt",
+   "Internship",
+   "Data Engineer-Data Integration"
+  ],
+  "note": "title: Search jobs | IBM Careers",
+  "seconds": 7.0
+ },
+ {
+  "site": "SAP",
+  "url": "https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirec",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 1495,
+  "joblike": 3,
+  "links": 191,
+  "sample": [
+   "Solution and Product Management",
+   "SAP Young Professionals Program Egypt 2027",
+   "Cairo, EG, 11865"
+  ],
+  "note": "title: Egypt - SAP Jobs",
+  "seconds": 8.5
+ },
+ {
+  "site": "Orange Business",
+  "url": "https://orange.jobs/gb/en/egypt-business-results",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 8083,
+  "joblike": 7,
+  "links": 120,
+  "sample": [
+   "EGYPT (49)",
+   "L2 Network Security Engineer",
+   "OCD SOC - L2 Network Security Engineer",
+   "OCD SOC - L2 Network Security Engineer"
+  ],
+  "note": "title: Egypt Business Results",
+  "seconds": 7.1
+ },
+ {
+  "site": "P&G",
+  "url": "https://www.pgcareers.com/global/en/search-results?qcountry=Egypt",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 7023,
+  "joblike": 34,
+  "links": 101,
+  "sample": [
+   "Engineering (1)",
+   "Egypt (15)",
+   "Human Resources Manager",
+   "Cairo, Egypt"
+  ],
+  "note": "title: Search Jobs and Career Opportunities | P&G Careers",
+  "seconds": 6.4
+ },
+ {
+  "site": "Talabat",
+  "url": "https://careers.deliveryhero.com/talabat-jobs",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 1916,
+  "joblike": 18,
+  "links": 235,
+  "sample": [
+   "Staff Software engineer - Backend (Golang)",
+   "Software Engineering",
+   "Maadi as Sarayat Al Gharbeyah, Egypt",
+   "Specialist Personal Shopper - instashop"
+  ],
+  "note": "title: Our Jobs | Delivery Hero",
+  "seconds": 6.2
+ },
+ {
+  "site": "Rabbit",
+  "url": "https://www.rabbitmart.com/careers/",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 3439,
+  "joblike": 5,
+  "links": 34,
+  "sample": [
+   "Founded in Cairo",
+   "Egypt fell for us fast. We hit 1,000 orders a day, doubled the team to",
+   "1,000 daily orders in Egypt",
+   "Groceries, food & household, delivered in about 15 minutes across Egyp"
+  ],
+  "note": "title: Careers \u2013 Rabbit",
+  "seconds": 8.0
+ },
+ {
+  "site": "Breadfast",
+  "url": "https://www.breadfast.com/en/careers",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 2976,
+  "joblike": 1,
+  "links": 38,
+  "sample": [
+   "Apply to open vacancies"
+  ],
+  "note": "title: Careers \u2013 Breadfast",
+  "seconds": 10.0
+ },
+ {
+  "site": "PayTabs",
+  "url": "https://ai.paytabs.com/en/career/",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 3721,
+  "joblike": 11,
+  "links": 214,
+  "sample": [
+   "Developers",
+   "Products and features may vary by country",
+   "Internship",
+   "HR Project Intern"
+  ],
+  "note": "title: Join Our Team | Explore Exciting Career Opportunit",
+  "seconds": 8.7
+ },
+ {
+  "site": "Odoo",
+  "url": "https://www.odoo.com/jobs?all_countries=1",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 3639,
+  "joblike": 9,
+  "links": 397,
+  "sample": [
+   "Business Support Analyst",
+   "Business Support Analyst Intern (\u20b920,000.00/month stipend)",
+   "Partner Manager - Africa (French Speaker)",
+   "Fullstack Developer"
+  ],
+  "note": "title: Jobs - Odoo",
+  "seconds": 7.2
+ },
+ {
+  "site": "Canonical",
+  "url": "https://canonical.com/careers/all",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 5022,
+  "joblike": 12,
+  "links": 819,
+  "sample": [
+   "Engineering",
+   "Support Engineering",
+   "Alliances Field Engineer",
+   "Associate Linux Support Engineer"
+  ],
+  "note": "title: All job roles | Careers | Canonical",
+  "seconds": 8.4
+ },
+ {
+  "site": "Google",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/?location=Egypt&sort_by=dat",
+  "plain": 200,
+  "verdict": "LOADED, NO JOB LINES",
+  "text_len": 1738,
+  "joblike": 0,
+  "links": 78,
+  "sample": [],
+  "note": "title: Search Jobs \u2014 Google Careers",
+  "seconds": 5.6
+ },
+ {
+  "site": "Vertextech",
+  "url": "https://vertextech-eg.com/vacancies",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 3503,
+  "joblike": 11,
+  "links": 23,
+  "sample": [
+   "Data Science & Data Engineering",
+   "AI-Native Software Engineer (Full-Stack)",
+   "Application Security Engineer/Penetration Tester",
+   "Full Stack JS Developer"
+  ],
+  "note": "title: Open IT Jobs in Cairo, IT Vacancies in Egypt | Ver",
+  "seconds": 5.6
+ },
+ {
+  "site": "Buckhill",
+  "url": "https://www.buckhill.co.uk/about/careers/departments-and-positions",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 6827,
+  "joblike": 6,
+  "links": 183,
+  "sample": [
+   "Specialist Technology Solutions Parter to the London Market",
+   "Product Management",
+   "Solutions Engineering",
+   "Product Updates"
+  ],
+  "note": "title: Careers at Buckhill \u2013 Join a Leading Insurance Tec",
+  "seconds": 6.6
+ },
+ {
+  "site": "EY",
+  "url": "https://careers.ey.com/ey/search/?q=&locationsearch=Egypt",
+  "plain": "err:URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERI",
+  "verdict": "SSL ERROR",
+  "text_len": 0,
+  "joblike": 0,
+  "links": 0,
+  "sample": [],
+  "note": "Error('Page.goto: net::ERR_CERT_DATE_INVALID at https://careers.ey.com/ey/search/?q=&locationsearch=Egypt\\nCall log:\\n  - navigati",
+  "seconds": 1.0
+ },
+ {
+  "site": "Careem",
+  "url": "https://job-boards.greenhouse.io/careem",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 1101,
+  "joblike": 10,
+  "links": 10,
+  "sample": [
+   "Engineering",
+   "Account Manager I",
+   "Account Manager II - Shops",
+   "Quality Specialist"
+  ],
+  "note": "title: Careem Careers",
+  "seconds": 7.7
+ },
+ {
+  "site": "Luciq",
+  "url": "https://www.luciq.ai/careers",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 2907,
+  "joblike": 8,
+  "links": 108,
+  "sample": [
+   "Sr. iOS Developer",
+   "Sr. Customer Success Manager",
+   "Product Engineer (Backend)",
+   "Mobile Developers"
+  ],
+  "note": "title: Careers at Luciq (formerly Instabug)",
+  "seconds": 5.5
+ },
+ {
+  "site": "Noon",
+  "url": "https://joinnoon.com/jobs?search=&department=&country=&city=Cairo&employment_type=",
+  "plain": 200,
+  "verdict": "EMPTY PAGE",
+  "text_len": 188,
+  "joblike": 2,
+  "links": 5,
+  "sample": [
+   "Associate Product Manager",
+   "Cairo, Egypt"
+  ],
+  "note": "title: Browse Jobs | noon Careers",
+  "seconds": 7.9
+ },
+ {
+  "site": "Capgemini Egypt",
+  "url": "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=100",
+  "plain": 200,
+  "verdict": "LOADED, NO JOB LINES",
+  "text_len": 971434,
+  "joblike": 0,
+  "links": 0,
+  "sample": [],
+  "note": "title: ",
+  "seconds": 3.3
+ },
+ {
+  "site": "Oracle",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisition",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 40294,
+  "joblike": 108,
+  "links": 0,
+  "sample": [
+   "\"Title\" : \"Account Cloud Engineer\",",
+   "\"PostedDate\" : \"2026-11-24\",",
+   "\"ManagerLevel\" : null,",
+   "\"InternationalTravelRequired\" : null,"
+  ],
+  "note": "title: ",
+  "seconds": 1.9
+ },
+ {
+  "site": "Mastercard Cairo",
+  "url": "https://careers.mastercard.com/us/en/search-results?qcountry=Egypt",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 4371,
+  "joblike": 3,
+  "links": 122,
+  "sample": [
+   "product, data, marketing, finance, cybersecurity,",
+   "Egypt (1)",
+   "Trinidad And Tobago (1)"
+  ],
+  "note": "title: Search and Apply for Jobs at Mastercard",
+  "seconds": 8.3
+ },
+ {
+  "site": "Unilever Egypt",
+  "url": "https://careers.unilever.com/en/search-jobs/Egypt/34155/2/357994/27/30/50/12",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 4524,
+  "joblike": 7,
+  "links": 54,
+  "sample": [
+   "First Line Manager",
+   "C&CA Assistant Manager",
+   "6th of October City, Giza Governorate",
+   "6th of October City, Giza Governorate"
+  ],
+  "note": "title: Search our Job Opportunities at Unilever",
+  "seconds": 6.2
+ },
+ {
+  "site": "Dell Technologies",
+  "url": "https://enterpriseplatform.dell.com/hcmRestApi/resources/latest/recruitingCEJobRequisition",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 2534,
+  "joblike": 1,
+  "links": 0,
+  "sample": [
+   "\"Keyword\" : \"Egypt\","
+  ],
+  "note": "title: ",
+  "seconds": 0.9
+ },
+ {
+  "site": "valU",
+  "url": "https://careers.smartrecruiters.com/ValU1",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 649,
+  "joblike": 10,
+  "links": 19,
+  "sample": [
+   "Search job openings, e.g. \"manager\"",
+   "Giza, Egypt2 jobs",
+   "Sr Product Designer",
+   "Sr. Product Owner- Financial services"
+  ],
+  "note": "title: Careers at valU",
+  "seconds": 5.9
+ },
+ {
+  "site": "Vezeeta",
+  "url": "https://vezeetacareers.zenats.com/",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 444,
+  "joblike": 7,
+  "links": 8,
+  "sample": [
+   "Finance Business Partner \\ Finance Manager",
+   "Cairo, Egypt",
+   "Business Development Specialist",
+   "Cairo, Egypt"
+  ],
+  "note": "title: Vezeeta Careers Page",
+  "seconds": 8.3
+ },
+ {
+  "site": "MNT-Halan",
+  "url": "https://jobs.halan.com/",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 2116,
+  "joblike": 27,
+  "links": 38,
+  "sample": [
+   "Apply Now",
+   "Apply Now",
+   "Android Engineer",
+   "Apply Now"
+  ],
+  "note": "title: Halan Jobs - Jobs - Halan",
+  "seconds": 7.4
+ },
+ {
+  "site": "Fawry",
+  "url": "https://www.fawry.com/jobs/",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 1427,
+  "joblike": 21,
+  "links": 120,
+  "sample": [
+   "Data Analyst Lead",
+   "Posted on November 3, 2025",
+   "Operations Specialist",
+   "Posted on November 3, 2025"
+  ],
+  "note": "title: Jobs - Fawry",
+  "seconds": 10.2
+ },
+ {
+  "site": "Nestle",
+  "url": "https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sor",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 1182,
+  "joblike": 18,
+  "links": 58,
+  "sample": [
+   "Home | Egypt at Nestle Operational Services Worldwide SA",
+   "Search results for \"Egypt\".",
+   "Assistant Manager, Medical Representation",
+   "Cairo, EG Dec 1, 2026"
+  ],
+  "note": "title: Egypt - Nestle Operational Services Worldwide SA J",
+  "seconds": 8.1
+ },
+ {
+  "site": "Accenture",
+  "url": "https://www.accenture.com/sa-en/careers/jobsearch?ct=Cairo",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 1646,
+  "joblike": 4,
+  "links": 161,
+  "sample": [
+   "PAM - CyberArk / Delinea / BeyondTrust Engineer",
+   "IGA - Saviynt Engineer",
+   "IGA - Saviynt Engineer",
+   "Contract Management Associate Manager (French Speaker)"
+  ],
+  "note": "title: Search Jobs | Accenture",
+  "seconds": 7.6
+ },
+ {
+  "site": "KPMG Egypt",
+  "url": "https://kpmg.com/eg/en/careers/job-search.html",
+  "plain": 200,
+  "verdict": "LOADS",
+  "text_len": 3574,
+  "joblike": 4,
+  "links": 67,
+  "sample": [
+   "Egypt (EN)",
+   "Apply for a role at a KPMG member firm",
+   "Apply for a role at KPMG International",
+   "Trinidad and Tobago"
+  ],
+  "note": "title: Job Search",
+  "seconds": 5.9
+ }
+]
