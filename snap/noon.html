@@ -1,0 +1,1050 @@
+<html lang="en"><head>
+  <meta charset="utf-8">
+  
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <meta content="light dark" name="color-scheme">
+
+
+  
+  
+  
+  
+  
+  <meta name="description" content="Browse open roles at noon across the UAE, Saudi Arabia, Egypt and more. Filter by team and city, and apply online.">
+  <meta name="title" content="Browse Jobs | noon Careers">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://joinnoon.com">
+  <meta name="twitter:title" content="Browse Jobs | noon Careers">
+  <meta name="twitter:description" content="Browse open roles at noon across the UAE, Saudi Arabia, Egypt and more. Filter by team and city, and apply online.">
+  <meta property="og:title" content="Browse Jobs | noon Careers">
+  <meta property="og:description" content="Browse open roles at noon across the UAE, Saudi Arabia, Egypt and more. Filter by team and city, and apply online.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://joinnoon.com/jobs">
+  <link rel="canonical" href="https://joinnoon.com/jobs">
+  <meta property="og:site_name" content="noon Careers">
+  <title>Browse Jobs | noon Careers</title>
+  <link href="/static/careers/css/figma.css" rel="stylesheet">
+  
+  
+</head>
+
+<body>
+  
+
+  <div id="container">
+    <div>
+      <div>
+        <div class="tailwind css-uwf2km css-exq74d">
+          <div class="min-h-screen bg-white">
+            <!-- ── Jobs page header (Figma design) ── -->
+            <div class="bg-black" style="padding:32px 0 48px">
+              <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Top nav bar -->
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px;flex-wrap:nowrap;min-width:0">
+                  <a href="/" style="display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-size:.9375rem;font-weight:500;white-space:nowrap;flex-shrink:0" onmouseover="this.style.color='#FFED00'" onmouseout="this.style.color='#fff'">
+                    
+                    Back to Home
+                  </a>
+                  <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
+                    
+                    <a href="/auth" style="display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:10px;font-size:.9375rem;font-weight:600;color:#000;text-decoration:none;background:#FFED00;white-space:nowrap" onmouseover="this.style.opacity='.9'" onmouseout="this.style.opacity='1'">
+                      
+                      Sign In
+                    </a>
+                    
+                  </div>
+                </div>
+
+                <!-- Page title -->
+                <h1 class="text-white uppercase" style="margin:0 0 12px;letter-spacing:-0.02em;font-size:3rem;font-weight:700">
+                  OPEN POSITIONS
+                </h1>
+                <!-- Yellow accent line -->
+                <div style="width:80px;height:6px;background:#FFED00;border-radius:3px;margin-bottom:14px"></div>
+                <!-- Subtitle -->
+                <p style="color:rgba(255,255,255,.75);font-size:1.125rem;margin:0">
+                  Ready for the adventure?
+                </p>
+
+              </div>
+            </div>
+            <!-- ── End jobs page header ── -->
+
+            <!-- ── Server-rendered job listing ───────────────────────────────── -->
+<div id="open-positions" style="background:#fff;padding:32px 0">
+  <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Filters — custom dropdowns matching Figma -->
+    
+
+    <form id="jobs-filter-form" method="get" action="/jobs" style="background:#fff;padding:12px;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,.05);border:1px solid #e5e7eb;margin-bottom:24px">
+
+      <!-- Search input with icon -->
+      <div style="position:relative;margin-bottom:8px">
+        
+        <input type="text" name="search" id="search-input" value="" placeholder="Search roles..." style="width:100%;box-sizing:border-box;padding:6px 10px 6px 36px;border:1px solid #e5e7eb;border-radius:6px;font-size:.875rem;outline:none;height:32px;background:#fff;color:#111827;font-family:inherit;transition:border-color .15s,box-shadow .15s" onfocus="this.style.borderColor='#FFED00';this.style.boxShadow='0 0 0 3px rgba(255,237,0,.25)'" onblur="this.style.borderColor='#e5e7eb';this.style.boxShadow='none'">
+      </div>
+
+      <!-- 4-column custom dropdown grid -->
+      <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:8px">
+
+        <!-- Team dropdown -->
+        <div class="flt-wrap">
+          <input type="hidden" name="department" id="flt-department" value="">
+          <button type="button" class="flt-trigger" id="flt-btn-department" aria-haspopup="listbox" aria-expanded="false" data-placeholder="1">
+            <span class="flt-label">All Teams</span>
+            
+          </button>
+          <div class="flt-panel" id="flt-panel-department" role="listbox">
+            <div class="flt-opt selected" data-value="" data-label="All Teams">
+              <span>All Teams</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Tech &amp; Product" data-label="Tech &amp; Product">
+              <span>Tech &amp; Product</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Operations &amp; Logistics" data-label="Operations &amp; Logistics">
+              <span>Operations &amp; Logistics</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Marketing &amp; Growth" data-label="Marketing &amp; Growth">
+              <span>Marketing &amp; Growth</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Commercial" data-label="Commercial">
+              <span>Commercial</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Creative &amp; Brand" data-label="Creative &amp; Brand">
+              <span>Creative &amp; Brand</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Audit &amp; Risk" data-label="Audit &amp; Risk">
+              <span>Audit &amp; Risk</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Ads" data-label="Ads">
+              <span>Ads</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Finance &amp; Legal" data-label="Finance &amp; Legal">
+              <span>Finance &amp; Legal</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="People &amp; Culture" data-label="People &amp; Culture">
+              <span>People &amp; Culture</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Strategy &amp; Investor Relations" data-label="Strategy &amp; Investor Relations">
+              <span>Strategy &amp; Investor Relations</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Procurement" data-label="Procurement">
+              <span>Procurement</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Facilities &amp; Administration" data-label="Facilities &amp; Administration">
+              <span>Facilities &amp; Administration</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Security Loss Prevention" data-label="Security Loss Prevention">
+              <span>Security Loss Prevention</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Growth &amp; Analytics" data-label="Growth &amp; Analytics">
+              <span>Growth &amp; Analytics</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Customer &amp; Seller Support" data-label="Customer &amp; Seller Support">
+              <span>Customer &amp; Seller Support</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="PR &amp; Communications" data-label="PR &amp; Communications">
+              <span>PR &amp; Communications</span>
+              
+            </div>
+            
+          </div>
+        </div>
+
+        <!-- Country dropdown -->
+        <div class="flt-wrap">
+          <input type="hidden" name="country" id="flt-country" value="eg">
+          <button type="button" class="flt-trigger" id="flt-btn-country" aria-haspopup="listbox" aria-expanded="false" data-placeholder="0">
+            <span class="flt-label">Egypt</span>
+            
+          </button>
+          <div class="flt-panel" id="flt-panel-country" role="listbox">
+            <div class="flt-opt" data-value="" data-label="All Countries">
+              <span>All Countries</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="sa" data-label="KSA">
+              <span>KSA</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="ae" data-label="UAE">
+              <span>UAE</span>
+              
+            </div>
+            
+            <div class="flt-opt selected" data-value="eg" data-label="Egypt">
+              <span>Egypt</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="bh" data-label="Bahrain">
+              <span>Bahrain</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="lb" data-label="Lebanon">
+              <span>Lebanon</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="in" data-label="India">
+              <span>India</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="lk" data-label="Sri Lanka">
+              <span>Sri Lanka</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="cn" data-label="China">
+              <span>China</span>
+              
+            </div>
+            
+          </div>
+        </div>
+
+        <!-- City dropdown (options filtered by selected country via JS) -->
+        <div class="flt-wrap">
+          <input type="hidden" name="city" id="flt-city" value="">
+          <button type="button" class="flt-trigger" id="flt-btn-city" aria-haspopup="listbox" aria-expanded="false" data-placeholder="1">
+            <span class="flt-label">All Cities</span>
+            
+          </button>
+          <div class="flt-panel" id="flt-panel-city" role="listbox">
+            <div class="flt-opt selected" data-value="" data-label="All Cities" data-countries="">
+              <span>All Cities</span>
+              
+            </div>
+            
+            
+            <div class="flt-opt" data-value="Abu Dhabi" data-label="Abu Dhabi" data-countries="ae" style="display: none;">
+              <span>Abu Dhabi</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Western Region" data-label="Western Region" data-countries="ae" style="display: none;">
+              <span>Western Region</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Dubai" data-label="Dubai" data-countries="ae" style="display: none;">
+              <span>Dubai</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Al Ain" data-label="Al Ain" data-countries="ae" style="display: none;">
+              <span>Al Ain</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Sharjah" data-label="Sharjah" data-countries="ae" style="display: none;">
+              <span>Sharjah</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Ajman" data-label="Ajman" data-countries="ae" style="display: none;">
+              <span>Ajman</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Umm Al Quwain" data-label="Umm Al Quwain" data-countries="ae" style="display: none;">
+              <span>Umm Al Quwain</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Ras Al Khaimah" data-label="Ras Al Khaimah" data-countries="ae" style="display: none;">
+              <span>Ras Al Khaimah</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Fujairah" data-label="Fujairah" data-countries="ae" style="display: none;">
+              <span>Fujairah</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Remote" data-label="Remote" data-countries="ae" style="display: none;">
+              <span>Remote</span>
+              
+            </div>
+            
+            
+            
+            <div class="flt-opt" data-value="Riyadh" data-label="Riyadh" data-countries="sa" style="display: none;">
+              <span>Riyadh</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Dammam" data-label="Dammam" data-countries="sa" style="display: none;">
+              <span>Dammam</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Jeddah" data-label="Jeddah" data-countries="sa" style="display: none;">
+              <span>Jeddah</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Khobar" data-label="Khobar" data-countries="sa" style="display: none;">
+              <span>Khobar</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Makkah" data-label="Makkah" data-countries="sa" style="display: none;">
+              <span>Makkah</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Najran" data-label="Najran" data-countries="sa" style="display: none;">
+              <span>Najran</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Jizan" data-label="Jizan" data-countries="sa" style="display: none;">
+              <span>Jizan</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Hail" data-label="Hail" data-countries="sa" style="display: none;">
+              <span>Hail</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Taif" data-label="Taif" data-countries="sa" style="display: none;">
+              <span>Taif</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Qassem" data-label="Qassem" data-countries="sa" style="display: none;">
+              <span>Qassem</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Kharj" data-label="Kharj" data-countries="sa" style="display: none;">
+              <span>Kharj</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Bisha" data-label="Bisha" data-countries="sa" style="display: none;">
+              <span>Bisha</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Hafr Albatin" data-label="Hafr Albatin" data-countries="sa" style="display: none;">
+              <span>Hafr Albatin</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Jubail" data-label="Jubail" data-countries="sa" style="display: none;">
+              <span>Jubail</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Khamis" data-label="Khamis" data-countries="sa" style="display: none;">
+              <span>Khamis</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Madina" data-label="Madina" data-countries="sa" style="display: none;">
+              <span>Madina</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Taubuk" data-label="Taubuk" data-countries="sa" style="display: none;">
+              <span>Taubuk</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Remote" data-label="Remote" data-countries="sa" style="display: none;">
+              <span>Remote</span>
+              
+            </div>
+            
+            
+            
+            <div class="flt-opt" data-value="10th of Ramadan" data-label="10th of Ramadan" data-countries="eg">
+              <span>10th of Ramadan</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Cairo" data-label="Cairo" data-countries="eg">
+              <span>Cairo</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Giza" data-label="Giza" data-countries="eg">
+              <span>Giza</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Remote" data-label="Remote" data-countries="eg">
+              <span>Remote</span>
+              
+            </div>
+            
+            
+            
+            <div class="flt-opt" data-value="Manama" data-label="Manama" data-countries="bh" style="display: none;">
+              <span>Manama</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Remote" data-label="Remote" data-countries="bh" style="display: none;">
+              <span>Remote</span>
+              
+            </div>
+            
+            
+            
+            <div class="flt-opt" data-value="Beirut" data-label="Beirut" data-countries="lb" style="display: none;">
+              <span>Beirut</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Remote" data-label="Remote" data-countries="lb" style="display: none;">
+              <span>Remote</span>
+              
+            </div>
+            
+            
+            
+            <div class="flt-opt" data-value="Gurugram" data-label="Gurugram" data-countries="in" style="display: none;">
+              <span>Gurugram</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Bengaluru" data-label="Bengaluru" data-countries="in" style="display: none;">
+              <span>Bengaluru</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Remote" data-label="Remote" data-countries="in" style="display: none;">
+              <span>Remote</span>
+              
+            </div>
+            
+            
+            
+            <div class="flt-opt" data-value="Colombo" data-label="Colombo" data-countries="lk" style="display: none;">
+              <span>Colombo</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Remote" data-label="Remote" data-countries="lk" style="display: none;">
+              <span>Remote</span>
+              
+            </div>
+            
+            
+            
+            <div class="flt-opt" data-value="Beijing" data-label="Beijing" data-countries="cn" style="display: none;">
+              <span>Beijing</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="Remote" data-label="Remote" data-countries="cn" style="display: none;">
+              <span>Remote</span>
+              
+            </div>
+            
+            
+          </div>
+        </div>
+
+        <!-- Job Type dropdown --><div class="flt-wrap">
+          <input type="hidden" name="employment_type" id="flt-employment_type" value="">
+          <button type="button" class="flt-trigger" id="flt-btn-employment_type" aria-haspopup="listbox" aria-expanded="false" data-placeholder="1">
+            <span class="flt-label">All Types</span>
+            
+          </button>
+          <div class="flt-panel" id="flt-panel-employment_type" role="listbox">
+            <div class="flt-opt selected" data-value="" data-label="All Types">
+              <span>All Types</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="full-time" data-label="Full-time">
+              <span>Full-time</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="part-time" data-label="Part-time">
+              <span>Part-time</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="consultancy" data-label="Consultancy">
+              <span>Consultancy</span>
+              
+            </div>
+            
+            <div class="flt-opt" data-value="internship" data-label="Internship">
+              <span>Internship</span>
+              
+            </div>
+            
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Clear filters — right-aligned, only when active -->
+      
+      <div style="display:flex;justify-content:flex-end">
+        <a href="/jobs#open-positions" style="display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border:1px solid #e5e7eb;border-radius:6px;font-size:.75rem;font-weight:600;color:#374151;text-decoration:none;background:#fff" onmouseover="this.style.background='#f3f4f6'" onmouseout="this.style.background='#fff'">
+          
+          Clear filters
+        </a>
+      </div>
+      
+    </form>
+    
+
+    <!-- Results count -->
+    <p style="color:#6b7280;font-size:.875rem;font-weight:500;margin:0 0 16px">
+      Showing 28 positions
+    </p>
+
+    
+
+    <!-- ── Split-panel container ── -->
+    <div id="jobs-container" style="display:flex;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.06);overflow:hidden;height:calc(100vh - 500px);min-height:600px">
+
+      <!-- Left: scrollable job list -->
+      <div id="jobs-list-panel" style="width:100%;overflow-y:auto;transition:width .25s ease;flex-shrink:0">
+        <div class="job-card" data-job-id="247" data-nub="Core Engine" data-nub-bg="#374151" data-nub-fg="#fff" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#374151;color:#fff">Core Engine</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Senior System Administrator</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="236" data-nub="noon Payments" data-nub-bg="#e5e7eb" data-nub-fg="#374151" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#e5e7eb;color:#374151">noon Payments</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Integration Support Engineer</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="233" data-nub="noon Payments" data-nub-bg="#e5e7eb" data-nub-fg="#374151" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#e5e7eb;color:#374151">noon Payments</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Specialist Finance</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="197" data-nub="noon Food" data-nub-bg="#00C896" data-nub-fg="#fff" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''" style="background: rgb(249, 250, 251);">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#00C896;color:#fff">noon Food</div>
+              <span class="job-card-mobile-loc">Cairo, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'" style="text-decoration: none;">Associate Product Manager</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Cairo, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="192" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Account Manager, Ads Sales</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="184" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Business Development Executive</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="183" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Senior Buyer</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="172" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Growth Specialist</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="171" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Business Development Executive</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="166" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Business Development Executive</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="165" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Account Manager</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="162" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Executive, People Services</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="161" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Senior Executive, Finance</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="160" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Executive, Ad Operations</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="158" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Instock Associate</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="157" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Business Development Executive - Electronics</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="156" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Senior Executive, Influencer Marketing</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="149" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Testing</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="148" data-nub="noon" data-nub-bg="#FFED00" data-nub-fg="#000" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FFED00;color:#000">noon</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Account Manager - Home</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        <div class="job-card" data-job-id="139" data-nub="noon Minutes" data-nub-bg="#FF006B" data-nub-fg="#fff" onmouseover="if(!this.dataset.selected) this.style.background='#f9fafb'" onmouseout="if(!this.dataset.selected) this.style.background=''">
+          <div class="job-card-left">
+            <!-- Left col: badge (top) + location (bottom, mobile only) -->
+            <div class="job-card-badge-col">
+              <div class="job-card-badge-wrap" style="background:#FF006B;color:#fff">noon Minutes</div>
+              <span class="job-card-mobile-loc">Giza, Egypt</span>
+            </div>
+            <!-- Right col: title + desktop location + applied (mobile) -->
+            <div class="job-card-meta">
+              <p class="job-card-title" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Manager, Customer Support</p>
+              
+            </div>
+          </div>
+          <!-- Desktop only: location + applied on right -->
+          <div class="job-card-right">
+            <span style="font-size:.75rem;color:#6b7280">Giza, Egypt</span>
+            
+          </div>
+        </div>
+        
+        <!-- Pagination inside list panel -->
+        
+        <div style="display:flex;align-items:center;justify-content:center;gap:8px;padding:16px;border-top:1px solid #e5e7eb">
+          
+          <span style="padding:6px 14px;background:#FFED00;border-radius:8px;font-weight:700;font-size:.875rem">1</span>
+          <span style="font-size:.8125rem;color:#6b7280">of 2</span>
+          
+          <a href="?page=2&amp;search=&amp;department=&amp;country=eg&amp;city=&amp;employment_type=#open-positions" style="padding:6px 14px;border:1.5px solid #e5e7eb;border-radius:8px;text-decoration:none;color:#374151;font-size:.875rem">Next →</a>
+          
+        </div>
+        
+      </div><!-- /jobs-list-panel -->
+
+      <!-- Right: job detail panel (desktop) -->
+      <div id="jobs-detail-panel" style="display:none;width:50%;flex-shrink:0;border-left:1px solid #e5e7eb;flex-direction:column;overflow:hidden">
+        <!-- Placeholder -->
+        <div id="jobs-detail-placeholder" style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;color:#9ca3af;gap:12px">
+          
+          <p style="font-size:.875rem;font-weight:500;margin:0">Select a position to view details</p>
+        </div>
+        <!-- Detail content (injected by JS) -->
+        <div id="jobs-detail-content" style="display:none;flex-direction:column;height:100%;overflow:hidden">
+          <!-- sticky header -->
+          <div id="detail-header" style="flex-shrink:0;padding:16px 20px;border-bottom:1px solid #e5e7eb;background:#fff;position:sticky;top:0;z-index:1">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px">
+              <div style="flex:1;min-width:0">
+                <div id="detail-nub-badge" style="display:inline-block;padding:3px 12px;border-radius:9999px;font-size:.6875rem;font-weight:700;margin-bottom:8px"></div>
+                <h2 id="detail-title" style="font-size:1.125rem;font-weight:800;color:#111827;margin:0 0 8px;line-height:1.3"></h2>
+                <div style="display:flex;flex-wrap:wrap;gap:10px">
+                  <span id="detail-location" style="display:flex;align-items:center;gap:5px;font-size:.75rem;color:#6b7280">
+                    
+                    <span></span>
+                  </span>
+                  <span id="detail-type" style="display:flex;align-items:center;gap:5px;font-size:.75rem;color:#6b7280">
+                    
+                    <span></span>
+                  </span>
+                  <span id="detail-date" style="display:flex;align-items:center;gap:5px;font-size:.75rem;color:#6b7280">
+                    
+                    <span></span>
+                  </span>
+                  <button id="detail-share-btn" title="Copy share link" style="display:inline-flex;align-items:center;gap:4px;font-size:.75rem;color:#6b7280;background:transparent;border:1px solid #e5e7eb;border-radius:6px;padding:2px 8px;cursor:pointer;transition:background .15s,color .15s,border-color .15s" onmouseover="this.style.background='#f3f4f6';this.style.color='#374151'" onmouseout="if(!this.dataset.copied){this.style.background='transparent';this.style.color='#6b7280';}">
+                    
+                    Share
+                  </button>
+                </div>
+              </div>
+              <button onclick="closeJobPanel()" style="width:32px;height:32px;border-radius:50%;border:none;background:#f3f4f6;cursor:pointer;font-size:1rem;flex-shrink:0;display:flex;align-items:center;justify-content:center" onmouseover="this.style.background='#e5e7eb'" onmouseout="this.style.background='#f3f4f6'">✕</button>
+            </div>
+          </div>
+          <!-- scrollable body -->
+          <div id="detail-body" style="flex:1;overflow-y:auto;padding:20px 20px 8px"></div>
+          <!-- sticky apply footer -->
+          <div style="flex-shrink:0;padding:16px 20px;border-top:1px solid #e5e7eb;background:#fff">
+            <a id="detail-apply-btn" href="#" style="display:block;width:100%;text-align:center;padding:12px 24px;border-radius:9999px;font-weight:700;font-size:.9375rem;text-decoration:none;background:#FFED00;color:#000;transition:transform .15s" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+              Apply for this position
+            </a>
+          </div>
+        </div>
+      </div><!-- /jobs-detail-panel -->
+
+    </div><!-- /jobs-container -->
+
+    
+
+  </div>
+</div>
+<!-- ── End job listing ─────────────────────────────────────────────── -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+  <!-- ── Job detail side overlay (mobile fullscreen) ─────────────── -->
+<div id="job-overlay" style="display:none;position:fixed;inset:0;background:#fff;z-index:50;flex-direction:column;overflow:hidden">
+  <!-- sticky header (mobile) -->
+  <div id="overlay-header" style="flex-shrink:0;padding:16px 20px;border-bottom:1px solid #e5e7eb;background:#fff">
+    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px">
+      <div style="flex:1;min-width:0">
+        <div id="overlay-nub-badge" style="display:inline-block;padding:3px 12px;border-radius:9999px;font-size:.6875rem;font-weight:700;margin-bottom:8px"></div>
+        <h2 id="overlay-title" style="font-size:1.125rem;font-weight:800;color:#111827;margin:0 0 8px;line-height:1.3"></h2>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <span id="overlay-location" style="display:flex;align-items:center;gap:5px;font-size:.75rem;color:#6b7280">
+            
+            <span></span>
+          </span>
+          <span id="overlay-type" style="display:flex;align-items:center;gap:5px;font-size:.75rem;color:#6b7280">
+            
+            <span></span>
+          </span>
+          <button id="overlay-share-btn" title="Copy share link" style="display:inline-flex;align-items:center;gap:4px;font-size:.75rem;color:#6b7280;background:transparent;border:1px solid #e5e7eb;border-radius:6px;padding:2px 8px;cursor:pointer;transition:background .15s,color .15s,border-color .15s" onmouseover="this.style.background='#f3f4f6';this.style.color='#374151'" onmouseout="if(!this.dataset.copied){this.style.background='transparent';this.style.color='#6b7280';}">
+            
+            Share
+          </button>
+        </div>
+      </div>
+      <button onclick="closeJobPanel()" style="width:32px;height:32px;border-radius:50%;border:none;background:#f3f4f6;cursor:pointer;font-size:1rem;flex-shrink:0;display:flex;align-items:center;justify-content:center" onmouseover="this.style.background='#e5e7eb'" onmouseout="this.style.background='#f3f4f6'">✕</button>
+    </div>
+  </div>
+  <!-- scrollable body -->
+  <div id="overlay-body" style="flex:1;overflow-y:auto;padding:20px 20px 8px"></div>
+  <!-- sticky apply footer -->
+  <div style="flex-shrink:0;padding:16px 20px;border-top:1px solid #e5e7eb;background:#fff">
+    <a id="overlay-apply-btn" href="#" style="display:block;width:100%;text-align:center;padding:12px 24px;border-radius:9999px;font-weight:700;font-size:.9375rem;text-decoration:none;background:#FFED00;color:#000" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+      Apply for this position
+    </a>
+  </div>
+</div>
+
+
+
+<!-- ── End job detail side overlay ─────────────────────────────────── -->
+<iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;"></iframe>
+
+
+</body></html>

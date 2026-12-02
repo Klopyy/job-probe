@@ -1,0 +1,140 @@
+Home
+
+About us
+
+Services
+
+Careers
+
+Contact Us
+
+Vacancies
+
+Direction
+
+All
+QA Security
+SalesForce
+Learning & Development
+Office Management
+Enterprise Development
+HR & Recruitment
+Marketing, PR
+Cybersecurity
+Technical Support
+Business Analysis
+Project Management
+UI/UX Design
+Data Science & Data Engineering
+Web‑development
+Quality Assurance
+Mobile Development
+DevOps & Infrastructure
+
+Level
+
+All
+Trainee
+Junior
+Middle
+Senior
+Tech lead
+Architect
+Principal
+AI-Native Software Engineer (Full-Stack)
+
+3+ years of software engineering experience; proficiency in Node.js, TypeScript, Python, PHP, .NET/C#, or Java; strong full-stack skills, hands-on AI coding tools, problem-solving, independent work, B2 English, and willingness to work with modern front-end technologies
+
+Read more
+
+Application Security Engineer/Penetration Tester
+
+3+ years in AppSec/pentesting, web/API/mobile security (OWASP), GCP/Kubernetes, SDLC, authentication, networking, AI/LLM security, prompt engineering, Burp Suite, SAST/DAST, fuzzing, reverse engineering, AI coding tools, MCP servers, vulnerability reporting, strong English communication.
+
+Read more
+
+DevOps Principal
+
+DevOps/Cloud leadership, 2+ clouds (AWS/Azure/GCP), cloud/hybrid architecture, Terraform, Kubernetes, Docker, CI/CD, DevSecOps, IAM, networking, HA/DR, cost optimization, Linux/Windows, Bash/Python/PowerShell/Go, Git, mentoring, stakeholder management, advanced English.
+
+DevOps
+
+Read more
+
+Full Stack .NET Technical Lead
+
+6–7+ years in software development, Tech Lead/Senior experience, C#/.NET, ASP.NET Core, MS SQL/PostgreSQL, cloud, CI/CD, Docker, microservices, event-driven architecture, React/Angular, unit testing, Agile leadership, performance optimization, client communication, Advanced English.
+
+.NET
+
+Read more
+
+Full Stack JS Developer 
+
+Web application development in various domain areas with an emphasis on ensuring scalability and web security
+
+FullStack Web Development
+
+JS
+
+Node.js
+
+Read more
+
+Junior Data Engineer
+
+1+ year in Python development, OOP, modular code, pytest, Git, SQL (joins, aggregations, window functions), relational databases, ETL/ELT, data warehouses and lakes, idempotent pipelines, Spark/Airflow concepts, Pandas/Polars, Bash, SSH, cloud fundamentals, B2+ English.
+
+Data Engineering
+
+Read more
+
+Junior Golang Developer
+
+1+ year of IT experience with strong Golang skills (including concurrency), excellent HTTP knowledge, experience with HTML/CSS/JS, SQL and relational DBs, Git proficiency, and Upper-Intermediate (B2) English.
+
+Golang
+
+Read more
+
+Junior IT Business Analyst 
+
+Upper-Intermediate+ English, 1+ year as IT BA/RE or 1.5+ years in QA/Support, plus strong knowledge of BA techniques, requirements development, and Agile practices.
+
+Business Analysis | BA
+
+Read more
+
+Junior Java Developer 
+
+Excellent knowledge of Object-Oriented Programming principles, solid understanding of Java Core functionalities.
+
+Java
+
+FullStack Web Development
+
+Read more
+
+Junior Technical Support Engineer
+
+B2/C1 English, Computer Science background or advanced Windows administration skills, university graduate or final-year student available full-time, analytical thinking, problem-solving, patience, resilience, client focus, strong communication, flexibility for overtime and holiday shifts.
+
+Technical Support
+
+Read more
+
+Load More
+
+Let’s Talk!
+
+info@vertextech-eg.com
+
+Address
+
+Building B2116, Smart Village, Cairo-Alexandria Desert Road, Giza, Egypt
+
+© 2025 Vertex Technologies. All Rights Reserved.
+
+Privacy policy
+
+  
