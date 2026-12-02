@@ -1,0 +1,797 @@
+#!/usr/bin/env python3
+"""Job scanner for Belal. Runs on GitHub Actions (free), reads every source, keeps a list of jobs
+already seen, and writes only the NEW jobs plus a health report for the Claude scan to judge.
+
+Usage: python3 scan.py [baseline|normal]
+Files written: state/seen.json, out/latest.md, out/latest.json, out/dropped.txt, out/health.json
+Plain Python standard library plus bs4 and lxml and playwright (the workflow installs them).
+"""
+import html as htmllib
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+
+from bs4 import BeautifulSoup
+
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+TODAY = datetime.now(timezone.utc).date()
+MAX_AGE_DAYS = 14
+
+# ---------------------------------------------------------------- helpers
+
+def T(x):
+    x = htmllib.unescape(str(x or "")).replace(chr(8211), "-").replace(chr(8212), "-").replace("\xa0", " ")
+    return re.sub(r"\s+", " ", x).strip()
+
+
+def soup(h):
+    return BeautifulSoup(h, "lxml")
+
+
+def to_date(s):
+    """Turn many date styles into an ISO date string, or ''."""
+    s = T(s)
+    if not s:
+        return ""
+    if re.fullmatch(r"\d{9,10}", s):
+        return datetime.fromtimestamp(int(s), timezone.utc).date().isoformat()
+    m = re.search(r"(\d{4}-\d{2}-\d{2})", s)
+    if m:
+        return m.group(1)
+    low = s.lower()
+    m = re.search(r"(\d+|a|an)\s*(minute|hour|day|week|month)s?\s*ago", low)
+    if m:
+        n = 1 if m.group(1) in ("a", "an") else int(m.group(1))
+        days = {"minute": 0, "hour": 0, "day": n, "week": n * 7, "month": n * 30}[m.group(2)]
+        return (TODAY - timedelta(days=days)).isoformat()
+    m = re.search(r"posted\s+(\d+)\+?\s*days?\s*ago", low)
+    if m:
+        return (TODAY - timedelta(days=int(m.group(1)))).isoformat()
+    if "today" in low or "just now" in low:
+        return TODAY.isoformat()
+    if "yesterday" in low:
+        return (TODAY - timedelta(days=1)).isoformat()
+    for fmt in ("%d-%b-%Y", "%d/%b/%Y", "%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%B %d,%Y"):
+        for cand in re.findall(r"\d{1,2}[-/ ][A-Za-z]{3}[-/ ]\d{4}|[A-Za-z]{3,9}\s+\d{1,2},\s*\d{4}", s):
+            try:
+                return datetime.strptime(re.sub(r"\s+", " ", cand), fmt).date().isoformat()
+            except ValueError:
+                continue
+    return ""
+
+
+def job(src, key, title, loc="", posted="", url="", info=""):
+    return dict(src=src, key=str(key), title=T(title), loc=T(loc), posted=to_date(posted) or "", posted_text=T(posted)[:40],
+                url=url, info=T(info)[:160])
+
+
+# ---------------------------------------------------------------- parsers: data feeds (JSON)
+
+JUNIOR = re.compile(r"junior|associate|analyst|specialist|officer|executive|trainee|graduate|intern|product|business analy|erp|odoo|implementation|functional", re.I)
+SENIOR = re.compile(r"senior|lead|principal|head|director|architect|manager", re.I)
+LANG = re.compile(r"german|french|italian|spanish|turkish|dutch|portuguese|swedish|norwegian|danish|polish|russian|urdu|hindi|greek|arabic[- ]speak", re.I)
+
+
+def p_amazon(body, **k):
+    m = re.search(r"<pre[^>]*>(.*?)</pre>", body, re.S)
+    data = json.loads(htmllib.unescape(m.group(1)) if m else body)
+    out = []
+    for j in data.get("jobs", []):
+        path = j.get("job_path", "")
+        out.append(job("Amazon", j.get("id_icims") or j.get("id"), j.get("title"), j.get("normalized_location") or j.get("location"),
+                       j.get("posted_date"), "https://www.amazon.jobs" + path if path.startswith("/") else path, j.get("job_category")))
+    return out, "%s Egypt jobs reported" % data.get("hits")
+
+
+def p_capgemini(body, **k):
+    data = json.loads(body)
+    out = []
+    for j in data.get("data", []):
+        title, level = j.get("title", ""), j.get("experience_level", "")
+        if not (level.lower().startswith("student") or (JUNIOR.search(title) and not SENIOR.search(title))):
+            continue
+        out.append(job("Capgemini", j.get("id"), title, j.get("location"), (j.get("updated_at") or "")[:10],
+                       j.get("apply_job_url"), "%s / %s" % (level, j.get("professional_communities", ""))))
+    return out, "%s jobs reported (kept the junior-style ones)" % data.get("count")
+
+
+def p_oracle(body, name="", base="", site="", **k):
+    item = json.loads(body)["items"][0]
+    out = []
+    for r in item.get("requisitionList", []):
+        out.append(job(name, r.get("Id"), r.get("Title"), r.get("PrimaryLocation"), r.get("PostedDate"),
+                       "%s/hcmUI/CandidateExperience/en/sites/%s/job/%s" % (base, site, r.get("Id")), r.get("JobFamily")))
+    return out, "%s jobs total" % item.get("TotalJobsCount")
+
+
+def p_pcsx(body, name="", base="", **k):
+    d = json.loads(body)["data"]
+    out = []
+    for p in d.get("positions", []):
+        out.append(job(name, p.get("id"), p.get("name"), ", ".join(p.get("locations") or []), str(p.get("postedTs") or ""),
+                       base + (p.get("positionUrl") or ""), p.get("workLocationOption") or ""))
+    return out, "count %s" % d.get("count")
+
+
+def p_smart(body, name="", company="", **k):
+    d = json.loads(body)
+    out = []
+    for p in d.get("content", []):
+        loc = (p.get("location") or {}).get("fullLocation", "")
+        out.append(job(name, p.get("id"), p.get("name"), loc, p.get("releasedDate"), "https://jobs.smartrecruiters.com/%s/%s" % (company, p.get("id"))))
+    return out, "%s total" % d.get("totalFound")
+
+
+REMOTE_OK = re.compile(r"egypt|cairo|giza|alexandria|remote|home[- ]based|anywhere|worldwide|emea|mena|middle east|africa", re.I)
+
+
+def p_greenhouse(body, name="", **k):
+    d = json.loads(body)
+    out = []
+    for j in d.get("jobs", []):
+        loc = (j.get("location") or {}).get("name", "")
+        out.append(job(name, j.get("id"), j.get("title"), loc, j.get("updated_at"), j.get("absolute_url"), ""))
+    return out, "%d jobs on the board" % len(out)
+
+
+# ---------------------------------------------------------------- parsers: pages (rendered HTML)
+
+def p_taleo(h, **k):
+    s = soup(h)
+    out, count = [], {}
+    dates = {}
+    for sp in s.find_all("span", id=re.compile(r"reqPostingDate\.row(\d+)")):
+        dates[re.search(r"row(\d+)", sp["id"]).group(1)] = T(sp.get_text())
+    for a in s.find_all("a", id=re.compile(r"reqTitleLinkAction\.row(\d+)")):
+        row = re.search(r"row(\d+)", a["id"]).group(1)
+        title = T(a.get_text())
+        d = dates.get(row, "")
+        base = "%s|%s" % (title, d)
+        count[base] = count.get(base, 0) + 1
+        out.append(job("e& (Etisalat Misr)", "%s#%d" % (base, count[base]), title, "Egypt", d,
+                       "https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en"))
+    return out, "%d taleo rows" % len(out)
+
+
+def p_workday(h, name="", **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"/job/")):
+        href = a["href"]
+        if href in seen:
+            continue
+        seen.add(href)
+        card = a
+        for _ in range(6):
+            nxt = card.parent
+            if nxt is None or len(T(nxt.get_text(" ", strip=True))) > 420:
+                break
+            card = nxt
+        txt = T(card.get_text(" | ", strip=True))
+        rid = re.search(r"\b(REQ\d+|\d{5,7}WD)\b", txt)
+        loc = re.search(r"locations?\s*\|\s*([^|]+)", txt, re.I)
+        post = re.search(r"Posted[^|]*", txt)
+        base = re.match(r"(https://[^/]+)", s.find("link", rel="canonical")["href"]).group(1) if s.find("link", rel="canonical") else ""
+        out.append(job(name, rid.group(1) if rid else href.split("?")[0], T(a.get_text()), loc.group(1) if loc else "",
+                       post.group(0) if post else "", href if href.startswith("http") else base + href))
+    return out, "workday cards"
+
+
+def p_deloitte(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"^https://middleeastjobs\.deloitte\.com/careersME/PipelineDetail")):
+        m = re.search(r"/(\d+)(?:$|[?%#])", a["href"]) or re.search(r"(\d+)$", a["href"])
+        jid = m.group(1) if m else a["href"]
+        if jid in seen:
+            continue
+        seen.add(jid)
+        card = a
+        for _ in range(5):
+            if card.parent is None or len(T(card.parent.get_text(" ", strip=True))) > 380:
+                break
+            card = card.parent
+        txt = T(card.get_text(" | ", strip=True))
+        title = T(a.get_text())
+        out.append(job("Deloitte", jid, title, "Egypt", txt, a["href"]))
+    return out, "deloitte cards"
+
+
+def p_nestle(h, name="Nestle", **k):
+    out = []
+    for tr in re.findall(r'<tr[^>]*class="data-row"[^>]*>(.*?)</tr>', h, re.S):
+        a = re.search(r'<a[^>]*href="([^"]+)"[^>]*class="jobTitle-link"[^>]*>(.*?)</a>', tr, re.S)
+        if not a:
+            continue
+        loc = re.search(r'class="jobLocation"[^>]*>(.*?)</span>', tr, re.S)
+        dt = re.search(r'class="jobDate"[^>]*>(.*?)</span>', tr, re.S)
+        href = htmllib.unescape(a.group(1))
+        jid = re.search(r"/(\d{6,})/?", href)
+        base = {"Nestle": "https://jobdetails.nestle.com", "SAP": "https://careers.sap.com"}.get(name, "")
+        out.append(job(name, jid.group(1) if jid else href, T(re.sub(r"<[^>]+>", " ", a.group(2))), T(re.sub(r"<[^>]+>", " ", loc.group(1))) if loc else "",
+                       T(re.sub(r"<[^>]+>", " ", dt.group(1))) if dt else "", href if href.startswith("http") else base + href))
+    return out, "%d rows" % len(out)
+
+
+def p_orange(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"/job/ICM-")):
+        m = re.search(r"ICM-(\d+)", a["href"])
+        if not m or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append(job("Orange Business", m.group(1), T(a.get_text()), "Egypt", "", a["href"]))
+    return out, "orange cards"
+
+
+def p_pg(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"/job/R\d+")):
+        m = re.search(r"/job/(R\d+)", a["href"])
+        if m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append(job("P&G", m.group(1), T(a.get_text()), "Egypt", "", a["href"]))
+    return out, "pg cards"
+
+
+def p_talabat(h, **k):
+    s = soup(h)
+    out = []
+    for tile in s.select("div.attrax-vacancy-tile"):
+        a = tile.find("a", href=re.compile(r"/job/"))
+        if not a:
+            continue
+        txt = T(tile.get_text(" | ", strip=True))
+        loc = re.search(r"Location\s*\|\s*([^|]+)", txt)
+        if not REMOTE_OK.search(loc.group(1) if loc else txt):
+            continue
+        m = re.search(r"jid-(\d+)", a["href"])
+        out.append(job("Talabat", m.group(1) if m else a["href"], T(a.get_text()), loc.group(1) if loc else "", "", a["href"]))
+    return out, "%d tiles on the page" % len(s.select("div.attrax-vacancy-tile"))
+
+
+def p_odoo(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"/jobs/[a-z0-9-]+-\d+")):
+        m = re.search(r"-(\d+)/?$", a["href"].split("?")[0])
+        if not m or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        txt = T(a.get_text(" | ", strip=True))
+        card = a.find_parent(["div", "li", "article"]) or a
+        ctxt = T(card.get_text(" | ", strip=True))
+        if not REMOTE_OK.search(ctxt):
+            continue
+        out.append(job("Odoo", m.group(1), txt.split(" | ")[0], ctxt, "", "https://www.odoo.com" + a["href"] if a["href"].startswith("/") else a["href"]))
+    return out, "odoo cards (Egypt or remote or EMEA only)"
+
+
+def p_canonical_page(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"/careers/\d+")):
+        m = re.search(r"/careers/(\d+)", a["href"])
+        if m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append(job("Canonical", m.group(1), T(a.get_text()), "", "", "https://canonical.com/careers/" + m.group(1)))
+    return out, "%d titles on the page" % len(out)
+
+
+def p_halan(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"/position/")):
+        if a["href"] in seen or not T(a.get_text()):
+            continue
+        seen.add(a["href"])
+        card = a
+        for _ in range(4):
+            if card.parent is None or len(T(card.parent.get_text(" ", strip=True))) > 220:
+                break
+            card = card.parent
+        out.append(job("MNT-Halan", a["href"].rstrip("/").split("/")[-1], T(a.get_text()).split(" ")[0] and T(a.get_text()), "", "", a["href"], T(card.get_text(" | ", strip=True))))
+    return out, "halan cards"
+
+
+def p_vertex(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"/vacancies/[a-z0-9-]+")):
+        slug = a["href"].rstrip("/").split("/")[-1]
+        if slug in seen or slug in ("", "vacancies"):
+            continue
+        seen.add(slug)
+        card = a
+        for _ in range(8):
+            if card.parent is None or len(T(card.parent.get_text(" ", strip=True))) > 700:
+                break
+            card = card.parent
+        txt = T(card.get_text(" | ", strip=True))
+        title = txt.split(" | ")[0]
+        out.append(job("Vertextech", slug, title, "Cairo", "", "https://vertextech-eg.com/vacancies/" + slug, txt[len(title):]))
+    return out, "vertextech cards"
+
+
+def p_fawry(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=True):
+        txt = T(a.get_text(" ", strip=True))
+        m = re.search(r"^(.*?)\s+(Anywhere|Cairo|Giza|Egypt|Alexandria|Remote)\b.*?Posted on (.+)$", txt)
+        if not m or a["href"] in seen:
+            continue
+        seen.add(a["href"])
+        out.append(job("Fawry", a["href"], m.group(1), m.group(2), m.group(3), a["href"]))
+    return out, "fawry rows"
+
+
+def p_unilever(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"/en/job/")):
+        if a["href"] in seen:
+            continue
+        seen.add(a["href"])
+        parts = [T(x) for x in a.get_text("|", strip=True).split("|") if T(x)]
+        jid = a["href"].rstrip("/").split("/")[-1]
+        out.append(job("Unilever Egypt", jid, parts[0] if parts else "", parts[1] if len(parts) > 1 else "", "", a["href"]))
+    return out, "unilever cards"
+
+
+def p_mastercard(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"/job/")):
+        if a["href"] in seen:
+            continue
+        seen.add(a["href"])
+        out.append(job("Mastercard Cairo", a["href"].split("?")[0].rstrip("/").split("/")[-1], T(a.get_text()), "Egypt", "", a["href"]))
+    return out, "mastercard cards"
+
+
+def p_accenture(h, **k):
+    s = soup(h)
+    lines = [T(x) for x in s.get_text("\n").split("\n") if T(x)]
+    out = []
+    for i, l in enumerate(lines):
+        if l == "Expand job details" and i > 0:
+            title = lines[i - 1]
+            rest = lines[i + 1:i + 4]
+            out.append(job("Accenture", title + "|" + (rest[0] if rest else ""), title, rest[0] if rest else "", "", "https://www.accenture.com/sa-en/careers/jobsearch?ct=Cairo", " ".join(rest[1:3])))
+    return out, "accenture cards"
+
+
+def p_google(h, **k):
+    s = soup(h)
+    t = T(s.get_text(" "))
+    m = re.search(r"(\d+)\s+jobs? matched", t)
+    n = int(m.group(1)) if m else 0
+    out = []
+    for a in s.find_all("a", href=re.compile(r"/jobs/results/\d+")):
+        jid = re.search(r"/results/(\d+)", a["href"]).group(1)
+        out.append(job("Google", jid, T(a.get_text()), "", "", a["href"]))
+    return out, "%d jobs matched" % n
+
+
+def p_noon(h, **k):
+    s = soup(h)
+    out, count = [], {}
+    for c in s.select("div.job-card"):
+        title = T((c.select_one(".job-card-title") or c).get_text())
+        txt = [T(x) for x in c.get_text("|", strip=True).split("|") if T(x)]
+        team = txt[0] if txt else ""
+        loc = next((x for x in txt if "Egypt" in x), "")
+        base = "%s|%s|%s" % (team, title, loc)
+        count[base] = count.get(base, 0) + 1
+        out.append(job("Noon", "%s#%d" % (base, count[base]), title, loc, "", "https://joinnoon.com/jobs", team))
+    return out, "noon cards"
+
+
+def p_vezeeta(h, **k):
+    s = soup(h)
+    out = []
+    for tr in s.find_all("tr"):
+        tds = [re.sub(r"^(Job title|Location|Department|Creation Date)\s*", "", T(td.get_text())) for td in tr.find_all("td")]
+        if len(tds) >= 4:
+            out.append(job("Vezeeta", "%s|%s" % (tds[0], tds[3]), tds[0], tds[1], tds[3], "https://vezeetacareers.zenats.com/", tds[2]))
+    return out, "vezeeta rows"
+
+
+def p_linkedin(h, name="LinkedIn", **k):
+    s = soup(h)
+    title = T(s.title.get_text()) if s.title else ""
+    out = []
+    for c in s.select("div.base-search-card"):
+        a = c.find("a", href=re.compile(r"/jobs/view/"))
+        if not a:
+            continue
+        m = re.search(r"-(\d{8,})\?", a["href"]) or re.search(r"(\d{8,})", a["href"])
+        t_el = c.select_one("h3.base-search-card__title")
+        comp = c.select_one("h4.base-search-card__subtitle")
+        loc = c.select_one(".job-search-card__location")
+        tm = c.find("time")
+        out.append(job(name, m.group(1) if m else a["href"], T(t_el.get_text() if t_el else a.get_text()), (T(comp.get_text()) if comp else "") + " | " + (T(loc.get_text()) if loc else ""),
+                       tm.get("datetime") if tm and tm.get("datetime") else (T(tm.get_text()) if tm else ""),
+                       a["href"].split("?")[0], ""))
+    note = "title: " + title[:50]
+    if "Sign Up" in title or "Log In" in title or "authwall" in h[:3000].lower():
+        note += " (LinkedIn asked for a login, page not readable)"
+    return out, note
+
+
+def section(h, start, end):
+    t = [T(x) for x in soup(h).get_text("\n").split("\n") if T(x)]
+    on, res = False, []
+    for l in t:
+        if not on and re.fullmatch(start, l):
+            on = True
+            continue
+        if on and re.search(end, l):
+            break
+        if on:
+            res.append(l)
+    return res
+
+
+def p_rabbit(h, **k):
+    raw = section(h, r"Open positions", r"Interested in Rabbit")
+    lines, i = [], 0
+    while i < len(raw):
+        if raw[i] in ("\U0001f4cd", "\U0001f527") and i + 1 < len(raw):
+            lines.append(raw[i] + " " + raw[i + 1])
+            i += 2
+        else:
+            lines.append(raw[i])
+            i += 1
+    out = []
+    for n, l in enumerate(lines):
+        if l.startswith("Apply"):
+            k2 = n - 1
+            while k2 >= 0 and (lines[k2].startswith("\U0001f4cd") or lines[k2].startswith("\U0001f527")):
+                k2 -= 1
+            t = lines[k2] if k2 >= 0 else ""
+            if t and t.lower() not in ("locations", "all locations", "role", "all roles", "cairo") and not t.startswith("Apply"):
+                out.append(job("Rabbit", t, t, "Cairo", "", "https://www.rabbitmart.com/careers/"))
+    return out, "rabbit rows"
+
+
+def p_luciq(h, **k):
+    lines = section(h, r"Open Positions", r"Powered by")
+    return [job("Luciq", l, l, "", "", "https://www.luciq.ai/careers") for l in lines], "luciq lines"
+
+
+def p_paytabs(h, **k):
+    s = soup(h)
+    t = [T(x) for x in s.get_text("\n").split("\n") if T(x)]
+    out = []
+    on = False
+    for i, l in enumerate(t):
+        if l == "Current Vacancies":
+            on = True
+            continue
+        if on and l.startswith("PayTabbers"):
+            break
+        if on and l.startswith("Posted"):
+            title = t[i - 5] if i >= 5 else ""
+            out.append(job("PayTabs", title + "|" + t[i - 2], title, t[i - 2] if i >= 2 else "", l, "https://ai.paytabs.com/en/career/", " ".join(t[i - 3:i])))
+    return out, "paytabs vacancies"
+
+
+def p_dell(body, **k):
+    item = json.loads(body)["items"][0]
+    total = 0
+    for f in item.get("locationsFacet", []):
+        if "egypt" in str(f.get("Name", "")).lower():
+            total += int(f.get("TotalCount") or 0)
+    out = []
+    if total:
+        out.append(job("Dell Technologies", "egypt-%d" % total, "Dell has %d job(s) listed in Egypt, open the Dell page" % total, "Egypt", "",
+                       "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?mode=location"))
+    return out, "%s Dell jobs worldwide, %d in Egypt" % (item.get("TotalJobsCount"), total)
+
+
+def p_ibm(h, **k):
+    s = soup(h)
+    out, seen = [], set()
+    for a in s.find_all("a", href=re.compile(r"careers/JobDetail|/careers/search\?.*jobId|jobId=")):
+        if a["href"] in seen:
+            continue
+        seen.add(a["href"])
+        out.append(job("IBM", a["href"], T(a.get_text()), "Egypt", "", a["href"]))
+    return out, "ibm list loaded" if out else "IBM job list did not load, needs another method"
+
+
+def p_buckhill(h, **k):
+    n = T(soup(h).get_text(" ")).count("No open positions")
+    return [], "%d departments say No open positions (expected 12)" % n
+
+
+# ---------------------------------------------------------------- source table
+
+PARSERS = {k[2:]: v for k, v in list(globals().items()) if k.startswith("p_")}
+
+ORASCOM = "https://fa-esco-saasfaprod1.fa.ocs.oraclecloud.com"
+EEHO = "https://eeho.fa.us2.oraclecloud.com"
+LI = "https://www.linkedin.com/jobs/search?"
+
+# kind: http (plain request) or page (real browser). urls may hold {n} for page numbers (pages: list of n).
+SOURCES = [
+    dict(name="Amazon", kind="http", urls=["https://www.amazon.jobs/en/search.json?normalized_country_code[]=EGY&sort=recent&result_limit=100&offset=0"], parser="amazon", min=20),
+    dict(name="Capgemini", kind="http", urls=["https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=100", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=2&size=100"], parser="capgemini", min=3),
+    dict(name="Orascom", kind="http", urls=[ORASCOM + "/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1,limit=25,sortBy=POSTING_DATES_DESC"], parser="oracle", args=dict(name="Orascom", base=ORASCOM, site="CX_1"), min=1),
+    dict(name="Oracle (eeho)", kind="http", urls=[EEHO + "/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_45001,limit=25,locationId=300000000106827,sortBy=POSTING_DATES_DESC"], parser="oracle", args=dict(name="Oracle (eeho)", base=EEHO, site="CX_45001"), min=1),
+    dict(name="Vodafone", kind="http", urls=["https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=&location=Egypt&start=%d" % n for n in (0, 10, 20, 30, 40)], parser="pcsx", args=dict(name="Vodafone", base="https://jobs.vodafone.com"), min=1),
+    dict(name="Microsoft", kind="http", urls=["https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Egypt&start=%d&sort_by=timestamp" % n for n in (0, 10, 20)], parser="pcsx", args=dict(name="Microsoft", base="https://apply.careers.microsoft.com"), min=1),
+    dict(name="valU", kind="http", urls=["https://api.smartrecruiters.com/v1/companies/ValU1/postings?limit=100"], parser="smart", args=dict(name="valU", company="ValU1"), min=1),
+    dict(name="Canonical", kind="http", urls=["https://boards-api.greenhouse.io/v1/boards/canonical/jobs"], parser="greenhouse", args=dict(name="Canonical"), min=20, remote_filter=True),
+    dict(name="Careem", kind="http", urls=["https://boards-api.greenhouse.io/v1/boards/careem/jobs"], parser="greenhouse", args=dict(name="Careem"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="e& (Etisalat Misr)", kind="page", urls=["https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en"], parser="taleo", next_clicks=4, min=5),
+    dict(name="PwC ETIC", kind="page", urls=["https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers?q=Cairo", "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers?q=graduate"], parser="workday", args=dict(name="PwC ETIC"), next_workday=True, min=1),
+    dict(name="Valeo", kind="page", urls=["https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs?locationCountry=d865e83093ad42319653b08e61f7db49"], parser="workday", args=dict(name="Valeo"), next_workday=True, min=5),
+    dict(name="Deloitte", kind="page", urls=["https://middleeastjobs.deloitte.com/careersME/SearchJobs/Egypt?pipelineRecordsPerPage=6&pipelineOffset=%d" % n for n in range(0, 60, 6)], parser="deloitte", min=5, stop_when_empty=True),
+    dict(name="Nestle", kind="page", urls=["https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc&startrow=%d" % n for n in (0, 10, 20, 30)], parser="nestle", args=dict(name="Nestle"), min=5, stop_when_empty=True),
+    dict(name="SAP", kind="page", urls=["https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc"], parser="nestle", args=dict(name="SAP"), min=0, zero_ok=True),
+    dict(name="Orange Business", kind="page", urls=["https://orange.jobs/gb/en/egypt-business-results?from=%d" % n for n in range(0, 80, 10)], parser="orange", min=5, stop_when_empty=True),
+    dict(name="P&G", kind="page", urls=["https://www.pgcareers.com/global/en/search-results?qcountry=Egypt"], parser="pg", more_clicks=4, min=1),
+    dict(name="Talabat", kind="page", urls=["https://careers.deliveryhero.com/talabat-jobs"], parser="talabat", more_clicks=4, min=0, zero_ok=True),
+    dict(name="Odoo", kind="page", urls=["https://www.odoo.com/jobs?all_countries=1"] + ["https://www.odoo.com/jobs/page/%d?all_countries=1" % n for n in range(2, 7)], parser="odoo", min=0, zero_ok=True, stop_when_empty=False),
+    dict(name="Canonical (page check)", kind="page", urls=["https://canonical.com/careers/all"], parser="canonical_page", min=50, check_only=True),
+    dict(name="Dell Technologies", kind="http", urls=["https://enterpriseplatform.dell.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,flexFieldsFacet.values&finder=findReqs;siteNumber=CX_1001,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BTITLES%3BCATEGORIES,limit=1"], parser="dell", min=0, zero_ok=True),
+    dict(name="IBM", kind="page", urls=["https://www.ibm.com/careers/search?field_keyword_05[0]=Egypt"], parser="ibm", min=1),
+    dict(name="Mastercard", kind="page", urls=["https://careers.mastercard.com/us/en/search-results?qcountry=Egypt"], parser="mastercard", min=0, zero_ok=True),
+    dict(name="Unilever Egypt", kind="page", urls=["https://careers.unilever.com/en/search-jobs/Egypt/34155/2/357994/27/30/50/12"], parser="unilever", min=0, zero_ok=True),
+    dict(name="Accenture", kind="page", urls=["https://www.accenture.com/sa-en/careers/jobsearch?ct=Cairo"], parser="accenture", min=0, zero_ok=True),
+    dict(name="Google", kind="page", urls=["https://www.google.com/about/careers/applications/jobs/results?has_remote=true&location=Cairo%2C%20Egypt&location=Egypt"], parser="google", min=0, zero_ok=True),
+    dict(name="Noon", kind="page", urls=["https://joinnoon.com/jobs?page=1&search=&department=&country=eg&city=&employment_type=#open-positions", "https://joinnoon.com/jobs?page=2&search=&department=&country=eg&city=&employment_type=#open-positions", "https://joinnoon.com/jobs?page=3&search=&department=&country=eg&city=&employment_type=#open-positions"], parser="noon", min=3, stop_when_empty=True),
+    dict(name="Vezeeta", kind="page", urls=["https://vezeetacareers.zenats.com/"], parser="vezeeta", min=0, zero_ok=True),
+    dict(name="MNT-Halan", kind="page", urls=["https://jobs.halan.com/"], parser="halan", min=1),
+    dict(name="Fawry", kind="page", urls=["https://www.fawry.com/jobs/"], parser="fawry", min=0, zero_ok=True),
+    dict(name="Vertextech", kind="page", urls=["https://vertextech-eg.com/vacancies"], parser="vertex", min=1),
+    dict(name="Rabbit", kind="page", urls=["https://www.rabbitmart.com/careers/"], parser="rabbit", min=0, zero_ok=True),
+    dict(name="Luciq", kind="page", urls=["https://www.luciq.ai/careers"], parser="luciq", min=0, zero_ok=True),
+    dict(name="PayTabs", kind="page", urls=["https://ai.paytabs.com/en/career/"], parser="paytabs", min=0, zero_ok=True),
+    dict(name="Buckhill", kind="page", urls=["https://www.buckhill.co.uk/about/careers/departments-and-positions#open-positions"], parser="buckhill", min=0, zero_ok=True, buckhill=True),
+    dict(name="LinkedIn: product owner 24h", kind="page", urls=[LI + "keywords=product%20owner&location=Egypt&f_TPR=r86400&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: ai product 24h", kind="page", urls=[LI + "keywords=ai%20product&location=Egypt&f_TPR=r86400&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: product owner week", kind="page", urls=[LI + "keywords=product%20owner&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: product manager week", kind="page", urls=[LI + "keywords=product%20manager&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: business analyst week", kind="page", urls=[LI + "keywords=business%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: odoo erp week", kind="page", urls=[LI + "keywords=odoo%20erp&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: graduate program week", kind="page", urls=[LI + "keywords=graduate%20program&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+]
+
+# ---------------------------------------------------------------- rules (title level only, nothing is hidden: dropped titles are listed)
+
+EXCLUDE_TITLE = re.compile(r"\b(senior|sr\.?|lead|principal|head of|director|architect|vp|vice president|chief|staff|distinguished|fellow)\b|\b2027\b|project coordinator", re.I)
+EXCLUDE_LANG = LANG
+
+
+def drop_reason(j):
+    t = j["title"]
+    if EXCLUDE_TITLE.search(t):
+        return "senior or 2027 or coordinator title"
+    if EXCLUDE_LANG.search(t):
+        return "language the candidate lacks"
+    return ""
+
+
+# ---------------------------------------------------------------- fetching
+
+def http_get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json,text/html,*/*", "Accept-Language": "en-US,en;q=0.9"})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return r.status, r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode("utf-8", "replace")[:300]
+    except Exception as e:
+        return 0, repr(e)[:200]
+
+
+MORE_RE = re.compile(r"^\s*(load more|show more|see more|view more|more jobs|show all|load more jobs|see more jobs)\s*$", re.I)
+
+
+def render(ctx, url, src):
+    """Open one page in the real browser and return its HTML (several snapshots joined for click-through lists)."""
+    pg = ctx.new_page()
+    htmls = []
+    try:
+        pg.goto(url, wait_until="domcontentloaded", timeout=50000)
+        pg.wait_for_timeout(5000)
+        for _ in range(7 if src.get("li") else 3):
+            pg.mouse.wheel(0, 6000)
+            pg.wait_for_timeout(1400)
+        htmls.append(pg.content())
+        if src.get("next_clicks"):  # Taleo style: Next link
+            for _ in range(src["next_clicks"]):
+                btn = pg.locator("a, button").filter(has_text=re.compile(r"^\s*Next\s*$")).first
+                try:
+                    if btn.count() == 0 or not btn.is_visible():
+                        break
+                    btn.click(timeout=4000)
+                except Exception:
+                    break
+                pg.wait_for_timeout(3500)
+                htmls.append(pg.content())
+        if src.get("next_workday"):
+            for _ in range(3):
+                btn = pg.locator('button[data-uxi-widget-type="stepToNextButton"]').first
+                try:
+                    if btn.count() == 0 or not btn.is_enabled():
+                        break
+                    btn.click(timeout=4000)
+                except Exception:
+                    break
+                pg.wait_for_timeout(3500)
+                htmls.append(pg.content())
+        if src.get("more_clicks"):
+            for _ in range(src["more_clicks"]):
+                done = False
+                for el in pg.locator("button, a, [role=button]").filter(has_text=MORE_RE).all()[:12]:
+                    try:
+                        if el.is_visible():
+                            el.click(timeout=3000)
+                            done = True
+                            break
+                    except Exception:
+                        continue
+                if not done:
+                    break
+                pg.wait_for_timeout(3000)
+            htmls.append(pg.content())
+        return htmls
+    finally:
+        try:
+            pg.close()
+        except Exception:
+            pass
+
+
+def read_source(src, ctx):
+    """Return (jobs, health dict)."""
+    name = src["name"]
+    parser = PARSERS[src["parser"]]
+    args = dict(src.get("args", {}))
+    jobs, notes, errors = [], [], []
+    for url in src["urls"]:
+        try:
+            if src["kind"] == "http":
+                status, body = http_get(url)
+                if status != 200:
+                    errors.append("%s on %s" % (status, url[:70]))
+                    continue
+                got, note = parser(body, **args)
+            else:
+                got, note = [], ""
+                for h in render(ctx, url, src):
+                    g, note = parser(h, **args)
+                    got += g
+            notes.append(note)
+            jobs += got
+            if src.get("stop_when_empty") and not got:
+                break
+            if src["kind"] == "http":
+                time.sleep(1)
+        except Exception as e:
+            errors.append("%s on %s" % (repr(e)[:100], url[:70]))
+    uniq, seen = [], set()
+    for j in jobs:
+        if j["key"] in seen:
+            continue
+        seen.add(j["key"])
+        uniq.append(j)
+    if src.get("remote_filter"):
+        uniq = [j for j in uniq if REMOTE_OK.search(j["loc"] + " " + j["title"])]
+    health = dict(source=name, jobs_read=len(uniq), errors=errors[:3], note="; ".join(dict.fromkeys(n for n in notes if n))[:160])
+    if errors and not uniq:
+        health["status"] = "UNREADABLE"
+    elif "login" in health["note"].lower():
+        health["status"] = "UNREADABLE"
+    elif len(uniq) < src.get("min", 0) and not src.get("zero_ok"):
+        health["status"] = "SUSPICIOUS (fewer jobs than usual)"
+    elif src.get("buckhill"):
+        n = re.search(r"(\d+) departments", health["note"])
+        health["status"] = "ALERT: Buckhill changed, open the page" if (not n or int(n.group(1)) != 12) else "OK (no open positions)"
+    elif src.get("zero_ok") and uniq:
+        health["status"] = "OK (has jobs now)"
+    else:
+        health["status"] = "OK"
+    return uniq, health
+
+
+# ---------------------------------------------------------------- main
+
+def main(mode):
+    os.makedirs("state", exist_ok=True)
+    os.makedirs("out", exist_ok=True)
+    try:
+        seen = json.load(open("state/seen.json"))
+    except (OSError, ValueError):
+        seen = {}
+    from playwright.sync_api import sync_playwright
+    all_new, dropped, health, kept_total = [], [], [], 0
+    cutoff = (TODAY - timedelta(days=MAX_AGE_DAYS)).isoformat()
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=False, args=["--disable-blink-features=AutomationControlled"])
+        ctx = browser.new_context(user_agent=UA, viewport={"width": 1366, "height": 850}, locale="en-US")
+        for src in SOURCES:
+            t0 = time.time()
+            try:
+                jobs, h = read_source(src, ctx)
+            except Exception as e:
+                jobs, h = [], dict(source=src["name"], jobs_read=0, errors=[repr(e)[:150]], note="", status="UNREADABLE")
+            h["seconds"] = round(time.time() - t0, 1)
+            if src.get("check_only"):
+                health.append(h)
+                print(h, flush=True)
+                continue
+            health.append(h)
+            bucket = seen.setdefault(src["name"] if not src["name"].startswith("LinkedIn") else "LinkedIn", {})
+            readable = h["status"] != "UNREADABLE"
+            for j in jobs:
+                if j["posted"] and j["posted"] < cutoff and mode == "baseline" and False:
+                    continue
+                is_new = j["key"] not in bucket
+                if not is_new:
+                    continue
+                if readable:
+                    bucket[j["key"]] = dict(first=TODAY.isoformat(), title=j["title"][:80])
+                why = drop_reason(j)
+                if j["posted"] and j["posted"] < cutoff:
+                    why = why or "older than %d days" % MAX_AGE_DAYS
+                if why:
+                    dropped.append("%s | %s | %s | %s | %s" % (j["src"], j["title"], j["loc"], j["posted"], why))
+                else:
+                    all_new.append(j)
+            print(h, flush=True)
+        browser.close()
+    json.dump(seen, open("state/seen.json", "w"), indent=0)
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    all_new.sort(key=lambda j: (j["src"], j["posted"] or "0"), reverse=False)
+    json.dump(dict(run=stamp, mode=mode, new=all_new, health=health), open("out/latest.json", "w"), indent=0)
+    json.dump(health, open("out/health.json", "w"), indent=1)
+    try:
+        history = json.load(open("out/history.json"))
+    except (OSError, ValueError):
+        history = []
+    history.append(dict(run=stamp, mode=mode, new=all_new))
+    history = history[-6:]
+    json.dump(history, open("out/history.json", "w"), indent=0)
+    open("out/dropped.txt", "w").write("\n".join(dropped) + "\n")
+    bad = [h for h in health if h["status"].startswith(("UNREADABLE", "SUSPICIOUS", "ALERT"))]
+    L = ["# Scan output %s (%s)" % (stamp, mode), "",
+         "New jobs after the cheap rules: %d. Dropped by the rules (listed in dropped.txt): %d. Sources read: %d. Problems: %d." % (len(all_new), len(dropped), len(health), len(bad)), ""]
+    if bad:
+        L += ["## Sources with problems (say so in the report)", ""] + ["- %s: %s %s %s" % (h["source"], h["status"], "; ".join(h["errors"]), h["note"]) for h in bad] + [""]
+    L += ["## New jobs", "", "| Source | Title | Location | Posted | Info | Link |", "|---|---|---|---|---|---|"]
+    for j in all_new:
+        L.append("| %s | %s | %s | %s | %s | %s |" % (j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:60], j["posted"] or j["posted_text"], j["info"].replace("|", "/")[:60], j["url"]))
+    L += ["", "## Health of every source", "", "| Source | Status | Jobs read | Note |", "|---|---|---|---|"]
+    for h in health:
+        L.append("| %s | %s | %s | %s |" % (h["source"], h["status"], h["jobs_read"], (h["note"] or "; ".join(h["errors"])).replace("|", "/")[:100]))
+    L += ["", "## Known gaps (not readable directly, covered by other tools)", "",
+          "- Wuzzuf: blocked from GitHub, read with Firecrawl. Indeed: Indeed connector.",
+          "- EY: certificate error on their site, use jobs_search for ey.com. KPMG: no job list, use jobs_search for kpmg.com. Breadfast: its job feed is dead, use jobs_search for breadfast.com.",
+          "- IBM: see its row above if it says the list did not load."]
+    open("out/latest.md", "w").write("\n".join(L) + "\n")
+    R = ["# Recent new jobs, last %d runs (newest run last). Skip any job you already judged." % len(history), "",
+         "| Run | Source | Title | Location | Posted | Info | Link |", "|---|---|---|---|---|---|---|"]
+    for r in history:
+        for j in r["new"]:
+            R.append("| %s | %s | %s | %s | %s | %s | %s |" % (r["run"][5:16], j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:50], j["posted"] or j["posted_text"], j["info"].replace("|", "/")[:50], j["url"]))
+    open("out/recent.md", "w").write("\n".join(R) + "\n")
+    print("done: %d new, %d dropped, %d problems" % (len(all_new), len(dropped), len(bad)))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else "normal")
