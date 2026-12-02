@@ -1,0 +1,115 @@
+name: probe
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/probe.yml"
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the job sites
+        run: |
+          python3 - <<'PY'
+          import json, re, time, html, urllib.request, urllib.error
+          UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+
+          def get(url, data=None, headers=None):
+              h = {"User-Agent": UA, "Accept": "text/html,application/json,*/*", "Accept-Language": "en-US,en;q=0.9"}
+              h.update(headers or {})
+              req = urllib.request.Request(url, data=data, headers=h)
+              t = time.time()
+              try:
+                  with urllib.request.urlopen(req, timeout=25) as r:
+                      return r.status, r.read().decode("utf-8", "replace"), round(time.time() - t, 1)
+              except urllib.error.HTTPError as e:
+                  return e.code, e.read().decode("utf-8", "replace")[:300], round(time.time() - t, 1)
+              except Exception as e:
+                  return 0, repr(e)[:200], round(time.time() - t, 1)
+
+          def clean(v):
+              return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", v or ""))).strip()
+
+          def c_wuzzuf(b):
+              t = [clean(x) for x in re.findall(r'<h2[^>]*>\s*<a[^>]*href="https://wuzzuf\.net/jobs/p/[^"]*"[^>]*>(.*?)</a>', b, re.S)]
+              return len(t), t[:3]
+
+          def c_amazon(b):
+              m = re.search(r"<pre[^>]*>(.*?)</pre>", b, re.S)
+              d = json.loads(html.unescape(m.group(1)) if m else b)
+              return d.get("hits", 0), [j["title"] for j in d.get("jobs", [])[:3]]
+
+          def c_capgemini(b):
+              d = json.loads(b)
+              return len(d.get("data", [])), [j["title"] for j in d.get("data", [])[:3]]
+
+          def c_nestle(b):
+              t = [clean(x) for x in re.findall(r'class="jobTitle-link"[^>]*>(.*?)</a>', b, re.S)]
+              return len(t), t[:3]
+
+          def c_oracle(b):
+              it = json.loads(b)["items"][0]
+              return it.get("TotalJobsCount", 0), [r["Title"] for r in it.get("requisitionList", [])[:3]]
+
+          def c_linkedin(b):
+              t = [clean(x) for x in re.findall(r'base-search-card__title[^>]*>(.*?)</h3>', b, re.S)]
+              return len(t), t[:3]
+
+          def c_eightfold(b):
+              d = json.loads(b)
+              return d.get("count", len(d.get("positions", []))), [p.get("name") for p in d.get("positions", [])[:3]]
+
+          def c_workday(b):
+              d = json.loads(b)
+              return d.get("total", 0), [p.get("title") for p in d.get("jobPostings", [])[:3]]
+
+          def c_page(b):
+              return len(b), [clean(b)[:80]]
+
+          W = "https://wuzzuf.net/search/jobs/?a=hpb&q=%22product%20owner%22"
+          TESTS = [
+              ("Wuzzuf, Entry Level + 24h", W + "&filters%5Bcareer_level%5D%5B0%5D=Entry%20Level&filters%5Bpost_date%5D%5B0%5D=within_24_hours", None, None, c_wuzzuf),
+              ("Amazon Egypt JSON", "https://www.amazon.jobs/en/search.json?normalized_country_code[]=EGY&sort=recent&result_limit=100&offset=0", None, None, c_amazon),
+              ("Capgemini Egypt JSON", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=100", None, None, c_capgemini),
+              ("Nestle Egypt", "https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc", None, None, c_nestle),
+              ("Oracle HCM (Orascom)", "https://fa-esco-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1,limit=25", None, None, c_oracle),
+              ("LinkedIn guest search", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobs/search?keywords=product%20owner&location=Egypt&f_TPR=r86400&start=0", None, None, c_linkedin),
+              ("Vodafone (Eightfold)", "https://jobs.vodafone.com/api/apply/v2/jobs?domain=vodafone.com&start=0&num=10&location=Egypt", None, None, c_eightfold),
+              ("Workday CXS (NVIDIA test)", "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs", json.dumps({"appliedFacets": {}, "limit": 5, "offset": 0, "searchText": "egypt"}).encode(), {"Content-Type": "application/json"}, c_workday),
+              ("Indeed Egypt (expect blocked)", "https://eg.indeed.com/jobs?q=product+owner&fromage=1", None, None, c_page),
+          ]
+
+          rows = []
+          for name, url, data, hdr, counter in TESTS:
+              status, body, secs = get(url, data, hdr)
+              count, sample, verdict = None, [], ""
+              if status == 200:
+                  try:
+                      count, sample = counter(body)
+                      verdict = "WORKS" if count else "ANSWERS BUT 0 JOBS PARSED"
+                  except Exception as e:
+                      verdict = "ANSWERS BUT PARSE FAILED: " + repr(e)[:80]
+              elif status in (403, 429, 999, 401):
+                  verdict = "BLOCKED"
+              else:
+                  verdict = "ERROR"
+              rows.append(dict(site=name, status=status, seconds=secs, count=count, sample=sample, verdict=verdict, head="" if status == 200 else body[:120]))
+              print(name, status, verdict, count, sample, flush=True)
+              time.sleep(2)
+
+          json.dump(rows, open("probe-results.json", "w"), indent=1)
+          md = ["# Probe results", "", "Run time (UTC): " + time.strftime("%Y-%m-%d %H:%M"), "", "| Site | Status | Verdict | Jobs | Seconds | First titles |", "|---|---|---|---|---|---|"]
+          for r in rows:
+              md.append("| %s | %s | %s | %s | %s | %s |" % (r["site"], r["status"], r["verdict"], r["count"], r["seconds"], "; ".join(str(x) for x in r["sample"]).replace("|", "/")))
+          open("probe-results.md", "w").write("\n".join(md) + "\n")
+          PY
+      - name: Save results
+        run: |
+          git config user.name "probe-bot"
+          git config user.email "probe-bot@users.noreply.github.com"
+          git add probe-results.md probe-results.json
+          git commit -m "probe results" || echo "nothing new"
+          git push
