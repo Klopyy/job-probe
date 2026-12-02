@@ -11,11 +11,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Test the job sites
+      - name: Install a real browser
         run: |
-          python3 - <<'PY'
-          import json, re, time, html, urllib.request, urllib.error
+          pip install playwright
+          python3 -m playwright install --with-deps chromium
+          sudo apt-get install -y xvfb
+      - name: Write the test script
+        run: |
+          cat > probe2.py <<'PY'
+          import json, os, re, time, html, urllib.request, urllib.error
           UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          HEADED = os.environ.get("HEADED") == "1"
 
           def get(url, data=None, headers=None):
               h = {"User-Agent": UA, "Accept": "text/html,application/json,*/*", "Accept-Language": "en-US,en;q=0.9"}
@@ -37,53 +43,72 @@ jobs:
               t = [clean(x) for x in re.findall(r'<h2[^>]*>\s*<a[^>]*href="https://wuzzuf\.net/jobs/p/[^"]*"[^>]*>(.*?)</a>', b, re.S)]
               return len(t), t[:3]
 
-          def c_amazon(b):
-              m = re.search(r"<pre[^>]*>(.*?)</pre>", b, re.S)
-              d = json.loads(html.unescape(m.group(1)) if m else b)
-              return d.get("hits", 0), [j["title"] for j in d.get("jobs", [])[:3]]
-
-          def c_capgemini(b):
-              d = json.loads(b)
-              return len(d.get("data", [])), [j["title"] for j in d.get("data", [])[:3]]
-
-          def c_nestle(b):
-              t = [clean(x) for x in re.findall(r'class="jobTitle-link"[^>]*>(.*?)</a>', b, re.S)]
-              return len(t), t[:3]
-
-          def c_oracle(b):
-              it = json.loads(b)["items"][0]
-              return it.get("TotalJobsCount", 0), [r["Title"] for r in it.get("requisitionList", [])[:3]]
-
           def c_linkedin(b):
               t = [clean(x) for x in re.findall(r'base-search-card__title[^>]*>(.*?)</h3>', b, re.S)]
               return len(t), t[:3]
 
           def c_eightfold(b):
               d = json.loads(b)
-              return d.get("count", len(d.get("positions", []))), [p.get("name") for p in d.get("positions", [])[:3]]
+              pos = d.get("positions") or d.get("data", {}).get("positions") or []
+              return d.get("count", len(pos)), [p.get("name") for p in pos[:3]]
 
           def c_workday(b):
               d = json.loads(b)
               return d.get("total", 0), [p.get("title") for p in d.get("jobPostings", [])[:3]]
 
-          def c_page(b):
-              return len(b), [clean(b)[:80]]
+          def c_greenhouse(b):
+              d = json.loads(b)
+              return len(d.get("jobs", [])), [j.get("title") for j in d.get("jobs", [])[:3]]
 
-          W = "https://wuzzuf.net/search/jobs/?a=hpb&q=%22product%20owner%22"
-          TESTS = [
-              ("Wuzzuf, Entry Level + 24h", W + "&filters%5Bcareer_level%5D%5B0%5D=Entry%20Level&filters%5Bpost_date%5D%5B0%5D=within_24_hours", None, None, c_wuzzuf),
-              ("Amazon Egypt JSON", "https://www.amazon.jobs/en/search.json?normalized_country_code[]=EGY&sort=recent&result_limit=100&offset=0", None, None, c_amazon),
-              ("Capgemini Egypt JSON", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=100", None, None, c_capgemini),
-              ("Nestle Egypt", "https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc", None, None, c_nestle),
-              ("Oracle HCM (Orascom)", "https://fa-esco-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1,limit=25", None, None, c_oracle),
-              ("LinkedIn guest search", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobs/search?keywords=product%20owner&location=Egypt&f_TPR=r86400&start=0", None, None, c_linkedin),
-              ("Vodafone (Eightfold)", "https://jobs.vodafone.com/api/apply/v2/jobs?domain=vodafone.com&start=0&num=10&location=Egypt", None, None, c_eightfold),
-              ("Workday CXS (NVIDIA test)", "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs", json.dumps({"appliedFacets": {}, "limit": 5, "offset": 0, "searchText": "egypt"}).encode(), {"Content-Type": "application/json"}, c_workday),
-              ("Indeed Egypt (expect blocked)", "https://eg.indeed.com/jobs?q=product+owner&fromage=1", None, None, c_page),
-          ]
+          def c_smart(b):
+              d = json.loads(b)
+              return d.get("totalFound", 0), [j.get("name") for j in d.get("content", [])[:3]]
+
+          def http_tests():
+              LI = "keywords=product%20owner&location=Egypt&f_TPR=r86400&start=0"
+              return [
+                  ("LinkedIn guest API (geoId Egypt)", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobs/search?keywords=product%20owner&geoId=106155005&f_TPR=r86400&start=0", None, None, c_linkedin),
+                  ("LinkedIn guest API (location text, www)", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobs/search?" + LI, None, None, c_linkedin),
+                  ("LinkedIn guest API (eg subdomain)", "https://eg.linkedin.com/jobs-guest/jobs/api/seeMoreJobs/search?" + LI, None, None, c_linkedin),
+                  ("Vodafone Eightfold (pcsx)", "https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=&location=Egypt&start=0", None, None, c_eightfold),
+                  ("Workday CXS NVIDIA (no filter, method check)", "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs", json.dumps({"appliedFacets": {}, "limit": 5, "offset": 0, "searchText": ""}).encode(), {"Content-Type": "application/json"}, c_workday),
+                  ("Greenhouse API (Stripe, method check)", "https://boards-api.greenhouse.io/v1/boards/stripe/jobs", None, None, c_greenhouse),
+                  ("SmartRecruiters API (Bosch, Egypt)", "https://api.smartrecruiters.com/v1/companies/bosch/postings?country=eg&limit=5", None, None, c_smart),
+              ]
+
+          def browser_tests():
+              from playwright.sync_api import sync_playwright
+              W = "https://wuzzuf.net/search/jobs/?a=hpb&q=%22product%20owner%22&filters%5Bcareer_level%5D%5B0%5D=Entry%20Level&filters%5Bpost_date%5D%5B0%5D=within_24_hours"
+              L = "https://www.linkedin.com/jobs/search?keywords=product%20owner&location=Egypt&f_TPR=r86400"
+              out = []
+              for headless in ([True, False] if HEADED else [True]):
+                  for name, url, counter in [("Wuzzuf", W, c_wuzzuf), ("LinkedIn public page", L, c_linkedin)]:
+                      label = "%s, real Chromium (%s)" % (name, "headless" if headless else "headed")
+                      t = time.time()
+                      try:
+                          with sync_playwright() as p:
+                              b = p.chromium.launch(headless=headless, args=["--disable-blink-features=AutomationControlled"])
+                              pg = b.new_context(user_agent=UA, viewport={"width": 1366, "height": 850}, locale="en-US").new_page()
+                              pg.goto(url, wait_until="domcontentloaded", timeout=45000)
+                              for _ in range(8):
+                                  pg.wait_for_timeout(2000)
+                                  if "Just a moment" not in pg.title():
+                                      break
+                              title, final, body = pg.title(), pg.url, pg.content()
+                              b.close()
+                          challenged = "Just a moment" in title
+                          count, sample = counter(body)
+                          verdict = "BLOCKED (challenge)" if challenged else ("WORKS" if count else "LOADED BUT 0 JOBS (title: %s)" % title[:50])
+                          status = 403 if challenged else 200
+                          head = "final url: " + final[:100]
+                      except Exception as e:
+                          count, sample, verdict, status, head = None, [], "ERROR", 0, repr(e)[:150]
+                      out.append(dict(site=label, status=status, seconds=round(time.time() - t, 1), count=count, sample=sample, verdict=verdict, head=head))
+                      print(label, verdict, count, sample, flush=True)
+              return out
 
           rows = []
-          for name, url, data, hdr, counter in TESTS:
+          for name, url, data, hdr, counter in http_tests():
               status, body, secs = get(url, data, hdr)
               count, sample, verdict = None, [], ""
               if status == 200:
@@ -96,20 +121,26 @@ jobs:
                   verdict = "BLOCKED"
               else:
                   verdict = "ERROR"
-              rows.append(dict(site=name, status=status, seconds=secs, count=count, sample=sample, verdict=verdict, head="" if status == 200 else body[:120]))
+              rows.append(dict(site=name, status=status, seconds=secs, count=count, sample=sample, verdict=verdict, head="" if status == 200 else body[:150]))
               print(name, status, verdict, count, sample, flush=True)
               time.sleep(2)
+          try:
+              rows += browser_tests()
+          except Exception as e:
+              rows.append(dict(site="Chromium tests", status=0, seconds=0, count=None, sample=[], verdict="ERROR", head=repr(e)[:150]))
 
-          json.dump(rows, open("probe-results.json", "w"), indent=1)
-          md = ["# Probe results", "", "Run time (UTC): " + time.strftime("%Y-%m-%d %H:%M"), "", "| Site | Status | Verdict | Jobs | Seconds | First titles |", "|---|---|---|---|---|---|"]
+          json.dump(rows, open("probe2-results.json", "w"), indent=1)
+          md = ["# Probe 2 results", "", "Run time (UTC): " + time.strftime("%Y-%m-%d %H:%M"), "", "| Site | Status | Verdict | Jobs | Seconds | First titles / note |", "|---|---|---|---|---|---|"]
           for r in rows:
-              md.append("| %s | %s | %s | %s | %s | %s |" % (r["site"], r["status"], r["verdict"], r["count"], r["seconds"], "; ".join(str(x) for x in r["sample"]).replace("|", "/")))
-          open("probe-results.md", "w").write("\n".join(md) + "\n")
+              md.append("| %s | %s | %s | %s | %s | %s |" % (r["site"], r["status"], r["verdict"], r["count"], r["seconds"], ("; ".join(str(x) for x in r["sample"]) or r["head"]).replace("|", "/")))
+          open("probe2-results.md", "w").write("\n".join(md) + "\n")
           PY
+      - name: Test the job sites
+        run: HEADED=1 xvfb-run -a python3 probe2.py
       - name: Save results
         run: |
           git config user.name "probe-bot"
           git config user.email "probe-bot@users.noreply.github.com"
-          git add probe-results.md probe-results.json
-          git commit -m "probe results" || echo "nothing new"
+          git add probe2-results.md probe2-results.json
+          git commit -m "probe 2 results" || echo "nothing new"
           git push
