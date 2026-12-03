@@ -28,10 +28,11 @@ WALL = re.compile(r"sign in to (view|see)|join to view|authwall|log in to contin
 YR_RANGE = re.compile(r"(\d{1,2})\s*(?:-|to|–|—)\s*(\d{1,2})\s*\+?\s*(?:years?|yrs?)", re.I)
 YR_PLUS = re.compile(r"(?:at least|minimum(?: of)?|min\.?|over|more than|up to)?\s*(\d{1,2})\s*\+?\s*(?:years?|yrs?)(?:['’]s?)?\s*(?:of\s+)?(?:\w+\s+){0,4}?(?:experience|exp\b|background|work)", re.I)
 YR_PLAIN = re.compile(r"(\d{1,2})\s*\+?\s*(?:years?|yrs?)", re.I)
-ENTRY = re.compile(r"fresh graduate|fresh grad|no experience (?:is )?(?:required|needed)|entry[- ]level|recent graduate|new grad|graduate program|0\s*-\s*1\s*year|internship|trainee", re.I)
+ENTRY = re.compile(r"fresh graduates?|fresh grads?|no experience (?:is )?(?:required|needed)|entry[- ]level (?:position|role|job)|recent graduates?|new grads?|0\s*-\s*1\s*years?", re.I)
+DESC_START = re.compile(r"job description|about the role|about the job|role overview|the role|position overview|job summary|responsibilities|what you(?:'|’)?ll do", re.I)
 DEGREE = re.compile(r"bachelor'?s?|b\.?sc\b|\bbs\b|master'?s?|m\.?sc\b|\bmba\b|diploma|university degree|college degree|degree in [a-z ,/&]{3,50}", re.I)
 GRAD = re.compile(r"(?:class of|graduat\w*\s+(?:in|by|before|after|from|date)?\s*(?:of\s+)?|graduates? of)\s*(20\d\d)|(20\d\d)\s+(?:graduates?|grads?)", re.I)
-HEAD = re.compile(r"(requirements?|qualifications?|what you(?:'|’)?ll need|what we(?:'|’)?re looking for|who you are|skills(?: and experience)?|you have|about you|your profile|candidate profile|must have|experience)\s*:?", re.I)
+HEAD = re.compile(r"(basic qualifications|minimum qualifications|preferred qualifications|requirements?|qualifications?|what you(?:'|’)?ll need|what we(?:'|’)?re looking for|who you are|about you|your profile|candidate profile|must have|skills and experience|required skills)\s*:?", re.I)
 
 
 def clean(t):
@@ -83,8 +84,14 @@ def extract(text):
         if len(seg) > 80:
             ex = seg
             break
+    if not ex and found:
+        m = YR_RANGE.search(t) or YR_PLUS.search(t) or YR_PLAIN.search(t)
+        if m:
+            ex = t[max(0, m.start() - 140): m.end() + 200]
     if not ex:
-        ex = t[len(t) // 2: len(t) // 2 + 320] if len(t) > 900 else t[:320]
+        d = DESC_START.search(t)
+        base = t[d.end():] if d and d.start() < len(t) * 0.6 else t
+        ex = base[:320]
     out["excerpt"] = clean(ex)[:330]
     return out
 
@@ -96,6 +103,8 @@ def summary(e, status):
     bits.append("Yrs: %s" % (e["yrs"] or ("entry level" if e["entry"] else "not stated")))
     if e["langs"]:
         bits.append("Lang: %s" % e["langs"])
+    if e.get("level"):
+        bits.append("Level: %s" % e["level"])
     if e["deg"]:
         bits.append("Degree: %s" % e["deg"])
     if e["grad"]:
@@ -125,6 +134,9 @@ def fetch_linkedin(j, http_get):
     if status == 200 and len(body) > 500:
         t = text_of_html(body)
         if len(t) > 150 and not WALL.search(t[:300]):
+            crit = [clean(x.get_text(" ")) for x in BeautifulSoup(body, "lxml").select(".description__job-criteria-text")]
+            if crit:
+                j["level"] = crit[0][:30]
             return t, "ok"
     return "", "linkedin %s" % status
 
@@ -175,6 +187,7 @@ def run(jobs, ctx, http_get):
     t0 = time.time()
     order = sorted(range(len(jobs)), key=lambda i: (0 if TOP.search(jobs[i]["title"]) else 1 if RELEVANT.search(jobs[i]["title"]) else 2, i))
     done, li_done = 0, 0
+    sigs = set()
     for i in order:
         j = jobs[i]
         j.update(req="", yrs="", yrs_min=None, langs="", excerpt="", req_status="not tried")
@@ -196,7 +209,13 @@ def run(jobs, ctx, http_get):
         if is_li:
             li_done += 1
             time.sleep(1.2)
+        if st == "ok":
+            sig = text[:300]
+            if sig in sigs:
+                st, text = "same text as another job (list page), open the link", ""
+            sigs.add(sig)
         e = extract(text) if st == "ok" else extract("")
+        e["level"] = j.get("level", "")
         j.update(yrs=e["yrs"], yrs_min=e["yrs_min"], langs=e["langs"], excerpt=e["excerpt"], req_status=st,
                  deg=e["deg"], grad=e["grad"], entry=e["entry"], req=summary(e, st))
         print("enrich", j["src"], "|", j["title"][:40], "|", st, "|", j["req"][:90], flush=True)
