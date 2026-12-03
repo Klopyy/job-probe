@@ -1,0 +1,18 @@
+# Requirement reading test
+
+| Source | Title | Status | Requirements | Excerpt |
+|---|---|---|---|---|
+| LinkedIn | Product Manager | ok | Yrs: 3+ yrs / Lang: Arabic, English | s through technology and AI. We're looking for a talented Product Manager to join our growing team and play a key role in shaping and scaling our products. You' |
+| Amazon | Operations Executive OTR, Amazon Now - Egypt | ok | Yrs: not stated / Lang: English | s How We Hire Leadership principles Working at Amazon FAQ Amazon Jobs home page cancel Search for jobs by title or keyword search job by location Search jobs Op |
+| LinkedIn | Unit Head, Trade Products.Egypt- GTB.International | ok | Yrs: entry level | & Emotional Intelligence Project Management Education Technology Leadership Ecommerce Show all Find the right job or internship for you Engineering Business Dev |
+| Talabat | Associate People Solutions | no link | not read (no link) |  |
+| Vodafone | Systems & Applications Manager-VOIS | ok | Yrs: 3+ yrs / Lang: German, Spanish | and adoption blockers with platform owners, Digital & IT, Business Operations and vendor/support teams.Own practical access management and user readiness proces |
+| Vodafone | Digital Product Commercial Governance Specialist | ok | Yrs: 2-5 yrs | . Key accountabilities and decision ownership 1. Own the operational management of payment ,settlement and contractual processes across partners and internal st |
+| e& (Etisalat Misr) | Enterprise Public Sector Business Development Asso | ok | Yrs: entry level / Degree: master | been signed out. This service is set to sign out after {0} minutes of inactivity. Job Search My Jobpage Basic Search / Advanced Search / All Jobs Jobs available |
+| Accenture | PAM - CyberArk / Delinea / BeyondTrust Engineer | ok | Yrs: not stated | Job description ROLE OVERVIEW A senior PAM engineer who delivers hands-on privileged access implementations across CyberArk, Delinea, or BeyondTrust platforms f |
+| Accenture | IGA - Saviynt Engineer | ok | Yrs: not stated | Job description ROLE OVERVIEW A senior PAM engineer who delivers hands-on privileged access implementations across CyberArk, Delinea, or BeyondTrust platforms f |
+| Amazon | Seller Support Associate - English & Arabic, Selle | ok | Yrs: 1+ yrs / Lang: English / Degree: bachelor's | s How We Hire Leadership principles Working at Amazon FAQ Amazon Jobs home page cancel Search for jobs by title or keyword search job by location Search jobs Se |
+| Canonical | Engineering Manager - Developer Tools (Starcraft) | ok | Yrs: not stated / Degree: degree in a technical subject or a compelling narrative abou; bachelor's; university degre | and build tooling to have a positive impact on the day-to-day workflow of thousands of snap and charm publishers. To be successful on this team you'll need to b |
+| Canonical | Go (Golang) Software Engineer, Developer Tooling a | ok | Yrs: entry level / Degree: bachelor; bachelor's; university degree | , deeply integrated with Ubuntu Desktop, modern IDEs, coding agents, and SDKs from companies like NVIDIA, Intel, and AMD. Come help us make Ubuntu the greatest  |
+| Capgemini | AI Associate Test Automation Engineer | ok | Yrs: not stated | . Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can fre |
+| Capgemini | Associate Connectivity & Network Engineer | ok | Yrs: not stated | . Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can fre |
