@@ -6,18 +6,18 @@
 | LinkedIn | Nawy / Sales Associate Certification Program | linkedin guest page | ok | B years ok, priority 3 role | Yrs: 0-2 yrs / Level: Entry level |
 | LinkedIn | Product Manager | linkedin guest page | ok | X needs 5+ years | Yrs: 5-7 yrs / Lang: English / Level: Mid-Senior level / Degree: bachelor's; degree in marketing, business administration, or a related f |
 | Nestle | Tax Associate | page | ok | - not a target role | Yrs: 0-2 yrs / Degree: bachelor's; degree in accounting, finance, or a related field |
-| Nestle | Expert Project Engineer | page | same text as another job (list page), op | - not a target role | not read (same text as another job (list page), open the link) |
+| Nestle | Expert Project Engineer | page | ok | - not a target role | Yrs: 7+ yrs, 10+ yrs / Degree: bachelor; degree in engineering or related field and |
 | Amazon | Operations Executive OTR, Amazon Now - Egypt | page | ok | - not a target role | Yrs: not stated / Lang: English |
 | Talabat | Associate People Solutions |  | no link | - not a target role | not read (no link) |
 | Vodafone | Systems & Applications Manager-VOIS | page | ok | - not a target role | Yrs: 3+ yrs / Lang: German, Spanish |
 | Vodafone | Digital Product Commercial Governance Special | page | ok | B range 2-5 caps at B | Yrs: 2-5 yrs |
 | e& (Etisalat Misr) | Enterprise Public Sector Business Development |  | link opens a list, not the posting | - not a target role | not read (link opens a list, not the posting) |
-| Accenture | PAM - CyberArk / Delinea / BeyondTrust Engine | page | ok | - not a target role | Yrs: not stated |
-| Accenture | IGA - Saviynt Engineer | page | same text as another job (list page), op | - not a target role | not read (same text as another job (list page), open the link) |
+| Accenture | PAM - CyberArk / Delinea / BeyondTrust Engine | page | same page text as another job (a list or | - not a target role | not read (same page text as another job, a list or shell) |
+| Accenture | IGA - Saviynt Engineer | page | same page text as another job (a list or | - not a target role | not read (same page text as another job (a list or shell), open the link) |
 | Amazon | Seller Support Associate - English & Arabic,  | page | ok | - not a target role | Yrs: 1+ yrs / Lang: English / Degree: bachelor's |
 | Canonical | Engineering Manager - Developer Tools (Starcr | api | ok | - not a target role | Yrs: not stated / Degree: degree in a technical subject or a compelling narrative abou |
 | Canonical | Go (Golang) Software Engineer, Developer Tool | api | ok | - not a target role | Yrs: entry level / Degree: bachelor |
-| Capgemini | AI Associate Test Automation Engineer |  | empty page | - not a target role | not read (empty page) |
+| Capgemini | AI Associate Test Automation Engineer | page | ok | - not a target role | Yrs: not stated |
 | Deloitte | Deloitte Innovation Hub I SAP Tax & Revenue M | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English (preferred) / Degree: master |
 | IBM | Data & AnalyticsData Engineer-Data Integratio | page | ok | - not a target role | Yrs: not stated |
 | IBM | ConsultingPackage Consultant-ServiceNowIntern | page | ok | B no years stated in the posting | Yrs: not stated / Degree: bachelor's |
@@ -31,14 +31,14 @@
 | Odoo | Junior Account Executive - Fresh Graduates | page | ok | B years ok, priority 3 role | Yrs: entry level |
 | Odoo | Business Analyst | page | ok | A years ok (entry level), role priority 2 | Yrs: entry level |
 | Oracle (eeho) | Account Cloud Engineer | api | ok | - not a target role | Yrs: 5-7 yrs / Degree: degree in computer science, information systems, or a relate |
-| Oracle (eeho) | Account Cloud Engineer | api | same text as another job (list page), op | - not a target role | not read (same text as another job (list page), open the link) |
+| Oracle (eeho) | Account Cloud Engineer | api | ok | - not a target role | Yrs: 5-7 yrs / Degree: degree in computer science, information systems, or a relate |
 | Orange Business | L2 Network Security Engineer | page | ok | - not a target role | Yrs: 2 yrs / Lang: English / Degree: bachelor; degree in computer science, network engineering, or a relate |
 | Orange Business | OCD SOC - L2 Network Security Engineer | page | ok | - not a target role | Yrs: 3+ yrs (preferred) / Lang: English, French (preferred) / Degree: b.sc; degree in computer science, communications or electronics en |
 | Orascom | VDC/ BIM Engineer | api | ok | - not a target role | Yrs: 3-5 yrs / Lang: Arabic, English / Degree: bachelor; degree in engineering professional certification work experi |
 | P&G | Marketing StandOut Winter Internship Summit-  | page | ok | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor; degree in business or engineering egyptian nationals committ |
 | P&G | Supply Chain Manager StandOut Winter Internsh | page | ok | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor |
-| PwC ETIC | 2026 Professional Training Scheme, Finance &  | page | ok | - not a target role | Yrs: not stated |
-| PwC ETIC | Tax - Workforce Off-Cycle Internship (Jan - J | page | same text as another job (list page), op | B requirements not read, check the link | not read (same text as another job (list page), open the link) |
+| PwC ETIC | 2026 Professional Training Scheme, Finance &  |  | workday posting needs its data feed (wor | - not a target role | not read (workday posting needs its data feed (workday api 429)) |
+| PwC ETIC | Tax - Workforce Off-Cycle Internship (Jan - J |  | workday posting needs its data feed (wor | X location is Singapore (not Egypt or remote) | not read (workday posting needs its data feed (workday api 429)) |
 | Vertextech | AI-Native Software Engineer (Full-Stack) | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English |
 | Vertextech | Application Security Engineer/Penetration Tes | page | ok | - not a target role | Yrs: 3 yrs / Lang: English |
 | e& (Etisalat Misr) | CRM Analyst.Loyalty |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
