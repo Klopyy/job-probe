@@ -1,85 +1,66 @@
-# Scan output 2026-12-03 12:45 UTC (normal)
+# Scan output 2026-12-03 16:23 UTC (normal)
 
-New jobs after the cheap rules: 35. Dropped by the rules (listed in dropped.txt): 22. Sources read: 43. Problems: 2.
+New jobs after the cheap rules: 19. Dropped by the rules (listed in dropped.txt): 12. Sources read: 43. Problems: 2.
 
 ## Sources with problems (say so in the report)
 
-- Microsoft: UNREADABLE 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c; 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c; 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c 
+- Valeo: SUSPICIOUS (fewer jobs than usual)  workday cards
 - LinkedIn: product owner 24h: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
 
 ## New jobs
 
-| Source | Title | Location | Posted | Requirements (read from the job page) | Link |
-|---|---|---|---|---|---|
-| Capgemini | Associate PMO | Cairo | 2026-12-03 | not read (empty page) | https://careers.capgemini.com/job/Cairo-Associate-PMO/1456333333/?feedId=388633&utm_source=CareerSite&tcsource=apply |
-| LinkedIn | Nawy / Sales Associate Certification Program | Nawy / Cairo, Egypt | 2026-12-02 | Yrs: 0-2 yrs | https://eg.linkedin.com/jobs/view/nawy-sales-associate-certification-program-at-nawy-4492022378 |
-| LinkedIn | Product Manager | EGIC - Egyptian German Industrial Corporate / Cairo, Egypt | 2026-12-03 | Yrs: 5-7 yrs / Lang: English / Degree: bachelor's; degree in marketing, business administration, or a related f | https://eg.linkedin.com/jobs/view/product-manager-at-egic-egyptian-german-industrial-corporate-4497112978 |
-| LinkedIn | Business Analyst Jr. | Agility / Cairo, Egypt | 2026-12-03 | Yrs: 1-3 yrs / Level: Associate / Degree: bachelor; degree in computer science, information systems, business ad | https://eg.linkedin.com/jobs/view/business-analyst-jr-at-agility-4497140612 |
-| LinkedIn | Presales Supervisor | e-finance / 6th of October, Al Jizah, Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/presales-supervisor-at-e-finance-4495473484 |
-| LinkedIn | Jr. Product Specialist (FMCG) | My Way Egypt Group / Qesm El Obour, Al Qalyubiyah, Egypt | 2026-12-03 | Yrs: 2 yrs / Level: Mid-Senior level / Degree: bachelor's; degree in marketing | https://eg.linkedin.com/jobs/view/jr-product-specialist-fmcg-at-my-way-egypt-group-4498130286 |
-| LinkedIn | Sales Effectiveness Analyst | dubizzle Egypt / New Cairo, Cairo, Egypt | 2026-12-03 | Yrs: 1-3 yrs / Degree: bachelor's; degree in business administration, business informatics, com | https://eg.linkedin.com/jobs/view/sales-effectiveness-analyst-at-dubizzle-egypt-4498140574 |
-| LinkedIn | Odoo Functional Support Specialist | Modern Machinery / Qesm 1st Nasser City, Cairo, Egypt | 2026-12-03 | Yrs: 1-3 yrs / Lang: Arabic, English / Level: Entry level / Degree: master; bachelor's | https://eg.linkedin.com/jobs/view/odoo-functional-support-specialist-at-modern-machinery-4495470942 |
-| LinkedIn | Sales Administration Manager GCC & Levant | Viatris / Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/sales-administration-manager-gcc-levant-at-viatris-4471706779 |
-| LinkedIn | Associate PMO | Capgemini / Cairo, Cairo, Egypt | 2026-12-03 | Yrs: not stated / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/associate-pmo-at-capgemini-4498148656 |
-| LinkedIn | Global Quality professional - Siemens Energy, Cairo Egypt | Omterra / Cairo, Cairo, Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/global-quality-professional-siemens-energy-cairo-egypt-at-omterra-4497138259 |
-| LinkedIn | Siemens Energy Graduate Program - Commercial Officer | Omterra / Cairo, Cairo, Egypt | 2026-12-03 | Yrs: entry level / Lang: English, Arabic / Degree: university degree; master's; degree in finance / accounting / | https://eg.linkedin.com/jobs/view/siemens-energy-graduate-program-commercial-officer-at-omterra-4497124737 |
-| LinkedIn | SAP MM WM Consultant - 6 Month | Müller's Solutions / Cairo, Cairo, Egypt | 2026-12-03 | Yrs: 5 yrs / Lang: English, Arabic / Degree: master; bachelor's; degree in it, computer science, supply chain, engineering or | https://eg.linkedin.com/jobs/view/sap-mm-wm-consultant-6-month-at-m%C3%BCller-s-solutions-4498113863 |
-| LinkedIn | Finance Business Partner | FlairsTech / Qesm El Maadi, Cairo, Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/finance-business-partner-at-flairstech-4495481341 |
-| LinkedIn | Accounant | ZULFIKAR LTD. / Cairo, Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accounant-at-zulfikar-ltd-4498144965 |
-| LinkedIn | Accountant | Enviro Consult Egypt / Giza, Al Jizah, Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accountant-at-enviro-consult-egypt-4495496242 |
-| LinkedIn | Accountant - I2P | Al-Futtaim / Cairo, Cairo, Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accountant-i2p-at-al-futtaim-4498152522 |
-| LinkedIn | Payroll Specialist | Multinacional Trade, S.L. / 10th of Ramadan, Sharkia, Egypt | 2026-12-03 | Yrs: 2-3 yrs / Lang: English / Level: Entry level / Degree: bachelor's; degree in commerce, business administration, or a related fi | https://eg.linkedin.com/jobs/view/payroll-specialist-at-multinacional-trade-s-l-4498140080 |
-| LinkedIn | Junior Software Engineer | Gini Talent / Egypt | 2026-12-03 | Yrs: 1-4 yrs / Lang: English / Level: Mid-Senior level / Degree: bachelor's; degree in computer science, software engineering, or a relat | https://eg.linkedin.com/jobs/view/junior-software-engineer-at-gini-talent-4498123985 |
-| LinkedIn | Medical Representatives | Arab Doctors - Middle East / Cairo, Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/medical-representatives-at-arab-doctors-middle-east-4495471434 |
-| LinkedIn | Quality Engineer | DEALS Group / 10th of Ramadan, Sharkia, Egypt | 2026-12-03 | Yrs: entry level / Level: Entry level / Degree: bachelor; degree in science | https://eg.linkedin.com/jobs/view/quality-engineer-at-deals-group-4498113682 |
-| LinkedIn | Junior Specification Engineer (Fresh Graduate) | Ahram Security Group / New Cairo, Cairo, Egypt | 2026-12-03 | Yrs: 0-3 yrs / Degree: bachelor; degree in architecture engineering | https://eg.linkedin.com/jobs/view/junior-specification-engineer-fresh-graduate-at-ahram-security-group-4495469419 |
-| LinkedIn | Nutrition Educator- 6 Oct | Hero / 6th of October, Al Jizah, Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/nutrition-educator-6-oct-at-hero-4498150329 |
-| LinkedIn | English News Researcher | Z2Data / Qesm 1st Nasser City, Cairo, Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/english-news-researcher-at-z2data-4498138900 |
-| LinkedIn | Junior General Accountant | Track International Trade / Qesm El Moqatam, Cairo, Egypt | 2026-12-03 | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/junior-general-accountant-at-track-international-trade-4498133346 |
-| Nestle | Tax Associate | Cairo, EG | 2026-12-03 | Yrs: 0-2 yrs / Degree: bachelor's; degree in accounting, finance, or a related field | https://jobdetails.nestle.com/job/Cairo-Tax-Associate/1462881133/ |
-| Nestle | Manager, Quality Management | Cairo, EG | 2026-12-03 | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Cairo-Manager%2C-Quality-Management/1462947933/ |
-| Nestle | Sanitation Technician - 2nd shift | Schaumburg, IL, US, 60173 | 2026-12-03 | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Schaumburg-Sanitation-Technician-2nd-shift-IL-60173/1454476633/ |
-| Nestle | Expert Project Engineer | Batavia, OH, US, 45103 | 2026-12-03 | not read (same text as another job (list page), open the link) | https://jobdetails.nestle.com/job/Batavia-Expert-Project-Engineer-OH-45103/1454484133/ |
-| Nestle | Raw & Pack Procurement Manager F/H | Issy-les-Moulineaux, FR, 92130 | 2026-12-03 | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Issy-les-Moulineaux-Raw-&-Pack-Procurement-Manager-FH-92130/1454469633/ |
-| Nestle | Supervisor de Diseño Gráfico y Contenidos | Asunción, PY, 1749 | 2026-12-03 | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Asunci%C3%B3n-Supervisor-de-Dise%C3%B1o-Gr%C3%A1fico-y-Contenidos-1749/1454475533/ |
-| Nestle | Shipper Receiver | Miami, OK, US, 74354 | 2026-12-03 | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Miami-Shipper-Receiver-OK-74354/1454461933/ |
-| Nestle | GI Specialty Sales Representative (Pharma) | Bridgewater, NJ, US, 08807 | 2026-12-03 | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Bridgewater-GI-Specialty-Sales-Representative-%28Pharma%29-NJ-08807/1454436033/ |
-| Nestle | Electromécanicien posté F/H | Aubigny, FR, 80800 | 2026-12-03 | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Aubigny-Electrom%C3%A9canicien-post%C3%A9-FH-80800/1444861733/ |
-| Vodafone | VB Network Team Leader • GESC- VOIS | Giza, Egypt | 2026-12-03 | not read (title not in the target areas) | https://jobs.vodafone.com/careers/job/563018698493882 |
+| Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
+|---|---|---|---|---|---|---|
+| Capgemini | Associate Service Desk Analyst | Cairo | 2026-12-03 | B no years stated in the posting | Yrs: not stated | https://careers.capgemini.com/job/Cairo-Associate-Service-Desk-Analyst/1463046333/?feedId=388633&utm_source=CareerSite&tcsource=apply |
+| LinkedIn | Network Loss Program Manager - Amazon Now (Q-commerce), Network Loss Team | Amazon / Cairo, Cairo, Egypt | 2026-12-01 | - not a target role | Yrs: 3+ yrs / Lang: English / Level: Mid-Senior level / Degree: bachelor's | https://eg.linkedin.com/jobs/view/network-loss-program-manager-amazon-now-q-commerce-network-loss-team-at-amazon-4497032852 |
+| LinkedIn | Product Designer II | Siemens / Qesm 2nd New Cairo, Cairo, Egypt | 2026-12-03 | B range 2-4 caps at B | Yrs: 2-4 yrs / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/product-designer-ii-at-siemens-4463519818 |
+| LinkedIn | Technical Project Manager | WebSTDY / Qesm El Doki, Al Jizah, Egypt | 2026-12-03 | - not a target role | Yrs: 3+ yrs / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/technical-project-manager-at-webstdy-4495491881 |
+| LinkedIn | Microsoft Dynamics CRM Manager | QNBeyond Plus / Cairo, Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/microsoft-dynamics-crm-manager-at-qnbeyond-plus-4495498278 |
+| LinkedIn | Systems & Applications Manager-VOIS | VOIS / Giza, Al Jizah, Egypt | 2026-12-03 | - not a target role | Yrs: 3+ yrs / Level: Not Applicable | https://eg.linkedin.com/jobs/view/systems-applications-manager-vois-at-vois-4495498694 |
+| LinkedIn | Vendor Manager, Hardlines, Other Hardlines (OHL) | Amazon / Cairo, Cairo, Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/vendor-manager-hardlines-other-hardlines-ohl-at-amazon-4490063563 |
+| LinkedIn | Data Analyst | QNBeyond Plus / Cairo, Egypt | 2026-12-03 | B years ok, priority 3 role | Yrs: 2+ yrs (preferred), 1+ yrs / Level: Associate | https://eg.linkedin.com/jobs/view/data-analyst-at-qnbeyond-plus-4495705026 |
+| LinkedIn | Finance Business Partner "Fluent English Speaker" | FlairsTech / Qesm El Maadi, Cairo, Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/finance-business-partner-fluent-english-speaker-at-flairstech-4498182418 |
+| LinkedIn | Budgeting and Costing Control Manager | ELSEWEDY ELECTRIC T&D / New Cairo, Cairo, Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/budgeting-and-costing-control-manager-at-elsewedy-electric-t-d-4497303027 |
+| LinkedIn | HR Payroll & Personnel Specialist | Eureka Solar Energy / 10th of Ramadan, Sharkia, Egypt | 2026-12-03 | - not a target role | Yrs: not stated / Lang: English / Level: Entry level / Degree: bachelor's; degree in human resources, business administration, or a rel | https://eg.linkedin.com/jobs/view/hr-payroll-personnel-specialist-at-eureka-solar-energy-4498156966 |
+| LinkedIn | Accounts Receivable Accountant | DP World / El Sheikh Zaid, Al Jizah, Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accounts-receivable-accountant-at-dp-world-4495487797 |
+| LinkedIn | Fresh Graduate Sales Engineer | Madar (Egypt) / Al Jizah, Egypt | 2026-12-03 | B years ok, priority 3 role | Yrs: entry level / Lang: English, Arabic / Level: Entry level / Degree: bachelor; degree in engineering | https://eg.linkedin.com/jobs/view/fresh-graduate-sales-engineer-at-madar-egypt-4498174523 |
+| LinkedIn | Strategy Executive | Kijamii / Cairo, Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/strategy-executive-at-kijamii-4497199000 |
+| LinkedIn | Graduate In Training Program (GIT), Embedded Software | Valeo / Cairo, Cairo, Egypt | 2026-12-03 | B years ok, priority 3 role | Yrs: entry level / Lang: English, Arabic, French (preferred) / Level: Not Applicable / Degree: bachelor's; degree in communication, mechatronics, electronics ,computer | https://eg.linkedin.com/jobs/view/graduate-in-training-program-git-embedded-software-at-valeo-4464368091 |
+| LinkedIn | Business Development ٍٍspecialist- Sales Insurance | Beyond Insurance Brokerage S.A.E / Qesm 1st 6 October, Al Ji | 2026-12-03 | - not a target role | Yrs: 1-3 yrs / Lang: English / Degree: bachelor; degree in business, marketing, pharmacy, biotechnology, or r | https://eg.linkedin.com/jobs/view/business-development-%D9%8D%D9%8Dspecialist-sales-insurance-at-beyond-insurance-brokerage-s-a-e-4498155578 |
+| LinkedIn | Cairo Electrical Designer | Interplan LLC - National Architects & Engineers / Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/cairo-electrical-designer-at-interplan-llc-national-architects-engineers-4490044536 |
+| LinkedIn | Software Engineer - Test Automation, POWER | Valeo / Cairo, Cairo, Egypt | 2026-12-03 | - not a target role | Yrs: 1-2 yrs / Level: Not Applicable / Degree: bachelor; degree in computer science, communication engineering, mecha | https://eg.linkedin.com/jobs/view/software-engineer-test-automation-power-at-valeo-4473026616 |
+| LinkedIn | Fresh Collection Officer | EgyBell_Facility_Management_Solutions / Qesm El Maadi, Cairo | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/fresh-collection-officer-at-egybell-facility-management-solutions-4498176155 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | Nawy / Sales Associate Certification Program: . Have you ever imagined a personally and financially rewarding real estate career? If yes, keep reading, we have an exciting opportunity for you! Nawy’s Sales Associate Certification / Program Overview This fast-track program equips ambitious, motivated individuals with real estate knowledge, essential skills, and a strong care
-- LinkedIn | Product Manager: Bachelor's degree in Marketing, Business Administration, or a related field. 5–7 years of relevant experience in Marketing or Product Management. Strong analytical and market research skills. Excellent communication and interpersonal skills. Ability to collaborate effectively with cross-functional teams. Proficiency in Microsoft
-- LinkedIn | Business Analyst Jr.: , and preferably hands-on experience in software development or workflow engine platforms using Low-Code/No-Code technologies. The candidate will work closely with customers, business stakeholders, and development teams to analyze requirements, improve business processes, and ensure successful delivery of solutions, especially w
-- LinkedIn | Jr. Product Specialist (FMCG): Education: Bachelor's degree in Marketing (strongly preferred), Business Administration, or a related field. Experience: 6 months to 2 years in Product Marketing / Product Management / Brand Marketing within FMCG or Cosmetics . Analytical Mindset: Strong ability to interpret market data and turn numbers into actionable insights.
-- LinkedIn | Sales Effectiveness Analyst: Qualifications Bachelor's degree in Business Administration, Business Informatics, Computer Science, Statistics, or a related field Experience 1-3 years of experience in sales analysis, business analysis, sales operations, or a related field Previous experience in sales performance monitoring, reporting, or data analysis. Knowle
-- LinkedIn | Odoo Functional Support Specialist: documents for system changes and new modules. - Coordinate with the external Odoo partner regarding change requests, estimates, delivery timelines, and support tickets. - Prepare test scenarios and conduct User Acceptance Testing (UAT) with key users before deploying upgrades, new modules, and customizations. - Maintain a record
-- LinkedIn | Associate PMO: The Project Management Officer (PMO) provides a range of support services to the Engagement Managers to govern our engagements, plan and track them, report progress, manage issues and risks, control change, manage deliverables and quality, track obligations, adhere to our contractual and commercial constraints, manage
-- LinkedIn | Siemens Energy Graduate Program - Commercial Officer: to\ project team Collaborate with Technical leads to create project plan Capture lessons learned throughout the project for\ continuous improvements activities What You\ Bring Relevant experience through internships and/or working\ student roles is essential; additional permanent work experience of up to 36\ months is welcome A 
-- LinkedIn | SAP MM WM Consultant - 6 Month: to SAP S/4HANA Public Cloud scope items and Best Practices Configure MM processes in Public Cloud through SSCUI / Central Business Configuration (CBC): purchasing, procurement, inventory management, material and supplier master, release strategies (flexible workflow), invoice verification and account determination Configure ware
-- LinkedIn | Payroll Specialist: 2–3 years of experience in Compensation & Benefits. Experience working with SAP is a must. Good command of English (written and spoken). Strong proficiency in Microsoft Excel and data analysis. Strong analytical and problem-solving skills. Bachelor's degree in Commerce, Business Administration, or a related field. Experience in 
-- LinkedIn | Junior Software Engineer: & Qualifications Bachelor's degree in Computer Science, Software Engineering, or a related field, or equivalent practical experience. 1–4 years of software development experience. Knowledge of at least one programming language, such as Java, Python, JavaScript, or C#. Basic understanding of databases, REST APIs, and Git. Strong 
-- LinkedIn | Quality Engineer: * Bachelor’s degree in Science. * Fresh Graduate. * Must have completed military service. * Must be a resident of 10th of Ramadan City. * Good knowledge of Microsoft Office. Job Description: * Monitor raw material receiving, storage, loading, and manufacturing processes. * Conduct quality inspections of products at different pro
-- LinkedIn | Junior Specification Engineer (Fresh Graduate): affect the project. Meet all financial performance objectives for area of responsibility and take corrective action as needed. EXPERIENCE • 0 to 3 years of experience in the architecture industry EDUCATION • bachelor’s degree in architecture engineering. Show more Show less
-- Nestle | Tax Associate: changes and preparation of Tax Support Services SLA’s and KPI's ARE YOU A FIT? Bachelor's degree in accounting, finance, or a related field 0-2 years of experience in tax reconciliation or accounting Strong analytical and problem-solving skills Proficient in Excel and other accounting software Knowledge of tax laws and regulatio
+- Capgemini | Associate Service Desk Analyst: Provides IT support to customers regarding technical issues related to everyday usage of their Digital Workplace. In order to provide the high-quality standard service to customers, Service Desk Analysts analyzes and resolves most common enquiries and cooperates with IT specialist team to deal with more complex issues
+- LinkedIn | Network Loss Program Manager - Amazon Now (Q-commerce), Netw: 3+ years of program or project management experience 3+ years of defining and implementing process improvement initiatives using data and metrics experience Bachelor's degree Knowledge of Excel (Pivot Tables, VLookUps) at an advanced level and SQL Speak, write, and read fluently in English, and have the ability to take direction
+- LinkedIn | Product Designer II: from a user experience perspective What You Bring: 2–4 years of professional experience in product design, UX design, or interaction design Strong proficiency in Figma; able to produce well-structured, component-driven design files Demonstrated ability to own design end-to-end: from research and ideation through delivery and QA 
+- LinkedIn | Technical Project Manager: and translate them into technical specifications. Coordinate cross-functional teams, including developers, and QA engineers. Prepare and maintain project documentation, including Project Charters, Gantt Charts, BRS, SRS, PRS, and FRS. Manage project scope, timelines, resources, risks, and deliverables. Conduct stakeholder meetin
+- LinkedIn | Systems & Applications Manager-VOIS: and adoption blockers with platform owners, Digital & IT, Business Operations and vendor/support teams.Own practical access management and user readiness processes for onboarding, role changes and leavers, balancing productivity, cost, governance and security.Create and maintain clear guidance, playbooks and knowledge resources 
+- LinkedIn | Data Analyst: , design data processes, and support data integration initiatives. You will play a key role in enabling accurate data analysis and reporting to support business decisions and enhance the customer banking experience. This is an excellent opportunity for a junior data professional looking to grow within a fast-paced fintech enviro
+- LinkedIn | HR Payroll & Personnel Specialist: Bachelor's degree in Human Resources, Business Administration, or a related field Good hands-on experience in payroll processing and personnel administration Good knowledge of Egyptian Labor Law and social insurance regulations Proficiency in MS Office (especially Excel) and experience with HRIS or payroll systems Good spoken En
+- LinkedIn | Fresh Graduate Sales Engineer: , presenting suitable aluminum product solutions, and preparing technical and commercial offers. Daily tasks include conducting product demonstrations, providing basic technical support to customers, and coordinating with production and technical teams to ensure accurate specifications. The role also involves following up on lea
+- LinkedIn | Graduate In Training Program (GIT), Embedded Software: and component design. Apply standard software guidelines including MISRA-C rules and Valeo naming rules. Configure the different software components according to the specified requirements. Deliver and integrate the software component in overall software according to defined high level design. Develop component test plans and te
+- LinkedIn | Business Development ٍٍspecialist- Sales Insurance: • Bachelor’s degree in Business, Marketing, Pharmacy, Biotechnology, or related fields. • 1-3 years of experience in any field; insurance experience is a plus. • Fresh Graduates are welcome to apply. (With internships or Student activities experience). • Excellent command of written and spoken English. • Strong confidence, goal-
+- LinkedIn | Software Engineer - Test Automation, POWER: ) 1-2 years of experience in Testing Education: Bachelor’s degree in Computer Science, communication Engineering, Mechatronics, Automotive Engineering, or a related field. Programming Skills: Solid foundational knowledge of at least one scripting language (Python is highly preferred, as it integrates heavily with automotive test
 
 ## Health of every source
 
 | Source | Status | Jobs read | Note |
 |---|---|---|---|
-| Amazon | OK | 91 | 91 Egypt jobs reported |
-| Capgemini | OK | 26 | 105 jobs reported (kept the junior-style ones) |
+| Amazon | OK | 90 | 90 Egypt jobs reported |
+| Capgemini | OK | 27 | 106 jobs reported (kept the junior-style ones) |
 | Orascom | OK | 11 | 11 jobs total |
 | Oracle (eeho) | OK | 20 | 20 jobs total |
 | Vodafone | OK | 36 | count 36 |
-| Microsoft | UNREADABLE | 0 | 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c; 429 on https://apply. |
+| Microsoft | OK | 7 | count 7 |
 | valU | OK | 9 | 9 total |
 | Canonical | OK | 289 | 318 jobs on the board |
 | Careem | OK | 0 | 9 jobs on the board |
 | e& (Etisalat Misr) | OK | 124 | 25 taleo rows |
 | PwC ETIC | OK | 11 | workday cards |
-| Valeo | OK | 19 | workday cards |
+| Valeo | SUSPICIOUS (fewer jobs than usual) | 0 | workday cards |
 | Deloitte | OK | 40 | deloitte cards |
 | Deloitte | OK (has jobs now) | 44 | deloitte cards |
 | Nestle | OK | 22 | 10 rows; 2 rows |
@@ -87,10 +68,10 @@ New jobs after the cheap rules: 35. Dropped by the rules (listed in dropped.txt)
 | Orange Business | OK | 45 | orange cards |
 | P&G | OK | 10 | pg cards |
 | Talabat | OK (has jobs now) | 5 | 21 tiles on the page |
-| Odoo | OK (has jobs now) | 12 | odoo cards (Egypt or remote or EMEA only) |
+| Odoo | OK (has jobs now) | 8 | odoo cards (Egypt or remote or EMEA only) |
 | Canonical (page check) | OK | 317 | 317 titles on the page |
-| Dell Technologies | OK | 0 | 582 Dell jobs worldwide, 0 in Egypt |
-| IBM | OK | 18 | ibm list loaded |
+| Dell Technologies | OK | 0 | 590 Dell jobs worldwide, 0 in Egypt |
+| IBM | OK | 19 | ibm list loaded |
 | Mastercard | OK (has jobs now) | 2 | mastercard cards |
 | Unilever Egypt | OK (has jobs now) | 1 | unilever cards |
 | Accenture | OK (has jobs now) | 4 | accenture cards |
@@ -105,12 +86,12 @@ New jobs after the cheap rules: 35. Dropped by the rules (listed in dropped.txt)
 | PayTabs | OK (has jobs now) | 2 | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | 12 departments say No open positions (expected 12) |
 | LinkedIn: product owner 24h | UNREADABLE | 0 | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
-| LinkedIn: ai product 24h | OK (has jobs now) | 16 | title: Ai Product Jobs in Egypt (16 Open Roles) / LinkedI |
-| LinkedIn: product owner week | OK (has jobs now) | 60 | title: Product Owner Jobs in Egypt (116 Open Roles) / Lin |
-| LinkedIn: product manager week | OK (has jobs now) | 59 | title: Product Manager Jobs in Egypt (99 Open Roles) / Li |
-| LinkedIn: business analyst week | OK (has jobs now) | 60 | title: Business Analyst Jobs in Egypt (437 Open Roles) /  |
-| LinkedIn: odoo erp week | OK (has jobs now) | 60 | title: Odoo Erp Jobs in Egypt (91 Open Roles) / LinkedIn |
-| LinkedIn: graduate program week | OK (has jobs now) | 59 | title: Graduate Program Jobs in Egypt (307 Open Roles) /  |
+| LinkedIn: ai product 24h | OK (has jobs now) | 12 | title: Ai Product Jobs in Egypt (12 Open Roles) / LinkedI |
+| LinkedIn: product owner week | OK (has jobs now) | 60 | title: Product Owner Jobs in Egypt (125 Open Roles) / Lin |
+| LinkedIn: product manager week | OK (has jobs now) | 60 | title: Product Manager Jobs in Egypt (103 Open Roles) / L |
+| LinkedIn: business analyst week | OK (has jobs now) | 60 | title: Business Analyst Jobs in Egypt (452 Open Roles) /  |
+| LinkedIn: odoo erp week | OK (has jobs now) | 60 | title: Odoo Erp Jobs in Egypt (92 Open Roles) / LinkedIn |
+| LinkedIn: graduate program week | OK (has jobs now) | 59 | title: Graduate Program Jobs in Egypt (322 Open Roles) /  |
 
 ## Known gaps (not readable directly, covered by other tools)
 
