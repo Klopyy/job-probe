@@ -24,9 +24,16 @@ def prio(title):
     return "-"
 
 
+LOC_OK = re.compile(r"egypt|\begy\b|cairo|giza|alexandria|sharm|remote|home[- ]based|anywhere|worldwide|emea|mena|middle east|africa|\bwfh\b", re.I)
+
+
 def apply(j):
     p = prio(j.get("title", ""))
     j["prio"] = p
+    loc = (j.get("loc") or "").strip()
+    if p != "-" and loc and not LOC_OK.search(loc) and not LOC_OK.search(j.get("title", "")):
+        j["fit_draft"], j["fit_why"] = "X", "location is %s (not Egypt or remote)" % loc[:30]
+        return j
     if p == "-":
         j["fit_draft"], j["fit_why"] = "-", "not a target role"
         return j

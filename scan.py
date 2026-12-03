@@ -258,7 +258,8 @@ def p_talabat(h, **k):
         if not REMOTE_OK.search(loc.group(1) if loc else txt):
             continue
         m = re.search(r"jid-(\d+)", a["href"])
-        out.append(job("Talabat", m.group(1) if m else a["href"], T(a.get_text()), loc.group(1) if loc else "", "", a["href"]))
+        out.append(job("Talabat", m.group(1) if m else a["href"], T(a.get_text()), loc.group(1) if loc else "", "",
+                       a["href"] if a["href"].startswith("http") else "https://careers.deliveryhero.com" + a["href"]))
     return out, "%d tiles on the page" % len(s.select("div.attrax-vacancy-tile"))
 
 

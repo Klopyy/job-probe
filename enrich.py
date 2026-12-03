@@ -318,9 +318,11 @@ def read_one(j, ctx, http_get):
     api = fetch_api(j, http_get)
     if api and api[1] == "ok":
         return api[0], "ok", "api"
+    if ".myworkdayjobs.com/" in url:
+        return "", "workday posting needs its data feed (%s)" % (api[1] if api else "no path"), ""
     t, st = fetch_page(j, ctx)
     if st == "ok":
-        return t, st, "page"
+        return t, st, "page" + (" (feed failed: %s)" % api[1] if api else "")
     return "", ((api[1] + " / ") if api else "") + st, ""
 
 
@@ -329,7 +331,7 @@ def run(jobs, ctx, http_get):
     t0 = time.time()
     order = sorted(range(len(jobs)), key=lambda i: (0 if TOP.search(jobs[i]["title"]) else 1 if RELEVANT.search(jobs[i]["title"]) else 2, i))
     done, li_done = 0, 0
-    sigs = set()
+    sigs = {}
     for i in order:
         j = jobs[i]
         j.update(req="", yrs="", yrs_min=None, yrs_hi=None, langs="", langs_req="", excerpt="", req_status="not tried", req_via="")
@@ -354,11 +356,17 @@ def run(jobs, ctx, http_get):
         if is_li:
             li_done += 1
             time.sleep(1.2)
-        if st == "ok":
-            sig = text[:300]
+        if st == "ok" and how.startswith("page"):
+            sig = hash(text)
             if sig in sigs:
-                st, text = "same text as another job (list page), open the link", ""
-            sigs.add(sig)
+                st, text = "same page text as another job (a list or shell), open the link", ""
+                first = sigs[sig]
+                if first is not None:
+                    first.update(req="not read (same page text as another job, a list or shell)", req_status=st, yrs="", yrs_min=None, yrs_hi=None,
+                                 langs="", langs_req="", deg="", grad="", entry=False, excerpt="")
+                    sigs[sig] = None
+            else:
+                sigs[sig] = j
         e = extract(text) if st == "ok" else extract("")
         e["level"] = j.get("level", "")
         j.update(yrs=e["yrs"], yrs_min=e["yrs_min"], yrs_hi=e["yrs_hi"], langs=e["langs"], langs_req=e["langs_req"], excerpt=e["excerpt"],
