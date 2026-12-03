@@ -1,13 +1,13 @@
 name: scan
 on:
   schedule:
-    - cron: "0 3 * * *"
-    - cron: "0 14 * * *"
+    - cron: "17 3 * * *"
+    - cron: "43 13 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "baseline (first run) or normal"
-        default: "baseline"
+        description: "normal (default), baseline (first run) or enrichtest"
+        default: "normal"
 permissions:
   contents: write
 concurrency:
