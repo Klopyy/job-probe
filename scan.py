@@ -731,6 +731,11 @@ def main(mode):
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=False, args=["--disable-blink-features=AutomationControlled"])
         ctx = browser.new_context(user_agent=UA, viewport={"width": 1366, "height": 850}, locale="en-US")
+        if mode == "linkprobe":
+            import probe
+            probe.run(ctx)
+            browser.close()
+            return
         if mode == "enrichtest":
             import enrich
             enrich.selftest(ctx, http_get)
