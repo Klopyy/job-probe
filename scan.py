@@ -399,7 +399,9 @@ def p_noon(h, **k):
         loc = next((x for x in txt if "Egypt" in x), "")
         base = "%s|%s|%s" % (team, title, loc)
         count[base] = count.get(base, 0) + 1
-        out.append(job("Noon", "%s#%d" % (base, count[base]), title, loc, "", "https://joinnoon.com/jobs", team))
+        x = job("Noon", "%s#%d" % (base, count[base]), title, loc, "", "https://joinnoon.com/jobs", team)
+        x["desc"] = T(c.get_text(" "))
+        out.append(x)
     return out, "noon cards"
 
 
@@ -473,7 +475,10 @@ def p_rabbit(h, **k):
 
 def p_luciq(h, **k):
     lines = section(h, r"Open Positions", r"Powered by")
-    return [job("Luciq", l, l, "", "", "https://www.luciq.ai/careers") for l in lines], "luciq lines"
+    links = {}
+    for a in soup(h).find_all("a", href=re.compile(r"bamboohr\.com/careers/\d+")):
+        links[T(a.get_text())] = a["href"]
+    return [job("Luciq", l, l, "", "", links.get(l, "https://www.luciq.ai/careers")) for l in lines], "luciq lines (%d with their own link)" % len(links)
 
 
 def p_paytabs(h, **k):

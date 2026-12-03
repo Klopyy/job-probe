@@ -353,7 +353,9 @@ def read_one(j, ctx, http_get):
             return t, st, "linkedin guest page"
         t2, st2 = fetch_page(j, ctx)
         return (t2, st2, "page") if st2 == "ok" else ("", st + " / " + st2, "")
-    if LIST_PAGE.search(url) or GENERIC_URL.match(url):
+    if j.get("desc") and len(clean(html_text(j["desc"]))) > 350:
+        return clean(html_text(j["desc"])), "ok", "list feed"
+    if LIST_PAGE.search(url) or GENERIC_URL.match(url) or url.rstrip("/").endswith("joinnoon.com/jobs"):
         return "", "link opens a list, not the posting", ""
     api = fetch_api(j, http_get)
     if api and api[1] == "ok":
