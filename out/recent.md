@@ -1,4 +1,4 @@
-# Recent new jobs, last 2 runs (newest run last). Skip any job you already judged.
+# Recent new jobs, last 3 runs (newest run last). Skip any job you already judged.
 
 | Run | Source | Title | Location | Posted | Info | Link |
 |---|---|---|---|---|---|---|
@@ -471,3 +471,5 @@
 | 12-02 23:23 | Vodafone | Systems & Applications Manager-VOIS | Giza, Egypt | 2026-12-02 | onsite | https://jobs.vodafone.com/careers/job/563018698486654 |
 | 12-02 23:23 | Vodafone | Digital Product Commercial Governance Specialist | Giza, Egypt | 2026-12-02 | onsite | https://jobs.vodafone.com/careers/job/563018698388969 |
 | 12-02 23:23 | e& (Etisalat Misr) | Enterprise Public Sector Business Development Associate | Egypt | 2026-12-02 |  | https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en |
+| 12-03 00:33 | LinkedIn | Product Manager | Yamm / Egypt | 2026-11-27 |  | https://eg.linkedin.com/jobs/view/product-manager-at-yamm-4493879707 |
+| 12-03 00:33 | LinkedIn | Financial & Administrative Manager | Zero One / Cairo, Egypt | 2026-12-02 |  | https://eg.linkedin.com/jobs/view/financial-administrative-manager-at-zero-one-4497661573 |

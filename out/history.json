@@ -4700,5 +4700,31 @@
 "info": ""
 }
 ]
+},
+{
+"run": "2026-12-03 00:33 UTC",
+"mode": "normal",
+"new": [
+{
+"src": "LinkedIn",
+"key": "4493879707",
+"title": "Product Manager",
+"loc": "Yamm | Egypt",
+"posted": "2026-11-27",
+"posted_text": "2026-11-27",
+"url": "https://eg.linkedin.com/jobs/view/product-manager-at-yamm-4493879707",
+"info": ""
+},
+{
+"src": "LinkedIn",
+"key": "4497661573",
+"title": "Financial & Administrative Manager",
+"loc": "Zero One | Cairo, Egypt",
+"posted": "2026-12-02",
+"posted_text": "2026-12-02",
+"url": "https://eg.linkedin.com/jobs/view/financial-administrative-manager-at-zero-one-4497661573",
+"info": ""
+}
+]
 }
 ]
