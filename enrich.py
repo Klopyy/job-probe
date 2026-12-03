@@ -230,6 +230,46 @@ def fetch_workday(j, http_get):
     return (t, "ok") if len(t) > 150 else ("", "workday api empty")
 
 
+def fetch_workday_page(j, ctx):
+    """Open the posting in the real browser and take the job data the page itself loads (works when the plain request is rate limited)."""
+    m = re.match(r"(https://([^./]+)\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([^/]+)/job/([^?#]+)", j["url"])
+    if not m:
+        return "", "no workday path"
+    host, tenant, site, path = m.groups()
+    pg = ctx.new_page()
+    box = {}
+
+    def on_resp(r):
+        try:
+            if "/wday/cxs/" in r.url and "/job/" in r.url and r.status == 200 and "d" not in box:
+                box["d"] = r.json()
+        except Exception:
+            pass
+    pg.on("response", on_resp)
+    try:
+        pg.goto(j["url"], wait_until="domcontentloaded", timeout=40000)
+        for _ in range(12):
+            if "d" in box:
+                break
+            pg.wait_for_timeout(1000)
+        if "d" not in box:
+            try:
+                box["d"] = pg.evaluate("u => fetch(u, {headers: {'Accept': 'application/json'}}).then(r => r.ok ? r.json() : null)",
+                                       "%s/wday/cxs/%s/%s/job/%s" % (host, tenant, site, path))
+            except Exception:
+                pass
+        d = box.get("d")
+        t = html_text(((d or {}).get("jobPostingInfo") or {}).get("jobDescription"))
+        return (t, "ok") if len(t) > 150 else ("", "workday browser read empty")
+    except Exception as e:
+        return "", "workday browser error " + repr(e)[:40]
+    finally:
+        try:
+            pg.close()
+        except Exception:
+            pass
+
+
 GH_BOARDS = {"Canonical": "canonical", "Careem": "careem"}
 
 
@@ -319,7 +359,10 @@ def read_one(j, ctx, http_get):
     if api and api[1] == "ok":
         return api[0], "ok", "api"
     if ".myworkdayjobs.com/" in url:
-        return "", "workday posting needs its data feed (%s)" % (api[1] if api else "no path"), ""
+        t, st = fetch_workday_page(j, ctx)
+        if st == "ok":
+            return t, st, "workday data via browser"
+        return "", "workday posting not readable (%s / %s)" % (api[1] if api else "no path", st), ""
     t, st = fetch_page(j, ctx)
     if st == "ok":
         return t, st, "page" + (" (feed failed: %s)" % api[1] if api else "")

@@ -274,9 +274,10 @@ def p_odoo(h, **k):
         txt = T(a.get_text(" | ", strip=True))
         card = a.find_parent(["div", "li", "article"]) or a
         ctxt = T(card.get_text(" | ", strip=True))
+        ctxt = re.sub(r"(fixed )?days? (on site/)?\d* ?(fixed )?days? of remote work|\d+ days on site/\d+ fixed days of remote work", "", ctxt)
         if not REMOTE_OK.search(ctxt):
             continue
-        out.append(job("Odoo", m.group(1), txt.split(" | ")[0], ctxt, "", "https://www.odoo.com" + a["href"] if a["href"].startswith("/") else a["href"]))
+        out.append(job("Odoo", m.group(1), txt.split(" | ")[0], ctxt[:200], "", "https://www.odoo.com" + a["href"] if a["href"].startswith("/") else a["href"]))
     return out, "odoo cards (Egypt or remote or EMEA only)"
 
 
