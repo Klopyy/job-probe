@@ -1,18 +1,51 @@
 # Requirement reading test
 
-| Source | Title | Status | Requirements | Excerpt |
-|---|---|---|---|---|
-| LinkedIn | Product Manager | ok | Yrs: 3+ yrs / Lang: Arabic, English | s through technology and AI. We're looking for a talented Product Manager to join our growing team and play a key role in shaping and scaling our products. You' |
-| Amazon | Operations Executive OTR, Amazon Now - Egypt | ok | Yrs: not stated / Lang: English | s How We Hire Leadership principles Working at Amazon FAQ Amazon Jobs home page cancel Search for jobs by title or keyword search job by location Search jobs Op |
-| LinkedIn | Unit Head, Trade Products.Egypt- GTB.International | ok | Yrs: entry level | & Emotional Intelligence Project Management Education Technology Leadership Ecommerce Show all Find the right job or internship for you Engineering Business Dev |
-| Talabat | Associate People Solutions | no link | not read (no link) |  |
-| Vodafone | Systems & Applications Manager-VOIS | ok | Yrs: 3+ yrs / Lang: German, Spanish | and adoption blockers with platform owners, Digital & IT, Business Operations and vendor/support teams.Own practical access management and user readiness proces |
-| Vodafone | Digital Product Commercial Governance Specialist | ok | Yrs: 2-5 yrs | . Key accountabilities and decision ownership 1. Own the operational management of payment ,settlement and contractual processes across partners and internal st |
-| e& (Etisalat Misr) | Enterprise Public Sector Business Development Asso | ok | Yrs: entry level / Degree: master | been signed out. This service is set to sign out after {0} minutes of inactivity. Job Search My Jobpage Basic Search / Advanced Search / All Jobs Jobs available |
-| Accenture | PAM - CyberArk / Delinea / BeyondTrust Engineer | ok | Yrs: not stated | Job description ROLE OVERVIEW A senior PAM engineer who delivers hands-on privileged access implementations across CyberArk, Delinea, or BeyondTrust platforms f |
-| Accenture | IGA - Saviynt Engineer | ok | Yrs: not stated | Job description ROLE OVERVIEW A senior PAM engineer who delivers hands-on privileged access implementations across CyberArk, Delinea, or BeyondTrust platforms f |
-| Amazon | Seller Support Associate - English & Arabic, Selle | ok | Yrs: 1+ yrs / Lang: English / Degree: bachelor's | s How We Hire Leadership principles Working at Amazon FAQ Amazon Jobs home page cancel Search for jobs by title or keyword search job by location Search jobs Se |
-| Canonical | Engineering Manager - Developer Tools (Starcraft) | ok | Yrs: not stated / Degree: degree in a technical subject or a compelling narrative abou; bachelor's; university degre | and build tooling to have a positive impact on the day-to-day workflow of thousands of snap and charm publishers. To be successful on this team you'll need to b |
-| Canonical | Go (Golang) Software Engineer, Developer Tooling a | ok | Yrs: entry level / Degree: bachelor; bachelor's; university degree | , deeply integrated with Ubuntu Desktop, modern IDEs, coding agents, and SDKs from companies like NVIDIA, Intel, and AMD. Come help us make Ubuntu the greatest  |
-| Capgemini | AI Associate Test Automation Engineer | ok | Yrs: not stated | . Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can fre |
-| Capgemini | Associate Connectivity & Network Engineer | ok | Yrs: not stated | . Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can fre |
+| Source | Title | Via | Status | Draft fit | Requirements |
+|---|---|---|---|---|---|
+| Capgemini | Associate PMO | page | ok | - not a target role | Yrs: not stated |
+| LinkedIn | Nawy / Sales Associate Certification Program | linkedin guest page | ok | B years ok, priority 3 role | Yrs: 0-2 yrs / Level: Entry level |
+| LinkedIn | Product Manager | linkedin guest page | ok | X needs 5+ years | Yrs: 5-7 yrs / Lang: English / Level: Mid-Senior level / Degree: bachelor's; degree in marketing, business administration, or a related f |
+| Nestle | Tax Associate | page | ok | - not a target role | Yrs: 0-2 yrs / Degree: bachelor's; degree in accounting, finance, or a related field |
+| Nestle | Expert Project Engineer | page | same text as another job (list page), op | - not a target role | not read (same text as another job (list page), open the link) |
+| Amazon | Operations Executive OTR, Amazon Now - Egypt | page | ok | - not a target role | Yrs: not stated / Lang: English |
+| Talabat | Associate People Solutions |  | no link | - not a target role | not read (no link) |
+| Vodafone | Systems & Applications Manager-VOIS | page | ok | - not a target role | Yrs: 3+ yrs / Lang: German, Spanish |
+| Vodafone | Digital Product Commercial Governance Special | page | ok | B range 2-5 caps at B | Yrs: 2-5 yrs |
+| e& (Etisalat Misr) | Enterprise Public Sector Business Development |  | link opens a list, not the posting | - not a target role | not read (link opens a list, not the posting) |
+| Accenture | PAM - CyberArk / Delinea / BeyondTrust Engine | page | ok | - not a target role | Yrs: not stated |
+| Accenture | IGA - Saviynt Engineer | page | same text as another job (list page), op | - not a target role | not read (same text as another job (list page), open the link) |
+| Amazon | Seller Support Associate - English & Arabic,  | page | ok | - not a target role | Yrs: 1+ yrs / Lang: English / Degree: bachelor's |
+| Canonical | Engineering Manager - Developer Tools (Starcr | api | ok | - not a target role | Yrs: not stated / Degree: degree in a technical subject or a compelling narrative abou |
+| Canonical | Go (Golang) Software Engineer, Developer Tool | api | ok | - not a target role | Yrs: entry level / Degree: bachelor |
+| Capgemini | AI Associate Test Automation Engineer |  | empty page | - not a target role | not read (empty page) |
+| Deloitte | Deloitte Innovation Hub I SAP Tax & Revenue M | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English (preferred) / Degree: master |
+| IBM | Data & AnalyticsData Engineer-Data Integratio | page | ok | - not a target role | Yrs: not stated |
+| IBM | ConsultingPackage Consultant-ServiceNowIntern | page | ok | B no years stated in the posting | Yrs: not stated / Degree: bachelor's |
+| Luciq | Product Engineer (Backend) |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
+| MNT-Halan | Database Administrator | page | ok | - not a target role | Yrs: 2+ yrs |
+| MNT-Halan | Android Engineer | page | ok | - not a target role | Yrs: 3+ yrs |
+| Mastercard Cairo | Managing Consultant, Services Business Develo | page | ok | - not a target role | Yrs: 10+ yrs (preferred) / Degree: master; degree in statistics, economics, engineering, computer scien; mba |
+| Microsoft | Snr Data & Applied Scientist (Shopping) | page | ok | - not a target role | Yrs: 4+ yrs, 3+ yrs, 6+ yrs / Lang: Arabic / Degree: master; bachelor's; degree in statistics, econometrics, computer science, electr |
+| Noon | Integration Support Engineer |  | link opens a list, not the posting | - not a target role | not read (link opens a list, not the posting) |
+| Noon | Specialist Finance |  | link opens a list, not the posting | - not a target role | not read (link opens a list, not the posting) |
+| Odoo | Junior Account Executive - Fresh Graduates | page | ok | B years ok, priority 3 role | Yrs: entry level |
+| Odoo | Business Analyst | page | ok | A years ok (entry level), role priority 2 | Yrs: entry level |
+| Oracle (eeho) | Account Cloud Engineer | api | ok | - not a target role | Yrs: 5-7 yrs / Degree: degree in computer science, information systems, or a relate |
+| Oracle (eeho) | Account Cloud Engineer | api | same text as another job (list page), op | - not a target role | not read (same text as another job (list page), open the link) |
+| Orange Business | L2 Network Security Engineer | page | ok | - not a target role | Yrs: 2 yrs / Lang: English / Degree: bachelor; degree in computer science, network engineering, or a relate |
+| Orange Business | OCD SOC - L2 Network Security Engineer | page | ok | - not a target role | Yrs: 3+ yrs (preferred) / Lang: English, French (preferred) / Degree: b.sc; degree in computer science, communications or electronics en |
+| Orascom | VDC/ BIM Engineer | api | ok | - not a target role | Yrs: 3-5 yrs / Lang: Arabic, English / Degree: bachelor; degree in engineering professional certification work experi |
+| P&G | Marketing StandOut Winter Internship Summit-  | page | ok | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor; degree in business or engineering egyptian nationals committ |
+| P&G | Supply Chain Manager StandOut Winter Internsh | page | ok | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor |
+| PwC ETIC | 2026 Professional Training Scheme, Finance &  | page | ok | - not a target role | Yrs: not stated |
+| PwC ETIC | Tax - Workforce Off-Cycle Internship (Jan - J | page | same text as another job (list page), op | B requirements not read, check the link | not read (same text as another job (list page), open the link) |
+| Vertextech | AI-Native Software Engineer (Full-Stack) | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English |
+| Vertextech | Application Security Engineer/Penetration Tes | page | ok | - not a target role | Yrs: 3 yrs / Lang: English |
+| e& (Etisalat Misr) | CRM Analyst.Loyalty |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
+
+## Feed probes (which fields the list feeds carry)
+
+- Capgemini: status 200, fields with text longer than 200 chars: description=2512, description_stripped=2113
+- Capgemini: all field names: id, aws_id, brand, contract_type, country_code, country_name, custom_criteria_value, deleted_at, description, description_stripped, education_level, experience_level, hash, indexed_at, location, ref, sbu, source, source_ref, status, title, updated_at, apply_job_url, department, site, professional_communities, import_key, wp_id, wp_url, wp_indexed_at, wp_updated_at, wp_deleted_at, _id
+- Amazon: status 200, fields with text longer than 200 chars: description=2071, description_short=209, preferred_qualifications=578
+- Amazon: all field names: basic_qualifications, business_category, city, company_name, country_code, description, department_cost_center, description_short, display_distance, id, id_icims, is_intern, is_manager, job_category, job_family, job_function_id, job_path, job_schedule_type, location, locations, normalized_location, optional_search_labels, posted_date, preferred_qualifications, primary_search_label, source_system, state, title, university_job, updated_time, url_next_step, team
