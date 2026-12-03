@@ -83,8 +83,10 @@ def p_amazon(body, **k):
     out = []
     for j in data.get("jobs", []):
         path = j.get("job_path", "")
-        out.append(job("Amazon", j.get("id_icims") or j.get("id"), j.get("title"), j.get("normalized_location") or j.get("location"),
-                       j.get("posted_date"), "https://www.amazon.jobs" + path if path.startswith("/") else path, j.get("job_category")))
+        x = job("Amazon", j.get("id_icims") or j.get("id"), j.get("title"), j.get("normalized_location") or j.get("location"),
+                j.get("posted_date"), "https://www.amazon.jobs" + path if path.startswith("/") else path, j.get("job_category"))
+        x["desc"] = " ".join(str(j.get(k) or "") for k in ("description", "basic_qualifications", "preferred_qualifications"))
+        out.append(x)
     return out, "%s Egypt jobs reported" % data.get("hits")
 
 
@@ -95,8 +97,10 @@ def p_capgemini(body, **k):
         title, level = j.get("title", ""), j.get("experience_level", "")
         if not (level.lower().startswith("student") or (JUNIOR.search(title) and not SENIOR.search(title))):
             continue
-        out.append(job("Capgemini", j.get("id"), title, j.get("location"), (j.get("updated_at") or "")[:10],
-                       j.get("apply_job_url"), "%s / %s" % (level, j.get("professional_communities", ""))))
+        x = job("Capgemini", j.get("id"), title, j.get("location"), (j.get("updated_at") or "")[:10],
+                j.get("apply_job_url"), "%s / %s" % (level, j.get("professional_communities", "")))
+        x["desc"] = " ".join(v for k, v in j.items() if isinstance(v, str) and len(v) > 200 and k not in ("apply_job_url",))
+        out.append(x)
     return out, "%s jobs reported (kept the junior-style ones)" % data.get("count")
 
 
@@ -766,6 +770,14 @@ def main(mode):
                 enrich.run(all_new, ctx, http_get)
             except Exception as e:
                 print("enrich failed", repr(e)[:200], flush=True)
+        for j in all_new:
+            j.pop("desc", None)
+        try:
+            import grade
+            for j in all_new:
+                grade.apply(j)
+        except Exception as e:
+            print("grade failed", repr(e)[:200], flush=True)
         browser.close()
     json.dump(seen, open("state/seen.json", "w"), indent=0)
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -785,9 +797,9 @@ def main(mode):
          "New jobs after the cheap rules: %d. Dropped by the rules (listed in dropped.txt): %d. Sources read: %d. Problems: %d." % (len(all_new), len(dropped), len(health), len(bad)), ""]
     if bad:
         L += ["## Sources with problems (say so in the report)", ""] + ["- %s: %s %s %s" % (h["source"], h["status"], "; ".join(h["errors"]), h["note"]) for h in bad] + [""]
-    L += ["## New jobs", "", "| Source | Title | Location | Posted | Requirements (read from the job page) | Link |", "|---|---|---|---|---|---|"]
+    L += ["## New jobs", "", "| Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |", "|---|---|---|---|---|---|---|"]
     for j in all_new:
-        L.append("| %s | %s | %s | %s | %s | %s |" % (j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:60], j["posted"] or j["posted_text"], (j.get("req") or j["info"]).replace("|", "/")[:200], j["url"]))
+        L.append("| %s | %s | %s | %s | %s | %s | %s |" % (j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:60], j["posted"] or j["posted_text"], ("%s %s" % (j.get("fit_draft", ""), j.get("fit_why", ""))).strip().replace("|", "/")[:60], (j.get("req") or j["info"]).replace("|", "/")[:200], j["url"]))
     L += ["", "## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)", ""]
     for j in all_new:
         if j.get("excerpt"):
@@ -804,7 +816,7 @@ def main(mode):
          "| Run | Source | Title | Location | Posted | Requirements | Link |", "|---|---|---|---|---|---|---|"]
     for r in history:
         for j in r["new"]:
-            R.append("| %s | %s | %s | %s | %s | %s | %s |" % (r["run"][5:16], j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:50], j["posted"] or j["posted_text"], (j.get("req") or j["info"]).replace("|", "/")[:120], j["url"]))
+            R.append("| %s | %s | %s | %s | %s | %s | %s |" % (r["run"][5:16], j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:50], j["posted"] or j["posted_text"], (j.get("fit_draft", "") + " " + (j.get("req") or j["info"])).replace("|", "/")[:130], j["url"]))
     open("out/recent.md", "w").write("\n".join(R) + "\n")
     print("done: %d new, %d dropped, %d problems" % (len(all_new), len(dropped), len(bad)))
 

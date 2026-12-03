@@ -39,52 +39,90 @@ def clean(t):
     return re.sub(r"\s+", " ", (t or "").replace("\xa0", " ")).strip()
 
 
+PREF = re.compile(r"prefer|plus\b|advantage|desired|desirable|nice to have|bonus|ideally|an asset|not required|is a plus", re.I)
+
+
+def pref_near(t, a, b, before=60, after=40):
+    """True if the words around t[a:b] say preferred/plus, looking only inside the same sentence."""
+    left = t[max(0, a - before): a].split(". ")[-1]
+    right = t[b: b + after].split(". ")[0]
+    return bool(PREF.search(left + " " + right))
+
+
+def lang_pref(t, a, b):
+    """Preferred/plus words that belong to THIS language mention (stop at the neighbouring language or the sentence end)."""
+    right = re.split(r"\. |; |\n", t[b: b + 60])[0]
+    nxt = LANG_RE.search(right)
+    if nxt:
+        right = right[: nxt.start()]
+    left = re.split(r"\. |; |\n", t[max(0, a - 50): a])[-1]
+    prev = list(LANG_RE.finditer(left))
+    if prev:
+        left = left[prev[-1].end():]
+    return bool(PREF.search(left + " " + right))
+
+
 def extract(text):
-    """Return dict(yrs, yrs_min, langs, deg, grad, entry, excerpt) from a description text."""
+    """Return dict(yrs, yrs_min, yrs_hi, langs, langs_req, deg, grad, entry, excerpt) from a description text."""
     t = clean(text)
-    out = dict(yrs="", yrs_min=None, langs="", deg="", grad="", entry=False, excerpt="")
+    out = dict(yrs="", yrs_min=None, yrs_hi=None, langs="", langs_req="", deg="", grad="", entry=False, excerpt="")
     if not t:
         return out
-    found, lows = [], []
+    items, spans = [], []   # (lo, hi, pref, label)
     for m in YR_RANGE.finditer(t):
         ctx = t[max(0, m.start() - 70): m.end() + 70].lower()
         if "experience" in ctx or "exp" in ctx or "background" in ctx:
-            found.append("%s-%s yrs" % (m.group(1), m.group(2)))
-            lows.append(int(m.group(1)))
+            lo, hi = int(m.group(1)), int(m.group(2))
+            if lo <= hi <= 30:
+                pref = pref_near(t, m.start(), m.end())
+                items.append((lo, hi, pref, "%d-%d yrs" % (lo, hi)))
+                spans.append((m.start(), m.end()))
     for m in YR_PLUS.finditer(t):
         n = int(m.group(1))
-        s = "%d+ yrs" % n
-        if n <= 25 and not any(f.startswith("%d-" % n) or f.endswith("-%d yrs" % n) for f in found):
-            found.append(s)
-            lows.append(n)
-    if not found:
+        if n > 25 or any(a - 5 <= m.start() <= b or a <= m.end() <= b for a, b in spans):
+            continue
+        pref = pref_near(t, m.start(), m.end())
+        items.append((n, n, pref, "%d+ yrs" % n))
+    if not items:
         for m in YR_PLAIN.finditer(t):
             ctx = t[max(0, m.start() - 60): m.end() + 60].lower()
             if "experience" in ctx and int(m.group(1)) <= 25:
-                found.append("%s yrs" % m.group(1))
-                lows.append(int(m.group(1)))
-    found = list(dict.fromkeys(found))[:4]
-    out["yrs"] = ", ".join(found)
-    out["yrs_min"] = min(lows) if lows else None
+                pref = bool(PREF.search(ctx))
+                items.append((int(m.group(1)), int(m.group(1)), pref, "%s yrs" % m.group(1)))
+    seen_l, labels = set(), []
+    for lo, hi, pref, lab in items:
+        lab2 = lab + (" (preferred)" if pref else "")
+        if lab2 not in seen_l:
+            seen_l.add(lab2)
+            labels.append(lab2)
+    out["yrs"] = ", ".join(labels[:4])
+    req = [it for it in items if not it[2]]
+    if req:
+        low = min(req, key=lambda it: it[0])
+        out["yrs_min"], out["yrs_hi"] = low[0], low[1]
     out["entry"] = bool(ENTRY.search(t))
-    langs = []
+    langs, langs_req = [], []
     for m in LANG_RE.finditer(t):
         ctx = t[max(0, m.start() - 80): m.end() + 80]
         if LANG_CTX.search(ctx):
-            langs.append(m.group(1).title())
+            name = m.group(1).title()
+            pref = lang_pref(t, m.start(), m.end())
+            langs.append(name + (" (preferred)" if pref else ""))
+            if not pref:
+                langs_req.append(name)
     out["langs"] = ", ".join(dict.fromkeys(langs))
+    out["langs_req"] = ", ".join(dict.fromkeys(langs_req))
     degs = [clean(m.group(0)).lower() for m in DEGREE.finditer(t)]
     out["deg"] = "; ".join(dict.fromkeys(degs[:3]))[:90]
     g = GRAD.search(t)
     out["grad"] = (g.group(1) or g.group(2)) if g else ""
-    # excerpt: text after the first requirements-style heading, else the middle of the description
     ex = ""
     for m in HEAD.finditer(t):
         seg = t[m.end(): m.end() + 420]
         if len(seg) > 80:
             ex = seg
             break
-    if not ex and found:
+    if not ex and items:
         m = YR_RANGE.search(t) or YR_PLUS.search(t) or YR_PLAIN.search(t)
         if m:
             ex = t[max(0, m.start() - 140): m.end() + 200]
@@ -141,6 +179,101 @@ def fetch_linkedin(j, http_get):
     return "", "linkedin %s" % status
 
 
+def html_text(h):
+    return clean(BeautifulSoup(h or "", "lxml").get_text(" "))
+
+
+def jget(http_get, url):
+    st, body = http_get(url)
+    if st != 200:
+        return None, st
+    try:
+        return json.loads(body), st
+    except ValueError:
+        return None, "not json"
+
+
+def pick_text(d, keys):
+    """Join the text of the listed keys (HTML allowed) found anywhere at the top level of dict d."""
+    parts = []
+    for k in keys:
+        v = d.get(k)
+        if isinstance(v, str) and v.strip():
+            parts.append(html_text(v))
+    return clean(" ".join(parts))
+
+
+def fetch_oracle(j, http_get):
+    m = re.match(r"(https://[^/]+)/hcmUI/CandidateExperience/en/sites/([^/]+)/job/(\d+)", j["url"])
+    if not m:
+        return "", "no oracle id"
+    base, site, jid = m.groups()
+    url = "%s/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%%22%s%%22,siteNumber=%s" % (base, jid, site)
+    d, st = jget(http_get, url)
+    if not d:
+        return "", "oracle api %s" % st
+    item = (d.get("items") or [d])[0]
+    t = pick_text(item, ["ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr", "ShortDescriptionStr"])
+    return (t, "ok") if len(t) > 150 else ("", "oracle api empty")
+
+
+def fetch_workday(j, http_get):
+    m = re.match(r"https://([^./]+)\.wd\d+\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?([^/]+)/job/([^?#]+)", j["url"])
+    if not m:
+        return "", "no workday path"
+    tenant, site, path = m.groups()
+    host = re.match(r"(https://[^/]+)", j["url"]).group(1)
+    d, st = jget(http_get, "%s/wday/cxs/%s/%s/job/%s" % (host, tenant, site, path))
+    if not d:
+        return "", "workday api %s" % st
+    t = html_text((d.get("jobPostingInfo") or {}).get("jobDescription"))
+    return (t, "ok") if len(t) > 150 else ("", "workday api empty")
+
+
+GH_BOARDS = {"Canonical": "canonical", "Careem": "careem"}
+
+
+def fetch_greenhouse(j, http_get):
+    board = GH_BOARDS.get(j["src"])
+    if not board:
+        return "", "no board"
+    d, st = jget(http_get, "https://boards-api.greenhouse.io/v1/boards/%s/jobs/%s" % (board, j["key"]))
+    if not d:
+        return "", "greenhouse api %s" % st
+    t = html_text(d.get("content"))
+    return (t, "ok") if len(t) > 150 else ("", "greenhouse api empty")
+
+
+def fetch_smart(j, http_get):
+    m = re.match(r"https://jobs\.smartrecruiters\.com/([^/]+)/(\d+)", j["url"])
+    if not m:
+        return "", "no smartrecruiters id"
+    d, st = jget(http_get, "https://api.smartrecruiters.com/v1/companies/%s/postings/%s" % m.groups())
+    if not d:
+        return "", "smartrecruiters api %s" % st
+    secs = ((d.get("jobAd") or {}).get("sections") or {})
+    t = clean(" ".join(html_text((v or {}).get("text")) for v in secs.values()))
+    return (t, "ok") if len(t) > 150 else ("", "smartrecruiters api empty")
+
+
+def fetch_api(j, http_get):
+    """Returns (text, status) when the source has a data feed, or None when it has none."""
+    src, url = j["src"], j.get("url", "")
+    if j.get("desc"):
+        t = clean(html_text(j["desc"]))
+        if len(t) > 150:
+            return t, "ok"
+    if "/hcmUI/CandidateExperience/" in url:
+        return fetch_oracle(j, http_get)
+    if ".myworkdayjobs.com/" in url:
+        return fetch_workday(j, http_get)
+    if src in GH_BOARDS:
+        return fetch_greenhouse(j, http_get)
+    if "jobs.smartrecruiters.com" in url:
+        return fetch_smart(j, http_get)
+    return None
+
+
 def fetch_page(j, ctx):
     pg = ctx.new_page()
     try:
@@ -167,19 +300,28 @@ def fetch_page(j, ctx):
             pass
 
 
+LIST_PAGE = re.compile(r"jobsearch\.ftl|/careersection/", re.I)
+
+
 def read_one(j, ctx, http_get):
     url = j.get("url", "")
     if not url.startswith("http"):
-        return "", "no link"
+        return "", "no link", ""
     if "linkedin.com" in url:
         t, st = fetch_linkedin(j, http_get)
         if st == "ok":
-            return t, st
+            return t, st, "linkedin guest page"
         t2, st2 = fetch_page(j, ctx)
-        return (t2, st2) if st2 == "ok" else ("", st + " / " + st2)
-    if GENERIC_URL.match(url):
-        return "", "generic careers link"
-    return fetch_page(j, ctx)
+        return (t2, st2, "page") if st2 == "ok" else ("", st + " / " + st2, "")
+    if LIST_PAGE.search(url) or GENERIC_URL.match(url):
+        return "", "link opens a list, not the posting", ""
+    api = fetch_api(j, http_get)
+    if api and api[1] == "ok":
+        return api[0], "ok", "api"
+    t, st = fetch_page(j, ctx)
+    if st == "ok":
+        return t, st, "page"
+    return "", ((api[1] + " / ") if api else "") + st, ""
 
 
 def run(jobs, ctx, http_get):
@@ -190,21 +332,24 @@ def run(jobs, ctx, http_get):
     sigs = set()
     for i in order:
         j = jobs[i]
-        j.update(req="", yrs="", yrs_min=None, langs="", excerpt="", req_status="not tried")
+        j.update(req="", yrs="", yrs_min=None, yrs_hi=None, langs="", langs_req="", excerpt="", req_status="not tried", req_via="")
         if done >= MAX_PAGES or time.time() - t0 > MAX_SECONDS:
             j["req_status"] = "skipped (run limit)"
             j["req"] = "not read (run limit)"
+            j.pop("desc", None)
             continue
         if not RELEVANT.search(j["title"]):
             j["req_status"] = "skipped (title not relevant)"
             j["req"] = "not read (title not in the target areas)"
+            j.pop("desc", None)
             continue
         is_li = "linkedin.com" in j.get("url", "")
         if is_li and li_done >= LI_MAX:
             j["req_status"] = "skipped (linkedin limit)"
             j["req"] = "not read (linkedin limit)"
+            j.pop("desc", None)
             continue
-        text, st = read_one(j, ctx, http_get)
+        text, st, how = read_one(j, ctx, http_get)
         done += 1
         if is_li:
             li_done += 1
@@ -216,14 +361,17 @@ def run(jobs, ctx, http_get):
             sigs.add(sig)
         e = extract(text) if st == "ok" else extract("")
         e["level"] = j.get("level", "")
-        j.update(yrs=e["yrs"], yrs_min=e["yrs_min"], langs=e["langs"], excerpt=e["excerpt"], req_status=st,
-                 deg=e["deg"], grad=e["grad"], entry=e["entry"], req=summary(e, st))
+        j.update(yrs=e["yrs"], yrs_min=e["yrs_min"], yrs_hi=e["yrs_hi"], langs=e["langs"], langs_req=e["langs_req"], excerpt=e["excerpt"],
+                 req_status=st, req_via=how, deg=e["deg"], grad=e["grad"], entry=e["entry"], req=summary(e, st))
+        j.pop("desc", None)
         print("enrich", j["src"], "|", j["title"][:40], "|", st, "|", j["req"][:90], flush=True)
     return jobs
 
 
 def selftest(ctx, http_get):
-    """Pick up to 14 jobs from the last runs (mixed sources) and write out/enrichtest.md."""
+    """Read up to 2 jobs per source from the last runs, grade them, and write out/enrichtest.md (also probes two list feeds)."""
+    import os
+    import grade
     try:
         hist = json.load(open("out/history.json"))
     except (OSError, ValueError):
@@ -231,17 +379,30 @@ def selftest(ctx, http_get):
     pool, seen_src = [], {}
     for r in reversed(hist):
         for j in r["new"]:
-            if seen_src.get(j["src"], 0) >= 2:
-                continue
-            if not RELEVANT.search(j["title"]):
+            if seen_src.get(j["src"], 0) >= 2 or not RELEVANT.search(j["title"]):
                 continue
             seen_src[j["src"]] = seen_src.get(j["src"], 0) + 1
             pool.append(dict(j))
-    pool = pool[:14]
+    pool = pool[:40]
     run(pool, ctx, http_get)
-    L = ["# Requirement reading test", "", "| Source | Title | Status | Requirements | Excerpt |", "|---|---|---|---|---|"]
     for j in pool:
-        L.append("| %s | %s | %s | %s | %s |" % (j["src"], j["title"].replace("|", "/")[:50], j["req_status"], j["req"].replace("|", "/"), j["excerpt"].replace("|", "/")[:160]))
-    import os
+        grade.apply(j)
+    L = ["# Requirement reading test", "", "| Source | Title | Via | Status | Draft fit | Requirements |", "|---|---|---|---|---|---|"]
+    for j in pool:
+        L.append("| %s | %s | %s | %s | %s | %s |" % (j["src"], j["title"].replace("|", "/")[:45], j.get("req_via", ""), j["req_status"][:40],
+                                                  (j.get("fit_draft", "") + " " + j.get("fit_why", "")).replace("|", "/")[:70], j["req"].replace("|", "/")[:150]))
+    L += ["", "## Feed probes (which fields the list feeds carry)", ""]
+    for name, url in (("Capgemini", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=3"),
+                      ("Amazon", "https://www.amazon.jobs/en/search.json?normalized_country_code[]=EGY&sort=recent&result_limit=3&offset=0")):
+        st, body = http_get(url)
+        try:
+            m = re.search(r"<pre[^>]*>(.*?)</pre>", body, re.S)
+            d = json.loads(m.group(1)) if m else json.loads(body)
+            rows = d.get("data") or d.get("jobs") or []
+            first = rows[0] if rows else {}
+            L.append("- %s: status %s, fields with text longer than 200 chars: %s" % (name, st, ", ".join("%s=%d" % (k, len(v)) for k, v in first.items() if isinstance(v, str) and len(v) > 200) or "none"))
+            L.append("- %s: all field names: %s" % (name, ", ".join(first.keys())))
+        except Exception as e:
+            L.append("- %s: status %s, could not read (%s)" % (name, st, repr(e)[:80]))
     os.makedirs("out", exist_ok=True)
     open("out/enrichtest.md", "w").write("\n".join(L) + "\n")
