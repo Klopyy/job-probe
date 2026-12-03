@@ -539,6 +539,7 @@ SOURCES = [
     dict(name="PwC ETIC", kind="page", urls=["https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers?q=Cairo", "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers?q=Egypt"], parser="workday", args=dict(name="PwC ETIC"), next_workday=True, min=1),
     dict(name="Valeo", kind="page", urls=["https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs?locationCountry=d865e83093ad42319653b08e61f7db49"], parser="workday", args=dict(name="Valeo"), next_workday=True, min=5),
     dict(name="Deloitte", kind="page", urls=["https://middleeastjobs.deloitte.com/careersME/SearchJobs/Egypt?pipelineRecordsPerPage=6&pipelineOffset=%d" % n for n in range(0, 60, 6)], parser="deloitte", min=5, stop_when_empty=True),
+    dict(name="Deloitte", kind="page", urls=["https://middleeastjobs.deloitte.com/careersME/SearchJobs/?9570=%5B25581143%5D&9570_format=11920&listFilterMode=1&pipelineRecordsPerPage=6&pipelineOffset=%d" % n for n in range(0, 60, 6)], parser="deloitte", min=0, zero_ok=True, stop_when_empty=True),
     dict(name="Nestle", kind="page", urls=["https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc&startrow=%d" % n for n in (0, 10, 20, 30)], parser="nestle", args=dict(name="Nestle"), min=5, stop_when_empty=True),
     dict(name="SAP", kind="page", urls=["https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=referencedate&sortDirection=desc"], parser="nestle", args=dict(name="SAP"), min=0, zero_ok=True),
     dict(name="Orange Business", kind="page", urls=["https://orange.jobs/gb/en/egypt-business-results?from=%d" % n for n in range(0, 80, 10)], parser="orange", min=5, stop_when_empty=True),
@@ -724,6 +725,11 @@ def main(mode):
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=False, args=["--disable-blink-features=AutomationControlled"])
         ctx = browser.new_context(user_agent=UA, viewport={"width": 1366, "height": 850}, locale="en-US")
+        if mode == "enrichtest":
+            import enrich
+            enrich.selftest(ctx, http_get)
+            browser.close()
+            return
         for src in SOURCES:
             t0 = time.time()
             try:
@@ -754,6 +760,12 @@ def main(mode):
                 else:
                     all_new.append(j)
             print(h, flush=True)
+        if mode != "baseline" and all_new:
+            try:
+                import enrich
+                enrich.run(all_new, ctx, http_get)
+            except Exception as e:
+                print("enrich failed", repr(e)[:200], flush=True)
         browser.close()
     json.dump(seen, open("state/seen.json", "w"), indent=0)
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -773,9 +785,13 @@ def main(mode):
          "New jobs after the cheap rules: %d. Dropped by the rules (listed in dropped.txt): %d. Sources read: %d. Problems: %d." % (len(all_new), len(dropped), len(health), len(bad)), ""]
     if bad:
         L += ["## Sources with problems (say so in the report)", ""] + ["- %s: %s %s %s" % (h["source"], h["status"], "; ".join(h["errors"]), h["note"]) for h in bad] + [""]
-    L += ["## New jobs", "", "| Source | Title | Location | Posted | Info | Link |", "|---|---|---|---|---|---|"]
+    L += ["## New jobs", "", "| Source | Title | Location | Posted | Requirements (read from the job page) | Link |", "|---|---|---|---|---|---|"]
     for j in all_new:
-        L.append("| %s | %s | %s | %s | %s | %s |" % (j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:60], j["posted"] or j["posted_text"], j["info"].replace("|", "/")[:60], j["url"]))
+        L.append("| %s | %s | %s | %s | %s | %s |" % (j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:60], j["posted"] or j["posted_text"], (j.get("req") or j["info"]).replace("|", "/")[:200], j["url"]))
+    L += ["", "## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)", ""]
+    for j in all_new:
+        if j.get("excerpt"):
+            L.append("- %s | %s: %s" % (j["src"], j["title"].replace("|", "/")[:60], j["excerpt"].replace("|", "/")[:330]))
     L += ["", "## Health of every source", "", "| Source | Status | Jobs read | Note |", "|---|---|---|---|"]
     for h in health:
         L.append("| %s | %s | %s | %s |" % (h["source"], h["status"], h["jobs_read"], (h["note"] or "; ".join(h["errors"])).replace("|", "/")[:100]))
@@ -785,10 +801,10 @@ def main(mode):
           "- IBM: see its row above if it says the list did not load."]
     open("out/latest.md", "w").write("\n".join(L) + "\n")
     R = ["# Recent new jobs, last %d runs (newest run last). Skip any job you already judged." % len(history), "",
-         "| Run | Source | Title | Location | Posted | Info | Link |", "|---|---|---|---|---|---|---|"]
+         "| Run | Source | Title | Location | Posted | Requirements | Link |", "|---|---|---|---|---|---|---|"]
     for r in history:
         for j in r["new"]:
-            R.append("| %s | %s | %s | %s | %s | %s | %s |" % (r["run"][5:16], j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:50], j["posted"] or j["posted_text"], j["info"].replace("|", "/")[:50], j["url"]))
+            R.append("| %s | %s | %s | %s | %s | %s | %s |" % (r["run"][5:16], j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:50], j["posted"] or j["posted_text"], (j.get("req") or j["info"]).replace("|", "/")[:120], j["url"]))
     open("out/recent.md", "w").write("\n".join(R) + "\n")
     print("done: %d new, %d dropped, %d problems" % (len(all_new), len(dropped), len(bad)))
 
