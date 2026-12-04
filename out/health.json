@@ -1,11 +1,11 @@
 [
  {
   "source": "Amazon",
-  "jobs_read": 89,
+  "jobs_read": 88,
   "errors": [],
-  "note": "89 Egypt jobs reported",
+  "note": "88 Egypt jobs reported",
   "status": "OK",
-  "seconds": 2.5
+  "seconds": 1.6
  },
  {
   "source": "Capgemini",
@@ -13,7 +13,7 @@
   "errors": [],
   "note": "105 jobs reported (kept the junior-style ones)",
   "status": "OK",
-  "seconds": 4.9
+  "seconds": 4.2
  },
  {
   "source": "Orascom",
@@ -21,7 +21,7 @@
   "errors": [],
   "note": "11 jobs total",
   "status": "OK",
-  "seconds": 1.7
+  "seconds": 1.6
  },
  {
   "source": "Oracle (eeho)",
@@ -37,7 +37,7 @@
   "errors": [],
   "note": "count 35",
   "status": "OK",
-  "seconds": 6.7
+  "seconds": 6.4
  },
  {
   "source": "Microsoft",
@@ -49,7 +49,7 @@
   ],
   "note": "",
   "status": "UNREADABLE",
-  "seconds": 1.1
+  "seconds": 0.7
  },
  {
   "source": "valU",
@@ -57,7 +57,7 @@
   "errors": [],
   "note": "9 total",
   "status": "OK",
-  "seconds": 1.3
+  "seconds": 1.2
  },
  {
   "source": "Canonical",
@@ -65,7 +65,7 @@
   "errors": [],
   "note": "318 jobs on the board",
   "status": "OK",
-  "seconds": 1.2
+  "seconds": 1.3
  },
  {
   "source": "Careem",
@@ -81,7 +81,7 @@
   "errors": [],
   "note": "25 taleo rows",
   "status": "OK",
-  "seconds": 25.0
+  "seconds": 24.8
  },
  {
   "source": "PwC ETIC",
@@ -97,23 +97,23 @@
   "errors": [],
   "note": "workday cards",
   "status": "OK",
-  "seconds": 9.9
+  "seconds": 9.8
  },
  {
   "source": "Deloitte",
-  "jobs_read": 40,
+  "jobs_read": 39,
   "errors": [],
   "note": "deloitte cards",
   "status": "OK",
-  "seconds": 89.0
+  "seconds": 88.8
  },
  {
   "source": "Deloitte",
-  "jobs_read": 44,
+  "jobs_read": 43,
   "errors": [],
   "note": "deloitte cards",
   "status": "OK (has jobs now)",
-  "seconds": 99.1
+  "seconds": 99.4
  },
  {
   "source": "Nestle",
@@ -121,9 +121,7 @@
   "errors": [],
   "note": "10 rows",
   "status": "OK",
-  "seconds": 41.1,
-  "req_read": 2,
-  "req_tried": 2
+  "seconds": 40.7
  },
  {
   "source": "SAP",
@@ -131,7 +129,7 @@
   "errors": [],
   "note": "1 rows",
   "status": "OK (has jobs now)",
-  "seconds": 11.8
+  "seconds": 11.4
  },
  {
   "source": "Orange Business",
@@ -139,7 +137,7 @@
   "errors": [],
   "note": "orange cards",
   "status": "OK",
-  "seconds": 59.9
+  "seconds": 60.0
  },
  {
   "source": "P&G",
@@ -147,7 +145,7 @@
   "errors": [],
   "note": "pg cards",
   "status": "OK",
-  "seconds": 11.0
+  "seconds": 10.8
  },
  {
   "source": "Talabat",
@@ -163,7 +161,7 @@
   "errors": [],
   "note": "odoo cards (Egypt or remote or EMEA only)",
   "status": "OK (has jobs now)",
-  "seconds": 60.0
+  "seconds": 60.1
  },
  {
   "source": "Canonical (page check)",
@@ -171,15 +169,15 @@
   "errors": [],
   "note": "317 titles on the page",
   "status": "OK",
-  "seconds": 11.5
+  "seconds": 10.6
  },
  {
   "source": "Dell Technologies",
   "jobs_read": 0,
   "errors": [],
-  "note": "608 Dell jobs worldwide, 0 in Egypt",
+  "note": "612 Dell jobs worldwide, 0 in Egypt",
   "status": "OK",
-  "seconds": 3.5
+  "seconds": 1.4
  },
  {
   "source": "IBM",
@@ -187,7 +185,7 @@
   "errors": [],
   "note": "ibm list loaded",
   "status": "OK",
-  "seconds": 10.4
+  "seconds": 10.6
  },
  {
   "source": "Mastercard",
@@ -195,7 +193,7 @@
   "errors": [],
   "note": "mastercard cards",
   "status": "OK (has jobs now)",
-  "seconds": 11.6
+  "seconds": 12.8
  },
  {
   "source": "Unilever Egypt",
@@ -203,7 +201,7 @@
   "errors": [],
   "note": "unilever cards",
   "status": "OK (has jobs now)",
-  "seconds": 10.2
+  "seconds": 9.9
  },
  {
   "source": "Accenture",
@@ -211,7 +209,7 @@
   "errors": [],
   "note": "accenture cards (5 own links)",
   "status": "OK (has jobs now)",
-  "seconds": 11.0
+  "seconds": 10.7
  },
  {
   "source": "Google",
@@ -219,7 +217,7 @@
   "errors": [],
   "note": "0 jobs matched",
   "status": "OK",
-  "seconds": 9.7
+  "seconds": 9.8
  },
  {
   "source": "Noon",
@@ -227,7 +225,7 @@
   "errors": [],
   "note": "noon cards",
   "status": "OK",
-  "seconds": 30.4
+  "seconds": 29.8
  },
  {
   "source": "Vezeeta",
@@ -235,7 +233,7 @@
   "errors": [],
   "note": "vezeeta rows",
   "status": "OK (has jobs now)",
-  "seconds": 11.4
+  "seconds": 11.3
  },
  {
   "source": "MNT-Halan",
@@ -243,7 +241,7 @@
   "errors": [],
   "note": "halan cards",
   "status": "OK",
-  "seconds": 10.2
+  "seconds": 9.8
  },
  {
   "source": "Fawry",
@@ -251,7 +249,7 @@
   "errors": [],
   "note": "fawry rows",
   "status": "OK (has jobs now)",
-  "seconds": 12.7
+  "seconds": 12.3
  },
  {
   "source": "Vertextech",
@@ -267,7 +265,7 @@
   "errors": [],
   "note": "rabbit rows",
   "status": "OK (has jobs now)",
-  "seconds": 11.3
+  "seconds": 10.4
  },
  {
   "source": "Luciq",
@@ -291,7 +289,7 @@
   "errors": [],
   "note": "12 departments say No open positions (expected 12)",
   "status": "OK (no open positions)",
-  "seconds": 10.1
+  "seconds": 10.0
  },
  {
   "source": "LinkedIn: product owner 24h",
@@ -303,50 +301,50 @@
  },
  {
   "source": "LinkedIn: ai product 24h",
-  "jobs_read": 6,
+  "jobs_read": 4,
   "errors": [],
-  "note": "title: Ai Product Jobs in Egypt (6 Open Roles) | LinkedIn",
+  "note": "title: Ai Product Jobs in Egypt (4 Open Roles) | LinkedIn",
   "status": "OK (has jobs now)",
-  "seconds": 15.1
+  "seconds": 15.4
  },
  {
   "source": "LinkedIn: product owner week",
   "jobs_read": 60,
   "errors": [],
-  "note": "title: Product Owner Jobs in Egypt (121 Open Roles) | Lin",
+  "note": "title: Product Owner Jobs in Egypt (120 Open Roles) | Lin",
   "status": "OK (has jobs now)",
-  "seconds": 15.7
+  "seconds": 15.2
  },
  {
   "source": "LinkedIn: product manager week",
   "jobs_read": 60,
   "errors": [],
-  "note": "title: Product Manager Jobs in Egypt (101 Open Roles) | L",
+  "note": "title: Product Manager Jobs in Egypt (102 Open Roles) | L",
   "status": "OK (has jobs now)",
-  "seconds": 15.7
+  "seconds": 15.8
  },
  {
   "source": "LinkedIn: business analyst week",
   "jobs_read": 60,
   "errors": [],
-  "note": "title: Business Analyst Jobs in Egypt (436 Open Roles) | ",
+  "note": "title: Business Analyst Jobs in Egypt (428 Open Roles) | ",
   "status": "OK (has jobs now)",
-  "seconds": 15.8
+  "seconds": 16.0
  },
  {
   "source": "LinkedIn: odoo erp week",
   "jobs_read": 60,
   "errors": [],
-  "note": "title: Odoo Erp Jobs in Egypt (89 Open Roles) | LinkedIn",
+  "note": "title: Odoo Erp Jobs in Egypt (86 Open Roles) | LinkedIn",
   "status": "OK (has jobs now)",
-  "seconds": 15.7
+  "seconds": 16.0
  },
  {
   "source": "LinkedIn: graduate program week",
   "jobs_read": 59,
   "errors": [],
-  "note": "title: Graduate Program Jobs in Egypt (313 Open Roles) | ",
+  "note": "title: Graduate Program Jobs in Egypt (312 Open Roles) | ",
   "status": "OK (has jobs now)",
-  "seconds": 15.8
+  "seconds": 15.4
  }
 ]
