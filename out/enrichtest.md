@@ -3,11 +3,11 @@
 | Source | Title | Via | Status | Draft fit | Requirements |
 |---|---|---|---|---|---|
 | LinkedIn | Proc Op Excellence Assoc Analyst | linkedin guest page | ok | X requires Spanish, Turkish, French | Yrs: 2-4 yrs / Lang: English, Spanish, Turkish, French, German (preferred) / Level: Not Applicable |
-| LinkedIn | Voice AI Engineer | linkedin guest page | ok | - not a target role | Yrs: 3-6 yrs / Level: Entry level |
-| Nestle | Stage Business Analyste web F/H | page | ok | X location is Paris, FR, 75015 (not Egypt or remote) | Yrs: not stated |
-| Capgemini | Associate Service Desk Analyst | page | ok | B no years stated in the posting | Yrs: not stated |
-| Capgemini | Associate PMO | page | ok | - not a target role | Yrs: not stated |
-| Nestle | Tax Associate | page | ok | - not a target role | Yrs: 0-2 yrs / Degree: bachelor's; degree in accounting, finance, or a related field |
+| LinkedIn | Voice AI Engineer | page | ok | - not a target role | Yrs: 3-6 yrs / Level: Entry level |
+| Nestle | Stage Business Analyste web F/H |  | error TimeoutError('Page.goto: Timeout 3 | X location is Paris, FR, 75015 (not Egypt or remote) | not read (error TimeoutError('Page.goto: Timeout 30000ms exceeded.) |
+| Capgemini | Associate Service Desk Analyst |  | error TimeoutError('Page.goto: Timeout 3 | B requirements not read, check the link | not read (error TimeoutError('Page.goto: Timeout 30000ms exceeded.) |
+| Capgemini | Associate PMO |  | error TimeoutError('Page.goto: Timeout 3 | - not a target role | not read (error TimeoutError('Page.goto: Timeout 30000ms exceeded.) |
+| Nestle | Tax Associate |  | error Error('Page.goto: net::ERR_CONNECT | - not a target role | not read (error Error('Page.goto: net::ERR_CONNECTION_TIMED_OUT at) |
 | Amazon | Operations Executive OTR, Amazon Now - Egypt | page | ok | - not a target role | Yrs: not stated / Lang: English |
 | Talabat | Associate People Solutions |  | no link | - not a target role | not read (no link) |
 | Vodafone | Systems & Applications Manager-VOIS | page | ok | - not a target role | Yrs: 3+ yrs / Lang: German, Spanish |
@@ -19,7 +19,7 @@
 | Canonical | Engineering Manager - Developer Tools (Starcr | api | ok | - not a target role | Yrs: not stated / Degree: degree in a technical subject or a compelling narrative abou |
 | Canonical | Go (Golang) Software Engineer, Developer Tool | api | ok | - not a target role | Yrs: entry level / Degree: bachelor |
 | Deloitte | Deloitte Innovation Hub I SAP Tax & Revenue M | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English (preferred) / Degree: master |
-| IBM | Data & AnalyticsData Engineer-Data Integratio |  | error Error('Page.content: Unable to ret | - not a target role | not read (error Error('Page.content: Unable to retrieve content be) |
+| IBM | Data & AnalyticsData Engineer-Data Integratio | page | ok | - not a target role | Yrs: not stated / Degree: bachelor's |
 | IBM | ConsultingPackage Consultant-ServiceNowIntern | page | ok | B no years stated in the posting | Yrs: not stated / Degree: bachelor's |
 | Luciq | Product Engineer (Backend) |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
 | MNT-Halan | Database Administrator | page | ok | - not a target role | Yrs: 2+ yrs |
@@ -42,20 +42,24 @@
 | Vertextech | AI-Native Software Engineer (Full-Stack) | page | ok | X employer excluded by ib00 | Yrs: 3+ yrs / Lang: English |
 | Vertextech | Application Security Engineer/Penetration Tes | page | ok | X employer excluded by ib00 | Yrs: 3 yrs / Lang: English |
 | e& (Etisalat Misr) | CRM Analyst.Loyalty |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
-| e& (Etisalat Misr) (live) | Enterprise Public Sector Business Development | page | ok | - not a target role | Yrs: not stated |
-| e& (Etisalat Misr) (live) | Digital Development Senior Analyst.Revenue Ma | page | ok | X senior title | Yrs: not stated |
-| Accenture (live) | IGA - Saviynt Engineer | page | ok | - not a target role | Yrs: 4-6 yrs |
-| Accenture (live) | PAM - CyberArk / Delinea / BeyondTrust Engine | page | ok | - not a target role | Yrs: 4-6 yrs |
-| Noon (live) | Senior System Administrator | noon card click | ok | X senior title | Yrs: not stated |
-| Noon (live) | Integration Support Engineer | noon card click | ok | - not a target role | Yrs: 2-3 yrs, 3+ yrs / Lang: English, Arabic (preferred) / Degree: master; bachelor; degree in engineering/computer science |
-| Luciq (live) | Product Engineer (Backend) | page | ok | B no years stated in the posting | Yrs: 7+ yrs (preferred) |
+| e& (Etisalat Misr) (live) | Enterprise Public Sector Business Development [ection/ex/jobdetail.ftl?job=260860&lang=en] | page | ok | - not a target role | Yrs: not stated |
+| e& (Etisalat Misr) (live) | Digital Development Senior Analyst.Revenue Ma [ection/ex/jobdetail.ftl?job=259978&lang=en] | page | ok | X senior title | Yrs: not stated |
+| Accenture (live) | IGA - Saviynt Engineer [d=14530660_en&title=IGA+-+Saviynt+Engineer] | page | ok | - not a target role | Yrs: 4-6 yrs |
+| Accenture (live) | PAM - CyberArk / Delinea / BeyondTrust Engine [erArk+%2F+Delinea+%2F+BeyondTrust+Engineer] | page | ok | - not a target role | Yrs: 4-6 yrs |
+| Noon (live) | Senior System Administrator [https://joinnoon.com/jobs#job-247] | noon card click | ok | X senior title | Yrs: not stated |
+| Noon (live) | Integration Support Engineer [https://joinnoon.com/jobs#job-236] | noon card click | ok | - not a target role | Yrs: 2-3 yrs, 3+ yrs / Lang: English, Arabic (preferred) / Degree: master; bachelor; degree in engineering/computer science |
+| Luciq (live) | Product Engineer (Backend) [https://instabug.bamboohr.com/careers/124] | page | ok | B no years stated in the posting | Yrs: 7+ yrs (preferred) |
 
 ## Live source samples
 
 - e& (Etisalat Misr): 124 jobs, first link https://etisalatmisr.taleo.net/careersection/ex/jobdetail.ftl?job=260860&lang=en / {'source': 'e& (Etisalat Misr)', 'jobs_read': 124, 'errors': [], 'note': '25 taleo rows', 'status': 'OK'}
+- e& (Etisalat Misr): 124 of 124 links are direct (not the list page); examples: Enterprise Public Sector Busin -> .taleo.net/careersection/ex/jobdetail.ftl?job=260860&lang=en ; Digital Development Senior Ana -> .taleo.net/careersection/ex/jobdetail.ftl?job=259978&lang=en ; Enterprise PMO Senior Speciali -> .taleo.net/careersection/ex/jobdetail.ftl?job=261940&lang=en ; E payment Information Security -> .taleo.net/careersection/ex/jobdetail.ftl?job=231165&lang=en
 - Accenture: 4 jobs, first link https://www.accenture.com/sa-en/careers/jobdetails?id=14530660_en&title=IGA+-+Saviynt+Engineer / {'source': 'Accenture', 'jobs_read': 4, 'errors': [], 'note': 'accenture cards (5 own links)', 'status': 'OK (has jobs now)'}
+- Accenture: 4 of 4 links are direct (not the list page); examples: IGA - Saviynt Engineer -> reers/jobdetails?id=14530660_en&title=IGA+-+Saviynt+Engineer ; PAM - CyberArk / Delinea / Bey -> en&title=PAM+-+CyberArk+%2F+Delinea+%2F+BeyondTrust+Engineer ; Threat Monitoring Lead -> eers/jobdetails?id=R00348315_en&title=Threat+Monitoring+Lead ; Contract Management Associate  -> e=Contract+Management+Associate+Manager+%28French+Speaker%29
 - Noon: 25 jobs, first link https://joinnoon.com/jobs#job-247 / {'source': 'Noon', 'jobs_read': 25, 'errors': [], 'note': 'noon cards', 'status': 'OK'}
+- Noon: 25 of 25 links are direct (not the list page); examples: Senior System Administrator -> https://joinnoon.com/jobs#job-247 ; Integration Support Engineer -> https://joinnoon.com/jobs#job-236 ; Specialist Finance -> https://joinnoon.com/jobs#job-233 ; Associate Product Manager -> https://joinnoon.com/jobs#job-197
 - Luciq: 5 jobs, first link https://www.luciq.ai/careers / {'source': 'Luciq', 'jobs_read': 5, 'errors': [], 'note': 'luciq lines (2 with their own link)', 'status': 'OK (has jobs now)'}
+- Luciq: 2 of 5 links are direct (not the list page); examples: Enterprise Sales -> https://www.luciq.ai/careers ; Enterprise Account Executive -> https://instabug.bamboohr.com/careers/33 ; San Francisco, CA (Hybrid) -> https://www.luciq.ai/careers ; Product Engineer (Backend) -> https://instabug.bamboohr.com/careers/124
 
 ## Feed probes (which fields the list feeds carry)
 
