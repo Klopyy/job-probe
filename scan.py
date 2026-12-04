@@ -553,7 +553,7 @@ SOURCES = [
     dict(name="Vodafone", kind="http", urls=["https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=&location=Egypt&start=%d" % n for n in (0, 10, 20, 30, 40)], parser="pcsx", args=dict(name="Vodafone", base="https://jobs.vodafone.com"), min=1),
     dict(name="Microsoft", kind="http", urls=["https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Egypt&start=%d&sort_by=timestamp" % n for n in (0, 10, 20)], parser="pcsx", args=dict(name="Microsoft", base="https://apply.careers.microsoft.com"), min=1),
     dict(name="valU", kind="http", urls=["https://api.smartrecruiters.com/v1/companies/ValU1/postings?limit=100"], parser="smart", args=dict(name="valU", company="ValU1"), min=1),
-    dict(name="Canonical", kind="http", urls=["https://boards-api.greenhouse.io/v1/boards/canonical/jobs"], parser="greenhouse", args=dict(name="Canonical"), min=20, remote_filter=True),
+    dict(name="Canonical", kind="http", urls=["https://boards-api.greenhouse.io/v1/boards/canonical/jobs"], parser="greenhouse", args=dict(name="Canonical"), min=20),
     dict(name="Careem", kind="http", urls=["https://boards-api.greenhouse.io/v1/boards/careem/jobs"], parser="greenhouse", args=dict(name="Careem"), min=0, zero_ok=True, remote_filter=True),
     dict(name="e& (Etisalat Misr)", kind="page", urls=["https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en"], parser="taleo", next_clicks=4, min=5),
     dict(name="PwC ETIC", kind="page", urls=["https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers?q=Cairo", "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers?q=Egypt"], parser="workday", args=dict(name="PwC ETIC"), next_workday=True, min=1),
@@ -582,7 +582,6 @@ SOURCES = [
     dict(name="Luciq", kind="page", urls=["https://www.luciq.ai/careers"], parser="luciq", min=0, zero_ok=True),
     dict(name="PayTabs", kind="page", urls=["https://ai.paytabs.com/en/career/"], parser="paytabs", min=0, zero_ok=True),
     dict(name="Buckhill", kind="page", urls=["https://www.buckhill.co.uk/about/careers/departments-and-positions#open-positions"], parser="buckhill", min=0, zero_ok=True, buckhill=True),
-    dict(name="LinkedIn: ai product 24h", kind="page", urls=[LI + "keywords=ai%20product&location=Egypt&f_TPR=r86400&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: product owner week", kind="page", urls=[LI + "keywords=product%20owner&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: product manager week", kind="page", urls=[LI + "keywords=product%20manager&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: business analyst week", kind="page", urls=[LI + "keywords=business%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
@@ -754,7 +753,7 @@ def read_source(src, ctx):
         health["status"] = "SUSPICIOUS (fewer jobs than usual)"
     elif src.get("buckhill"):
         n = re.search(r"(\d+) departments", health["note"])
-        health["status"] = "ALERT: Buckhill changed, open the page" if (not n or int(n.group(1)) != 12) else "OK (no open positions)"
+        health["status"] = "ALERT: Buckhill may have an open position (fully remote, Middle East ok), open the page" if (not n or int(n.group(1)) != 12) else "OK (no open positions)"
     elif not uniq and not health["proof"]:
         health["status"] = "UNVERIFIED (0 jobs and nothing on the page confirms the list was read)"
     elif src.get("zero_ok") and uniq:

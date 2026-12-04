@@ -26,6 +26,9 @@ def prio(title):
     return "-"
 
 
+# Employers ib00 says are fully remote and hire in the Middle East for most roles (2026-12-04): the location never rules a role out.
+REMOTE_EMPLOYERS = ("canonical", "buckhill")
+
 LOC_OK = re.compile(r"egypt|\begy\b|cairo|giza|alexandria|sharm|remote|home[- ]based|anywhere|worldwide|emea|mena|middle east|africa|\bwfh\b", re.I)
 
 
@@ -69,7 +72,8 @@ def apply(j):
             return j
         j["rule_cap"] = hit
     loc = (j.get("loc") or "").strip()
-    if p != "-" and loc and not LOC_OK.search(loc) and not LOC_OK.search(j.get("title", "")):
+    remote_ok = any(x in (j.get("src") or "").lower() for x in REMOTE_EMPLOYERS)
+    if p != "-" and loc and not remote_ok and not LOC_OK.search(loc) and not LOC_OK.search(j.get("title", "")):
         j["fit_draft"], j["fit_why"] = "X", "location is %s (not Egypt or remote)" % loc[:30]
         return j
     if p == "-":
