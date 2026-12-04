@@ -419,6 +419,14 @@ def fetch_page(j, ctx):
                 t = clean(pg.inner_text("body"))
             except Exception:
                 pass
+        if len(t) < 1500:  # some sites (Taleo) show the posting inside a frame
+            for fr in pg.frames[1:]:
+                try:
+                    ft = clean(fr.inner_text("body"))
+                    if len(ft) > len(t) * 0.3:
+                        t = (t + " " + ft)[:30000]
+                except Exception:
+                    pass
         if WALL.search(t[:400]) and len(t) < 1500:
             return "", "login or bot wall"
         if len(t) < 200:
@@ -475,7 +483,7 @@ def fetch_noon(j, ctx):
             pass
 
 
-LIST_PAGE = re.compile(r"jobsearch\.ftl|/careersection/", re.I)
+LIST_PAGE = re.compile(r"jobsearch\.ftl|/careersection/(?!.*jobdetail)", re.I)
 
 
 def read_one(j, ctx, http_get):
@@ -616,7 +624,7 @@ def selftest(ctx, http_get, live=None):
             pg.wait_for_timeout(6000)
             body = clean(pg.inner_text("body"))
             frames = [f.url[:90] for f in pg.frames]
-            L.append("- %s: text %d chars, rows in html %d, frames %s | start: %s" % (u[-45:], len(body), pg.content().count("reqTitleLinkAction"), frames[:3], body[:260].replace("|", "/")))
+            L.append("- %s: text %d chars, rows in html %d, frames %s | start: %s" % (u[-45:], len(body), pg.content().count("reqTitleLinkAction"), frames[:3], body[:900].replace("|", "/")))
             if "jobdetail" in u:
                 ee = extract(body)
                 L.append("  requirements read: " + summary(ee, "ok")[:200].replace("|", "/"))
