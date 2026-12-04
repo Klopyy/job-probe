@@ -19,7 +19,7 @@
 | Canonical | Engineering Manager - Developer Tools (Starcr | api | ok | - not a target role | Yrs: not stated / Degree: degree in a technical subject or a compelling narrative abou |
 | Canonical | Go (Golang) Software Engineer, Developer Tool | api | ok | - not a target role | Yrs: entry level / Degree: bachelor |
 | Deloitte | Deloitte Innovation Hub I SAP Tax & Revenue M | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English (preferred) / Degree: master |
-| IBM | Data & AnalyticsData Engineer-Data Integratio | page | ok | - not a target role | Yrs: not stated |
+| IBM | Data & AnalyticsData Engineer-Data Integratio | page | ok | - not a target role | Yrs: not stated / Degree: bachelor's |
 | IBM | ConsultingPackage Consultant-ServiceNowIntern | page | ok | B no years stated in the posting | Yrs: not stated / Degree: bachelor's |
 | Luciq | Product Engineer (Backend) |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
 | MNT-Halan | Database Administrator | page | ok | - not a target role | Yrs: 2+ yrs |
@@ -47,6 +47,13 @@
 | Noon (live) | Senior System Administrator | noon card click | ok | - not a target role | Yrs: not stated |
 | Noon (live) | Integration Support Engineer | noon card click | ok | - not a target role | Yrs: 2-3 yrs, 3+ yrs / Lang: English, Arabic (preferred) / Degree: master; bachelor; degree in engineering/computer science |
 | Luciq (live) | Product Engineer (Backend) | page | ok | B no years stated in the posting | Yrs: 7+ yrs (preferred) |
+
+## Live source samples
+
+- e& (Etisalat Misr): 0 jobs, first link - / {'source': 'e& (Etisalat Misr)', 'jobs_read': 0, 'errors': [], 'note': '0 taleo rows', 'status': 'SUSPICIOUS (fewer jobs than usual)'}
+- Accenture: 4 jobs, first link https://www.accenture.com/sa-en/careers/jobdetails?id=14530660_en&title=IGA+-+Saviynt+Engineer / {'source': 'Accenture', 'jobs_read': 4, 'errors': [], 'note': 'accenture cards (0 own links)', 'status': 'OK (has jobs now)'}
+- Noon: 25 jobs, first link https://joinnoon.com/jobs#job-247 / {'source': 'Noon', 'jobs_read': 25, 'errors': [], 'note': 'noon cards', 'status': 'OK'}
+- Luciq: 5 jobs, first link https://www.luciq.ai/careers / {'source': 'Luciq', 'jobs_read': 5, 'errors': [], 'note': 'luciq lines (2 with their own link)', 'status': 'OK (has jobs now)'}
 
 ## Feed probes (which fields the list feeds carry)
 
