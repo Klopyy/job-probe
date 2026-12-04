@@ -515,5 +515,24 @@ def selftest(ctx, http_get, live=None):
             L.append("- %s: all field names: %s" % (name, ", ".join(first.keys())))
         except Exception as e:
             L.append("- %s: status %s, could not read (%s)" % (name, st, repr(e)[:80]))
+    L += ["", "## e& direct probes", ""]
+    for u in ("https://etisalatmisr.taleo.net/careersection/ex/jobdetail.ftl?job=260860&lang=en", "https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en"):
+        pg = ctx.new_page()
+        try:
+            pg.goto(u, wait_until="domcontentloaded", timeout=45000)
+            pg.wait_for_timeout(6000)
+            body = clean(pg.inner_text("body"))
+            frames = [f.url[:90] for f in pg.frames]
+            L.append("- %s: text %d chars, rows in html %d, frames %s | start: %s" % (u[-45:], len(body), pg.content().count("reqTitleLinkAction"), frames[:3], body[:260].replace("|", "/")))
+            if "jobdetail" in u:
+                ee = extract(body)
+                L.append("  requirements read: " + summary(ee, "ok")[:200].replace("|", "/"))
+        except Exception as ex:
+            L.append("- %s: error %s" % (u[-45:], repr(ex)[:90]))
+        finally:
+            try:
+                pg.close()
+            except Exception:
+                pass
     os.makedirs("out", exist_ok=True)
     open("out/enrichtest.md", "w").write("\n".join(L) + "\n")
