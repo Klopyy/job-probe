@@ -2,9 +2,10 @@
 
 | Source | Title | Via | Status | Draft fit | Requirements |
 |---|---|---|---|---|---|
+| Capgemini | Associate Service Desk Analyst | page | ok | B no years stated in the posting | Yrs: not stated |
+| LinkedIn | Network Loss Program Manager - Amazon Now (Q- | linkedin guest page | ok | - not a target role | Yrs: 3+ yrs / Lang: English / Level: Mid-Senior level / Degree: bachelor's |
+| LinkedIn | Product Designer II | linkedin guest page | ok | B range 2-4 caps at B | Yrs: 2-4 yrs / Level: Mid-Senior level |
 | Capgemini | Associate PMO | page | ok | - not a target role | Yrs: not stated |
-| LinkedIn | Nawy / Sales Associate Certification Program | page | ok | B no years stated in the posting | Yrs: not stated |
-| LinkedIn | Product Manager | page | ok | B no years stated in the posting | Yrs: not stated |
 | Nestle | Tax Associate | page | ok | - not a target role | Yrs: 0-2 yrs / Degree: bachelor's; degree in accounting, finance, or a related field |
 | Nestle | Expert Project Engineer | page | ok | - not a target role | Yrs: 7+ yrs, 10+ yrs / Degree: bachelor; degree in engineering or related field and |
 | Amazon | Operations Executive OTR, Amazon Now - Egypt | page | ok | - not a target role | Yrs: not stated / Lang: English |
@@ -17,7 +18,6 @@
 | Amazon | Seller Support Associate - English & Arabic,  | page | ok | - not a target role | Yrs: 1+ yrs / Lang: English / Degree: bachelor's |
 | Canonical | Engineering Manager - Developer Tools (Starcr | api | ok | - not a target role | Yrs: not stated / Degree: degree in a technical subject or a compelling narrative abou |
 | Canonical | Go (Golang) Software Engineer, Developer Tool | api | ok | - not a target role | Yrs: entry level / Degree: bachelor |
-| Capgemini | AI Associate Test Automation Engineer |  | empty page | - not a target role | not read (empty page) |
 | Deloitte | Deloitte Innovation Hub I SAP Tax & Revenue M | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English (preferred) / Degree: master |
 | IBM | Data & AnalyticsData Engineer-Data Integratio | page | ok | - not a target role | Yrs: not stated |
 | IBM | ConsultingPackage Consultant-ServiceNowIntern | page | ok | B no years stated in the posting | Yrs: not stated / Degree: bachelor's |
@@ -25,7 +25,7 @@
 | MNT-Halan | Database Administrator | page | ok | - not a target role | Yrs: 2+ yrs |
 | MNT-Halan | Android Engineer | page | ok | - not a target role | Yrs: 3+ yrs |
 | Mastercard Cairo | Managing Consultant, Services Business Develo | page | ok | - not a target role | Yrs: 10+ yrs (preferred) / Degree: master; degree in statistics, economics, engineering, computer scien; mba |
-| Microsoft | Snr Data & Applied Scientist (Shopping) | page | ok | - not a target role | Yrs: 4+ yrs, 3+ yrs, 6+ yrs / Lang: Arabic / Degree: master; bachelor's; degree in statistics, econometrics, computer science, electr |
+| Microsoft | Snr Data & Applied Scientist (Shopping) | page | ok | - not a target role | Yrs: 4+ yrs, 3+ yrs, 6+ yrs / Degree: master; bachelor's; degree in statistics, econometrics, computer science, electr |
 | Noon | Integration Support Engineer |  | link opens a list, not the posting | - not a target role | not read (link opens a list, not the posting) |
 | Noon | Specialist Finance |  | link opens a list, not the posting | - not a target role | not read (link opens a list, not the posting) |
 | Odoo | Junior Account Executive - Fresh Graduates | page | ok | B years ok, priority 3 role | Yrs: entry level |
@@ -42,6 +42,11 @@
 | Vertextech | AI-Native Software Engineer (Full-Stack) | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English |
 | Vertextech | Application Security Engineer/Penetration Tes | page | ok | - not a target role | Yrs: 3 yrs / Lang: English |
 | e& (Etisalat Misr) | CRM Analyst.Loyalty |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
+| Accenture (live) | IGA - Saviynt Engineer | page | ok | - not a target role | Yrs: 4-6 yrs |
+| Accenture (live) | PAM - CyberArk / Delinea / BeyondTrust Engine | page | ok | - not a target role | Yrs: 4-6 yrs |
+| Noon (live) | Senior System Administrator | noon card click | ok | - not a target role | Yrs: not stated |
+| Noon (live) | Integration Support Engineer | noon card click | ok | - not a target role | Yrs: 2-3 yrs, 3+ yrs / Lang: English, Arabic (preferred) / Degree: master; bachelor; degree in engineering/computer science |
+| Luciq (live) | Product Engineer (Backend) | page | ok | B no years stated in the posting | Yrs: 7+ yrs (preferred) |
 
 ## Feed probes (which fields the list feeds carry)
 
