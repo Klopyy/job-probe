@@ -904,6 +904,14 @@ def main(mode):
                 pass
             if not old_lines:
                 old_lines = ["run,source,status,jobs_read,proof,why"]
+            else:  # older lines had no proof column: add it so every line has the same columns
+                fixed = ["run,source,status,jobs_read,proof,why"]
+                for ln in old_lines[1:]:
+                    if ln.count(",") == 4:
+                        a, b, c, d, e = ln.split(",", 4)
+                        ln = ",".join([a, b, c, d, "not recorded", e])
+                    fixed.append(ln)
+                old_lines = fixed
             for h in health:
                 why = (h["errors"][0] if h.get("errors") else h.get("note", ""))
                 why = re.sub(r"https?://\S+", "", why).replace(",", ";").replace("\n", " ").strip()[:90]
