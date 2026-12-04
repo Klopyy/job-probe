@@ -1,15 +1,15 @@
 {
-"run": "2026-12-04 17:02 UTC",
+"run": "2026-12-04 22:25 UTC",
 "mode": "normal",
 "new": [
 {
-"src": "Canonical",
-"key": "8207840",
-"title": "General Counsel (Office based)",
-"loc": "Office Based - London, UK",
-"posted": "2026-11-20",
-"posted_text": "2026-11-20T02:54:30-05:00",
-"url": "https://job-boards.greenhouse.io/canonical/jobs/8207840",
+"src": "LinkedIn",
+"key": "4493313365",
+"title": "VMG Manager",
+"loc": "Pfizer | Cairo, Cairo, Egypt",
+"posted": "2026-12-04",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/vmg-manager-at-pfizer-4493313365",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -25,29 +25,78 @@
 "fit_why": "not a target role"
 },
 {
-"src": "Canonical",
-"key": "5422728",
-"title": "Project Manager - Ubuntu Embedded Systems (Office-based)",
-"loc": "Office Based - Taipei, Taiwan",
-"posted": "2026-11-23",
-"posted_text": "2026-11-23T06:29:49-05:00",
-"url": "https://job-boards.greenhouse.io/canonical/jobs/5422728",
+"src": "LinkedIn",
+"key": "4493300628",
+"title": "Country Brand Manager Eliquis",
+"loc": "Pfizer | Cairo, Cairo, Egypt",
+"posted": "2026-12-04",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/country-brand-manager-eliquis-at-pfizer-4493300628",
 "info": "",
-"req": "Yrs: not stated | Lang: English",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4409858639",
+"title": "Associate | Audit & Assurance | Audit | Egypt - Mustaqbaly Program",
+"loc": "Deloitte | Cairo, Cairo, Egypt",
+"posted": "2026-12-04",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/associate-audit-assurance-audit-egypt-mustaqbaly-program-at-deloitte-4409858639",
+"info": "",
+"req": "Yrs: not stated | Lang: English, Arabic (preferred) | Level: Not Applicable | Degree: degree in accounting, auditing or related field relevant wor",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "English, Arabic (preferred)",
+"langs_req": "English",
+"excerpt": "Have knowledge of relevant accounting standards applicable to the entity and perform risk assessment procedures to provide a basis for the identification and assessments of the risks of material misstatement Delivery of high-quality audits via a number of enablers like Global Audit Imperatives, methodology, content, guidance, le",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Not Applicable",
+"deg": "degree in accounting, auditing or related field relevant wor",
+"grad": "",
+"entry": false,
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
+},
+{
+"src": "LinkedIn",
+"key": "4498590424",
+"title": "Graduate Recruitment Analyst",
+"loc": "Canonical | Alexandria, Alexandria, Egypt",
+"posted": "2026-12-04",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/graduate-recruitment-analyst-at-canonical-4498590424",
+"info": "",
+"req": "Yrs: entry level | Lang: English | Level: Entry level | Degree: bachelors; masters; degree in a organisational psychology",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
 "langs": "English",
 "langs_req": "English",
-"excerpt": "entails</span></h2> <ul> <li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Managing projects through their complete life cycle and ensuring that the overall goals for both Canonical and the client are met</span></li> <li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Successfully delivering engi",
+"excerpt": "Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring. Develop relationships with global stakeholders through observing and supporting their hiring activity. Contribute to process and automation ideas to drive continuous improvement. Learn",
 "req_status": "ok",
-"req_via": "api",
-"deg": "",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "bachelors; masters; degree in a organisational psychology",
 "grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
+"entry": true,
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "years ok, priority 3 role"
 }
 ],
 "health": [
@@ -58,7 +107,7 @@
 "note": "87 Egypt jobs reported",
 "proof": "87 jobs read",
 "status": "OK",
-"seconds": 2.2
+"seconds": 1.5
 },
 {
 "source": "Capgemini",
@@ -67,7 +116,7 @@
 "note": "105 jobs reported (kept the junior-style ones)",
 "proof": "26 jobs read",
 "status": "OK",
-"seconds": 4.5
+"seconds": 4.1
 },
 {
 "source": "Orascom",
@@ -76,7 +125,7 @@
 "note": "11 jobs total",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 1.8
+"seconds": 1.6
 },
 {
 "source": "Oracle (eeho)",
@@ -85,14 +134,14 @@
 "note": "20 jobs total",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 2.1
+"seconds": 1.9
 },
 {
 "source": "Vodafone",
-"jobs_read": 35,
+"jobs_read": 34,
 "errors": [],
-"note": "count 35",
-"proof": "35 jobs read",
+"note": "count 34",
+"proof": "34 jobs read",
 "status": "OK",
 "seconds": 6.6
 },
@@ -103,7 +152,7 @@
 "note": "count 4",
 "proof": "4 jobs read",
 "status": "OK",
-"seconds": 64.6
+"seconds": 45.0
 },
 {
 "source": "valU",
@@ -112,7 +161,7 @@
 "note": "9 total",
 "proof": "9 jobs read",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.2
 },
 {
 "source": "Canonical",
@@ -121,9 +170,7 @@
 "note": "318 jobs on the board",
 "proof": "318 jobs read",
 "status": "OK",
-"seconds": 1.4,
-"req_read": 1,
-"req_tried": 1
+"seconds": 1.2
 },
 {
 "source": "Careem",
@@ -141,7 +188,7 @@
 "note": "25 taleo rows",
 "proof": "124 jobs read",
 "status": "OK",
-"seconds": 25.5
+"seconds": 24.8
 },
 {
 "source": "PwC ETIC",
@@ -150,7 +197,7 @@
 "note": "workday cards",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 20.1
+"seconds": 19.8
 },
 {
 "source": "Valeo",
@@ -159,7 +206,7 @@
 "note": "workday cards",
 "proof": "19 jobs read",
 "status": "OK",
-"seconds": 9.9
+"seconds": 9.8
 },
 {
 "source": "Deloitte",
@@ -168,7 +215,7 @@
 "note": "deloitte cards",
 "proof": "39 jobs read",
 "status": "OK",
-"seconds": 89.6
+"seconds": 87.6
 },
 {
 "source": "Deloitte",
@@ -177,7 +224,7 @@
 "note": "deloitte cards",
 "proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 99.8
+"seconds": 97.9
 },
 {
 "source": "Nestle",
@@ -186,7 +233,7 @@
 "note": "10 rows",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 41.5
+"seconds": 40.2
 },
 {
 "source": "SAP",
@@ -195,16 +242,16 @@
 "note": "1 rows",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 14.9
+"seconds": 11.2
 },
 {
 "source": "Orange Business",
-"jobs_read": 45,
+"jobs_read": 44,
 "errors": [],
 "note": "orange cards",
-"proof": "45 jobs read",
+"proof": "44 jobs read",
 "status": "OK",
-"seconds": 61.9
+"seconds": 60.2
 },
 {
 "source": "P&G",
@@ -213,7 +260,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 11.0
+"seconds": 10.6
 },
 {
 "source": "Talabat",
@@ -222,7 +269,7 @@
 "note": "21 tiles on the page",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4
+"seconds": 10.1
 },
 {
 "source": "Odoo",
@@ -231,7 +278,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.7
+"seconds": 60.2
 },
 {
 "source": "Canonical (page check)",
@@ -240,16 +287,16 @@
 "note": "317 titles on the page",
 "proof": "317 jobs read",
 "status": "OK",
-"seconds": 11.1
+"seconds": 10.6
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "611 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 611 in its list",
+"note": "606 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 606 in its list",
 "status": "OK",
-"seconds": 1.6
+"seconds": 1.7
 },
 {
 "source": "IBM",
@@ -258,7 +305,7 @@
 "note": "ibm list loaded",
 "proof": "18 jobs read",
 "status": "OK",
-"seconds": 10.6
+"seconds": 10.4
 },
 {
 "source": "Mastercard",
@@ -267,7 +314,7 @@
 "note": "mastercard cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.2
+"seconds": 11.2
 },
 {
 "source": "Unilever Egypt",
@@ -276,7 +323,7 @@
 "note": "unilever cards",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.6
+"seconds": 10.0
 },
 {
 "source": "Accenture",
@@ -285,7 +332,7 @@
 "note": "accenture cards (5 own links)",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.5
+"seconds": 10.8
 },
 {
 "source": "Google",
@@ -294,7 +341,7 @@
 "note": "0 jobs matched",
 "proof": "page says 0 jobs",
 "status": "OK",
-"seconds": 9.8
+"seconds": 9.7
 },
 {
 "source": "Noon",
@@ -303,7 +350,7 @@
 "note": "noon cards",
 "proof": "25 jobs read",
 "status": "OK",
-"seconds": 30.5
+"seconds": 29.8
 },
 {
 "source": "Vezeeta",
@@ -312,7 +359,7 @@
 "note": "vezeeta rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.8
+"seconds": 11.2
 },
 {
 "source": "MNT-Halan",
@@ -321,7 +368,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 9.8
+"seconds": 10.0
 },
 {
 "source": "Fawry",
@@ -330,7 +377,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.1
+"seconds": 12.3
 },
 {
 "source": "Vertextech",
@@ -339,7 +386,7 @@
 "note": "vertextech cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 9.7
+"seconds": 9.5
 },
 {
 "source": "Rabbit",
@@ -348,7 +395,7 @@
 "note": "rabbit rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.1
+"seconds": 10.6
 },
 {
 "source": "Luciq",
@@ -357,7 +404,7 @@
 "note": "luciq lines (2 with their own link)",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.0
+"seconds": 9.7
 },
 {
 "source": "PayTabs",
@@ -366,7 +413,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.5
+"seconds": 11.6
 },
 {
 "source": "Buckhill",
@@ -375,7 +422,7 @@
 "note": "12 departments say No open positions (expected 12)",
 "proof": "site reports 12 in its list",
 "status": "OK (no open positions)",
-"seconds": 10.2
+"seconds": 10.0
 },
 {
 "source": "LinkedIn: product owner week",
@@ -390,19 +437,19 @@
 "source": "LinkedIn: product manager week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Product Manager Jobs in Egypt (99 Open Roles) | Li",
+"note": "title: Product Manager Jobs in Egypt (102 Open Roles) | L",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.1
+"seconds": 15.7
 },
 {
 "source": "LinkedIn: business analyst week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Business Analyst Jobs in Egypt (422 Open Roles) | ",
+"note": "title: Business Analyst Jobs in Egypt (421 Open Roles) | ",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.8
+"seconds": 15.9
 },
 {
 "source": "LinkedIn: odoo erp week",
@@ -417,10 +464,10 @@
 "source": "LinkedIn: graduate program week",
 "jobs_read": 59,
 "errors": [],
-"note": "title: Graduate Program Jobs in Egypt (313 Open Roles) | ",
+"note": "title: Graduate Program Jobs in Egypt (310 Open Roles) | ",
 "proof": "59 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.7
+"seconds": 15.9
 }
 ]
 }
