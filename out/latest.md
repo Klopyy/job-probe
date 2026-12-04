@@ -1,21 +1,23 @@
-# Scan output 2026-12-04 16:05 UTC (normal)
+# Scan output 2026-12-04 16:40 UTC (normal)
 
-New jobs after the cheap rules: 1. Dropped by the rules (listed in dropped.txt): 0. Sources read: 42. Problems: 0.
+New jobs after the cheap rules: 0. Dropped by the rules (listed in dropped.txt): 0. Sources read: 42. Problems: 2.
+
+## Sources with problems (say so in the report)
+
+- Odoo: UNVERIFIED (0 jobs and nothing on the page confirms the list was read)  odoo cards (Egypt or remote or EMEA only)
+- LinkedIn: ai product 24h: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Techno-Functional Consultant | Zoho / Cairo, Egypt | 2026-12-04 | X needs 3+ years | Yrs: 3-6 yrs / Lang: English, Arabic / Level: Associate / Degree: bachelor's; degree in business, information systems, computer science, e | https://eg.linkedin.com/jobs/view/techno-functional-consultant-at-zoho-4498534999 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | Techno-Functional Consultant: and designing solutions to coordinating development and ensuring successful delivery. The role involves working closely with customers and technical teams to translate business requirements into effective Zoho solutions. Roles & Responsibilities Engage with customers to gather, analyse and prioritise business requirements, condu
 
 ## Requirements read rate
 
-Requirements were read for 1 of 1 jobs opened (100 percent).
-Sources where fewer than half were readable (requirements not verified, open the links): none
+No jobs needed reading this run.
 
 ## Health of every source
 
@@ -40,9 +42,9 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Orange Business | OK | 45 | - | orange cards |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 5 | - | 21 tiles on the page |
-| Odoo | OK (has jobs now) | 7 | - | odoo cards (Egypt or remote or EMEA only) |
+| Odoo | UNVERIFIED (0 jobs and nothing on the page confirms the list was read) | 0 | - | odoo cards (Egypt or remote or EMEA only) |
 | Canonical (page check) | OK | 317 | - | 317 titles on the page |
-| Dell Technologies | OK | 0 | - | 610 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 611 Dell jobs worldwide, 0 in Egypt |
 | IBM | OK | 18 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 2 | - | mastercard cards |
 | Unilever Egypt | OK (has jobs now) | 1 | - | unilever cards |
@@ -57,7 +59,7 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Luciq | OK (has jobs now) | 5 | - | luciq lines (2 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| LinkedIn: ai product 24h | OK (has jobs now) | 4 | - | title: Ai Product Jobs in Egypt (4 Open Roles) / LinkedIn |
+| LinkedIn: ai product 24h | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
 | LinkedIn: product owner week | OK (has jobs now) | 60 | - | title: Product Owner Jobs in Egypt (120 Open Roles) / Lin |
 | LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (100 Open Roles) / L |
 | LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (424 Open Roles) /  |
