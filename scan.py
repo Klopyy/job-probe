@@ -157,8 +157,10 @@ def p_taleo(h, **k):
         d = dates.get(row, "")
         base = "%s|%s" % (title, d)
         count[base] = count.get(base, 0) + 1
-        out.append(job("e& (Etisalat Misr)", "%s#%d" % (base, count[base]), title, "Egypt", d,
-                       "https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en"))
+        tr = a.find_parent("tr")
+        num = tr.find(id=re.compile(r"^\d{5,}$")) if tr else None
+        link = ("https://etisalatmisr.taleo.net/careersection/ex/jobdetail.ftl?job=%s&lang=en" % num["id"]) if num else "https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en"
+        out.append(job("e& (Etisalat Misr)", "%s#%d" % (base, count[base]), title, "Egypt", d, link))
     return out, "%d taleo rows" % len(out)
 
 
@@ -368,13 +370,20 @@ def p_mastercard(h, **k):
 def p_accenture(h, **k):
     s = soup(h)
     lines = [T(x) for x in s.get_text("\n").split("\n") if T(x)]
+    links = {}
+    for a in s.find_all("a", href=re.compile(r"/careers/jobdetails\?id=")):
+        href = a["href"] if a["href"].startswith("http") else "https://www.accenture.com" + a["href"]
+        t = re.search(r"[?&]title=([^&]+)", href)
+        links.setdefault(T(urllib.parse.unquote_plus(t.group(1))) if t else "", []).append(href)
     out = []
     for i, l in enumerate(lines):
         if l == "Expand job details" and i > 0:
             title = lines[i - 1]
             rest = lines[i + 1:i + 4]
-            out.append(job("Accenture", title + "|" + (rest[0] if rest else ""), title, rest[0] if rest else "", "", "https://www.accenture.com/sa-en/careers/jobsearch?ct=Cairo", " ".join(rest[1:3])))
-    return out, "accenture cards"
+            own = links.get(title) or []
+            link = own.pop(0) if own else "https://www.accenture.com/sa-en/careers/jobsearch?ct=Cairo"
+            out.append(job("Accenture", title + "|" + (rest[0] if rest else ""), title, rest[0] if rest else "", "", link, " ".join(rest[1:3])))
+    return out, "accenture cards (%d own links)" % sum(len(v) + 0 for v in links.values())
 
 
 def p_google(h, **k):
@@ -399,9 +408,8 @@ def p_noon(h, **k):
         loc = next((x for x in txt if "Egypt" in x), "")
         base = "%s|%s|%s" % (team, title, loc)
         count[base] = count.get(base, 0) + 1
-        x = job("Noon", "%s#%d" % (base, count[base]), title, loc, "", "https://joinnoon.com/jobs", team)
-        x["desc"] = T(c.get_text(" "))
-        out.append(x)
+        jid = c.get("data-job-id")
+        out.append(job("Noon", "%s#%d" % (base, count[base]), title, loc, "", ("https://joinnoon.com/jobs#job-%s" % jid) if jid else "https://joinnoon.com/jobs", team))
     return out, "noon cards"
 
 
@@ -743,7 +751,8 @@ def main(mode):
             return
         if mode == "enrichtest":
             import enrich
-            enrich.selftest(ctx, http_get)
+            live = lambda: [(src["name"], read_source(src, ctx)[0]) for src in SOURCES if src["name"] in ("e& (Etisalat Misr)", "Accenture", "Noon", "Luciq")]
+            enrich.selftest(ctx, http_get, live)
             browser.close()
             return
         for src in SOURCES:

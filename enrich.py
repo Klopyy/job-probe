@@ -340,6 +340,48 @@ def fetch_page(j, ctx):
             pass
 
 
+def fetch_noon(j, ctx):
+    """Noon cards carry only title/team/location; the description opens when the card is clicked. Click it and keep the new text."""
+    m = re.search(r"#job-(\w+)", j.get("url", ""))
+    if not m:
+        return "", "no job id"
+    jid = m.group(1)
+    pg = ctx.new_page()
+    try:
+        for n in (1, 2, 3):
+            pg.goto("https://joinnoon.com/jobs?page=%d&search=&department=&country=eg&city=&employment_type=" % n, wait_until="domcontentloaded", timeout=30000)
+            pg.wait_for_timeout(3500)
+            card = pg.query_selector('div.job-card[data-job-id="%s"]' % jid)
+            if not card:
+                continue
+            before = pg.inner_text("body")
+            card.scroll_into_view_if_needed()
+            card.click()
+            pg.wait_for_timeout(3000)
+            after = pg.inner_text("body")
+            seen = set(l.strip() for l in before.split("\n"))
+            new = [l.strip() for l in after.split("\n") if l.strip() and l.strip() not in seen]
+            t = clean(" ".join(new))
+            if len(t) < 200:
+                for sel in ("[role=dialog]", ".modal", ".job-details", ".job-description", "[class*=detail]", "[class*=drawer]"):
+                    el = pg.query_selector(sel)
+                    if el:
+                        t2 = clean(el.inner_text())
+                        if len(t2) > len(t):
+                            t = t2
+            if len(t) < 200:
+                return "", "noon click opened no description"
+            return t[:30000], "ok"
+        return "", "noon card not found on pages 1-3"
+    except Exception as e:
+        return "", "error " + repr(e)[:50]
+    finally:
+        try:
+            pg.close()
+        except Exception:
+            pass
+
+
 LIST_PAGE = re.compile(r"jobsearch\.ftl|/careersection/", re.I)
 
 
@@ -355,6 +397,9 @@ def read_one(j, ctx, http_get):
         return (t2, st2, "page") if st2 == "ok" else ("", st + " / " + st2, "")
     if j.get("desc") and len(clean(html_text(j["desc"]))) > 350:
         return clean(html_text(j["desc"])), "ok", "list feed"
+    if "joinnoon.com/jobs#job-" in url:
+        t, st = fetch_noon(j, ctx)
+        return (t, st, "noon card click") if st == "ok" else ("", st, "")
     if LIST_PAGE.search(url) or GENERIC_URL.match(url) or url.rstrip("/").endswith("joinnoon.com/jobs"):
         return "", "link opens a list, not the posting", ""
     api = fetch_api(j, http_get)
@@ -385,7 +430,7 @@ def run(jobs, ctx, http_get):
             j["req"] = "not read (run limit)"
             j.pop("desc", None)
             continue
-        if not RELEVANT.search(j["title"]):
+        if not RELEVANT.search(j["title"]) and not j.get("_live"):
             j["req_status"] = "skipped (title not relevant)"
             j["req"] = "not read (title not in the target areas)"
             j.pop("desc", None)
@@ -421,7 +466,7 @@ def run(jobs, ctx, http_get):
     return jobs
 
 
-def selftest(ctx, http_get):
+def selftest(ctx, http_get, live=None):
     """Read up to 2 jobs per source from the last runs, grade them, and write out/enrichtest.md (also probes two list feeds)."""
     import os
     import grade
@@ -437,12 +482,21 @@ def selftest(ctx, http_get):
             seen_src[j["src"]] = seen_src.get(j["src"], 0) + 1
             pool.append(dict(j))
     pool = pool[:40]
+    if live:
+        try:
+            for name, jobs in live():
+                for j in [x for x in jobs if RELEVANT.search(x["title"])][:2] or jobs[:2]:
+                    j = dict(j)
+                    j["_live"] = 1
+                    pool.append(j)
+        except Exception as e:
+            print("live sample failed", repr(e)[:100], flush=True)
     run(pool, ctx, http_get)
     for j in pool:
         grade.apply(j)
     L = ["# Requirement reading test", "", "| Source | Title | Via | Status | Draft fit | Requirements |", "|---|---|---|---|---|---|"]
     for j in pool:
-        L.append("| %s | %s | %s | %s | %s | %s |" % (j["src"], j["title"].replace("|", "/")[:45], j.get("req_via", ""), j["req_status"][:40],
+        L.append("| %s | %s | %s | %s | %s | %s |" % (j["src"] + (" (live)" if j.get("_live") else ""), j["title"].replace("|", "/")[:45], j.get("req_via", ""), j["req_status"][:40],
                                                   (j.get("fit_draft", "") + " " + j.get("fit_why", "")).replace("|", "/")[:70], j["req"].replace("|", "/")[:150]))
     L += ["", "## Feed probes (which fields the list feeds carry)", ""]
     for name, url in (("Capgemini", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=3"),
