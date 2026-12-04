@@ -396,7 +396,7 @@ def p_google(h, **k):
     for a in s.find_all("a", href=re.compile(r"/jobs/results/\d+")):
         jid = re.search(r"/results/(\d+)", a["href"]).group(1)
         out.append(job("Google", jid, T(a.get_text()), "", "", a["href"]))
-    return out, "%d jobs matched" % n
+    return out, ("%d jobs matched" % n) if m else "no job total shown on the page"
 
 
 def p_noon(h, **k):
@@ -677,12 +677,33 @@ def render(ctx, url, src):
             pass
 
 
+EMPTY_RE = re.compile(r"\b(no (open |current |matching |available |active )?(jobs|positions|vacancies|openings|results|roles)( found| available| matched)?|0 (jobs|results|positions|vacancies|openings)|nothing (found|matches)|currently (have )?no )", re.I)
+EXPLICIT_ZERO = re.compile(r"\b0 jobs matched", re.I)
+
+
+def proof_of(kind, note, n_jobs, empty_seen):
+    """What shows that the list was really read. Returns a short text, or "" when nothing confirms it."""
+    if n_jobs:
+        return "%d jobs read" % n_jobs
+    if EXPLICIT_ZERO.search(note or ""):
+        return "page says 0 jobs"
+    nums = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", note or "") if x.replace(",", "").isdigit()]
+    if any(n > 0 for n in nums):
+        return "site reports %d in its list" % max(nums)  # the list was there, the rules kept none
+    if empty_seen:
+        return "page says no jobs"
+    if kind == "http" and re.search(r"count\s+0\b|\b0 total|0 jobs on the board", note or ""):
+        return "feed answered with an empty list"
+    return ""
+
+
 def read_source(src, ctx):
     """Return (jobs, health dict)."""
     name = src["name"]
     parser = PARSERS[src["parser"]]
     args = dict(src.get("args", {}))
     jobs, notes, errors = [], [], []
+    empty_seen = False
     for url in src["urls"]:
         try:
             if src["kind"] == "http":
@@ -701,6 +722,12 @@ def read_source(src, ctx):
                 for h in render(ctx, url, src):
                     g, note = parser(h, **args)
                     got += g
+                    if not g:
+                        try:
+                            if EMPTY_RE.search(BeautifulSoup(h, "lxml").get_text(" ")[:200000]):
+                                empty_seen = True
+                        except Exception:
+                            pass
             notes.append(note)
             jobs += got
             if src.get("stop_when_empty") and not got:
@@ -718,6 +745,7 @@ def read_source(src, ctx):
     if src.get("remote_filter"):
         uniq = [j for j in uniq if REMOTE_OK.search(j["loc"] + " " + j["title"])]
     health = dict(source=name, jobs_read=len(uniq), errors=errors[:3], note="; ".join(dict.fromkeys(n for n in notes if n))[:160])
+    health["proof"] = proof_of(src["kind"], health["note"], len(uniq), empty_seen)
     if errors and not uniq:
         health["status"] = "UNREADABLE"
     elif "login" in health["note"].lower():
@@ -727,6 +755,8 @@ def read_source(src, ctx):
     elif src.get("buckhill"):
         n = re.search(r"(\d+) departments", health["note"])
         health["status"] = "ALERT: Buckhill changed, open the page" if (not n or int(n.group(1)) != 12) else "OK (no open positions)"
+    elif not uniq and not health["proof"]:
+        health["status"] = "UNVERIFIED (0 jobs and nothing on the page confirms the list was read)"
     elif src.get("zero_ok") and uniq:
         health["status"] = "OK (has jobs now)"
     else:
@@ -873,11 +903,11 @@ def main(mode):
             except OSError:
                 pass
             if not old_lines:
-                old_lines = ["run,source,status,jobs_read,why"]
+                old_lines = ["run,source,status,jobs_read,proof,why"]
             for h in health:
                 why = (h["errors"][0] if h.get("errors") else h.get("note", ""))
                 why = re.sub(r"https?://\S+", "", why).replace(",", ";").replace("\n", " ").strip()[:90]
-                old_lines.append("%s,%s,%s,%d,%s" % (stamp, h["source"].replace(",", ";"), h["status"].split(" (")[0].replace(",", ";"), h["jobs_read"], why))
+                old_lines.append("%s,%s,%s,%d,%s,%s" % (stamp, h["source"].replace(",", ";"), h["status"].split(" (")[0].replace(",", ";"), h["jobs_read"], (h.get("proof") or "none").replace(",", ";"), why))
             keep = [old_lines[0]] + old_lines[1:][-3500:]
             open("out/source_log.csv", "w", encoding="utf-8").write("\n".join(keep) + "\n")
     except Exception as e:
@@ -890,7 +920,7 @@ def main(mode):
     history = history[-6:]
     json.dump(history, open("out/history.json", "w"), indent=0)
     open("out/dropped.txt", "w").write("\n".join(dropped) + "\n")
-    bad = [h for h in health if h["status"].startswith(("UNREADABLE", "SUSPICIOUS", "ALERT"))]
+    bad = [h for h in health if h["status"].startswith(("UNREADABLE", "SUSPICIOUS", "ALERT", "UNVERIFIED"))]
     L = ["# Scan output %s (%s)" % (stamp, mode), "",
          "New jobs after the cheap rules: %d. Dropped by the rules (listed in dropped.txt): %d. Sources read: %d. Problems: %d." % (len(all_new), len(dropped), len(health), len(bad)), ""]
     if bad:
