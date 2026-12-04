@@ -1,0 +1,46 @@
+name: ticker
+# GitHub's own schedule trigger is unreliable (never fired for this repo).
+# This workflow is a timer that does not depend on it: it waits, then starts
+# the scan at 03:47 and 14:47 UTC (05:47 and 16:47 Cairo in winter), then
+# starts itself again. Runs started with workflow_dispatch by the built-in
+# token are allowed by GitHub, so no personal token is needed.
+on:
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: ticker
+  cancel-in-progress: false
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - name: Wait for the next slot, start the scan, start the next tick
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          now=$(date -u +%s)
+          best=""
+          for slot in "03:47" "14:47"; do
+            for d in today tomorrow; do
+              t=$(date -u -d "$d $slot" +%s)
+              if [ "$t" -gt $((now + 60)) ]; then
+                if [ -z "$best" ] || [ "$t" -lt "$best" ]; then best=$t; fi
+              fi
+            done
+          done
+          wait=$((best - now))
+          echo "next slot in $wait seconds"
+          if [ "$wait" -gt 19200 ]; then
+            echo "too far away, sleeping part of the way"
+            sleep 19200
+            gh workflow run ticker.yml --ref main
+          else
+            sleep "$wait"
+            gh workflow run scan.yml --ref main
+            sleep 5
+            gh workflow run ticker.yml --ref main
+          fi
