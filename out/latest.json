@@ -1,75 +1,53 @@
 {
-"run": "2026-12-04 02:22 UTC",
+"run": "2026-12-04 11:57 UTC",
 "mode": "normal",
 "new": [
 {
 "src": "LinkedIn",
-"key": "4494286703",
-"title": "Proc Op Excellence Assoc Analyst",
-"loc": "PepsiCo | New Cairo, Cairo, Egypt",
-"posted": "2026-11-29",
-"posted_text": "2026-11-29",
-"url": "https://eg.linkedin.com/jobs/view/proc-op-excellence-assoc-analyst-at-pepsico-4494286703",
+"key": "4490454969",
+"title": "Requirements and Configuration Engineer",
+"loc": "Alstom | Cairo, Cairo, Egypt",
+"posted": "2026-12-04",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/requirements-and-configuration-engineer-at-alstom-4490454969",
 "info": "",
-"req": "Yrs: 2-4 yrs | Lang: English, Spanish, Turkish, French, German (preferred) | Level: Not Applicable",
-"yrs": "2-4 yrs",
-"yrs_min": 2,
-"yrs_hi": 4,
-"langs": "English, Spanish, Turkish, French, German (preferred)",
-"langs_req": "English, Spanish, Turkish, French",
-"excerpt": "University graduate in Business/Engineering degree At least 2-4 years of experience Procurement E2E process background Analytical and Reporting skills Good interpersonal skills (needs to be able to build relationships with suppliers / stakeholders on a regular basis) ERP (SAP / ARIBA) experience Good knowledge of MS office apps ",
+"req": "Yrs: 1-3 yrs | Level: Not Applicable | Degree: bsc; degree in engineering",
+"yrs": "1-3 yrs",
+"yrs_min": 1,
+"yrs_hi": 3,
+"langs": "",
+"langs_req": "",
+"excerpt": "and Configuration Engineer in Cairo we\u2019re looking for? Your future role Take on a new challenge and apply your Requirements and Configuration expertise in a new cutting-edge field. You\u2019ll work alongside passionate, motivated and dedicated teammates. you will support the process spanning for the entire life cycle of one or many p",
 "req_status": "ok",
 "req_via": "linkedin guest page",
 "level": "Not Applicable",
-"deg": "",
+"deg": "bsc; degree in engineering",
 "grad": "",
 "entry": false,
-"prio": "3",
-"fit_draft": "X",
-"fit_why": "requires Spanish, Turkish, French"
-},
-{
-"src": "LinkedIn",
-"key": "4488849819",
-"title": "Instock Manager, Strategic Initiatives, MENA",
-"loc": "Amazon | Cairo, Cairo, Egypt",
-"posted": "2026-12-01",
-"posted_text": "2026-12-01",
-"url": "https://eg.linkedin.com/jobs/view/instock-manager-strategic-initiatives-mena-at-amazon-4488849819",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
 "prio": "-",
 "fit_draft": "-",
 "fit_why": "not a target role"
 },
 {
 "src": "LinkedIn",
-"key": "4498261761",
-"title": "Voice AI Engineer",
-"loc": "Accelon Health | Cairo, Egypt",
-"posted": "2026-12-03",
-"posted_text": "2026-12-03",
-"url": "https://eg.linkedin.com/jobs/view/voice-ai-engineer-at-accelon-health-4498261761",
+"key": "4462535323",
+"title": "Specialist - Planning",
+"loc": "Arab Business Machine | Cairo, Cairo, Egypt",
+"posted": "2026-12-04",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/specialist-planning-at-arab-business-machine-4462535323",
 "info": "",
-"req": "Yrs: 3-6 yrs | Level: Entry level",
-"yrs": "3-6 yrs",
+"req": "Yrs: 3-4 yrs | Level: Not Applicable | Degree: bachelor; degree in business administration, economics or any other re",
+"yrs": "3-4 yrs",
 "yrs_min": 3,
-"yrs_hi": 6,
+"yrs_hi": 4,
 "langs": "",
 "langs_req": "",
-"excerpt": "into practical, dependable solutions. What You Will Work On - Build end-to-end conversational Voice AI systems, connecting speech recognition, language models, dialogue management, and speech generation. - Develop and integrate ASR and TTS pipelines, improving speech recognition accuracy, voice quality, and response speed. - Bui",
+"excerpt": "Education Bachelor\u2019s degree in Business Administration, Economics or any other related field Experience Requirements Minimum 3\u20134 years of relevant experience in Supply and Demand Planning. Strong Demand Planning experience, including volume management and a good understanding of distribution channels in Egypt. Experience in Supp",
 "req_status": "ok",
 "req_via": "linkedin guest page",
-"level": "Entry level",
-"deg": "",
+"level": "Not Applicable",
+"deg": "bachelor; degree in business administration, economics or any other re",
 "grad": "",
 "entry": false,
 "prio": "-",
@@ -78,90 +56,23 @@
 },
 {
 "src": "LinkedIn",
-"key": "4498198938",
-"title": "Scrum Master / Delivery Manager",
-"loc": "The HR Game | Nasr City, Cairo, Egypt",
-"posted": "2026-12-03",
-"posted_text": "2026-12-03",
-"url": "https://eg.linkedin.com/jobs/view/scrum-master-delivery-manager-at-the-hr-game-4498198938",
+"key": "4498522395",
+"title": "Fresh Graduate Program",
+"loc": "EgyProperty | New Cairo, Cairo, Egypt",
+"posted": "2026-12-04",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/fresh-graduate-program-at-egyproperty-4498522395",
 "info": "",
-"req": "not read (title not in the target areas)",
+"req": "Yrs: entry level | Lang: English, Arabic (preferred) | Degree: bachelor; degree in business, marketing, real estate, economics, or a",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4497363063",
-"title": "MEA EPM Manager, Chocolate",
-"loc": "Mars | Cairo, Cairo, Egypt",
-"posted": "2026-12-03",
-"posted_text": "2026-12-03",
-"url": "https://eg.linkedin.com/jobs/view/mea-epm-manager-chocolate-at-mars-4497363063",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4498262882",
-"title": "Information Technology Manager",
-"loc": "Sufaraa Alhedayaa Association - \u0633\u0641\u0631\u0627\u0621 \u0627\u0644\u0647\u062f\u0627\u064a\u0629 | Nasr City, Cairo, Egypt",
-"posted": "2026-12-03",
-"posted_text": "2026-12-03",
-"url": "https://eg.linkedin.com/jobs/view/information-technology-manager-at-sufaraa-alhedayaa-association-%D8%B3%D9%81%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9-4498262882",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4498227641",
-"title": "Graduate Recruitment Analyst",
-"loc": "Canonical | Cairo, Cairo, Egypt",
-"posted": "2026-12-03",
-"posted_text": "2026-12-03",
-"url": "https://eg.linkedin.com/jobs/view/graduate-recruitment-analyst-at-canonical-4498227641",
-"info": "",
-"req": "Yrs: entry level | Lang: English | Level: Entry level | Degree: bachelors; masters; degree in a organisational psychology",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
+"langs": "English, Arabic (preferred)",
 "langs_req": "English",
-"excerpt": "Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring. Develop relationships with global stakeholders through observing and supporting their hiring activity. Contribute to process and automation ideas to drive continuous improvement. Learn",
+"excerpt": "Recent graduate with a bachelor\u2019s degree in Business, Marketing, Real Estate, Economics, or a related field. Strong communication and interpersonal skills, with the ability to interact professionally with clients and colleagues. Basic proficiency in MS Office (Word, Excel, PowerPoint) and comfort working with digital tools and o",
 "req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Entry level",
-"deg": "bachelors; masters; degree in a organisational psychology",
+"req_via": "page",
+"deg": "bachelor; degree in business, marketing, real estate, economics, or a",
 "grad": "",
 "entry": true,
 "prio": "3",
@@ -170,118 +81,24 @@
 },
 {
 "src": "LinkedIn",
-"key": "4488516475",
-"title": "Junior Control and Automation Engineer",
-"loc": "Guardian Industries | 10th of Ramadan, Sharkia, Egypt",
-"posted": "2026-12-03",
-"posted_text": "2026-12-03",
-"url": "https://eg.linkedin.com/jobs/view/junior-control-and-automation-engineer-at-guardian-industries-4488516475",
+"key": "4495787689",
+"title": "Junior IT Infrastructure Presales Engineer",
+"loc": "EliteVAD | Cairo, Egypt",
+"posted": "2026-12-04",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/junior-it-infrastructure-presales-engineer-at-elitevad-4495787689",
 "info": "",
-"req": "Yrs: entry level | Lang: English | Degree: bachelor's; degree in electrical engineering, control, automation, mecha",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "(Basic Qualifications) Bachelor's degree in Electrical Engineering, Control, Automation, Mechatronics, Electronics, or a related discipline. Fresh graduate or up to two years of relevant industrial experience. Graduation project, internship, or practical training involving PLCs, SCADA, automation, instrumentation, calibration, o",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor's; degree in electrical engineering, control, automation, mecha",
-"grad": "",
-"entry": true,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4498221942",
-"title": "ETIC, Risk & Assurance - Associate",
-"loc": "PwC | Cairo, Cairo, Egypt",
-"posted": "2026-12-03",
-"posted_text": "2026-12-03",
-"url": "https://eg.linkedin.com/jobs/view/etic-risk-assurance-associate-at-pwc-4498221942",
-"info": "",
-"req": "Yrs: not stated | Lang: English, German (preferred) | Degree: bachelor; degree in information systems, computer science, engineering",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English, German (preferred)",
-"langs_req": "English",
-"excerpt": "& Qualifications Bachelor\u2019s degree in Information Systems, Computer Science, Engineering, or related field. Strong analytical, communication, and organizational skills. Fluency in English (written and spoken) is mandatory . German Speaking is a plus. Interest in IT audit, cybersecurity and risk assurance. Ability to work in a fa",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor; degree in information systems, computer science, engineering",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4472655704",
-"title": "Analytics & Insights Manager",
-"loc": "Procter & Gamble | Cairo, Cairo, Egypt",
-"posted": "2026-12-03",
-"posted_text": "2026-12-03",
-"url": "https://eg.linkedin.com/jobs/view/analytics-insights-manager-at-procter-gamble-4472655704",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
+"req": "Yrs: 0-2 yrs | Level: Entry level | Degree: bachelor's; degree in computer engineering, computer science, informatio",
+"yrs": "0-2 yrs",
+"yrs_min": 0,
+"yrs_hi": 2,
 "langs": "",
 "langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4498248274",
-"title": "Fresh Collection Officer (Excellent English)",
-"loc": "EgyBell | Qesm El Maadi, Cairo, Egypt",
-"posted": "2026-12-03",
-"posted_text": "2026-12-03",
-"url": "https://eg.linkedin.com/jobs/view/fresh-collection-officer-excellent-english-at-egybell-4498248274",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4497699950",
-"title": "Junior HSE Engineer",
-"loc": "QHSSE PLATFORM | Cairo, Egypt",
-"posted": "2026-12-03",
-"posted_text": "2026-12-03",
-"url": "https://eg.linkedin.com/jobs/view/junior-hse-engineer-at-qhsse-platform-4497699950",
-"info": "",
-"req": "Yrs: entry level | Level: Entry level",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "Start your HSE career with QHSSE PLATFORM. We are hiring a Junior HSE Engineer in Egypt for a full-time, on-site role. Fresh graduates and candidates with up to two years of HSE experience are welcome. About QHSSE PLATFORM We provide HSE consultancy, inspections, risk management, training and technology-supported servi",
+"excerpt": ". As part of our growing technical team, we are looking for a motivated and technically inclined Junior IT Infrastructure Presales Engineer to support our presales operations in Egypt. Role Overview The Junior IT Infrastructure Presales Engineer will support the design, development, and positioning of enterprise IT infrastructur",
 "req_status": "ok",
 "req_via": "linkedin guest page",
 "level": "Entry level",
-"deg": "",
+"deg": "bachelor's; degree in computer engineering, computer science, informatio",
 "grad": "",
 "entry": true,
 "prio": "-",
@@ -289,82 +106,110 @@
 "fit_why": "not a target role"
 },
 {
-"src": "Nestle",
-"key": "1445000933",
-"title": "Territory Sales Manager - SA",
-"loc": "Adelaide, SA, AU, 5000",
+"src": "LinkedIn",
+"key": "4498519378",
+"title": "Material Process Delivery - Specialist",
+"loc": "Procter & Gamble Egypt | 6th of October, Cairo, Egypt",
 "posted": "2026-12-04",
-"posted_text": "Dec 4, 2026",
-"url": "https://jobdetails.nestle.com/job/Adelaide-Territory-Sales-Manager-SA-SA-5000/1445000933/",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/material-process-delivery-specialist-at-procter-gamble-egypt-4498519378",
 "info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1444986533",
-"title": "Quality Technician\uff08\u5cf6\u7530\u5de5\u5834 QA\uff09",
-"loc": "SHIMADA, JP, 427-0012",
-"posted": "2026-12-04",
-"posted_text": "Dec 4, 2026",
-"url": "https://jobdetails.nestle.com/job/SHIMADA-Quality-Technician%EF%BC%88%E5%B3%B6%E7%94%B0%E5%B7%A5%E5%A0%B4-QA%EF%BC%89-427-0012/1444986533/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1434910633",
-"title": "Stage Business Analyste web F/H",
-"loc": "Paris, FR, 75015",
-"posted": "2026-12-04",
-"posted_text": "Dec 4, 2026",
-"url": "https://jobdetails.nestle.com/job/Paris-Stage-Business-Analyste-web-FH-75015/1434910633/",
-"info": "",
-"req": "Yrs: not stated",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "Passer au contenu principal Visualiser le profil Identifiant de l\u2019employ\u00e9 Visualiser le profil Identifiant de l\u2019employ\u00e9 Visualiser le profil Identifiant de l\u2019employ\u00e9 Rechercher par mot-cl\u00e9 Rechercher par lieu Afficher plus d\u2019options Chargement... M\u00e9tier Tout Soci\u00e9t\u00e9 Tout Ville Tout Pays/R\u00e9gion Tout S\u00e9lectionnez la fr\u00e9q",
+"req": "Yrs: 0-3 yrs | Lang: English | Degree: bachelor",
+"yrs": "0-3 yrs",
+"yrs_min": 0,
+"yrs_hi": 3,
+"langs": "English",
+"langs_req": "English",
+"excerpt": "that our products need to meet. Responsibilities Supports the execution of all initiatives in the site and owns and leads start up and validation of all roll out lines and simpler process changes. Support for technical learning plan, execution and data gathering. Owner for Validation System across module. Provide plant saving id",
 "req_status": "ok",
 "req_via": "page",
-"deg": "",
+"deg": "bachelor",
 "grad": "",
 "entry": false,
-"prio": "2",
-"fit_draft": "X",
-"fit_why": "location is Paris, FR, 75015 (not Egypt or remote)"
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
 },
 {
 "src": "Nestle",
-"key": "1439822933",
-"title": "Field Sales Representative - Arlington, TX",
+"key": "1454867733",
+"title": "Pasante de Brand Experience",
+"loc": "Quito, EC, 17-03-4574",
+"posted": "2026-12-04",
+"posted_text": "Dec 4, 2026",
+"url": "https://jobdetails.nestle.com/job/Quito-Pasante-de-Brand-Experience-17-03-4574/1454867733/",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1454865833",
+"title": "US Retirement Specialist",
 "loc": "Solon, OH, US, 44139",
 "posted": "2026-12-04",
 "posted_text": "Dec 4, 2026",
-"url": "https://jobdetails.nestle.com/job/Solon-Field-Sales-Representative-Arlington%2C-TX-OH-44139/1439822933/",
+"url": "https://jobdetails.nestle.com/job/Solon-US-Retirement-Specialist-OH-44139/1454865833/",
+"info": "",
+"req": "Yrs: 1+ yrs (preferred) | Degree: diploma; bachelor",
+"yrs": "1+ yrs (preferred)",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "to internal teams Process and update pension cases in ServiceNow, ensuring timely responses, accurate documentation, and appropriate case routing. Execute assigned pension controls and compliance activities such as SOBN, audits, stale dated checks, Penchecks forceouts Support assigned employee data monitoring and updates (i.e. I",
+"req_status": "ok",
+"req_via": "page",
+"deg": "diploma; bachelor",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1454934333",
+"title": "Technical Stockroom Supervisor",
+"loc": "Cleveland, OH, US, 44113",
+"posted": "2026-12-04",
+"posted_text": "Dec 4, 2026",
+"url": "https://jobdetails.nestle.com/job/Cleveland-Technical-Stockroom-Supervisor-OH-44113/1454934333/",
+"info": "",
+"req": "Yrs: not stated | Degree: master",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": ". Maintain storeroom 5S, access controls, safe storage, hygiene, OEM and environmental requirements. Lead Technical Stores Work Group activities, standards, procedures and continuous-improvement actions. Use SAP/CMMS to complete and monitor required Technical Stores transactions and ordered-parts visibility. Partner with Technic",
+"req_status": "ok",
+"req_via": "page",
+"deg": "master",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1445092933",
+"title": "Trade Marketing Executive",
+"loc": "PETALING JAYA, MY, 47810",
+"posted": "2026-12-04",
+"posted_text": "Dec 4, 2026",
+"url": "https://jobdetails.nestle.com/job/PETALING-JAYA-Trade-Marketing-Executive-47810/1445092933/",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -381,12 +226,12 @@
 },
 {
 "src": "Nestle",
-"key": "1441548133",
-"title": "Vendedor",
-"loc": "Cuautitl\u00e1n EDO MEX, MX",
+"key": "1454947233",
+"title": "Sanitation Technician -Day Shift",
+"loc": "Savannah, GA, US, 31408",
 "posted": "2026-12-04",
 "posted_text": "Dec 4, 2026",
-"url": "https://jobdetails.nestle.com/job/Cuautitl%C3%A1n-EDO-MEX-Vendedor/1441548133/",
+"url": "https://jobdetails.nestle.com/job/Savannah-Sanitation-Technician-Day-Shift-GA-31408/1454947233/",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -403,12 +248,12 @@
 },
 {
 "src": "Nestle",
-"key": "1254524201",
-"title": "Process Operator Nutrition",
-"loc": "NUNSPEET, NL",
+"key": "1454841633",
+"title": "Retail Sales Assistant - Central London",
+"loc": "London, GB, WC2E 8NL",
 "posted": "2026-12-04",
 "posted_text": "Dec 4, 2026",
-"url": "https://jobdetails.nestle.com/job/NUNSPEET-Process-Operator-Nutrition/1254524201/",
+"url": "https://jobdetails.nestle.com/job/London-Retail-Sales-Assistant-Central-London-WC2E-8NL/1454841633/",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -425,12 +270,12 @@
 },
 {
 "src": "Nestle",
-"key": "1160674301",
-"title": "Stagiaire Pr\u00e9-HES - Food Technology (Youth)",
-"loc": "La Tour-de-Peilz, CH",
+"key": "1445438633",
+"title": "Field Sales Representative - Houston, TX",
+"loc": "Solon, OH, US, 44139",
 "posted": "2026-12-04",
 "posted_text": "Dec 4, 2026",
-"url": "https://jobdetails.nestle.com/job/La-Tour-de-Peilz-Stagiaire-Pr%C3%A9-HES-Food-Technology-%28Youth%29/1160674301/",
+"url": "https://jobdetails.nestle.com/job/Solon-Field-Sales-Representative-Houston%2C-TX-OH-44139/1445438633/",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -447,12 +292,12 @@
 },
 {
 "src": "Nestle",
-"key": "1042604501",
-"title": "Jovem Aprendiz | Nespresso | Recife/PE",
-"loc": "Recife, PE, BR, 51110-160",
+"key": "1454912933",
+"title": "Territory Sales Manager, Veterinary Channel - Vancouver Island",
+"loc": "Calgary, CA",
 "posted": "2026-12-04",
 "posted_text": "Dec 4, 2026",
-"url": "https://jobdetails.nestle.com/job/Recife-Jovem-Aprendiz-Nespresso-RecifePE-PE-51110-160/1042604501/",
+"url": "https://jobdetails.nestle.com/job/Calgary-Territory-Sales-Manager%2C-Veterinary-Channel-Vancouver-Island-AB/1454912933/",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -471,11 +316,11 @@
 "health": [
 {
 "source": "Amazon",
-"jobs_read": 90,
+"jobs_read": 89,
 "errors": [],
-"note": "90 Egypt jobs reported",
+"note": "89 Egypt jobs reported",
 "status": "OK",
-"seconds": 2.2
+"seconds": 2.5
 },
 {
 "source": "Capgemini",
@@ -483,7 +328,7 @@
 "errors": [],
 "note": "105 jobs reported (kept the junior-style ones)",
 "status": "OK",
-"seconds": 4.4
+"seconds": 4.9
 },
 {
 "source": "Orascom",
@@ -491,7 +336,7 @@
 "errors": [],
 "note": "11 jobs total",
 "status": "OK",
-"seconds": 1.6
+"seconds": 1.7
 },
 {
 "source": "Oracle (eeho)",
@@ -499,7 +344,7 @@
 "errors": [],
 "note": "20 jobs total",
 "status": "OK",
-"seconds": 1.9
+"seconds": 2.1
 },
 {
 "source": "Vodafone",
@@ -507,7 +352,7 @@
 "errors": [],
 "note": "count 35",
 "status": "OK",
-"seconds": 6.4
+"seconds": 6.7
 },
 {
 "source": "Microsoft",
@@ -519,7 +364,7 @@
 ],
 "note": "",
 "status": "UNREADABLE",
-"seconds": 0.7
+"seconds": 1.1
 },
 {
 "source": "valU",
@@ -527,7 +372,7 @@
 "errors": [],
 "note": "9 total",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.3
 },
 {
 "source": "Canonical",
@@ -535,7 +380,7 @@
 "errors": [],
 "note": "318 jobs on the board",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Careem",
@@ -547,11 +392,11 @@
 },
 {
 "source": "e& (Etisalat Misr)",
-"jobs_read": 99,
+"jobs_read": 124,
 "errors": [],
 "note": "25 taleo rows",
 "status": "OK",
-"seconds": 24.8
+"seconds": 25.0
 },
 {
 "source": "PwC ETIC",
@@ -559,7 +404,7 @@
 "errors": [],
 "note": "workday cards",
 "status": "OK",
-"seconds": 19.8
+"seconds": 20.0
 },
 {
 "source": "Valeo",
@@ -567,7 +412,7 @@
 "errors": [],
 "note": "workday cards",
 "status": "OK",
-"seconds": 9.8
+"seconds": 9.9
 },
 {
 "source": "Deloitte",
@@ -575,7 +420,7 @@
 "errors": [],
 "note": "deloitte cards",
 "status": "OK",
-"seconds": 87.9
+"seconds": 89.0
 },
 {
 "source": "Deloitte",
@@ -583,7 +428,7 @@
 "errors": [],
 "note": "deloitte cards",
 "status": "OK (has jobs now)",
-"seconds": 97.6
+"seconds": 99.1
 },
 {
 "source": "Nestle",
@@ -591,9 +436,9 @@
 "errors": [],
 "note": "10 rows",
 "status": "OK",
-"seconds": 40.8,
-"req_read": 1,
-"req_tried": 1
+"seconds": 41.1,
+"req_read": 2,
+"req_tried": 2
 },
 {
 "source": "SAP",
@@ -601,7 +446,7 @@
 "errors": [],
 "note": "1 rows",
 "status": "OK (has jobs now)",
-"seconds": 11.5
+"seconds": 11.8
 },
 {
 "source": "Orange Business",
@@ -609,7 +454,7 @@
 "errors": [],
 "note": "orange cards",
 "status": "OK",
-"seconds": 59.1
+"seconds": 59.9
 },
 {
 "source": "P&G",
@@ -617,7 +462,7 @@
 "errors": [],
 "note": "pg cards",
 "status": "OK",
-"seconds": 10.3
+"seconds": 11.0
 },
 {
 "source": "Talabat",
@@ -625,7 +470,7 @@
 "errors": [],
 "note": "21 tiles on the page",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 10.0
 },
 {
 "source": "Odoo",
@@ -633,7 +478,7 @@
 "errors": [],
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "status": "OK (has jobs now)",
-"seconds": 59.7
+"seconds": 60.0
 },
 {
 "source": "Canonical (page check)",
@@ -641,23 +486,23 @@
 "errors": [],
 "note": "317 titles on the page",
 "status": "OK",
-"seconds": 10.7
+"seconds": 11.5
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "593 Dell jobs worldwide, 0 in Egypt",
+"note": "608 Dell jobs worldwide, 0 in Egypt",
 "status": "OK",
-"seconds": 1.4
+"seconds": 3.5
 },
 {
 "source": "IBM",
-"jobs_read": 19,
+"jobs_read": 18,
 "errors": [],
 "note": "ibm list loaded",
 "status": "OK",
-"seconds": 10.6
+"seconds": 10.4
 },
 {
 "source": "Mastercard",
@@ -665,7 +510,7 @@
 "errors": [],
 "note": "mastercard cards",
 "status": "OK (has jobs now)",
-"seconds": 11.2
+"seconds": 11.6
 },
 {
 "source": "Unilever Egypt",
@@ -673,7 +518,7 @@
 "errors": [],
 "note": "unilever cards",
 "status": "OK (has jobs now)",
-"seconds": 10.1
+"seconds": 10.2
 },
 {
 "source": "Accenture",
@@ -681,7 +526,7 @@
 "errors": [],
 "note": "accenture cards (5 own links)",
 "status": "OK (has jobs now)",
-"seconds": 9.9
+"seconds": 11.0
 },
 {
 "source": "Google",
@@ -689,7 +534,7 @@
 "errors": [],
 "note": "0 jobs matched",
 "status": "OK",
-"seconds": 9.6
+"seconds": 9.7
 },
 {
 "source": "Noon",
@@ -697,7 +542,7 @@
 "errors": [],
 "note": "noon cards",
 "status": "OK",
-"seconds": 30.6
+"seconds": 30.4
 },
 {
 "source": "Vezeeta",
@@ -705,7 +550,7 @@
 "errors": [],
 "note": "vezeeta rows",
 "status": "OK (has jobs now)",
-"seconds": 11.2
+"seconds": 11.4
 },
 {
 "source": "MNT-Halan",
@@ -713,7 +558,7 @@
 "errors": [],
 "note": "halan cards",
 "status": "OK",
-"seconds": 10.0
+"seconds": 10.2
 },
 {
 "source": "Fawry",
@@ -721,7 +566,7 @@
 "errors": [],
 "note": "fawry rows",
 "status": "OK (has jobs now)",
-"seconds": 12.1
+"seconds": 12.7
 },
 {
 "source": "Vertextech",
@@ -737,7 +582,7 @@
 "errors": [],
 "note": "rabbit rows",
 "status": "OK (has jobs now)",
-"seconds": 10.7
+"seconds": 11.3
 },
 {
 "source": "Luciq",
@@ -745,7 +590,7 @@
 "errors": [],
 "note": "luciq lines (2 with their own link)",
 "status": "OK (has jobs now)",
-"seconds": 9.7
+"seconds": 9.8
 },
 {
 "source": "PayTabs",
@@ -753,7 +598,7 @@
 "errors": [],
 "note": "paytabs vacancies",
 "status": "OK (has jobs now)",
-"seconds": 13.5
+"seconds": 11.5
 },
 {
 "source": "Buckhill",
@@ -773,9 +618,9 @@
 },
 {
 "source": "LinkedIn: ai product 24h",
-"jobs_read": 8,
+"jobs_read": 6,
 "errors": [],
-"note": "title: Ai Product Jobs in Egypt (8 Open Roles) | LinkedIn",
+"note": "title: Ai Product Jobs in Egypt (6 Open Roles) | LinkedIn",
 "status": "OK (has jobs now)",
 "seconds": 15.1
 },
@@ -783,7 +628,7 @@
 "source": "LinkedIn: product owner week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Product Owner Jobs in Egypt (122 Open Roles) | Lin",
+"note": "title: Product Owner Jobs in Egypt (121 Open Roles) | Lin",
 "status": "OK (has jobs now)",
 "seconds": 15.7
 },
@@ -799,23 +644,23 @@
 "source": "LinkedIn: business analyst week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Business Analyst Jobs in Egypt (438 Open Roles) | ",
+"note": "title: Business Analyst Jobs in Egypt (436 Open Roles) | ",
 "status": "OK (has jobs now)",
-"seconds": 15.7
+"seconds": 15.8
 },
 {
 "source": "LinkedIn: odoo erp week",
-"jobs_read": 59,
+"jobs_read": 60,
 "errors": [],
 "note": "title: Odoo Erp Jobs in Egypt (89 Open Roles) | LinkedIn",
 "status": "OK (has jobs now)",
-"seconds": 15.1
+"seconds": 15.7
 },
 {
 "source": "LinkedIn: graduate program week",
 "jobs_read": 59,
 "errors": [],
-"note": "title: Graduate Program Jobs in Egypt (308 Open Roles) | ",
+"note": "title: Graduate Program Jobs in Egypt (313 Open Roles) | ",
 "status": "OK (has jobs now)",
 "seconds": 15.8
 }

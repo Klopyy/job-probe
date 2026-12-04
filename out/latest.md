@@ -1,6 +1,6 @@
-# Scan output 2026-12-04 02:22 UTC (normal)
+# Scan output 2026-12-04 11:57 UTC (normal)
 
-New jobs after the cheap rules: 20. Dropped by the rules (listed in dropped.txt): 5. Sources read: 43. Problems: 2.
+New jobs after the cheap rules: 13. Dropped by the rules (listed in dropped.txt): 3. Sources read: 43. Problems: 2.
 
 ## Sources with problems (say so in the report)
 
@@ -11,36 +11,29 @@ New jobs after the cheap rules: 20. Dropped by the rules (listed in dropped.txt)
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Proc Op Excellence Assoc Analyst | PepsiCo / New Cairo, Cairo, Egypt | 2026-11-29 | X requires Spanish, Turkish, French | Yrs: 2-4 yrs / Lang: English, Spanish, Turkish, French, German (preferred) / Level: Not Applicable | https://eg.linkedin.com/jobs/view/proc-op-excellence-assoc-analyst-at-pepsico-4494286703 |
-| LinkedIn | Instock Manager, Strategic Initiatives, MENA | Amazon / Cairo, Cairo, Egypt | 2026-12-01 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/instock-manager-strategic-initiatives-mena-at-amazon-4488849819 |
-| LinkedIn | Voice AI Engineer | Accelon Health / Cairo, Egypt | 2026-12-03 | - not a target role | Yrs: 3-6 yrs / Level: Entry level | https://eg.linkedin.com/jobs/view/voice-ai-engineer-at-accelon-health-4498261761 |
-| LinkedIn | Scrum Master / Delivery Manager | The HR Game / Nasr City, Cairo, Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/scrum-master-delivery-manager-at-the-hr-game-4498198938 |
-| LinkedIn | MEA EPM Manager, Chocolate | Mars / Cairo, Cairo, Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/mea-epm-manager-chocolate-at-mars-4497363063 |
-| LinkedIn | Information Technology Manager | Sufaraa Alhedayaa Association - سفراء الهداية / Nasr City, C | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/information-technology-manager-at-sufaraa-alhedayaa-association-%D8%B3%D9%81%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9-4498262882 |
-| LinkedIn | Graduate Recruitment Analyst | Canonical / Cairo, Cairo, Egypt | 2026-12-03 | B years ok, priority 3 role | Yrs: entry level / Lang: English / Level: Entry level / Degree: bachelors; masters; degree in a organisational psychology | https://eg.linkedin.com/jobs/view/graduate-recruitment-analyst-at-canonical-4498227641 |
-| LinkedIn | Junior Control and Automation Engineer | Guardian Industries / 10th of Ramadan, Sharkia, Egypt | 2026-12-03 | - not a target role | Yrs: entry level / Lang: English / Degree: bachelor's; degree in electrical engineering, control, automation, mecha | https://eg.linkedin.com/jobs/view/junior-control-and-automation-engineer-at-guardian-industries-4488516475 |
-| LinkedIn | ETIC, Risk & Assurance - Associate | PwC / Cairo, Cairo, Egypt | 2026-12-03 | - not a target role | Yrs: not stated / Lang: English, German (preferred) / Degree: bachelor; degree in information systems, computer science, engineering | https://eg.linkedin.com/jobs/view/etic-risk-assurance-associate-at-pwc-4498221942 |
-| LinkedIn | Analytics & Insights Manager | Procter & Gamble / Cairo, Cairo, Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/analytics-insights-manager-at-procter-gamble-4472655704 |
-| LinkedIn | Fresh Collection Officer (Excellent English) | EgyBell / Qesm El Maadi, Cairo, Egypt | 2026-12-03 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/fresh-collection-officer-excellent-english-at-egybell-4498248274 |
-| LinkedIn | Junior HSE Engineer | QHSSE PLATFORM / Cairo, Egypt | 2026-12-03 | - not a target role | Yrs: entry level / Level: Entry level | https://eg.linkedin.com/jobs/view/junior-hse-engineer-at-qhsse-platform-4497699950 |
-| Nestle | Territory Sales Manager - SA | Adelaide, SA, AU, 5000 | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Adelaide-Territory-Sales-Manager-SA-SA-5000/1445000933/ |
-| Nestle | Quality Technician（島田工場 QA） | SHIMADA, JP, 427-0012 | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/SHIMADA-Quality-Technician%EF%BC%88%E5%B3%B6%E7%94%B0%E5%B7%A5%E5%A0%B4-QA%EF%BC%89-427-0012/1444986533/ |
-| Nestle | Stage Business Analyste web F/H | Paris, FR, 75015 | 2026-12-04 | X location is Paris, FR, 75015 (not Egypt or remote) | Yrs: not stated | https://jobdetails.nestle.com/job/Paris-Stage-Business-Analyste-web-FH-75015/1434910633/ |
-| Nestle | Field Sales Representative - Arlington, TX | Solon, OH, US, 44139 | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Solon-Field-Sales-Representative-Arlington%2C-TX-OH-44139/1439822933/ |
-| Nestle | Vendedor | Cuautitlán EDO MEX, MX | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Cuautitl%C3%A1n-EDO-MEX-Vendedor/1441548133/ |
-| Nestle | Process Operator Nutrition | NUNSPEET, NL | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/NUNSPEET-Process-Operator-Nutrition/1254524201/ |
-| Nestle | Stagiaire Pré-HES - Food Technology (Youth) | La Tour-de-Peilz, CH | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/La-Tour-de-Peilz-Stagiaire-Pr%C3%A9-HES-Food-Technology-%28Youth%29/1160674301/ |
-| Nestle | Jovem Aprendiz / Nespresso / Recife/PE | Recife, PE, BR, 51110-160 | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Recife-Jovem-Aprendiz-Nespresso-RecifePE-PE-51110-160/1042604501/ |
+| LinkedIn | Requirements and Configuration Engineer | Alstom / Cairo, Cairo, Egypt | 2026-12-04 | - not a target role | Yrs: 1-3 yrs / Level: Not Applicable / Degree: bsc; degree in engineering | https://eg.linkedin.com/jobs/view/requirements-and-configuration-engineer-at-alstom-4490454969 |
+| LinkedIn | Specialist - Planning | Arab Business Machine / Cairo, Cairo, Egypt | 2026-12-04 | - not a target role | Yrs: 3-4 yrs / Level: Not Applicable / Degree: bachelor; degree in business administration, economics or any other re | https://eg.linkedin.com/jobs/view/specialist-planning-at-arab-business-machine-4462535323 |
+| LinkedIn | Fresh Graduate Program | EgyProperty / New Cairo, Cairo, Egypt | 2026-12-04 | B years ok, priority 3 role | Yrs: entry level / Lang: English, Arabic (preferred) / Degree: bachelor; degree in business, marketing, real estate, economics, or a | https://eg.linkedin.com/jobs/view/fresh-graduate-program-at-egyproperty-4498522395 |
+| LinkedIn | Junior IT Infrastructure Presales Engineer | EliteVAD / Cairo, Egypt | 2026-12-04 | - not a target role | Yrs: 0-2 yrs / Level: Entry level / Degree: bachelor's; degree in computer engineering, computer science, informatio | https://eg.linkedin.com/jobs/view/junior-it-infrastructure-presales-engineer-at-elitevad-4495787689 |
+| LinkedIn | Material Process Delivery - Specialist | Procter & Gamble Egypt / 6th of October, Cairo, Egypt | 2026-12-04 | - not a target role | Yrs: 0-3 yrs / Lang: English / Degree: bachelor | https://eg.linkedin.com/jobs/view/material-process-delivery-specialist-at-procter-gamble-egypt-4498519378 |
+| Nestle | Pasante de Brand Experience | Quito, EC, 17-03-4574 | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Quito-Pasante-de-Brand-Experience-17-03-4574/1454867733/ |
+| Nestle | US Retirement Specialist | Solon, OH, US, 44139 | 2026-12-04 | - not a target role | Yrs: 1+ yrs (preferred) / Degree: diploma; bachelor | https://jobdetails.nestle.com/job/Solon-US-Retirement-Specialist-OH-44139/1454865833/ |
+| Nestle | Technical Stockroom Supervisor | Cleveland, OH, US, 44113 | 2026-12-04 | - not a target role | Yrs: not stated / Degree: master | https://jobdetails.nestle.com/job/Cleveland-Technical-Stockroom-Supervisor-OH-44113/1454934333/ |
+| Nestle | Trade Marketing Executive | PETALING JAYA, MY, 47810 | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/PETALING-JAYA-Trade-Marketing-Executive-47810/1445092933/ |
+| Nestle | Sanitation Technician -Day Shift | Savannah, GA, US, 31408 | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Savannah-Sanitation-Technician-Day-Shift-GA-31408/1454947233/ |
+| Nestle | Retail Sales Assistant - Central London | London, GB, WC2E 8NL | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/London-Retail-Sales-Assistant-Central-London-WC2E-8NL/1454841633/ |
+| Nestle | Field Sales Representative - Houston, TX | Solon, OH, US, 44139 | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Solon-Field-Sales-Representative-Houston%2C-TX-OH-44139/1445438633/ |
+| Nestle | Territory Sales Manager, Veterinary Channel - Vancouver Island | Calgary, CA | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Calgary-Territory-Sales-Manager%2C-Veterinary-Channel-Vancouver-Island-AB/1454912933/ |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | Proc Op Excellence Assoc Analyst: University graduate in Business/Engineering degree At least 2-4 years of experience Procurement E2E process background Analytical and Reporting skills Good interpersonal skills (needs to be able to build relationships with suppliers / stakeholders on a regular basis) ERP (SAP / ARIBA) experience Good knowledge of MS office apps 
-- LinkedIn | Voice AI Engineer: into practical, dependable solutions. What You Will Work On - Build end-to-end conversational Voice AI systems, connecting speech recognition, language models, dialogue management, and speech generation. - Develop and integrate ASR and TTS pipelines, improving speech recognition accuracy, voice quality, and response speed. - Bui
-- LinkedIn | Graduate Recruitment Analyst: Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring. Develop relationships with global stakeholders through observing and supporting their hiring activity. Contribute to process and automation ideas to drive continuous improvement. Learn
-- LinkedIn | Junior Control and Automation Engineer: (Basic Qualifications) Bachelor's degree in Electrical Engineering, Control, Automation, Mechatronics, Electronics, or a related discipline. Fresh graduate or up to two years of relevant industrial experience. Graduation project, internship, or practical training involving PLCs, SCADA, automation, instrumentation, calibration, o
-- LinkedIn | ETIC, Risk & Assurance - Associate: & Qualifications Bachelor’s degree in Information Systems, Computer Science, Engineering, or related field. Strong analytical, communication, and organizational skills. Fluency in English (written and spoken) is mandatory . German Speaking is a plus. Interest in IT audit, cybersecurity and risk assurance. Ability to work in a fa
-- LinkedIn | Junior HSE Engineer: Start your HSE career with QHSSE PLATFORM. We are hiring a Junior HSE Engineer in Egypt for a full-time, on-site role. Fresh graduates and candidates with up to two years of HSE experience are welcome. About QHSSE PLATFORM We provide HSE consultancy, inspections, risk management, training and technology-supported servi
-- Nestle | Stage Business Analyste web F/H: Passer au contenu principal Visualiser le profil Identifiant de l’employé Visualiser le profil Identifiant de l’employé Visualiser le profil Identifiant de l’employé Rechercher par mot-clé Rechercher par lieu Afficher plus d’options Chargement... Métier Tout Société Tout Ville Tout Pays/Région Tout Sélectionnez la fréq
+- LinkedIn | Requirements and Configuration Engineer: and Configuration Engineer in Cairo we’re looking for? Your future role Take on a new challenge and apply your Requirements and Configuration expertise in a new cutting-edge field. You’ll work alongside passionate, motivated and dedicated teammates. you will support the process spanning for the entire life cycle of one or many p
+- LinkedIn | Specialist - Planning: Education Bachelor’s degree in Business Administration, Economics or any other related field Experience Requirements Minimum 3–4 years of relevant experience in Supply and Demand Planning. Strong Demand Planning experience, including volume management and a good understanding of distribution channels in Egypt. Experience in Supp
+- LinkedIn | Fresh Graduate Program: Recent graduate with a bachelor’s degree in Business, Marketing, Real Estate, Economics, or a related field. Strong communication and interpersonal skills, with the ability to interact professionally with clients and colleagues. Basic proficiency in MS Office (Word, Excel, PowerPoint) and comfort working with digital tools and o
+- LinkedIn | Junior IT Infrastructure Presales Engineer: . As part of our growing technical team, we are looking for a motivated and technically inclined Junior IT Infrastructure Presales Engineer to support our presales operations in Egypt. Role Overview The Junior IT Infrastructure Presales Engineer will support the design, development, and positioning of enterprise IT infrastructur
+- LinkedIn | Material Process Delivery - Specialist: that our products need to meet. Responsibilities Supports the execution of all initiatives in the site and owns and leads start up and validation of all roll out lines and simpler process changes. Support for technical learning plan, execution and data gathering. Owner for Validation System across module. Provide plant saving id
+- Nestle | US Retirement Specialist: to internal teams Process and update pension cases in ServiceNow, ensuring timely responses, accurate documentation, and appropriate case routing. Execute assigned pension controls and compliance activities such as SOBN, audits, stale dated checks, Penchecks forceouts Support assigned employee data monitoring and updates (i.e. I
+- Nestle | Technical Stockroom Supervisor: . Maintain storeroom 5S, access controls, safe storage, hygiene, OEM and environmental requirements. Lead Technical Stores Work Group activities, standards, procedures and continuous-improvement actions. Use SAP/CMMS to complete and monitor required Technical Stores transactions and ordered-parts visibility. Partner with Technic
 
 ## Requirements read rate
 
@@ -51,7 +44,7 @@ Sources where fewer than half were readable (requirements not verified, open the
 
 | Source | Status | Jobs read | Requirements read | Note |
 |---|---|---|---|---|
-| Amazon | OK | 90 | - | 90 Egypt jobs reported |
+| Amazon | OK | 89 | - | 89 Egypt jobs reported |
 | Capgemini | OK | 26 | - | 105 jobs reported (kept the junior-style ones) |
 | Orascom | OK | 11 | - | 11 jobs total |
 | Oracle (eeho) | OK | 20 | - | 20 jobs total |
@@ -60,20 +53,20 @@ Sources where fewer than half were readable (requirements not verified, open the
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 289 | - | 318 jobs on the board |
 | Careem | OK | 0 | - | 9 jobs on the board |
-| e& (Etisalat Misr) | OK | 99 | - | 25 taleo rows |
+| e& (Etisalat Misr) | OK | 124 | - | 25 taleo rows |
 | PwC ETIC | OK | 11 | - | workday cards |
 | Valeo | OK | 19 | - | workday cards |
 | Deloitte | OK | 40 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 44 | - | deloitte cards |
-| Nestle | OK | 20 | 1 of 1 | 10 rows |
+| Nestle | OK | 20 | 2 of 2 | 10 rows |
 | SAP | OK (has jobs now) | 1 | - | 1 rows |
 | Orange Business | OK | 45 | - | orange cards |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 5 | - | 21 tiles on the page |
 | Odoo | OK (has jobs now) | 8 | - | odoo cards (Egypt or remote or EMEA only) |
 | Canonical (page check) | OK | 317 | - | 317 titles on the page |
-| Dell Technologies | OK | 0 | - | 593 Dell jobs worldwide, 0 in Egypt |
-| IBM | OK | 19 | - | ibm list loaded |
+| Dell Technologies | OK | 0 | - | 608 Dell jobs worldwide, 0 in Egypt |
+| IBM | OK | 18 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 2 | - | mastercard cards |
 | Unilever Egypt | OK (has jobs now) | 1 | - | unilever cards |
 | Accenture | OK (has jobs now) | 4 | - | accenture cards (5 own links) |
@@ -88,12 +81,12 @@ Sources where fewer than half were readable (requirements not verified, open the
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
 | LinkedIn: product owner 24h | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
-| LinkedIn: ai product 24h | OK (has jobs now) | 8 | - | title: Ai Product Jobs in Egypt (8 Open Roles) / LinkedIn |
-| LinkedIn: product owner week | OK (has jobs now) | 60 | - | title: Product Owner Jobs in Egypt (122 Open Roles) / Lin |
+| LinkedIn: ai product 24h | OK (has jobs now) | 6 | - | title: Ai Product Jobs in Egypt (6 Open Roles) / LinkedIn |
+| LinkedIn: product owner week | OK (has jobs now) | 60 | - | title: Product Owner Jobs in Egypt (121 Open Roles) / Lin |
 | LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (101 Open Roles) / L |
-| LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (438 Open Roles) /  |
-| LinkedIn: odoo erp week | OK (has jobs now) | 59 | - | title: Odoo Erp Jobs in Egypt (89 Open Roles) / LinkedIn |
-| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (308 Open Roles) /  |
+| LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (436 Open Roles) /  |
+| LinkedIn: odoo erp week | OK (has jobs now) | 60 | - | title: Odoo Erp Jobs in Egypt (89 Open Roles) / LinkedIn |
+| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (313 Open Roles) /  |
 
 ## Known gaps (not readable directly, covered by other tools)
 
