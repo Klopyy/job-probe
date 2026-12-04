@@ -3,7 +3,7 @@
 | Source | Title | Via | Status | Draft fit | Requirements |
 |---|---|---|---|---|---|
 | Capgemini | Associate Service Desk Analyst | page | ok | B no years stated in the posting | Yrs: not stated |
-| LinkedIn | Network Loss Program Manager - Amazon Now (Q- | linkedin guest page | ok | - not a target role | Yrs: 3+ yrs / Lang: English / Level: Mid-Senior level / Degree: bachelor's |
+| LinkedIn | Network Loss Program Manager - Amazon Now (Q- | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English / Level: Mid-Senior level / Degree: bachelor's |
 | LinkedIn | Product Designer II | linkedin guest page | ok | B range 2-4 caps at B | Yrs: 2-4 yrs / Level: Mid-Senior level |
 | Capgemini | Associate PMO | page | ok | - not a target role | Yrs: not stated |
 | Nestle | Tax Associate | page | ok | - not a target role | Yrs: 0-2 yrs / Degree: bachelor's; degree in accounting, finance, or a related field |
@@ -37,8 +37,8 @@
 | Orascom | VDC/ BIM Engineer | api | ok | - not a target role | Yrs: 3-5 yrs / Lang: Arabic, English / Degree: bachelor; degree in engineering professional certification work experi |
 | P&G | Marketing StandOut Winter Internship Summit-  | page | ok | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor; degree in business or engineering egyptian nationals committ |
 | P&G | Supply Chain Manager StandOut Winter Internsh | page | ok | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor |
-| PwC ETIC | 2026 Professional Training Scheme, Finance &  | workday data via browser | ok | - not a target role | Yrs: not stated / Lang: English, Greek |
-| PwC ETIC | Tax - Workforce Off-Cycle Internship (Jan - J | workday data via browser | ok | X location is Singapore (not Egypt or remote) | Yrs: not stated / Degree: degree in business, economics, psychology, sociology, mathem |
+| PwC ETIC | 2026 Professional Training Scheme, Finance &  | api | ok | - not a target role | Yrs: not stated / Lang: English, Greek |
+| PwC ETIC | Tax - Workforce Off-Cycle Internship (Jan - J | api | ok | X location is Singapore (not Egypt or remote) | Yrs: not stated / Degree: degree in business, economics, psychology, sociology, mathem |
 | Vertextech | AI-Native Software Engineer (Full-Stack) | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English |
 | Vertextech | Application Security Engineer/Penetration Tes | page | ok | - not a target role | Yrs: 3 yrs / Lang: English |
 | e& (Etisalat Misr) | CRM Analyst.Loyalty |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
@@ -61,3 +61,9 @@
 - Capgemini: all field names: id, aws_id, brand, contract_type, country_code, country_name, custom_criteria_value, deleted_at, description, description_stripped, education_level, experience_level, hash, indexed_at, location, ref, sbu, source, source_ref, status, title, updated_at, apply_job_url, department, site, professional_communities, import_key, wp_id, wp_url, wp_indexed_at, wp_updated_at, wp_deleted_at, _id
 - Amazon: status 200, fields with text longer than 200 chars: description=2071, description_short=209, preferred_qualifications=578
 - Amazon: all field names: basic_qualifications, business_category, city, company_name, country_code, description, department_cost_center, description_short, display_distance, id, id_icims, is_intern, is_manager, job_category, job_family, job_function_id, job_path, job_schedule_type, location, locations, normalized_location, optional_search_labels, posted_date, preferred_qualifications, primary_search_label, source_system, state, title, university_job, updated_time, url_next_step, team
+
+## e& direct probes
+
+- ersection/ex/jobdetail.ftl?job=260860&lang=en: text 167 chars, rows in html 0, frames ['https://etisalatmisr.taleo.net/error_pages/zone_maintenance_503.html'] | start: Cloud The Oracle Cloud environment is currently unavailable. In the meantime we encourage you to visit www.oracle.com Integrated Cloud Applications & Platform Services
+  requirements read: Yrs: not stated
+- eo.net/careersection/ex/jobsearch.ftl?lang=en: text 167 chars, rows in html 0, frames ['https://etisalatmisr.taleo.net/error_pages/zone_maintenance_503.html'] | start: Cloud The Oracle Cloud environment is currently unavailable. In the meantime we encourage you to visit www.oracle.com Integrated Cloud Applications & Platform Services
