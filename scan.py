@@ -582,7 +582,6 @@ SOURCES = [
     dict(name="Luciq", kind="page", urls=["https://www.luciq.ai/careers"], parser="luciq", min=0, zero_ok=True),
     dict(name="PayTabs", kind="page", urls=["https://ai.paytabs.com/en/career/"], parser="paytabs", min=0, zero_ok=True),
     dict(name="Buckhill", kind="page", urls=["https://www.buckhill.co.uk/about/careers/departments-and-positions#open-positions"], parser="buckhill", min=0, zero_ok=True, buckhill=True),
-    dict(name="LinkedIn: product owner 24h", kind="page", urls=[LI + "keywords=product%20owner&location=Egypt&f_TPR=r86400&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: ai product 24h", kind="page", urls=[LI + "keywords=ai%20product&location=Egypt&f_TPR=r86400&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: product owner week", kind="page", urls=[LI + "keywords=product%20owner&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: product manager week", kind="page", urls=[LI + "keywords=product%20manager&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
@@ -688,6 +687,11 @@ def read_source(src, ctx):
         try:
             if src["kind"] == "http":
                 status, body = http_get(url)
+                for wait in (20, 40, 60):  # rate limited or busy: pause and try again
+                    if status not in (429, 503):
+                        break
+                    time.sleep(wait)
+                    status, body = http_get(url)
                 if status != 200:
                     errors.append("%s on %s" % (status, url[:70]))
                     continue
@@ -861,6 +865,23 @@ def main(mode):
     all_new.sort(key=lambda j: (j["src"], j["posted"] or "0"), reverse=False)
     json.dump(dict(run=stamp, mode=mode, new=all_new, health=health), open("out/latest.json", "w"), indent=0)
     json.dump(health, open("out/health.json", "w"), indent=1)
+    try:  # one line per source per normal run, kept for about a month, so problems can be seen over time
+        if mode == "normal":
+            old_lines = []
+            try:
+                old_lines = open("out/source_log.csv", encoding="utf-8").read().splitlines()
+            except OSError:
+                pass
+            if not old_lines:
+                old_lines = ["run,source,status,jobs_read,why"]
+            for h in health:
+                why = (h["errors"][0] if h.get("errors") else h.get("note", ""))
+                why = re.sub(r"https?://\S+", "", why).replace(",", ";").replace("\n", " ").strip()[:90]
+                old_lines.append("%s,%s,%s,%d,%s" % (stamp, h["source"].replace(",", ";"), h["status"].split(" (")[0].replace(",", ";"), h["jobs_read"], why))
+            keep = [old_lines[0]] + old_lines[1:][-3500:]
+            open("out/source_log.csv", "w", encoding="utf-8").write("\n".join(keep) + "\n")
+    except Exception as e:
+        print("source log failed", repr(e)[:100], flush=True)
     try:
         history = json.load(open("out/history.json"))
     except (OSError, ValueError):
