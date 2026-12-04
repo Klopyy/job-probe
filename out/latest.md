@@ -1,23 +1,26 @@
-# Scan output 2026-12-04 16:40 UTC (normal)
+# Scan output 2026-12-04 17:02 UTC (normal)
 
-New jobs after the cheap rules: 0. Dropped by the rules (listed in dropped.txt): 0. Sources read: 42. Problems: 2.
+New jobs after the cheap rules: 2. Dropped by the rules (listed in dropped.txt): 27. Sources read: 41. Problems: 1.
 
 ## Sources with problems (say so in the report)
 
-- Odoo: UNVERIFIED (0 jobs and nothing on the page confirms the list was read)  odoo cards (Egypt or remote or EMEA only)
-- LinkedIn: ai product 24h: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
+- LinkedIn: product owner week: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
+| Canonical | General Counsel (Office based) | Office Based - London, UK | 2026-11-20 | - not a target role | not read (title not in the target areas) | https://job-boards.greenhouse.io/canonical/jobs/8207840 |
+| Canonical | Project Manager - Ubuntu Embedded Systems (Office-based) | Office Based - Taipei, Taiwan | 2026-11-23 | - not a target role | Yrs: not stated / Lang: English | https://job-boards.greenhouse.io/canonical/jobs/5422728 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
+- Canonical | Project Manager - Ubuntu Embedded Systems (Office-based): entails</span></h2> <ul> <li style="font-weight: 400;"><span style="font-weight: 400;">Managing projects through their complete life cycle and ensuring that the overall goals for both Canonical and the client are met</span></li> <li style="font-weight: 400;"><span style="font-weight: 400;">Successfully delivering engi
 
 ## Requirements read rate
 
-No jobs needed reading this run.
+Requirements were read for 1 of 1 jobs opened (100 percent).
+Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
 
@@ -30,7 +33,7 @@ No jobs needed reading this run.
 | Vodafone | OK | 35 | - | count 35 |
 | Microsoft | OK | 4 | - | count 4 |
 | valU | OK | 9 | - | 9 total |
-| Canonical | OK | 289 | - | 318 jobs on the board |
+| Canonical | OK | 318 | 1 of 1 | 318 jobs on the board |
 | Careem | OK | 0 | - | 9 jobs on the board |
 | e& (Etisalat Misr) | OK | 124 | - | 25 taleo rows |
 | PwC ETIC | OK | 11 | - | workday cards |
@@ -42,7 +45,7 @@ No jobs needed reading this run.
 | Orange Business | OK | 45 | - | orange cards |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 5 | - | 21 tiles on the page |
-| Odoo | UNVERIFIED (0 jobs and nothing on the page confirms the list was read) | 0 | - | odoo cards (Egypt or remote or EMEA only) |
+| Odoo | OK (has jobs now) | 8 | - | odoo cards (Egypt or remote or EMEA only) |
 | Canonical (page check) | OK | 317 | - | 317 titles on the page |
 | Dell Technologies | OK | 0 | - | 611 Dell jobs worldwide, 0 in Egypt |
 | IBM | OK | 18 | - | ibm list loaded |
@@ -59,12 +62,11 @@ No jobs needed reading this run.
 | Luciq | OK (has jobs now) | 5 | - | luciq lines (2 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| LinkedIn: ai product 24h | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
-| LinkedIn: product owner week | OK (has jobs now) | 60 | - | title: Product Owner Jobs in Egypt (120 Open Roles) / Lin |
-| LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (100 Open Roles) / L |
-| LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (424 Open Roles) /  |
+| LinkedIn: product owner week | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
+| LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (99 Open Roles) / Li |
+| LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (422 Open Roles) /  |
 | LinkedIn: odoo erp week | OK (has jobs now) | 60 | - | title: Odoo Erp Jobs in Egypt (86 Open Roles) / LinkedIn |
-| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (312 Open Roles) /  |
+| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (313 Open Roles) /  |
 
 ## Known gaps (not readable directly, covered by other tools)
 
