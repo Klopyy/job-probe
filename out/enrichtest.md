@@ -2,12 +2,12 @@
 
 | Source | Title | Via | Status | Draft fit | Requirements |
 |---|---|---|---|---|---|
+| LinkedIn | Proc Op Excellence Assoc Analyst | page | ok | X requires Spanish, Turkish, French | Yrs: 2-4 yrs / Lang: English, Spanish, Turkish, French, German (preferred) / Level: Not Applicable |
+| LinkedIn | Voice AI Engineer | page | ok | - not a target role | Yrs: 3-6 yrs / Level: Entry level |
+| Nestle | Stage Business Analyste web F/H | page | ok | X location is Paris, FR, 75015 (not Egypt or remote) | Yrs: not stated |
 | Capgemini | Associate Service Desk Analyst | page | ok | B no years stated in the posting | Yrs: not stated |
-| LinkedIn | Network Loss Program Manager - Amazon Now (Q- | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English / Level: Mid-Senior level / Degree: bachelor's |
-| LinkedIn | Product Designer II | linkedin guest page | ok | B range 2-4 caps at B | Yrs: 2-4 yrs / Level: Mid-Senior level |
 | Capgemini | Associate PMO | page | ok | - not a target role | Yrs: not stated |
 | Nestle | Tax Associate | page | ok | - not a target role | Yrs: 0-2 yrs / Degree: bachelor's; degree in accounting, finance, or a related field |
-| Nestle | Expert Project Engineer | page | ok | - not a target role | Yrs: 7+ yrs, 10+ yrs / Degree: bachelor; degree in engineering or related field and |
 | Amazon | Operations Executive OTR, Amazon Now - Egypt | page | ok | - not a target role | Yrs: not stated / Lang: English |
 | Talabat | Associate People Solutions |  | no link | - not a target role | not read (no link) |
 | Vodafone | Systems & Applications Manager-VOIS | page | ok | - not a target role | Yrs: 3+ yrs / Lang: German, Spanish |
@@ -37,20 +37,22 @@
 | Orascom | VDC/ BIM Engineer | api | ok | - not a target role | Yrs: 3-5 yrs / Lang: Arabic, English / Degree: bachelor; degree in engineering professional certification work experi |
 | P&G | Marketing StandOut Winter Internship Summit-  | page | ok | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor; degree in business or engineering egyptian nationals committ |
 | P&G | Supply Chain Manager StandOut Winter Internsh | page | ok | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor |
-| PwC ETIC | 2026 Professional Training Scheme, Finance &  | api | ok | - not a target role | Yrs: not stated / Lang: English, Greek |
-| PwC ETIC | Tax - Workforce Off-Cycle Internship (Jan - J | api | ok | X location is Singapore (not Egypt or remote) | Yrs: not stated / Degree: degree in business, economics, psychology, sociology, mathem |
-| Vertextech | AI-Native Software Engineer (Full-Stack) | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English |
-| Vertextech | Application Security Engineer/Penetration Tes | page | ok | - not a target role | Yrs: 3 yrs / Lang: English |
+| PwC ETIC | 2026 Professional Training Scheme, Finance &  |  | workday posting not readable (workday ap | - not a target role | not read (workday posting not readable (workday api 429 / workday browser read empty)) |
+| PwC ETIC | Tax - Workforce Off-Cycle Internship (Jan - J | workday data via browser | ok | X location is Singapore (not Egypt or remote) | Yrs: not stated / Degree: degree in business, economics, psychology, sociology, mathem |
+| Vertextech | AI-Native Software Engineer (Full-Stack) | page | ok | X employer excluded by ib00 | Yrs: 3+ yrs / Lang: English |
+| Vertextech | Application Security Engineer/Penetration Tes | page | ok | X employer excluded by ib00 | Yrs: 3 yrs / Lang: English |
 | e& (Etisalat Misr) | CRM Analyst.Loyalty |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
+| e& (Etisalat Misr) (live) | Enterprise Public Sector Business Development |  | link opens a list, not the posting | - not a target role | not read (link opens a list, not the posting) |
+| e& (Etisalat Misr) (live) | Digital Development Senior Analyst.Revenue Ma |  | link opens a list, not the posting | X senior title | not read (link opens a list, not the posting) |
 | Accenture (live) | IGA - Saviynt Engineer | page | ok | - not a target role | Yrs: 4-6 yrs |
 | Accenture (live) | PAM - CyberArk / Delinea / BeyondTrust Engine | page | ok | - not a target role | Yrs: 4-6 yrs |
-| Noon (live) | Senior System Administrator | noon card click | ok | - not a target role | Yrs: not stated |
+| Noon (live) | Senior System Administrator | noon card click | ok | X senior title | Yrs: not stated |
 | Noon (live) | Integration Support Engineer | noon card click | ok | - not a target role | Yrs: 2-3 yrs, 3+ yrs / Lang: English, Arabic (preferred) / Degree: master; bachelor; degree in engineering/computer science |
 | Luciq (live) | Product Engineer (Backend) | page | ok | B no years stated in the posting | Yrs: 7+ yrs (preferred) |
 
 ## Live source samples
 
-- e& (Etisalat Misr): 0 jobs, first link - / {'source': 'e& (Etisalat Misr)', 'jobs_read': 0, 'errors': [], 'note': '0 taleo rows', 'status': 'SUSPICIOUS (fewer jobs than usual)'}
+- e& (Etisalat Misr): 124 jobs, first link https://etisalatmisr.taleo.net/careersection/ex/jobdetail.ftl?job=260860&lang=en / {'source': 'e& (Etisalat Misr)', 'jobs_read': 124, 'errors': [], 'note': '25 taleo rows', 'status': 'OK'}
 - Accenture: 4 jobs, first link https://www.accenture.com/sa-en/careers/jobdetails?id=14530660_en&title=IGA+-+Saviynt+Engineer / {'source': 'Accenture', 'jobs_read': 4, 'errors': [], 'note': 'accenture cards (5 own links)', 'status': 'OK (has jobs now)'}
 - Noon: 25 jobs, first link https://joinnoon.com/jobs#job-247 / {'source': 'Noon', 'jobs_read': 25, 'errors': [], 'note': 'noon cards', 'status': 'OK'}
 - Luciq: 5 jobs, first link https://www.luciq.ai/careers / {'source': 'Luciq', 'jobs_read': 5, 'errors': [], 'note': 'luciq lines (2 with their own link)', 'status': 'OK (has jobs now)'}
@@ -64,6 +66,6 @@
 
 ## e& direct probes
 
-- ersection/ex/jobdetail.ftl?job=260860&lang=en: text 167 chars, rows in html 0, frames ['https://etisalatmisr.taleo.net/error_pages/zone_maintenance_503.html'] | start: Cloud The Oracle Cloud environment is currently unavailable. In the meantime we encourage you to visit www.oracle.com Integrated Cloud Applications & Platform Services
+- ersection/ex/jobdetail.ftl?job=260860&lang=en: text 681 chars, rows in html 2, frames ['https://etisalatmisr.taleo.net/careersection/ex/jobdetail.ftl?job=260860&lang=en', 'https://etisalatmisr.taleo.net/careersection/2026PRD.1.6.9.3.0/html/ajax.htm'] | start: Go to the main content section. Welcome. You are not signed in./My Account Options My Job Cart/Sign In Job SearchMy Jobpage Basic Search/Advanced Search/All Jobs Beginning of the main content section. Return to the home page Printable Format Job Description - 
   requirements read: Yrs: not stated
-- eo.net/careersection/ex/jobsearch.ftl?lang=en: text 167 chars, rows in html 0, frames ['https://etisalatmisr.taleo.net/error_pages/zone_maintenance_503.html'] | start: Cloud The Oracle Cloud environment is currently unavailable. In the meantime we encourage you to visit www.oracle.com Integrated Cloud Applications & Platform Services
+- eo.net/careersection/ex/jobsearch.ftl?lang=en: text 6382 chars, rows in html 27, frames ['https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en', 'https://etisalatmisr.taleo.net/careersection/2026PRD.1.6.9.3.0/html/ajax.htm'] | start: Go to the main content section. Welcome. You are not signed in./My Account Options My Job Cart/Sign In Job SearchMy Jobpage Basic Search/Advanced Search/All Jobs Basic Job Search Search Criteria Specify your job search criteria, then click "Search for Jobs". H
