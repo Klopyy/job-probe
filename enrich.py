@@ -62,6 +62,94 @@ def lang_pref(t, a, b):
     return bool(PREF.search(left + " " + right))
 
 
+
+# ---- smarter reading (added 2026-12-04): company-history years, Arabic postings ----
+AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+AR_WORDS = {"سنة": 1, "سنه": 1, "سنتين": 2, "سنتان": 2, "ثلاث": 3, "ثلاثة": 3, "اربع": 4, "أربع": 4, "أربعة": 4, "اربعة": 4,
+            "خمس": 5, "خمسة": 5, "ست": 6, "ستة": 6, "سبع": 7, "سبعة": 7}
+AR_YEARS = r"(?:سنوات|سنة|سنه|سنين|عام|أعوام|اعوام)"
+AR_RANGE = re.compile(r"(\d{1,2})\s*(?:-|إلى|الى|الي|to|–)\s*(\d{1,2})\s*\+?\s*" + AR_YEARS)
+AR_NUM = re.compile(r"(?:لا تقل عن|لاتقل عن|على الأقل|علي الاقل|على الاقل|أكثر من|اكثر من|حوالي|خبرة|خبره)?\s*(\d{1,2})\s*\+?\s*" + AR_YEARS)
+AR_WORD = re.compile(r"(سنتين|سنتان|(?:ثلاث|ثلاثة|اربع|أربع|أربعة|اربعة|خمس|خمسة|ست|ستة|سبع|سبعة)\s*" + AR_YEARS + ")")
+AR_EXP = re.compile(r"خبر[ةه]")
+AR_ENTRY = re.compile(r"حديث[يى]? التخرج|حديثي التخرج|خريج جديد|خريجين جدد|بدون خبر[ةه]|لا يشترط (?:وجود )?خبر[ةه]|لا تشترط خبر[ةه]|دون خبر[ةه]|لا تتطلب خبر[ةه]")
+AR_PREF = re.compile(r"يفضل|مفضل|ميزة|أفضلية|افضلية|إضافي|اضافي|يعتبر ميزة")
+LANG_AR = {"الفرنسية": "French", "الفرنسيه": "French", "الألمانية": "German", "الالمانية": "German", "الإيطالية": "Italian", "الايطالية": "Italian",
+           "الإسبانية": "Spanish", "الاسبانية": "Spanish", "التركية": "Turkish", "الروسية": "Russian", "الصينية": "Chinese",
+           "الإنجليزية": "English", "الانجليزية": "English", "الإنجليزيه": "English", "الانجليزيه": "English", "العربية": "Arabic"}
+LANG_AR_RE = re.compile(r"(?:اللغة|لغة|اللغات)\s*(?:ال)?(?:[؀-ۿ]+\s*(?:و|،|,)\s*)?(" + "|".join(LANG_AR) + ")")
+
+COMPANY_SUBJ = re.compile(r"\b(we|we've|we have|our|ours|us|the company|the group|the firm|founded|established|since (?:19|20)\d\d|history|heritage|legacy|"
+                          r"years in (?:the )?(?:market|business|industry|region)|years of (?:excellence|success|history|innovation|growth)|"
+                          r"market leader|leading|global leader|worldwide|offices in|employees|clients|customers|countries)\b", re.I)
+CAND_SUBJ = re.compile(r"\b(you|your|candidate|candidates|applicant|applicants|required|requirement|requirements|must|should|looking for|ideal|"
+                       r"minimum|preferred|qualif\w*|to be considered)\b", re.I)
+
+
+def sentence_at(t, a, b):
+    """The sentence (or bullet) around t[a:b]."""
+    s0 = max(t.rfind(". ", 0, a), t.rfind("; ", 0, a), t.rfind(" • ", 0, a), t.rfind(" - ", 0, a))
+    e = [x for x in (t.find(". ", b), t.find("; ", b), t.find(" • ", b)) if x != -1]
+    return t[(s0 + 1 if s0 != -1 else max(0, a - 160)): (min(e) if e else min(len(t), b + 160))]
+
+
+def company_claim(t, a, b):
+    """True when the years belong to the company ('25 years in the market'), not to the candidate."""
+    sent = sentence_at(t, a, b)
+    seg = t[max(0, a - 40): b + 40].lower()
+    if re.search(r"years in (?:the )?(?:market|business|industry|region|field)\b", seg) and not re.search(r"experience (?:of|in)|of experience", seg):
+        return True
+    if COMPANY_SUBJ.search(sent) and not CAND_SUBJ.search(sent):
+        return True
+    return False
+
+
+def ar_ctx(t, a, b):
+    """The sentence around t[a:b], split on full stops, newlines and question or exclamation marks."""
+    left = re.split(r"[.؟!\n]", t[max(0, a - 60): a])[-1]
+    right = re.split(r"[.؟!\n]", t[b: b + 60])[0]
+    return left + t[a:b] + right
+
+
+def arabic_items(t):
+    """(lo, hi, pref, label) for Arabic year phrases that sit near the word experience."""
+    items = []
+    tn = t.translate(AR_DIGITS)
+    spans = []
+    for m in AR_RANGE.finditer(tn):
+        ctx = ar_ctx(tn, m.start(), m.end())
+        if AR_EXP.search(ctx):
+            lo, hi = int(m.group(1)), int(m.group(2))
+            if lo <= hi <= 30:
+                items.append((lo, hi, bool(AR_PREF.search(ctx)), "%d-%d yrs" % (lo, hi)))
+                spans.append((m.start(), m.end()))
+    for m in AR_NUM.finditer(tn):
+        if any(a - 3 <= m.start() <= b for a, b in spans):
+            continue
+        ctx = ar_ctx(tn, m.start(), m.end())
+        n = int(m.group(1))
+        if AR_EXP.search(ctx) and n <= 25:
+            items.append((n, n, bool(AR_PREF.search(ctx)), "%d+ yrs" % n))
+    for m in AR_WORD.finditer(tn):
+        ctx = ar_ctx(tn, m.start(), m.end())
+        if AR_EXP.search(ctx):
+            w = re.split(r"\s+", m.group(1))[0]
+            n = AR_WORDS.get(w)
+            if n:
+                items.append((n, n, bool(AR_PREF.search(ctx)), "%d+ yrs" % n))
+    return items
+
+
+def arabic_langs(t):
+    """Languages named in Arabic ('إجادة اللغة الفرنسية'): list of (name, preferred)."""
+    out = []
+    for m in LANG_AR_RE.finditer(t):
+        name = LANG_AR[m.group(1)]
+        ctx = ar_ctx(t, m.start(), m.end())
+        out.append((name, bool(AR_PREF.search(ctx))))
+    return out
+
+
 def extract(text):
     """Return dict(yrs, yrs_min, yrs_hi, langs, langs_req, deg, grad, entry, excerpt) from a description text."""
     t = clean(text)
@@ -73,22 +161,23 @@ def extract(text):
         ctx = t[max(0, m.start() - 70): m.end() + 70].lower()
         if "experience" in ctx or "exp" in ctx or "background" in ctx:
             lo, hi = int(m.group(1)), int(m.group(2))
-            if lo <= hi <= 30:
+            if lo <= hi <= 30 and not company_claim(t, m.start(), m.end()):
                 pref = pref_near(t, m.start(), m.end())
                 items.append((lo, hi, pref, "%d-%d yrs" % (lo, hi)))
                 spans.append((m.start(), m.end()))
     for m in YR_PLUS.finditer(t):
         n = int(m.group(1))
-        if n > 25 or any(a - 5 <= m.start() <= b or a <= m.end() <= b for a, b in spans):
+        if n > 25 or any(a - 5 <= m.start() <= b or a <= m.end() <= b for a, b in spans) or company_claim(t, m.start(), m.end()):
             continue
         pref = pref_near(t, m.start(), m.end())
         items.append((n, n, pref, "%d+ yrs" % n))
     if not items:
         for m in YR_PLAIN.finditer(t):
             ctx = t[max(0, m.start() - 60): m.end() + 60].lower()
-            if "experience" in ctx and int(m.group(1)) <= 25:
+            if "experience" in ctx and int(m.group(1)) <= 25 and not company_claim(t, m.start(), m.end()):
                 pref = bool(PREF.search(ctx))
                 items.append((int(m.group(1)), int(m.group(1)), pref, "%s yrs" % m.group(1)))
+    items += arabic_items(t)
     seen_l, labels = set(), []
     for lo, hi, pref, lab in items:
         lab2 = lab + (" (preferred)" if pref else "")
@@ -100,7 +189,7 @@ def extract(text):
     if req:
         low = min(req, key=lambda it: it[0])
         out["yrs_min"], out["yrs_hi"] = low[0], low[1]
-    out["entry"] = bool(ENTRY.search(t))
+    out["entry"] = bool(ENTRY.search(t) or AR_ENTRY.search(t))
     langs, langs_req = [], []
     for m in LANG_RE.finditer(t):
         ctx = t[max(0, m.start() - 80): m.end() + 80]
@@ -110,6 +199,10 @@ def extract(text):
             langs.append(name + (" (preferred)" if pref else ""))
             if not pref:
                 langs_req.append(name)
+    for name, pref in arabic_langs(t):
+        langs.append(name + (" (preferred)" if pref else ""))
+        if not pref:
+            langs_req.append(name)
     out["langs"] = ", ".join(dict.fromkeys(langs))
     out["langs_req"] = ", ".join(dict.fromkeys(langs_req))
     degs = [clean(m.group(0)).lower() for m in DEGREE.finditer(t)]

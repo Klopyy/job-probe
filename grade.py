@@ -2,6 +2,8 @@
 Adds to each job: prio (1A, 1, 2, 3 or -), fit_draft (A, B, X or -), fit_why (short reason).
 X = breaks a hard exclusion. - = not one of the target roles. A = eligible for A. B = listed, needs a look.
 """
+import json
+import os
 import re
 
 OK_LANGS = {"english", "arabic"}
@@ -27,9 +29,45 @@ def prio(title):
 LOC_OK = re.compile(r"egypt|\begy\b|cairo|giza|alexandria|sharm|remote|home[- ]based|anywhere|worldwide|emea|mena|middle east|africa|\bwfh\b", re.I)
 
 
+def load_rules():
+    try:
+        return json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "rules.json")))
+    except (OSError, ValueError):
+        return {}
+
+
+RULES = load_rules()
+
+
+def learned(j):
+    """Rules from ib00's earlier decisions (rules.json). Returns (grade, reason) or None."""
+    title = (j.get("title") or "").lower()
+    src = (j.get("src") or "").lower()
+    blob = " ".join([src, title, (j.get("info") or "").lower(), (j.get("company") or "").lower()])
+    for r in RULES.get("excluded_employers", []):
+        if r["match"].lower() in blob:
+            return "X", r["reason"]
+    for r in RULES.get("handled_roles", []):
+        if r["src"].lower() in src and r["title"].lower() in title:
+            return "X", r["reason"]
+    for r in RULES.get("reject_titles", []):
+        if re.search(r["pattern"], title, re.I):
+            return r.get("grade", "X"), r["reason"]
+    for r in RULES.get("lessons", []):
+        if re.search(r["pattern"], title, re.I) and (not r.get("src") or r["src"].lower() in src):
+            return r.get("grade", "B"), r["reason"]
+    return None
+
+
 def apply(j):
     p = prio(j.get("title", ""))
     j["prio"] = p
+    hit = learned(j)
+    if hit and (hit[0] == "X" or p != "-"):
+        if hit[0] == "X":
+            j["fit_draft"], j["fit_why"] = "X", hit[1]
+            return j
+        j["rule_cap"] = hit
     loc = (j.get("loc") or "").strip()
     if p != "-" and loc and not LOC_OK.search(loc) and not LOC_OK.search(j.get("title", "")):
         j["fit_draft"], j["fit_why"] = "X", "location is %s (not Egypt or remote)" % loc[:30]
@@ -62,4 +100,7 @@ def apply(j):
             j["fit_draft"], j["fit_why"] = "B", "no years stated in the posting"
     else:
         j["fit_draft"], j["fit_why"] = "B", "requirements not read, check the link"
+    cap = j.pop("rule_cap", None)
+    if cap and j["fit_draft"] == "A":
+        j["fit_draft"], j["fit_why"] = "B", "capped at B: " + cap[1]
     return j

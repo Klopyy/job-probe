@@ -739,6 +739,15 @@ def main(mode):
         seen = json.load(open("state/seen.json"))
     except (OSError, ValueError):
         seen = {}
+    if mode == "normal" and os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        try:  # backup timers: skip when a real run finished less than 3 hours ago
+            last = json.load(open("out/history.json"))[-1]["run"]
+            age = datetime.now(timezone.utc) - datetime.strptime(last, "%Y-%m-%d %H:%M UTC").replace(tzinfo=timezone.utc)
+            if age < timedelta(hours=3):
+                print("backup timer: last run %s is only %s old, nothing to do" % (last, str(age)[:7]), flush=True)
+                return
+        except Exception as e:
+            print("backup check failed, running anyway", repr(e)[:80], flush=True)
     from playwright.sync_api import sync_playwright
     all_new, dropped, health, kept_total = [], [], [], 0
     cutoff = (TODAY - timedelta(days=MAX_AGE_DAYS)).isoformat()
@@ -814,6 +823,24 @@ def main(mode):
         except Exception as e:
             print("grade failed", repr(e)[:200], flush=True)
         browser.close()
+    read_stats, tot_read, tot_tried = {}, 0, 0
+    try:
+        for j in all_new:
+            st = j.get("req_status", "")
+            if not st or st.startswith("skipped") or st == "not tried":
+                continue
+            r = read_stats.setdefault(j["src"], [0, 0])
+            r[1] += 1
+            if st == "ok":
+                r[0] += 1
+        for h in health:
+            r = read_stats.get(h["source"]) or next((v for k, v in read_stats.items() if k.startswith(h["source"])), None)
+            if r:
+                h["req_read"], h["req_tried"] = r
+        tot_read = sum(v[0] for v in read_stats.values())
+        tot_tried = sum(v[1] for v in read_stats.values())
+    except Exception as e:
+        print("read stats failed", repr(e)[:100], flush=True)
     json.dump(seen, open("state/seen.json", "w"), indent=0)
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     all_new.sort(key=lambda j: (j["src"], j["posted"] or "0"), reverse=False)
@@ -823,7 +850,7 @@ def main(mode):
         history = json.load(open("out/history.json"))
     except (OSError, ValueError):
         history = []
-    history.append(dict(run=stamp, mode=mode, new=all_new))
+    history.append(dict(run=stamp, mode=mode, new=all_new, req_read=tot_read, req_tried=tot_tried))
     history = history[-6:]
     json.dump(history, open("out/history.json", "w"), indent=0)
     open("out/dropped.txt", "w").write("\n".join(dropped) + "\n")
@@ -839,9 +866,16 @@ def main(mode):
     for j in all_new:
         if j.get("excerpt"):
             L.append("- %s | %s: %s" % (j["src"], j["title"].replace("|", "/")[:60], j["excerpt"].replace("|", "/")[:330]))
-    L += ["", "## Health of every source", "", "| Source | Status | Jobs read | Note |", "|---|---|---|---|"]
+    L += ["", "## Requirements read rate", ""]
+    if tot_tried:
+        L.append("Requirements were read for %d of %d jobs opened (%d percent)." % (tot_read, tot_tried, round(100.0 * tot_read / tot_tried)))
+        gaps = ["%s: %d of %d" % (k, v[0], v[1]) for k, v in sorted(read_stats.items()) if v[1] >= 2 and v[0] / v[1] < 0.5]
+        L.append("Sources where fewer than half were readable (requirements not verified, open the links): " + ("; ".join(gaps) if gaps else "none"))
+    else:
+        L.append("No jobs needed reading this run.")
+    L += ["", "## Health of every source", "", "| Source | Status | Jobs read | Requirements read | Note |", "|---|---|---|---|---|"]
     for h in health:
-        L.append("| %s | %s | %s | %s |" % (h["source"], h["status"], h["jobs_read"], (h["note"] or "; ".join(h["errors"])).replace("|", "/")[:100]))
+        L.append("| %s | %s | %s | %s | %s |" % (h["source"], h["status"], h["jobs_read"], ("%d of %d" % (h["req_read"], h["req_tried"])) if h.get("req_tried") else "-", (h["note"] or "; ".join(h["errors"])).replace("|", "/")[:100]))
     L += ["", "## Known gaps (not readable directly, covered by other tools)", "",
           "- Wuzzuf: blocked from GitHub, read with Firecrawl. Indeed: Indeed connector.",
           "- EY: certificate error on their site, use jobs_search for ey.com. KPMG: no job list, use jobs_search for kpmg.com. Breadfast: its job feed is dead, use jobs_search for breadfast.com.",
