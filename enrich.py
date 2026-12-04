@@ -600,7 +600,7 @@ def selftest(ctx, http_get, live=None):
         grade.apply(j)
     L = ["# Requirement reading test", "", "| Source | Title | Via | Status | Draft fit | Requirements |", "|---|---|---|---|---|---|"]
     for j in pool:
-        L.append("| %s | %s | %s | %s | %s | %s |" % (j["src"] + (" (live)" if j.get("_live") else ""), j["title"].replace("|", "/")[:45], j.get("req_via", ""), j["req_status"][:40],
+        L.append("| %s | %s | %s | %s | %s | %s |" % (j["src"] + (" (live)" if j.get("_live") else ""), (j["title"].replace("|", "/")[:45] + ((" [" + j["url"][-42:] + "]") if j.get("_live") else "")), j.get("req_via", ""), j["req_status"][:40],
                                                   (j.get("fit_draft", "") + " " + j.get("fit_why", "")).replace("|", "/")[:70], j["req"].replace("|", "/")[:150]))
     L += ["", "## Live source samples", ""] + ["- " + x.replace("|", "/") for x in LIVE_NOTES]
     L += ["", "## Feed probes (which fields the list feeds carry)", ""]

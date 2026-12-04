@@ -787,6 +787,7 @@ def main(mode):
                             jj, hh = read_source(src, ctx)
                         print("live", src["name"], len(jj), jj[0]["url"] if jj else "-", str(hh)[:150], flush=True)
                         enrich.LIVE_NOTES.append("%s: %d jobs, first link %s | %s" % (src["name"], len(jj), jj[0]["url"] if jj else "-", str(hh)[:150]))
+                        enrich.LIVE_NOTES.append("%s: %d of %d links are direct (not the list page); examples: %s" % (src["name"], len([x for x in jj if "jobdetail" in x["url"] or "#job-" in x["url"] or "jobdetails" in x["url"] or "bamboohr" in x["url"]]), len(jj), " ; ".join("%s -> %s" % (x["title"][:30], x["url"][-60:]) for x in jj[:4])))
                         res.append((src["name"], jj))
                 return res
             enrich.selftest(ctx, http_get, live)
