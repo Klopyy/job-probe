@@ -51,7 +51,7 @@
 ## Live source samples
 
 - e& (Etisalat Misr): 0 jobs, first link - / {'source': 'e& (Etisalat Misr)', 'jobs_read': 0, 'errors': [], 'note': '0 taleo rows', 'status': 'SUSPICIOUS (fewer jobs than usual)'}
-- Accenture: 4 jobs, first link https://www.accenture.com/sa-en/careers/jobdetails?id=14530660_en&title=IGA+-+Saviynt+Engineer / {'source': 'Accenture', 'jobs_read': 4, 'errors': [], 'note': 'accenture cards (0 own links)', 'status': 'OK (has jobs now)'}
+- Accenture: 4 jobs, first link https://www.accenture.com/sa-en/careers/jobdetails?id=14530660_en&title=IGA+-+Saviynt+Engineer / {'source': 'Accenture', 'jobs_read': 4, 'errors': [], 'note': 'accenture cards (5 own links)', 'status': 'OK (has jobs now)'}
 - Noon: 25 jobs, first link https://joinnoon.com/jobs#job-247 / {'source': 'Noon', 'jobs_read': 25, 'errors': [], 'note': 'noon cards', 'status': 'OK'}
 - Luciq: 5 jobs, first link https://www.luciq.ai/careers / {'source': 'Luciq', 'jobs_read': 5, 'errors': [], 'note': 'luciq lines (2 with their own link)', 'status': 'OK (has jobs now)'}
 
