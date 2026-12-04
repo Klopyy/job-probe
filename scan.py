@@ -375,6 +375,7 @@ def p_accenture(h, **k):
         href = a["href"] if a["href"].startswith("http") else "https://www.accenture.com" + a["href"]
         t = re.search(r"[?&]title=([^&]+)", href)
         links.setdefault(T(urllib.parse.unquote_plus(t.group(1))) if t else "", []).append(href)
+    n_links = len([1 for v in links.values() for _ in v])
     out = []
     for i, l in enumerate(lines):
         if l == "Expand job details" and i > 0:
@@ -383,7 +384,7 @@ def p_accenture(h, **k):
             own = links.get(title) or []
             link = own.pop(0) if own else "https://www.accenture.com/sa-en/careers/jobsearch?ct=Cairo"
             out.append(job("Accenture", title + "|" + (rest[0] if rest else ""), title, rest[0] if rest else "", "", link, " ".join(rest[1:3])))
-    return out, "accenture cards (%d own links)" % sum(len(v) + 0 for v in links.values())
+    return out, "accenture cards (%d own links)" % n_links
 
 
 def p_google(h, **k):
@@ -756,6 +757,11 @@ def main(mode):
                 for src in SOURCES:
                     if src["name"] in ("e& (Etisalat Misr)", "Accenture", "Noon", "Luciq"):
                         jj, hh = read_source(src, ctx)
+                        for _try in range(2):
+                            if jj:
+                                break
+                            time.sleep(8)
+                            jj, hh = read_source(src, ctx)
                         print("live", src["name"], len(jj), jj[0]["url"] if jj else "-", str(hh)[:150], flush=True)
                         enrich.LIVE_NOTES.append("%s: %d jobs, first link %s | %s" % (src["name"], len(jj), jj[0]["url"] if jj else "-", str(hh)[:150]))
                         res.append((src["name"], jj))
