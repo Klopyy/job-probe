@@ -1,31 +1,5 @@
 [
 {
-"run": "2026-12-03 00:33 UTC",
-"mode": "normal",
-"new": [
-{
-"src": "LinkedIn",
-"key": "4493879707",
-"title": "Product Manager",
-"loc": "Yamm | Egypt",
-"posted": "2026-11-27",
-"posted_text": "2026-11-27",
-"url": "https://eg.linkedin.com/jobs/view/product-manager-at-yamm-4493879707",
-"info": ""
-},
-{
-"src": "LinkedIn",
-"key": "4497661573",
-"title": "Financial & Administrative Manager",
-"loc": "Zero One | Cairo, Egypt",
-"posted": "2026-12-02",
-"posted_text": "2026-12-02",
-"url": "https://eg.linkedin.com/jobs/view/financial-administrative-manager-at-zero-one-4497661573",
-"info": ""
-}
-]
-},
-{
 "run": "2026-12-03 12:45 UTC",
 "mode": "normal",
 "new": [
@@ -2134,5 +2108,39 @@
 ],
 "req_read": 8,
 "req_tried": 8
+},
+{
+"run": "2026-12-04 16:05 UTC",
+"mode": "normal",
+"new": [
+{
+"src": "LinkedIn",
+"key": "4498534999",
+"title": "Techno-Functional Consultant",
+"loc": "Zoho | Cairo, Egypt",
+"posted": "2026-12-04",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/techno-functional-consultant-at-zoho-4498534999",
+"info": "",
+"req": "Yrs: 3-6 yrs | Lang: English, Arabic | Level: Associate | Degree: bachelor's; degree in business, information systems, computer science, e",
+"yrs": "3-6 yrs",
+"yrs_min": 3,
+"yrs_hi": 6,
+"langs": "English, Arabic",
+"langs_req": "English, Arabic",
+"excerpt": "and designing solutions to coordinating development and ensuring successful delivery. The role involves working closely with customers and technical teams to translate business requirements into effective Zoho solutions. Roles & Responsibilities Engage with customers to gather, analyse and prioritise business requirements, condu",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Associate",
+"deg": "bachelor's; degree in business, information systems, computer science, e",
+"grad": "",
+"entry": false,
+"prio": "2",
+"fit_draft": "X",
+"fit_why": "needs 3+ years"
+}
+],
+"req_read": 1,
+"req_tried": 1
 }
 ]

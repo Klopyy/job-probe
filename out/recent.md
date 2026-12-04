@@ -2,8 +2,6 @@
 
 | Run | Source | Title | Location | Posted | Requirements | Link |
 |---|---|---|---|---|---|---|
-| 12-03 00:33 | LinkedIn | Product Manager | Yamm / Egypt | 2026-11-27 |   | https://eg.linkedin.com/jobs/view/product-manager-at-yamm-4493879707 |
-| 12-03 00:33 | LinkedIn | Financial & Administrative Manager | Zero One / Cairo, Egypt | 2026-12-02 |   | https://eg.linkedin.com/jobs/view/financial-administrative-manager-at-zero-one-4497661573 |
 | 12-03 12:45 | Capgemini | Associate PMO | Cairo | 2026-12-03 |  not read (empty page) | https://careers.capgemini.com/job/Cairo-Associate-PMO/1456333333/?feedId=388633&utm_source=CareerSite&tcsource=apply |
 | 12-03 12:45 | LinkedIn | Nawy / Sales Associate Certification Program | Nawy / Cairo, Egypt | 2026-12-02 |  Yrs: 0-2 yrs | https://eg.linkedin.com/jobs/view/nawy-sales-associate-certification-program-at-nawy-4492022378 |
 | 12-03 12:45 | LinkedIn | Product Manager | EGIC - Egyptian German Industrial Corporate / Cair | 2026-12-03 |  Yrs: 5-7 yrs / Lang: English / Degree: bachelor's; degree in marketing, business administration, or a related f | https://eg.linkedin.com/jobs/view/product-manager-at-egic-egyptian-german-industrial-corporate-4497112978 |
@@ -100,3 +98,4 @@
 | 12-04 15:00 | LinkedIn | Commercial Strategy & Operations Manager | Property Finder / Cairo, Cairo, Egypt | 2026-12-04 | - Yrs: 5 yrs (preferred) / Lang: English (preferred) / Degree: bachelor; degree in business, finance, or a related field | https://eg.linkedin.com/jobs/view/commercial-strategy-operations-manager-at-property-finder-4450308414 |
 | 12-04 15:00 | LinkedIn | QuickBooks Online - General Accountant | Infomine Marketing Research - Healthcare / Cairo,  | 2026-12-04 | - not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/quickbooks-online-general-accountant-at-infomine-marketing-research-healthcare-4498516010 |
 | 12-04 15:00 | LinkedIn | System Design Engineer, POWER | Valeo / Cairo, Cairo, Egypt | 2026-12-04 | - Yrs: 0-1 yrs / Lang: English (preferred), German (preferred) / Degree: bachelor; degree in electrical, mechatronics engineering  | https://eg.linkedin.com/jobs/view/system-design-engineer-power-at-valeo-4490502243 |
+| 12-04 16:05 | LinkedIn | Techno-Functional Consultant | Zoho / Cairo, Egypt | 2026-12-04 | X Yrs: 3-6 yrs / Lang: English, Arabic / Level: Associate / Degree: bachelor's; degree in business, information systems, computer  | https://eg.linkedin.com/jobs/view/techno-functional-consultant-at-zoho-4498534999 |
