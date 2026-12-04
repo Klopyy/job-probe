@@ -466,6 +466,9 @@ def run(jobs, ctx, http_get):
     return jobs
 
 
+LIVE_NOTES = []
+
+
 def selftest(ctx, http_get, live=None):
     """Read up to 2 jobs per source from the last runs, grade them, and write out/enrichtest.md (also probes two list feeds)."""
     import os
@@ -498,6 +501,7 @@ def selftest(ctx, http_get, live=None):
     for j in pool:
         L.append("| %s | %s | %s | %s | %s | %s |" % (j["src"] + (" (live)" if j.get("_live") else ""), j["title"].replace("|", "/")[:45], j.get("req_via", ""), j["req_status"][:40],
                                                   (j.get("fit_draft", "") + " " + j.get("fit_why", "")).replace("|", "/")[:70], j["req"].replace("|", "/")[:150]))
+    L += ["", "## Live source samples", ""] + ["- " + x.replace("|", "/") for x in LIVE_NOTES]
     L += ["", "## Feed probes (which fields the list feeds carry)", ""]
     for name, url in (("Capgemini", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=3"),
                       ("Amazon", "https://www.amazon.jobs/en/search.json?normalized_country_code[]=EGY&sort=recent&result_limit=3&offset=0")):

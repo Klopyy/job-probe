@@ -751,7 +751,15 @@ def main(mode):
             return
         if mode == "enrichtest":
             import enrich
-            live = lambda: [(src["name"], read_source(src, ctx)[0]) for src in SOURCES if src["name"] in ("e& (Etisalat Misr)", "Accenture", "Noon", "Luciq")]
+            def live():
+                res = []
+                for src in SOURCES:
+                    if src["name"] in ("e& (Etisalat Misr)", "Accenture", "Noon", "Luciq"):
+                        jj, hh = read_source(src, ctx)
+                        print("live", src["name"], len(jj), jj[0]["url"] if jj else "-", str(hh)[:150], flush=True)
+                        enrich.LIVE_NOTES.append("%s: %d jobs, first link %s | %s" % (src["name"], len(jj), jj[0]["url"] if jj else "-", str(hh)[:150]))
+                        res.append((src["name"], jj))
+                return res
             enrich.selftest(ctx, http_get, live)
             browser.close()
             return
