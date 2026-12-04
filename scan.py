@@ -739,12 +739,26 @@ def main(mode):
         seen = json.load(open("state/seen.json"))
     except (OSError, ValueError):
         seen = {}
+    def timer_note(action):
+        """Proof that GitHub's timer fired: one line per scheduled start in out/timer.json (last 20)."""
+        try:
+            try:
+                tl = json.load(open("out/timer.json"))
+            except (OSError, ValueError):
+                tl = []
+            tl.append(dict(fired=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), action=action))
+            json.dump(tl[-20:], open("out/timer.json", "w"), indent=0)
+        except Exception:
+            pass
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        timer_note("timer fired")
     if mode == "normal" and os.environ.get("GITHUB_EVENT_NAME") == "schedule":
         try:  # backup timers: skip when a real run finished less than 3 hours ago
             last = json.load(open("out/history.json"))[-1]["run"]
             age = datetime.now(timezone.utc) - datetime.strptime(last, "%Y-%m-%d %H:%M UTC").replace(tzinfo=timezone.utc)
             if age < timedelta(hours=3):
                 print("backup timer: last run %s is only %s old, nothing to do" % (last, str(age)[:7]), flush=True)
+                timer_note("skipped, last run %s is under 3 hours old" % last)
                 return
         except Exception as e:
             print("backup check failed, running anyway", repr(e)[:80], flush=True)
