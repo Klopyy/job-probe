@@ -1,0 +1,26 @@
+{
+  "_about": "Rules learned from ib00's decisions (scan-exclusions.md and scan-feedback.md). grade.py reads this file on every run. Edit it when ib00 rejects or applies to a role: add a line with a reason. X = leave out, B = cap at B.",
+  "excluded_employers": [
+    {"match": "peaktify", "reason": "employer excluded by ib00"},
+    {"match": "vertextech", "reason": "employer excluded by ib00"},
+    {"match": "wafaraha", "reason": "employer excluded by ib00"},
+    {"match": "alexandria for programming", "reason": "employer excluded by ib00"},
+    {"match": "lumin soft", "reason": "employer excluded by ib00"}
+  ],
+  "handled_roles": [
+    {"src": "GE Vernova", "title": "software implementation consultant", "reason": "already applied"},
+    {"src": "Canonical", "title": "junior product manager", "reason": "rejected 2026-09-22"},
+    {"src": "SMART", "title": "odoo implementer trainee", "reason": "already applied"},
+    {"src": "PwC", "title": "project manager graduate program", "reason": "already applied"},
+    {"src": "PwC", "title": "oracle technical consultant graduate program", "reason": "already applied"},
+    {"src": "PwC", "title": "business analyst associate", "reason": "already applied (722905WD)"},
+    {"src": "Amazon", "title": "business analyst dsp meatr", "reason": "already applied"},
+    {"src": "Orange", "title": "associate security project manager", "reason": "application in progress"}
+  ],
+  "reject_titles": [
+    {"pattern": "project coordinator", "grade": "X", "reason": "Project Coordinator titles never fit"},
+    {"pattern": "launch program|global markets graduate launch|associate consultant launch|young professionals program", "grade": "X", "reason": "program family with a 2027 graduation window"},
+    {"pattern": "\\b(senior|sr\\.?|lead|principal|head of|director|architect|vp)\\b", "grade": "X", "reason": "senior title"}
+  ],
+  "lessons": []
+}
