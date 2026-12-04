@@ -2,8 +2,8 @@
 
 | Source | Title | Via | Status | Draft fit | Requirements |
 |---|---|---|---|---|---|
-| LinkedIn | Proc Op Excellence Assoc Analyst | page | ok | X requires Spanish, Turkish, French | Yrs: 2-4 yrs / Lang: English, Spanish, Turkish, French, German (preferred) / Level: Not Applicable |
-| LinkedIn | Voice AI Engineer | page | ok | - not a target role | Yrs: 3-6 yrs / Level: Entry level |
+| LinkedIn | Proc Op Excellence Assoc Analyst | linkedin guest page | ok | X requires Spanish, Turkish, French | Yrs: 2-4 yrs / Lang: English, Spanish, Turkish, French, German (preferred) / Level: Not Applicable |
+| LinkedIn | Voice AI Engineer | linkedin guest page | ok | - not a target role | Yrs: 3-6 yrs / Level: Entry level |
 | Nestle | Stage Business Analyste web F/H | page | ok | X location is Paris, FR, 75015 (not Egypt or remote) | Yrs: not stated |
 | Capgemini | Associate Service Desk Analyst | page | ok | B no years stated in the posting | Yrs: not stated |
 | Capgemini | Associate PMO | page | ok | - not a target role | Yrs: not stated |
@@ -19,7 +19,7 @@
 | Canonical | Engineering Manager - Developer Tools (Starcr | api | ok | - not a target role | Yrs: not stated / Degree: degree in a technical subject or a compelling narrative abou |
 | Canonical | Go (Golang) Software Engineer, Developer Tool | api | ok | - not a target role | Yrs: entry level / Degree: bachelor |
 | Deloitte | Deloitte Innovation Hub I SAP Tax & Revenue M | page | ok | - not a target role | Yrs: 3+ yrs / Lang: English (preferred) / Degree: master |
-| IBM | Data & AnalyticsData Engineer-Data Integratio | page | ok | - not a target role | Yrs: not stated / Degree: bachelor's |
+| IBM | Data & AnalyticsData Engineer-Data Integratio |  | error Error('Page.content: Unable to ret | - not a target role | not read (error Error('Page.content: Unable to retrieve content be) |
 | IBM | ConsultingPackage Consultant-ServiceNowIntern | page | ok | B no years stated in the posting | Yrs: not stated / Degree: bachelor's |
 | Luciq | Product Engineer (Backend) |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
 | MNT-Halan | Database Administrator | page | ok | - not a target role | Yrs: 2+ yrs |
@@ -37,13 +37,13 @@
 | Orascom | VDC/ BIM Engineer | api | ok | - not a target role | Yrs: 3-5 yrs / Lang: Arabic, English / Degree: bachelor; degree in engineering professional certification work experi |
 | P&G | Marketing StandOut Winter Internship Summit-  | page | ok | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor; degree in business or engineering egyptian nationals committ |
 | P&G | Supply Chain Manager StandOut Winter Internsh | page | ok | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor |
-| PwC ETIC | 2026 Professional Training Scheme, Finance &  |  | workday posting not readable (workday ap | - not a target role | not read (workday posting not readable (workday api 429 / workday browser read empty)) |
+| PwC ETIC | 2026 Professional Training Scheme, Finance &  | workday data via browser | ok | - not a target role | Yrs: not stated / Lang: English, Greek |
 | PwC ETIC | Tax - Workforce Off-Cycle Internship (Jan - J | workday data via browser | ok | X location is Singapore (not Egypt or remote) | Yrs: not stated / Degree: degree in business, economics, psychology, sociology, mathem |
 | Vertextech | AI-Native Software Engineer (Full-Stack) | page | ok | X employer excluded by ib00 | Yrs: 3+ yrs / Lang: English |
 | Vertextech | Application Security Engineer/Penetration Tes | page | ok | X employer excluded by ib00 | Yrs: 3 yrs / Lang: English |
 | e& (Etisalat Misr) | CRM Analyst.Loyalty |  | link opens a list, not the posting | B requirements not read, check the link | not read (link opens a list, not the posting) |
-| e& (Etisalat Misr) (live) | Enterprise Public Sector Business Development |  | link opens a list, not the posting | - not a target role | not read (link opens a list, not the posting) |
-| e& (Etisalat Misr) (live) | Digital Development Senior Analyst.Revenue Ma |  | link opens a list, not the posting | X senior title | not read (link opens a list, not the posting) |
+| e& (Etisalat Misr) (live) | Enterprise Public Sector Business Development | page | ok | - not a target role | Yrs: not stated |
+| e& (Etisalat Misr) (live) | Digital Development Senior Analyst.Revenue Ma | page | ok | X senior title | Yrs: not stated |
 | Accenture (live) | IGA - Saviynt Engineer | page | ok | - not a target role | Yrs: 4-6 yrs |
 | Accenture (live) | PAM - CyberArk / Delinea / BeyondTrust Engine | page | ok | - not a target role | Yrs: 4-6 yrs |
 | Noon (live) | Senior System Administrator | noon card click | ok | X senior title | Yrs: not stated |
@@ -66,6 +66,6 @@
 
 ## e& direct probes
 
-- ersection/ex/jobdetail.ftl?job=260860&lang=en: text 681 chars, rows in html 2, frames ['https://etisalatmisr.taleo.net/careersection/ex/jobdetail.ftl?job=260860&lang=en', 'https://etisalatmisr.taleo.net/careersection/2026PRD.1.6.9.3.0/html/ajax.htm'] | start: Go to the main content section. Welcome. You are not signed in./My Account Options My Job Cart/Sign In Job SearchMy Jobpage Basic Search/Advanced Search/All Jobs Beginning of the main content section. Return to the home page Printable Format Job Description - 
+- ersection/ex/jobdetail.ftl?job=260860&lang=en: text 681 chars, rows in html 2, frames ['https://etisalatmisr.taleo.net/careersection/ex/jobdetail.ftl?job=260860&lang=en', 'https://etisalatmisr.taleo.net/careersection/2026PRD.1.6.9.3.0/html/ajax.htm'] | start: Go to the main content section. Welcome. You are not signed in./My Account Options My Job Cart/Sign In Job SearchMy Jobpage Basic Search/Advanced Search/All Jobs Beginning of the main content section. Return to the home page Printable Format Job Description - Enterprise Public Sector Business Development Associate (260002DP) Job Description Enterprise Public Sector Business Development Associate - (260002DP) Description Job Purpose Report To Position Name Qualifications QUALIFICATIONS_ESSENTIAL QUALIFICATIONS_DESIRABLE EXPERIENCE_ESSENTIAL EXPERIENCE_DESIRABLE CERTIFICATIONS_ESSENTIAL Job: Supervisor/Analyst Organization: Etisalat-Misr Job Posting: 02/Dec/2026, 11:50:20 AM
   requirements read: Yrs: not stated
-- eo.net/careersection/ex/jobsearch.ftl?lang=en: text 6382 chars, rows in html 27, frames ['https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en', 'https://etisalatmisr.taleo.net/careersection/2026PRD.1.6.9.3.0/html/ajax.htm'] | start: Go to the main content section. Welcome. You are not signed in./My Account Options My Job Cart/Sign In Job SearchMy Jobpage Basic Search/Advanced Search/All Jobs Basic Job Search Search Criteria Specify your job search criteria, then click "Search for Jobs". H
+- eo.net/careersection/ex/jobsearch.ftl?lang=en: text 6382 chars, rows in html 27, frames ['https://etisalatmisr.taleo.net/careersection/ex/jobsearch.ftl?lang=en', 'https://etisalatmisr.taleo.net/careersection/2026PRD.1.6.9.3.0/html/ajax.htm'] | start: Go to the main content section. Welcome. You are not signed in./My Account Options My Job Cart/Sign In Job SearchMy Jobpage Basic Search/Advanced Search/All Jobs Basic Job Search Search Criteria Specify your job search criteria, then click "Search for Jobs". Hide Search Criteria / Save this Search Job Number Keywords Job Field Job Field All A / Manager Upper Egypt Region Accountant Account Manager Acting Chief Business Officer Acting Chief HR Officer Acting Director Acting Expert Acting Head Acting Manager Acting Senior Analyst Acting Senior Manager Acting Senior Supervisor Acting Senior Team Leader Acting Supervisor Acting team leader Admin Admin Clerk Administration Administrator Advisor Agent Analyst Architect Area Manager Assistant Assistant Manager Associate Carpenter CEO Chief Officer Clerk Collector Consultant Controller Coordinator Deputy Designer Developer Director Dispatcher Dr
