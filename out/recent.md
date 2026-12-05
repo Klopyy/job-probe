@@ -2,7 +2,6 @@
 
 | Run | Source | Title | Location | Posted | Requirements | Link |
 |---|---|---|---|---|---|---|
-| 12-04 16:05 | LinkedIn | Techno-Functional Consultant | Zoho / Cairo, Egypt | 2026-12-04 | X Yrs: 3-6 yrs / Lang: English, Arabic / Level: Associate / Degree: bachelor's; degree in business, information systems, computer  | https://eg.linkedin.com/jobs/view/techno-functional-consultant-at-zoho-4498534999 |
 | 12-04 17:02 | Canonical | General Counsel (Office based) | Office Based - London, UK | 2026-11-20 | - not read (title not in the target areas) | https://job-boards.greenhouse.io/canonical/jobs/8207840 |
 | 12-04 17:02 | Canonical | Project Manager - Ubuntu Embedded Systems (Office-based) | Office Based - Taipei, Taiwan | 2026-11-23 | - Yrs: not stated / Lang: English | https://job-boards.greenhouse.io/canonical/jobs/5422728 |
 | 12-04 22:25 | LinkedIn | VMG Manager | Pfizer / Cairo, Cairo, Egypt | 2026-12-04 | - not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/vmg-manager-at-pfizer-4493313365 |
@@ -26,3 +25,6 @@
 | 12-05 12:52 | LinkedIn | Data Operations Specialist | Gini Talent / Egypt | 2026-12-05 | - Yrs: 3-5 yrs / Level: Mid-Senior level / Degree: master | https://eg.linkedin.com/jobs/view/data-operations-specialist-at-gini-talent-4498891889 |
 | 12-05 12:52 | LinkedIn | Junior Accountant (Fresh Graduate) | Trio Group / Alexandria, Egypt | 2026-12-05 | B Yrs: entry level / Lang: English / Level: Entry level / Degree: bachelor's; degree in accounting, commerce | https://eg.linkedin.com/jobs/view/junior-accountant-fresh-graduate-at-trio-group-4498906089 |
 | 12-05 12:52 | Nestle | Vendeur - Stage (H/F) | Strasbourg, FR | 2026-12-05 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Strasbourg-Vendeur-Stage-%28HF%29/1435392433/ |
+| 12-05 15:00 | LinkedIn | Accountant | Engineering Technical Office Services - ETOS / Giz | 2026-12-01 | - not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accountant-at-engineering-technical-office-services-etos-4496704345 |
+| 12-05 15:00 | LinkedIn | Officer-Loss Prevention | Le Méridien Hotels & Resorts / Cairo, Cairo, Egypt | 2026-12-02 | - not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/officer-loss-prevention-at-le-m%C3%A9ridien-hotels-resorts-4496971943 |
+| 12-05 15:00 | LinkedIn | Junior Sales Development Representative (SDR) - Odoo ERP | Microdata Technology Consulting / Cairo, Egypt | 2026-12-05 | A Yrs: 0-2 yrs / Lang: Arabic, English / Level: Entry level / Degree: bachelor's; degree in any field | https://eg.linkedin.com/jobs/view/junior-sales-development-representative-sdr-%E2%80%93-odoo-erp-at-microdata-technology-consulting-4498901408 |

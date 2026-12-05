@@ -1,43 +1,34 @@
-# Scan output 2026-12-05 12:52 UTC (normal)
+# Scan output 2026-12-05 15:00 UTC (normal)
 
-New jobs after the cheap rules: 8. Dropped by the rules (listed in dropped.txt): 0. Sources read: 41. Problems: 1.
+New jobs after the cheap rules: 3. Dropped by the rules (listed in dropped.txt): 1. Sources read: 41. Problems: 2.
 
 ## Sources with problems (say so in the report)
 
-- PwC ETIC: SUSPICIOUS (fewer jobs than usual)  workday cards
+- SAP: UNREADABLE Error('Page.content: Unable to retrieve content because the page is navigating and changing the cont on https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=ref 
+- LinkedIn: product owner week: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Accountant - I2P | ACCA Careers / Cairo, Cairo, Egypt | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accountant-i2p-at-acca-careers-4497732956 |
-| LinkedIn | Information Technology Project Manager | Nahdet Misr Publishing Group / El Mohandessin, Al Jizah, Egy | 2026-12-05 | - not a target role | Yrs: not stated / Level: Mid-Senior level / Degree: degree in information technology, computer science, or a rel | https://eg.linkedin.com/jobs/view/information-technology-project-manager-at-nahdet-misr-publishing-group-4498903219 |
-| LinkedIn | Odoo Implementor | Smart Store Tech Solutions / New Cairo, Cairo, Egypt | 2026-12-05 | B no years stated in the posting | Yrs: not stated / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/odoo-implementor-at-smart-store-tech-solutions-4498901149 |
-| LinkedIn | IT Operations and Process Coordinator | Living Stones Group / Cairo, Egypt | 2026-12-05 | - not a target role | Yrs: not stated / Lang: English / Level: Entry level / Degree: bachelor's; degree in information systems, it, business administration, | https://eg.linkedin.com/jobs/view/it-operations-and-process-coordinator-at-living-stones-group-4497738018 |
-| LinkedIn | Business Business Development - Education Sector (ERP Consultant)Development - Education Sector (ERP Consultant) | SchoolEveryWhere / Alexandria, Egypt | 2026-12-05 | B no years stated in the posting | Yrs: not stated / Level: Mid-Senior level / Degree: bachelor | https://eg.linkedin.com/jobs/view/business-business-development-%E2%80%93-education-sector-erp-consultant-development-%E2%80%93-education-sector-erp-consultant-at-schooleverywhere-4498882349 |
-| LinkedIn | Data Operations Specialist | Gini Talent / Egypt | 2026-12-05 | - not a target role | Yrs: 3-5 yrs / Level: Mid-Senior level / Degree: master | https://eg.linkedin.com/jobs/view/data-operations-specialist-at-gini-talent-4498891889 |
-| LinkedIn | Junior Accountant (Fresh Graduate) | Trio Group / Alexandria, Egypt | 2026-12-05 | B years ok, priority 3 role | Yrs: entry level / Lang: English / Level: Entry level / Degree: bachelor's; degree in accounting, commerce | https://eg.linkedin.com/jobs/view/junior-accountant-fresh-graduate-at-trio-group-4498906089 |
-| Nestle | Vendeur - Stage (H/F) | Strasbourg, FR | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Strasbourg-Vendeur-Stage-%28HF%29/1435392433/ |
+| LinkedIn | Accountant | Engineering Technical Office Services - ETOS / Giza, Al Jiza | 2026-12-01 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accountant-at-engineering-technical-office-services-etos-4496704345 |
+| LinkedIn | Officer-Loss Prevention | Le Méridien Hotels & Resorts / Cairo, Cairo, Egypt | 2026-12-02 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/officer-loss-prevention-at-le-m%C3%A9ridien-hotels-resorts-4496971943 |
+| LinkedIn | Junior Sales Development Representative (SDR) - Odoo ERP | Microdata Technology Consulting / Cairo, Egypt | 2026-12-05 | A years ok (0-2 yrs), role priority 2 | Yrs: 0-2 yrs / Lang: Arabic, English / Level: Entry level / Degree: bachelor's; degree in any field | https://eg.linkedin.com/jobs/view/junior-sales-development-representative-sdr-%E2%80%93-odoo-erp-at-microdata-technology-consulting-4498901408 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | Information Technology Project Manager: * Bachel o r’s degree in Information Technology, Computer Science, or a related field.* 5–10 ye ars of experience in IT Project Management within a corporate environment.* PMP, PR INCE2, or equivalent certification is strongly preferred.* Strong knowledge of Agile, Scrum, and Waterfall methodologies.* Profici ency in project man
-- LinkedIn | Odoo Implementor: and translate them into effective Odoo solutions. • Configure Bills of Materials (BoMs), Work Centers, Manufacturing Orders, and Routings. • Manage production planning, scheduling, and manufacturing workflows. • Configure manufacturing costing, inventory valuation, and quality control processes. • Ensure seamless integration bet
-- LinkedIn | IT Operations and Process Coordinator: and Requirements: Experience Two (2) years of experience in IT operations, service desk, IT support coordination, or a similar role. Experience in MSP environment is a strong plus. Hands-on experience with ServiceDesk Plus or another ITSM/ticket system (e.g., Jira Service Management, ConnectWise, Autotask). Education and Certifi
-- LinkedIn | Business Business Development - Education Sector (ERP Consul: · A valid driving license and your own car is an advantage (as the role may require visiting schools across Oman). · Bachelor’s degree. · Understanding of school workflows is an advantage. · Ability to configure and customize ERP systems. · Strong communication and problem-solving skills. Ideal for someone who enjoys working wit
-- LinkedIn | Data Operations Specialist: 3–5 years of professional experience in Data Operations, Master Data Management, ERP/PIM Administration, Product Data Management, E-commerce Catalogue Operations, or a comparable data-focused back-office environment. At least 2 years of hands-on experience independently managing recurring data-processing activities such as data 
-- LinkedIn | Junior Accountant (Fresh Graduate): & Requirements Bachelor's degree in Accounting, Commerce (Accounting Section), or a related field. Good understanding of basic accounting principles and financial reporting. Good knowledge of Microsoft Office, particularly Excel. Familiarity with accounting software or ERP systems is a plus. Good command of English. Strong analy
+- LinkedIn | Junior Sales Development Representative (SDR) - Odoo ERP: Bachelor's degree in any field. Fluent spoken and written Arabic and English. Confidence making outbound calls and meeting decision-makers. Comfort with rejection and the drive to keep going. Organized, detail-oriented and consistent in follow-up. Curiosity about technology and a willingness to learn. Nice to Have Experience in 
 
 ## Requirements read rate
 
-Requirements were read for 6 of 6 jobs opened (100 percent).
+Requirements were read for 1 of 1 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
 
 | Source | Status | Jobs read | Requirements read | Note |
 |---|---|---|---|---|
-| Amazon | OK | 87 | - | 87 Egypt jobs reported |
+| Amazon | OK | 85 | - | 85 Egypt jobs reported |
 | Capgemini | OK | 26 | - | 105 jobs reported (kept the junior-style ones) |
 | Orascom | OK | 11 | - | 11 jobs total |
 | Oracle (eeho) | OK | 20 | - | 20 jobs total |
@@ -47,12 +38,12 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Canonical | OK | 318 | - | 318 jobs on the board |
 | Careem | OK | 0 | - | 9 jobs on the board |
 | e& (Etisalat Misr) | OK | 124 | - | 25 taleo rows |
-| PwC ETIC | SUSPICIOUS (fewer jobs than usual) | 0 | - | workday cards |
+| PwC ETIC | OK | 11 | - | workday cards |
 | Valeo | OK | 19 | - | workday cards |
 | Deloitte | OK | 39 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 43 | - | deloitte cards |
 | Nestle | OK | 20 | - | 10 rows |
-| SAP | OK (has jobs now) | 1 | - | 1 rows |
+| SAP | UNREADABLE | 0 | - | Error('Page.content: Unable to retrieve content because the page is navigating and changing the cont |
 | Orange Business | OK | 44 | - | orange cards |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 5 | - | 21 tiles on the page |
@@ -73,11 +64,11 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Luciq | OK (has jobs now) | 5 | - | luciq lines (2 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| LinkedIn: product owner week | OK (has jobs now) | 60 | - | title: Product Owner Jobs in Egypt (121 Open Roles) / Lin |
-| LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (99 Open Roles) / Li |
-| LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (413 Open Roles) /  |
-| LinkedIn: odoo erp week | OK (has jobs now) | 60 | - | title: Odoo Erp Jobs in Egypt (88 Open Roles) / LinkedIn |
-| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (304 Open Roles) /  |
+| LinkedIn: product owner week | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
+| LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (97 Open Roles) / Li |
+| LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (409 Open Roles) /  |
+| LinkedIn: odoo erp week | OK (has jobs now) | 60 | - | title: Odoo Erp Jobs in Egypt (87 Open Roles) / LinkedIn |
+| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (296 Open Roles) /  |
 
 ## Known gaps (not readable directly, covered by other tools)
 

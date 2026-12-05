@@ -1,15 +1,15 @@
 {
-"run": "2026-12-05 12:52 UTC",
+"run": "2026-12-05 15:00 UTC",
 "mode": "normal",
 "new": [
 {
 "src": "LinkedIn",
-"key": "4497732956",
-"title": "Accountant - I2P",
-"loc": "ACCA Careers | Cairo, Cairo, Egypt",
-"posted": "2026-12-04",
-"posted_text": "2026-12-04",
-"url": "https://eg.linkedin.com/jobs/view/accountant-i2p-at-acca-careers-4497732956",
+"key": "4496704345",
+"title": "Accountant",
+"loc": "Engineering Technical Office Services - ETOS | Giza, Al Jizah, Egypt",
+"posted": "2026-12-01",
+"posted_text": "2026-12-01",
+"url": "https://eg.linkedin.com/jobs/view/accountant-at-engineering-technical-office-services-etos-4496704345",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -26,192 +26,62 @@
 },
 {
 "src": "LinkedIn",
-"key": "4498903219",
-"title": "Information Technology Project Manager",
-"loc": "Nahdet Misr Publishing Group | El Mohandessin, Al Jizah, Egypt",
-"posted": "2026-12-05",
-"posted_text": "2026-12-05",
-"url": "https://eg.linkedin.com/jobs/view/information-technology-project-manager-at-nahdet-misr-publishing-group-4498903219",
+"key": "4496971943",
+"title": "Officer-Loss Prevention",
+"loc": "Le M\u00e9ridien Hotels & Resorts | Cairo, Cairo, Egypt",
+"posted": "2026-12-02",
+"posted_text": "2026-12-02",
+"url": "https://eg.linkedin.com/jobs/view/officer-loss-prevention-at-le-m%C3%A9ridien-hotels-resorts-4496971943",
 "info": "",
-"req": "Yrs: not stated | Level: Mid-Senior level | Degree: degree in information technology, computer science, or a rel",
+"req": "not read (title not in the target areas)",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
 "langs": "",
 "langs_req": "",
-"excerpt": "* Bachel o r\u2019s degree in Information Technology, Computer Science, or a related field.* 5\u201310 ye ars of experience in IT Project Management within a corporate environment.* PMP, PR INCE2, or equivalent certification is strongly preferred.* Strong knowledge of Agile, Scrum, and Waterfall methodologies.* Profici ency in project man",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "degree in information technology, computer science, or a rel",
-"grad": "",
-"entry": false,
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
 "prio": "-",
 "fit_draft": "-",
 "fit_why": "not a target role"
 },
 {
 "src": "LinkedIn",
-"key": "4498901149",
-"title": "Odoo Implementor",
-"loc": "Smart Store Tech Solutions | New Cairo, Cairo, Egypt",
+"key": "4498901408",
+"title": "Junior Sales Development Representative (SDR) - Odoo ERP",
+"loc": "Microdata Technology Consulting | Cairo, Egypt",
 "posted": "2026-12-05",
 "posted_text": "2026-12-05",
-"url": "https://eg.linkedin.com/jobs/view/odoo-implementor-at-smart-store-tech-solutions-4498901149",
+"url": "https://eg.linkedin.com/jobs/view/junior-sales-development-representative-sdr-%E2%80%93-odoo-erp-at-microdata-technology-consulting-4498901408",
 "info": "",
-"req": "Yrs: not stated | Level: Mid-Senior level",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "and translate them into effective Odoo solutions. \u2022 Configure Bills of Materials (BoMs), Work Centers, Manufacturing Orders, and Routings. \u2022 Manage production planning, scheduling, and manufacturing workflows. \u2022 Configure manufacturing costing, inventory valuation, and quality control processes. \u2022 Ensure seamless integration bet",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "2",
-"fit_draft": "B",
-"fit_why": "no years stated in the posting"
-},
-{
-"src": "LinkedIn",
-"key": "4497738018",
-"title": "IT Operations and Process Coordinator",
-"loc": "Living Stones Group | Cairo, Egypt",
-"posted": "2026-12-05",
-"posted_text": "2026-12-05",
-"url": "https://eg.linkedin.com/jobs/view/it-operations-and-process-coordinator-at-living-stones-group-4497738018",
-"info": "",
-"req": "Yrs: not stated | Lang: English | Level: Entry level | Degree: bachelor's; degree in information systems, it, business administration,",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "and Requirements: Experience Two (2) years of experience in IT operations, service desk, IT support coordination, or a similar role. Experience in MSP environment is a strong plus. Hands-on experience with ServiceDesk Plus or another ITSM/ticket system (e.g., Jira Service Management, ConnectWise, Autotask). Education and Certifi",
+"req": "Yrs: 0-2 yrs | Lang: Arabic, English | Level: Entry level | Degree: bachelor's; degree in any field",
+"yrs": "0-2 yrs",
+"yrs_min": 0,
+"yrs_hi": 2,
+"langs": "Arabic, English",
+"langs_req": "Arabic, English",
+"excerpt": "Bachelor's degree in any field. Fluent spoken and written Arabic and English. Confidence making outbound calls and meeting decision-makers. Comfort with rejection and the drive to keep going. Organized, detail-oriented and consistent in follow-up. Curiosity about technology and a willingness to learn. Nice to Have Experience in ",
 "req_status": "ok",
 "req_via": "linkedin guest page",
 "level": "Entry level",
-"deg": "bachelor's; degree in information systems, it, business administration,",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4498882349",
-"title": "Business Business Development - Education Sector (ERP Consultant)Development - Education Sector (ERP Consultant)",
-"loc": "SchoolEveryWhere | Alexandria, Egypt",
-"posted": "2026-12-05",
-"posted_text": "2026-12-05",
-"url": "https://eg.linkedin.com/jobs/view/business-business-development-%E2%80%93-education-sector-erp-consultant-development-%E2%80%93-education-sector-erp-consultant-at-schooleverywhere-4498882349",
-"info": "",
-"req": "Yrs: not stated | Level: Mid-Senior level | Degree: bachelor",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "\u00b7 A valid driving license and your own car is an advantage (as the role may require visiting schools across Oman). \u00b7 Bachelor\u2019s degree. \u00b7 Understanding of school workflows is an advantage. \u00b7 Ability to configure and customize ERP systems. \u00b7 Strong communication and problem-solving skills. Ideal for someone who enjoys working wit",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "bachelor",
-"grad": "",
-"entry": false,
-"prio": "2",
-"fit_draft": "B",
-"fit_why": "no years stated in the posting"
-},
-{
-"src": "LinkedIn",
-"key": "4498891889",
-"title": "Data Operations Specialist",
-"loc": "Gini Talent | Egypt",
-"posted": "2026-12-05",
-"posted_text": "2026-12-05",
-"url": "https://eg.linkedin.com/jobs/view/data-operations-specialist-at-gini-talent-4498891889",
-"info": "",
-"req": "Yrs: 3-5 yrs | Level: Mid-Senior level | Degree: master",
-"yrs": "3-5 yrs",
-"yrs_min": 3,
-"yrs_hi": 5,
-"langs": "",
-"langs_req": "",
-"excerpt": "3\u20135 years of professional experience in Data Operations, Master Data Management, ERP/PIM Administration, Product Data Management, E-commerce Catalogue Operations, or a comparable data-focused back-office environment. At least 2 years of hands-on experience independently managing recurring data-processing activities such as data ",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "master",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4498906089",
-"title": "Junior Accountant (Fresh Graduate)",
-"loc": "Trio Group | Alexandria, Egypt",
-"posted": "2026-12-05",
-"posted_text": "2026-12-05",
-"url": "https://eg.linkedin.com/jobs/view/junior-accountant-fresh-graduate-at-trio-group-4498906089",
-"info": "",
-"req": "Yrs: entry level | Lang: English | Level: Entry level | Degree: bachelor's; degree in accounting, commerce",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "& Requirements Bachelor's degree in Accounting, Commerce (Accounting Section), or a related field. Good understanding of basic accounting principles and financial reporting. Good knowledge of Microsoft Office, particularly Excel. Familiarity with accounting software or ERP systems is a plus. Good command of English. Strong analy",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Entry level",
-"deg": "bachelor's; degree in accounting, commerce",
+"deg": "bachelor's; degree in any field",
 "grad": "",
 "entry": true,
-"prio": "3",
-"fit_draft": "B",
-"fit_why": "years ok, priority 3 role"
-},
-{
-"src": "Nestle",
-"key": "1435392433",
-"title": "Vendeur - Stage (H/F)",
-"loc": "Strasbourg, FR",
-"posted": "2026-12-05",
-"posted_text": "Dec 5, 2026",
-"url": "https://jobdetails.nestle.com/job/Strasbourg-Vendeur-Stage-%28HF%29/1435392433/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
+"prio": "2",
+"fit_draft": "A",
+"fit_why": "years ok (0-2 yrs), role priority 2"
 }
 ],
 "health": [
 {
 "source": "Amazon",
-"jobs_read": 87,
+"jobs_read": 85,
 "errors": [],
-"note": "87 Egypt jobs reported",
-"proof": "87 jobs read",
+"note": "85 Egypt jobs reported",
+"proof": "85 jobs read",
 "status": "OK",
-"seconds": 1.8
+"seconds": 1.7
 },
 {
 "source": "Capgemini",
@@ -220,7 +90,7 @@
 "note": "105 jobs reported (kept the junior-style ones)",
 "proof": "26 jobs read",
 "status": "OK",
-"seconds": 4.8
+"seconds": 4.6
 },
 {
 "source": "Orascom",
@@ -229,7 +99,7 @@
 "note": "11 jobs total",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 1.8
+"seconds": 2.1
 },
 {
 "source": "Oracle (eeho)",
@@ -238,7 +108,7 @@
 "note": "20 jobs total",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 2.5
+"seconds": 2.0
 },
 {
 "source": "Vodafone",
@@ -247,7 +117,7 @@
 "note": "count 34",
 "proof": "34 jobs read",
 "status": "OK",
-"seconds": 7.1
+"seconds": 6.8
 },
 {
 "source": "Microsoft",
@@ -256,7 +126,7 @@
 "note": "count 4",
 "proof": "4 jobs read",
 "status": "OK",
-"seconds": 3.9
+"seconds": 43.8
 },
 {
 "source": "valU",
@@ -296,11 +166,11 @@
 },
 {
 "source": "PwC ETIC",
-"jobs_read": 0,
+"jobs_read": 11,
 "errors": [],
 "note": "workday cards",
-"proof": "page says no jobs",
-"status": "SUSPICIOUS (fewer jobs than usual)",
+"proof": "11 jobs read",
+"status": "OK",
 "seconds": 20.0
 },
 {
@@ -319,7 +189,7 @@
 "note": "deloitte cards",
 "proof": "39 jobs read",
 "status": "OK",
-"seconds": 89.0
+"seconds": 88.5
 },
 {
 "source": "Deloitte",
@@ -328,7 +198,7 @@
 "note": "deloitte cards",
 "proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 98.7
+"seconds": 98.0
 },
 {
 "source": "Nestle",
@@ -341,12 +211,14 @@
 },
 {
 "source": "SAP",
-"jobs_read": 1,
-"errors": [],
-"note": "1 rows",
-"proof": "1 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 12.3
+"jobs_read": 0,
+"errors": [
+"Error('Page.content: Unable to retrieve content because the page is navigating and changing the cont on https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=ref"
+],
+"note": "",
+"proof": "",
+"status": "UNREADABLE",
+"seconds": 12.6
 },
 {
 "source": "Orange Business",
@@ -355,7 +227,7 @@
 "note": "orange cards",
 "proof": "44 jobs read",
 "status": "OK",
-"seconds": 59.4
+"seconds": 60.0
 },
 {
 "source": "P&G",
@@ -364,7 +236,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.5
+"seconds": 10.6
 },
 {
 "source": "Talabat",
@@ -373,7 +245,7 @@
 "note": "21 tiles on the page",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.3
+"seconds": 10.1
 },
 {
 "source": "Odoo",
@@ -382,7 +254,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.0
+"seconds": 60.4
 },
 {
 "source": "Canonical (page check)",
@@ -391,7 +263,7 @@
 "note": "317 titles on the page",
 "proof": "317 jobs read",
 "status": "OK",
-"seconds": 11.3
+"seconds": 12.0
 },
 {
 "source": "Dell Technologies",
@@ -400,7 +272,7 @@
 "note": "600 Dell jobs worldwide, 0 in Egypt",
 "proof": "site reports 600 in its list",
 "status": "OK",
-"seconds": 2.3
+"seconds": 1.4
 },
 {
 "source": "IBM",
@@ -409,7 +281,7 @@
 "note": "ibm list loaded",
 "proof": "18 jobs read",
 "status": "OK",
-"seconds": 10.4
+"seconds": 11.1
 },
 {
 "source": "Mastercard",
@@ -418,7 +290,7 @@
 "note": "mastercard cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.3
+"seconds": 11.1
 },
 {
 "source": "Unilever Egypt",
@@ -427,7 +299,7 @@
 "note": "unilever cards",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.9
+"seconds": 10.2
 },
 {
 "source": "Accenture",
@@ -436,7 +308,7 @@
 "note": "accenture cards (5 own links)",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.1
+"seconds": 9.8
 },
 {
 "source": "Google",
@@ -445,7 +317,7 @@
 "note": "0 jobs matched",
 "proof": "page says 0 jobs",
 "status": "OK",
-"seconds": 9.7
+"seconds": 9.8
 },
 {
 "source": "Noon",
@@ -454,7 +326,7 @@
 "note": "noon cards",
 "proof": "25 jobs read",
 "status": "OK",
-"seconds": 30.5
+"seconds": 30.7
 },
 {
 "source": "Vezeeta",
@@ -463,7 +335,7 @@
 "note": "vezeeta rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.2
+"seconds": 11.3
 },
 {
 "source": "MNT-Halan",
@@ -472,7 +344,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 10.2
+"seconds": 10.3
 },
 {
 "source": "Fawry",
@@ -481,7 +353,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.2
+"seconds": 12.0
 },
 {
 "source": "Vertextech",
@@ -499,7 +371,7 @@
 "note": "rabbit rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.0
+"seconds": 10.5
 },
 {
 "source": "Luciq",
@@ -508,7 +380,7 @@
 "note": "luciq lines (2 with their own link)",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.8
+"seconds": 9.7
 },
 {
 "source": "PayTabs",
@@ -517,7 +389,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.6
+"seconds": 13.2
 },
 {
 "source": "Buckhill",
@@ -530,48 +402,48 @@
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 60,
+"jobs_read": 0,
 "errors": [],
-"note": "title: Product Owner Jobs in Egypt (121 Open Roles) | Lin",
-"proof": "60 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 15.2
+"note": "title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)",
+"proof": "",
+"status": "UNREADABLE",
+"seconds": 15.0
 },
 {
 "source": "LinkedIn: product manager week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Product Manager Jobs in Egypt (99 Open Roles) | Li",
+"note": "title: Product Manager Jobs in Egypt (97 Open Roles) | Li",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.9
+"seconds": 15.6
 },
 {
 "source": "LinkedIn: business analyst week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Business Analyst Jobs in Egypt (413 Open Roles) | ",
-"proof": "60 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 16.0
-},
-{
-"source": "LinkedIn: odoo erp week",
-"jobs_read": 60,
-"errors": [],
-"note": "title: Odoo Erp Jobs in Egypt (88 Open Roles) | LinkedIn",
+"note": "title: Business Analyst Jobs in Egypt (409 Open Roles) | ",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 15.7
 },
 {
+"source": "LinkedIn: odoo erp week",
+"jobs_read": 60,
+"errors": [],
+"note": "title: Odoo Erp Jobs in Egypt (87 Open Roles) | LinkedIn",
+"proof": "60 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 15.1
+},
+{
 "source": "LinkedIn: graduate program week",
 "jobs_read": 59,
 "errors": [],
-"note": "title: Graduate Program Jobs in Egypt (304 Open Roles) | ",
+"note": "title: Graduate Program Jobs in Egypt (296 Open Roles) | ",
 "proof": "59 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.1
+"seconds": 15.8
 }
 ]
 }
