@@ -1,27 +1,32 @@
-# Scan output 2026-12-05 15:00 UTC (normal)
+# Scan output 2026-12-05 22:18 UTC (normal)
 
-New jobs after the cheap rules: 3. Dropped by the rules (listed in dropped.txt): 1. Sources read: 41. Problems: 2.
+New jobs after the cheap rules: 6. Dropped by the rules (listed in dropped.txt): 1. Sources read: 41. Problems: 1.
 
 ## Sources with problems (say so in the report)
 
-- SAP: UNREADABLE Error('Page.content: Unable to retrieve content because the page is navigating and changing the cont on https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=ref 
-- LinkedIn: product owner week: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
+- Microsoft: UNREADABLE 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c; 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c count 4
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Accountant | Engineering Technical Office Services - ETOS / Giza, Al Jiza | 2026-12-01 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accountant-at-engineering-technical-office-services-etos-4496704345 |
-| LinkedIn | Officer-Loss Prevention | Le Méridien Hotels & Resorts / Cairo, Cairo, Egypt | 2026-12-02 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/officer-loss-prevention-at-le-m%C3%A9ridien-hotels-resorts-4496971943 |
-| LinkedIn | Junior Sales Development Representative (SDR) - Odoo ERP | Microdata Technology Consulting / Cairo, Egypt | 2026-12-05 | A years ok (0-2 yrs), role priority 2 | Yrs: 0-2 yrs / Lang: Arabic, English / Level: Entry level / Degree: bachelor's; degree in any field | https://eg.linkedin.com/jobs/view/junior-sales-development-representative-sdr-%E2%80%93-odoo-erp-at-microdata-technology-consulting-4498901408 |
+| LinkedIn | Product Manager | Nalco Water, An Ecolab Company / Cairo, Cairo, Egypt | 2026-12-05 | X needs 8+ years | Yrs: 8 yrs / Level: Not Applicable / Degree: bachelor; master; mba | https://eg.linkedin.com/jobs/view/product-manager-at-nalco-water-an-ecolab-company-4465810294 |
+| LinkedIn | Product Manager - Water Treatment | Nalco Water, An Ecolab Company / Cairo, Cairo, Egypt | 2026-12-05 | X needs 8+ years | Yrs: 8 yrs / Level: Not Applicable / Degree: bachelor; master; mba | https://eg.linkedin.com/jobs/view/product-manager-water-treatment-at-nalco-water-an-ecolab-company-4409881813 |
+| LinkedIn | Pricing Strategy Manager, MEATR DSP | Amazon / Cairo, Cairo, Egypt | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/pricing-strategy-manager-meatr-dsp-at-amazon-4491084037 |
+| LinkedIn | Software Engineer: Internship Opportunities - Ignite Program for People with Disabilities | Microsoft / Cairo, Cairo, Egypt | 2026-12-05 | B no years stated in the posting | Yrs: not stated / Degree: bachelor; degree in computer science, software engineering, computer e | https://eg.linkedin.com/jobs/view/software-engineer-internship-opportunities-ignite-program-for-people-with-disabilities-at-microsoft-4491089342 |
+| LinkedIn | Technical Support Engineer Intern for People with Disabilities (Ignite Program) | Microsoft / Cairo, Cairo, Egypt | 2026-12-05 | B no years stated in the posting | Yrs: not stated / Degree: bachelor's; degree in computer science, information technology, engineer | https://eg.linkedin.com/jobs/view/technical-support-engineer-intern-for-people-with-disabilities-ignite-program-at-microsoft-4491085462 |
+| LinkedIn | Sales & Business Development | Wisely Insure / Nasr City, Cairo, Egypt | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/sales-business-development-at-wisely-insure-4497754932 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | Junior Sales Development Representative (SDR) - Odoo ERP: Bachelor's degree in any field. Fluent spoken and written Arabic and English. Confidence making outbound calls and meeting decision-makers. Comfort with rejection and the drive to keep going. Organized, detail-oriented and consistent in follow-up. Curiosity about technology and a willingness to learn. Nice to Have Experience in 
+- LinkedIn | Product Manager: Education: Chemist, chemical engineer, or related engineering or science educations with a bachelor or master 8 years + experience in the water treatment industry. Business-to-business marketing experience. Ability to relate to influential people and complex organizational structures; strong interpersonal and relationship buildi
+- LinkedIn | Product Manager - Water Treatment: Education: Chemist, chemical engineer, or related engineering or science educations with a bachelor or master 8 year + experience in water treatment industry. Business-to-business marketing experience. Ability to relate to influential people and complex organizational structures; strong interpersonal and relationship building sk
+- LinkedIn | Software Engineer: Internship Opportunities - Ignite Program: and interests, you will work on challenging and meaningful projects that align with your career goals in software engineering. Microsoft’s mission is to empower every person and every organization on the planet to achieve more. As employees, we come together with a growth mindset, innovate to empower others, and collaborate to r
+- LinkedIn | Technical Support Engineer Intern for People with Disabiliti: Strong interest in technology, technical support, cloud computing, or information technology. Currently pursuing or recently completed a Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field. Strong problem-solving, communication, and collaboration skills. Willingness to learn new technol
 
 ## Requirements read rate
 
-Requirements were read for 1 of 1 jobs opened (100 percent).
+Requirements were read for 4 of 4 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -33,23 +38,23 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Orascom | OK | 11 | - | 11 jobs total |
 | Oracle (eeho) | OK | 20 | - | 20 jobs total |
 | Vodafone | OK | 34 | - | count 34 |
-| Microsoft | OK | 4 | - | count 4 |
+| Microsoft | UNREADABLE | 0 | - | count 4 |
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 318 | - | 318 jobs on the board |
 | Careem | OK | 0 | - | 9 jobs on the board |
-| e& (Etisalat Misr) | OK | 124 | - | 25 taleo rows |
+| e& (Etisalat Misr) | OK | 125 | - | 25 taleo rows |
 | PwC ETIC | OK | 11 | - | workday cards |
 | Valeo | OK | 19 | - | workday cards |
 | Deloitte | OK | 39 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 43 | - | deloitte cards |
 | Nestle | OK | 20 | - | 10 rows |
-| SAP | UNREADABLE | 0 | - | Error('Page.content: Unable to retrieve content because the page is navigating and changing the cont |
+| SAP | OK (has jobs now) | 1 | - | 1 rows |
 | Orange Business | OK | 44 | - | orange cards |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 5 | - | 21 tiles on the page |
 | Odoo | OK (has jobs now) | 8 | - | odoo cards (Egypt or remote or EMEA only) |
 | Canonical (page check) | OK | 317 | - | 317 titles on the page |
-| Dell Technologies | OK | 0 | - | 600 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 599 Dell jobs worldwide, 0 in Egypt |
 | IBM | OK | 18 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 2 | - | mastercard cards |
 | Unilever Egypt | OK (has jobs now) | 1 | - | unilever cards |
@@ -64,11 +69,11 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Luciq | OK (has jobs now) | 5 | - | luciq lines (2 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| LinkedIn: product owner week | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
-| LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (97 Open Roles) / Li |
+| LinkedIn: product owner week | OK (has jobs now) | 60 | - | title: Product Owner Jobs in Egypt (124 Open Roles) / Lin |
+| LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (100 Open Roles) / L |
 | LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (409 Open Roles) /  |
-| LinkedIn: odoo erp week | OK (has jobs now) | 60 | - | title: Odoo Erp Jobs in Egypt (87 Open Roles) / LinkedIn |
-| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (296 Open Roles) /  |
+| LinkedIn: odoo erp week | OK (has jobs now) | 60 | - | title: Odoo Erp Jobs in Egypt (85 Open Roles) / LinkedIn |
+| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (299 Open Roles) /  |
 
 ## Known gaps (not readable directly, covered by other tools)
 

@@ -6,7 +6,7 @@
   "note": "85 Egypt jobs reported",
   "proof": "85 jobs read",
   "status": "OK",
-  "seconds": 1.7
+  "seconds": 1.9
  },
  {
   "source": "Capgemini",
@@ -15,7 +15,7 @@
   "note": "105 jobs reported (kept the junior-style ones)",
   "proof": "26 jobs read",
   "status": "OK",
-  "seconds": 4.6
+  "seconds": 4.5
  },
  {
   "source": "Orascom",
@@ -42,16 +42,19 @@
   "note": "count 34",
   "proof": "34 jobs read",
   "status": "OK",
-  "seconds": 6.8
+  "seconds": 6.9
  },
  {
   "source": "Microsoft",
-  "jobs_read": 4,
-  "errors": [],
+  "jobs_read": 0,
+  "errors": [
+   "429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c",
+   "429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c"
+  ],
   "note": "count 4",
-  "proof": "4 jobs read",
-  "status": "OK",
-  "seconds": 43.8
+  "proof": "site reports 4 in its list",
+  "status": "UNREADABLE",
+  "seconds": 303.4
  },
  {
   "source": "valU",
@@ -69,7 +72,7 @@
   "note": "318 jobs on the board",
   "proof": "318 jobs read",
   "status": "OK",
-  "seconds": 1.2
+  "seconds": 1.1
  },
  {
   "source": "Careem",
@@ -82,12 +85,12 @@
  },
  {
   "source": "e& (Etisalat Misr)",
-  "jobs_read": 124,
+  "jobs_read": 125,
   "errors": [],
   "note": "25 taleo rows",
-  "proof": "124 jobs read",
+  "proof": "125 jobs read",
   "status": "OK",
-  "seconds": 25.3
+  "seconds": 25.2
  },
  {
   "source": "PwC ETIC",
@@ -105,7 +108,7 @@
   "note": "workday cards",
   "proof": "19 jobs read",
   "status": "OK",
-  "seconds": 9.8
+  "seconds": 9.9
  },
  {
   "source": "Deloitte",
@@ -114,7 +117,7 @@
   "note": "deloitte cards",
   "proof": "39 jobs read",
   "status": "OK",
-  "seconds": 88.5
+  "seconds": 88.2
  },
  {
   "source": "Deloitte",
@@ -132,18 +135,16 @@
   "note": "10 rows",
   "proof": "20 jobs read",
   "status": "OK",
-  "seconds": 41.4
+  "seconds": 41.1
  },
  {
   "source": "SAP",
-  "jobs_read": 0,
-  "errors": [
-   "Error('Page.content: Unable to retrieve content because the page is navigating and changing the cont on https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=ref"
-  ],
-  "note": "",
-  "proof": "",
-  "status": "UNREADABLE",
-  "seconds": 12.6
+  "jobs_read": 1,
+  "errors": [],
+  "note": "1 rows",
+  "proof": "1 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 12.5
  },
  {
   "source": "Orange Business",
@@ -161,7 +162,7 @@
   "note": "pg cards",
   "proof": "10 jobs read",
   "status": "OK",
-  "seconds": 10.6
+  "seconds": 11.0
  },
  {
   "source": "Talabat",
@@ -170,7 +171,7 @@
   "note": "21 tiles on the page",
   "proof": "5 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 10.1
+  "seconds": 10.4
  },
  {
   "source": "Odoo",
@@ -179,7 +180,7 @@
   "note": "odoo cards (Egypt or remote or EMEA only)",
   "proof": "8 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 60.4
+  "seconds": 60.2
  },
  {
   "source": "Canonical (page check)",
@@ -188,16 +189,16 @@
   "note": "317 titles on the page",
   "proof": "317 jobs read",
   "status": "OK",
-  "seconds": 12.0
+  "seconds": 10.6
  },
  {
   "source": "Dell Technologies",
   "jobs_read": 0,
   "errors": [],
-  "note": "600 Dell jobs worldwide, 0 in Egypt",
-  "proof": "site reports 600 in its list",
+  "note": "599 Dell jobs worldwide, 0 in Egypt",
+  "proof": "site reports 599 in its list",
   "status": "OK",
-  "seconds": 1.4
+  "seconds": 1.5
  },
  {
   "source": "IBM",
@@ -206,7 +207,7 @@
   "note": "ibm list loaded",
   "proof": "18 jobs read",
   "status": "OK",
-  "seconds": 11.1
+  "seconds": 10.4
  },
  {
   "source": "Mastercard",
@@ -215,7 +216,7 @@
   "note": "mastercard cards",
   "proof": "2 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 11.1
+  "seconds": 11.6
  },
  {
   "source": "Unilever Egypt",
@@ -224,7 +225,7 @@
   "note": "unilever cards",
   "proof": "1 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 10.2
+  "seconds": 10.8
  },
  {
   "source": "Accenture",
@@ -233,7 +234,7 @@
   "note": "accenture cards (5 own links)",
   "proof": "4 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 9.8
+  "seconds": 10.8
  },
  {
   "source": "Google",
@@ -260,7 +261,7 @@
   "note": "vezeeta rows",
   "proof": "3 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 11.3
+  "seconds": 12.0
  },
  {
   "source": "MNT-Halan",
@@ -278,7 +279,7 @@
   "note": "fawry rows",
   "proof": "12 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 12.0
+  "seconds": 11.8
  },
  {
   "source": "Vertextech",
@@ -287,7 +288,7 @@
   "note": "vertextech cards",
   "proof": "10 jobs read",
   "status": "OK",
-  "seconds": 9.5
+  "seconds": 9.6
  },
  {
   "source": "Rabbit",
@@ -296,7 +297,7 @@
   "note": "rabbit rows",
   "proof": "3 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 10.5
+  "seconds": 10.6
  },
  {
   "source": "Luciq",
@@ -314,7 +315,7 @@
   "note": "paytabs vacancies",
   "proof": "2 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 13.2
+  "seconds": 12.3
  },
  {
   "source": "Buckhill",
@@ -323,25 +324,25 @@
   "note": "12 departments say No open positions (expected 12)",
   "proof": "site reports 12 in its list",
   "status": "OK (no open positions)",
-  "seconds": 10.1
+  "seconds": 10.2
  },
  {
   "source": "LinkedIn: product owner week",
-  "jobs_read": 0,
+  "jobs_read": 60,
   "errors": [],
-  "note": "title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)",
-  "proof": "",
-  "status": "UNREADABLE",
-  "seconds": 15.0
+  "note": "title: Product Owner Jobs in Egypt (124 Open Roles) | Lin",
+  "proof": "60 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 15.8
  },
  {
   "source": "LinkedIn: product manager week",
   "jobs_read": 60,
   "errors": [],
-  "note": "title: Product Manager Jobs in Egypt (97 Open Roles) | Li",
+  "note": "title: Product Manager Jobs in Egypt (100 Open Roles) | L",
   "proof": "60 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 15.6
+  "seconds": 15.1
  },
  {
   "source": "LinkedIn: business analyst week",
@@ -356,16 +357,16 @@
   "source": "LinkedIn: odoo erp week",
   "jobs_read": 60,
   "errors": [],
-  "note": "title: Odoo Erp Jobs in Egypt (87 Open Roles) | LinkedIn",
+  "note": "title: Odoo Erp Jobs in Egypt (85 Open Roles) | LinkedIn",
   "proof": "60 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 15.1
+  "seconds": 15.7
  },
  {
   "source": "LinkedIn: graduate program week",
   "jobs_read": 59,
   "errors": [],
-  "note": "title: Graduate Program Jobs in Egypt (296 Open Roles) | ",
+  "note": "title: Graduate Program Jobs in Egypt (299 Open Roles) | ",
   "proof": "59 jobs read",
   "status": "OK (has jobs now)",
   "seconds": 15.8

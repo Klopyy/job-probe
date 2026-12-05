@@ -1,76 +1,152 @@
 {
-"run": "2026-12-05 15:00 UTC",
+"run": "2026-12-05 22:18 UTC",
 "mode": "normal",
 "new": [
 {
 "src": "LinkedIn",
-"key": "4496704345",
-"title": "Accountant",
-"loc": "Engineering Technical Office Services - ETOS | Giza, Al Jizah, Egypt",
-"posted": "2026-12-01",
-"posted_text": "2026-12-01",
-"url": "https://eg.linkedin.com/jobs/view/accountant-at-engineering-technical-office-services-etos-4496704345",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4496971943",
-"title": "Officer-Loss Prevention",
-"loc": "Le M\u00e9ridien Hotels & Resorts | Cairo, Cairo, Egypt",
-"posted": "2026-12-02",
-"posted_text": "2026-12-02",
-"url": "https://eg.linkedin.com/jobs/view/officer-loss-prevention-at-le-m%C3%A9ridien-hotels-resorts-4496971943",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4498901408",
-"title": "Junior Sales Development Representative (SDR) - Odoo ERP",
-"loc": "Microdata Technology Consulting | Cairo, Egypt",
+"key": "4465810294",
+"title": "Product Manager",
+"loc": "Nalco Water, An Ecolab Company | Cairo, Cairo, Egypt",
 "posted": "2026-12-05",
 "posted_text": "2026-12-05",
-"url": "https://eg.linkedin.com/jobs/view/junior-sales-development-representative-sdr-%E2%80%93-odoo-erp-at-microdata-technology-consulting-4498901408",
+"url": "https://eg.linkedin.com/jobs/view/product-manager-at-nalco-water-an-ecolab-company-4465810294",
 "info": "",
-"req": "Yrs: 0-2 yrs | Lang: Arabic, English | Level: Entry level | Degree: bachelor's; degree in any field",
-"yrs": "0-2 yrs",
-"yrs_min": 0,
-"yrs_hi": 2,
-"langs": "Arabic, English",
-"langs_req": "Arabic, English",
-"excerpt": "Bachelor's degree in any field. Fluent spoken and written Arabic and English. Confidence making outbound calls and meeting decision-makers. Comfort with rejection and the drive to keep going. Organized, detail-oriented and consistent in follow-up. Curiosity about technology and a willingness to learn. Nice to Have Experience in ",
+"req": "Yrs: 8 yrs | Level: Not Applicable | Degree: bachelor; master; mba",
+"yrs": "8 yrs",
+"yrs_min": 8,
+"yrs_hi": 8,
+"langs": "",
+"langs_req": "",
+"excerpt": "Education: Chemist, chemical engineer, or related engineering or science educations with a bachelor or master 8 years + experience in the water treatment industry. Business-to-business marketing experience. Ability to relate to influential people and complex organizational structures\u037e strong interpersonal and relationship buildi",
 "req_status": "ok",
 "req_via": "linkedin guest page",
-"level": "Entry level",
-"deg": "bachelor's; degree in any field",
+"level": "Not Applicable",
+"deg": "bachelor; master; mba",
 "grad": "",
-"entry": true,
-"prio": "2",
-"fit_draft": "A",
-"fit_why": "years ok (0-2 yrs), role priority 2"
+"entry": false,
+"prio": "1",
+"fit_draft": "X",
+"fit_why": "needs 8+ years"
+},
+{
+"src": "LinkedIn",
+"key": "4409881813",
+"title": "Product Manager - Water Treatment",
+"loc": "Nalco Water, An Ecolab Company | Cairo, Cairo, Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/product-manager-water-treatment-at-nalco-water-an-ecolab-company-4409881813",
+"info": "",
+"req": "Yrs: 8 yrs | Level: Not Applicable | Degree: bachelor; master; mba",
+"yrs": "8 yrs",
+"yrs_min": 8,
+"yrs_hi": 8,
+"langs": "",
+"langs_req": "",
+"excerpt": "Education: Chemist, chemical engineer, or related engineering or science educations with a bachelor or master 8 year + experience in water treatment industry. Business-to-business marketing experience. Ability to relate to influential people and complex organizational structures\u037e strong interpersonal and relationship building sk",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Not Applicable",
+"deg": "bachelor; master; mba",
+"grad": "",
+"entry": false,
+"prio": "1",
+"fit_draft": "X",
+"fit_why": "needs 8+ years"
+},
+{
+"src": "LinkedIn",
+"key": "4491084037",
+"title": "Pricing Strategy Manager, MEATR DSP",
+"loc": "Amazon | Cairo, Cairo, Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/pricing-strategy-manager-meatr-dsp-at-amazon-4491084037",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4491089342",
+"title": "Software Engineer: Internship Opportunities - Ignite Program for People with Disabilities",
+"loc": "Microsoft | Cairo, Cairo, Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/software-engineer-internship-opportunities-ignite-program-for-people-with-disabilities-at-microsoft-4491089342",
+"info": "",
+"req": "Yrs: not stated | Degree: bachelor; degree in computer science, software engineering, computer e",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "and interests, you will work on challenging and meaningful projects that align with your career goals in software engineering. Microsoft\u2019s mission is to empower every person and every organization on the planet to achieve more. As employees, we come together with a growth mindset, innovate to empower others, and collaborate to r",
+"req_status": "ok",
+"req_via": "page",
+"deg": "bachelor; degree in computer science, software engineering, computer e",
+"grad": "",
+"entry": false,
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
+},
+{
+"src": "LinkedIn",
+"key": "4491085462",
+"title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
+"loc": "Microsoft | Cairo, Cairo, Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/technical-support-engineer-intern-for-people-with-disabilities-ignite-program-at-microsoft-4491085462",
+"info": "",
+"req": "Yrs: not stated | Degree: bachelor's; degree in computer science, information technology, engineer",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "Strong interest in technology, technical support, cloud computing, or information technology. Currently pursuing or recently completed a Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field. Strong problem-solving, communication, and collaboration skills. Willingness to learn new technol",
+"req_status": "ok",
+"req_via": "page",
+"deg": "bachelor's; degree in computer science, information technology, engineer",
+"grad": "",
+"entry": false,
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
+},
+{
+"src": "LinkedIn",
+"key": "4497754932",
+"title": "Sales & Business Development",
+"loc": "Wisely Insure | Nasr City, Cairo, Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/sales-business-development-at-wisely-insure-4497754932",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
 }
 ],
 "health": [
@@ -81,7 +157,7 @@
 "note": "85 Egypt jobs reported",
 "proof": "85 jobs read",
 "status": "OK",
-"seconds": 1.7
+"seconds": 1.9
 },
 {
 "source": "Capgemini",
@@ -90,7 +166,7 @@
 "note": "105 jobs reported (kept the junior-style ones)",
 "proof": "26 jobs read",
 "status": "OK",
-"seconds": 4.6
+"seconds": 4.5
 },
 {
 "source": "Orascom",
@@ -117,16 +193,19 @@
 "note": "count 34",
 "proof": "34 jobs read",
 "status": "OK",
-"seconds": 6.8
+"seconds": 6.9
 },
 {
 "source": "Microsoft",
-"jobs_read": 4,
-"errors": [],
+"jobs_read": 0,
+"errors": [
+"429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c",
+"429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c"
+],
 "note": "count 4",
-"proof": "4 jobs read",
-"status": "OK",
-"seconds": 43.8
+"proof": "site reports 4 in its list",
+"status": "UNREADABLE",
+"seconds": 303.4
 },
 {
 "source": "valU",
@@ -144,7 +223,7 @@
 "note": "318 jobs on the board",
 "proof": "318 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Careem",
@@ -157,12 +236,12 @@
 },
 {
 "source": "e& (Etisalat Misr)",
-"jobs_read": 124,
+"jobs_read": 125,
 "errors": [],
 "note": "25 taleo rows",
-"proof": "124 jobs read",
+"proof": "125 jobs read",
 "status": "OK",
-"seconds": 25.3
+"seconds": 25.2
 },
 {
 "source": "PwC ETIC",
@@ -180,7 +259,7 @@
 "note": "workday cards",
 "proof": "19 jobs read",
 "status": "OK",
-"seconds": 9.8
+"seconds": 9.9
 },
 {
 "source": "Deloitte",
@@ -189,7 +268,7 @@
 "note": "deloitte cards",
 "proof": "39 jobs read",
 "status": "OK",
-"seconds": 88.5
+"seconds": 88.2
 },
 {
 "source": "Deloitte",
@@ -207,18 +286,16 @@
 "note": "10 rows",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 41.4
+"seconds": 41.1
 },
 {
 "source": "SAP",
-"jobs_read": 0,
-"errors": [
-"Error('Page.content: Unable to retrieve content because the page is navigating and changing the cont on https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=ref"
-],
-"note": "",
-"proof": "",
-"status": "UNREADABLE",
-"seconds": 12.6
+"jobs_read": 1,
+"errors": [],
+"note": "1 rows",
+"proof": "1 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 12.5
 },
 {
 "source": "Orange Business",
@@ -236,7 +313,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.6
+"seconds": 11.0
 },
 {
 "source": "Talabat",
@@ -245,7 +322,7 @@
 "note": "21 tiles on the page",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.1
+"seconds": 10.4
 },
 {
 "source": "Odoo",
@@ -254,7 +331,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.4
+"seconds": 60.2
 },
 {
 "source": "Canonical (page check)",
@@ -263,16 +340,16 @@
 "note": "317 titles on the page",
 "proof": "317 jobs read",
 "status": "OK",
-"seconds": 12.0
+"seconds": 10.6
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "600 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 600 in its list",
+"note": "599 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 599 in its list",
 "status": "OK",
-"seconds": 1.4
+"seconds": 1.5
 },
 {
 "source": "IBM",
@@ -281,7 +358,7 @@
 "note": "ibm list loaded",
 "proof": "18 jobs read",
 "status": "OK",
-"seconds": 11.1
+"seconds": 10.4
 },
 {
 "source": "Mastercard",
@@ -290,7 +367,7 @@
 "note": "mastercard cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.1
+"seconds": 11.6
 },
 {
 "source": "Unilever Egypt",
@@ -299,7 +376,7 @@
 "note": "unilever cards",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 10.8
 },
 {
 "source": "Accenture",
@@ -308,7 +385,7 @@
 "note": "accenture cards (5 own links)",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.8
+"seconds": 10.8
 },
 {
 "source": "Google",
@@ -335,7 +412,7 @@
 "note": "vezeeta rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.3
+"seconds": 12.0
 },
 {
 "source": "MNT-Halan",
@@ -353,7 +430,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.0
+"seconds": 11.8
 },
 {
 "source": "Vertextech",
@@ -362,7 +439,7 @@
 "note": "vertextech cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 9.5
+"seconds": 9.6
 },
 {
 "source": "Rabbit",
@@ -371,7 +448,7 @@
 "note": "rabbit rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.5
+"seconds": 10.6
 },
 {
 "source": "Luciq",
@@ -389,7 +466,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.2
+"seconds": 12.3
 },
 {
 "source": "Buckhill",
@@ -398,25 +475,25 @@
 "note": "12 departments say No open positions (expected 12)",
 "proof": "site reports 12 in its list",
 "status": "OK (no open positions)",
-"seconds": 10.1
+"seconds": 10.2
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 0,
+"jobs_read": 60,
 "errors": [],
-"note": "title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)",
-"proof": "",
-"status": "UNREADABLE",
-"seconds": 15.0
+"note": "title: Product Owner Jobs in Egypt (124 Open Roles) | Lin",
+"proof": "60 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 15.8
 },
 {
 "source": "LinkedIn: product manager week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Product Manager Jobs in Egypt (97 Open Roles) | Li",
+"note": "title: Product Manager Jobs in Egypt (100 Open Roles) | L",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.6
+"seconds": 15.1
 },
 {
 "source": "LinkedIn: business analyst week",
@@ -431,16 +508,16 @@
 "source": "LinkedIn: odoo erp week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Odoo Erp Jobs in Egypt (87 Open Roles) | LinkedIn",
+"note": "title: Odoo Erp Jobs in Egypt (85 Open Roles) | LinkedIn",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.1
+"seconds": 15.7
 },
 {
 "source": "LinkedIn: graduate program week",
 "jobs_read": 59,
 "errors": [],
-"note": "title: Graduate Program Jobs in Egypt (296 Open Roles) | ",
+"note": "title: Graduate Program Jobs in Egypt (299 Open Roles) | ",
 "proof": "59 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 15.8
