@@ -1,102 +1,213 @@
 {
-"run": "2026-12-04 22:25 UTC",
+"run": "2026-12-05 04:01 UTC",
 "mode": "normal",
 "new": [
 {
-"src": "LinkedIn",
-"key": "4493313365",
-"title": "VMG Manager",
-"loc": "Pfizer | Cairo, Cairo, Egypt",
-"posted": "2026-12-04",
-"posted_text": "2026-12-04",
-"url": "https://eg.linkedin.com/jobs/view/vmg-manager-at-pfizer-4493313365",
+"src": "Nestle",
+"key": "1455140233",
+"title": "NCE (Nestl\u00e9 Continuous Excellence) Associate Trainee",
+"loc": "KARACABEY / BURSA, TR",
+"posted": "2026-12-05",
+"posted_text": "Dec 5, 2026",
+"url": "https://jobdetails.nestle.com/job/KARACABEY-BURSA-NCE-%28Nestl%C3%A9-Continuous-Excellence%29-Associate-Trainee/1455140233/",
 "info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4493300628",
-"title": "Country Brand Manager Eliquis",
-"loc": "Pfizer | Cairo, Cairo, Egypt",
-"posted": "2026-12-04",
-"posted_text": "2026-12-04",
-"url": "https://eg.linkedin.com/jobs/view/country-brand-manager-eliquis-at-pfizer-4493300628",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4409858639",
-"title": "Associate | Audit & Assurance | Audit | Egypt - Mustaqbaly Program",
-"loc": "Deloitte | Cairo, Cairo, Egypt",
-"posted": "2026-12-04",
-"posted_text": "2026-12-04",
-"url": "https://eg.linkedin.com/jobs/view/associate-audit-assurance-audit-egypt-mustaqbaly-program-at-deloitte-4409858639",
-"info": "",
-"req": "Yrs: not stated | Lang: English, Arabic (preferred) | Level: Not Applicable | Degree: degree in accounting, auditing or related field relevant wor",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English, Arabic (preferred)",
+"req": "Yrs: 2+ yrs | Lang: English | Degree: university degree",
+"yrs": "2+ yrs",
+"yrs_min": 2,
+"yrs_hi": 2,
+"langs": "English",
 "langs_req": "English",
-"excerpt": "Have knowledge of relevant accounting standards applicable to the entity and perform risk assessment procedures to provide a basis for the identification and assessments of the risks of material misstatement Delivery of high-quality audits via a number of enablers like Global Audit Imperatives, methodology, content, guidance, le",
+"excerpt": "re we looking for? University degree (Industrial Engineering, Mechanical Engineering, Electrical/Electronic etc.) Newly graduated or maximum 2 years of work experience in related operations (Technical, Production, Construction Operations) Excellent command of both written and spoken English Good MS Office skills Strong written a",
 "req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "degree in accounting, auditing or related field relevant wor",
+"req_via": "page",
+"deg": "university degree",
 "grad": "",
 "entry": false,
 "prio": "3",
-"fit_draft": "B",
-"fit_why": "no years stated in the posting"
+"fit_draft": "X",
+"fit_why": "location is KARACABEY / BURSA, TR (not Egypt or remote)"
 },
 {
-"src": "LinkedIn",
-"key": "4498590424",
-"title": "Graduate Recruitment Analyst",
-"loc": "Canonical | Alexandria, Alexandria, Egypt",
-"posted": "2026-12-04",
-"posted_text": "2026-12-04",
-"url": "https://eg.linkedin.com/jobs/view/graduate-recruitment-analyst-at-canonical-4498590424",
+"src": "Nestle",
+"key": "1455253133",
+"title": "Mechanical Maintenance Technician - Starting Pay $40.18 per Hour",
+"loc": "Davenport, IA, US, 52802",
+"posted": "2026-12-05",
+"posted_text": "Dec 5, 2026",
+"url": "https://jobdetails.nestle.com/job/Davenport-Mechanical-Maintenance-Technician-Starting-Pay-%2440_18-per-Hour-IA-52802/1455253133/",
 "info": "",
-"req": "Yrs: entry level | Lang: English | Level: Entry level | Degree: bachelors; masters; degree in a organisational psychology",
+"req": "not read (title not in the target areas)",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring. Develop relationships with global stakeholders through observing and supporting their hiring activity. Contribute to process and automation ideas to drive continuous improvement. Learn",
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1455231633",
+"title": "Customer Experience & Sales Trainer Boutique regio Amsterdam",
+"loc": "AMSTERDAM, NL, 1071 AZ",
+"posted": "2026-12-05",
+"posted_text": "Dec 5, 2026",
+"url": "https://jobdetails.nestle.com/job/AMSTERDAM-Customer-Experience-&-Sales-Trainer-Boutique-regio-Amsterdam-1071-AZ/1455231633/",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1455272433",
+"title": "Maintenance Technician | Starting Pay at $32.03 + $2,500 Bonus Eligible",
+"loc": "Bloomfield, MO, US, 63825",
+"posted": "2026-12-05",
+"posted_text": "Dec 5, 2026",
+"url": "https://jobdetails.nestle.com/job/Bloomfield-Maintenance-Technician-Starting-Pay-at-%2432_03-%2B-%242%2C500-Bonus-Eligible-MO-63825/1455272433/",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1445634133",
+"title": "R & F Inspector",
+"loc": "Fort Smith, AR, US, 72904",
+"posted": "2026-12-05",
+"posted_text": "Dec 5, 2026",
+"url": "https://jobdetails.nestle.com/job/Fort-Smith-R-&-F-Inspector-AR-72904/1445634133/",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1455333033",
+"title": "Production Supervisor - 2nd Shift",
+"loc": "Burlington, WI, US, 53105",
+"posted": "2026-12-05",
+"posted_text": "Dec 5, 2026",
+"url": "https://jobdetails.nestle.com/job/Burlington-Production-Supervisor-2nd-Shift-WI-53105/1455333033/",
+"info": "",
+"req": "Yrs: 1+ yrs",
+"yrs": "1+ yrs",
+"yrs_min": 1,
+"yrs_hi": 1,
+"langs": "",
+"langs_req": "",
+"excerpt": "5%. Ensure smooth operations through effective staffing, team deployment, and performance management. Maintain a properly skilled crew while minimizing overtime. Manage attendance through proactive coaching and counseling, as needed. Ensure assigned team duties are completed while continuing to build skills and capabilities. Mai",
 "req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Entry level",
-"deg": "bachelors; masters; degree in a organisational psychology",
+"req_via": "page",
+"deg": "",
 "grad": "",
-"entry": true,
-"prio": "3",
-"fit_draft": "B",
-"fit_why": "years ok, priority 3 role"
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1445632433",
+"title": "Sales Controlling Specialist - (w/m/d)",
+"loc": "Wien, AT",
+"posted": "2026-12-05",
+"posted_text": "Dec 5, 2026",
+"url": "https://jobdetails.nestle.com/job/Wien-Sales-Controlling-Specialist-%28wmd%29/1445632433/",
+"info": "",
+"req": "Yrs: not stated",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "Skip to main content View Profile Employee Login View Profile Employee Login View Profile Employee Login Search by Keyword Search by Location Show More Options Loading... Function All Company All City All Country/Region All Select how often (in days) to receive an alert: Create Alert \u00d7 Select how often (in days) to rec",
+"req_status": "ok",
+"req_via": "page",
+"deg": "",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1455331633",
+"title": "Sales Manager (Veterinary Sales) - Tampa",
+"loc": "Tampa, FL, US, 33602",
+"posted": "2026-12-05",
+"posted_text": "Dec 5, 2026",
+"url": "https://jobdetails.nestle.com/job/Tampa-Sales-Manager-%28Veterinary-Sales%29-Tampa-FL-33602/1455331633/",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1455351033",
+"title": "Supply Planner",
+"loc": "Montreal, CA",
+"posted": "2026-12-05",
+"posted_text": "Dec 5, 2026",
+"url": "https://jobdetails.nestle.com/job/Montreal-Supply-Planner-QC/1455351033/",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
 }
 ],
 "health": [
@@ -107,7 +218,7 @@
 "note": "87 Egypt jobs reported",
 "proof": "87 jobs read",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.4
 },
 {
 "source": "Capgemini",
@@ -116,7 +227,7 @@
 "note": "105 jobs reported (kept the junior-style ones)",
 "proof": "26 jobs read",
 "status": "OK",
-"seconds": 4.1
+"seconds": 4.6
 },
 {
 "source": "Orascom",
@@ -143,16 +254,18 @@
 "note": "count 34",
 "proof": "34 jobs read",
 "status": "OK",
-"seconds": 6.6
+"seconds": 6.4
 },
 {
 "source": "Microsoft",
-"jobs_read": 4,
-"errors": [],
+"jobs_read": 0,
+"errors": [
+"429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c"
+],
 "note": "count 4",
-"proof": "4 jobs read",
-"status": "OK",
-"seconds": 45.0
+"proof": "site reports 4 in its list",
+"status": "UNREADABLE",
+"seconds": 124.1
 },
 {
 "source": "valU",
@@ -170,7 +283,7 @@
 "note": "318 jobs on the board",
 "proof": "318 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Careem",
@@ -197,7 +310,7 @@
 "note": "workday cards",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 19.8
+"seconds": 19.9
 },
 {
 "source": "Valeo",
@@ -215,7 +328,7 @@
 "note": "deloitte cards",
 "proof": "39 jobs read",
 "status": "OK",
-"seconds": 87.6
+"seconds": 87.3
 },
 {
 "source": "Deloitte",
@@ -224,7 +337,7 @@
 "note": "deloitte cards",
 "proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 97.9
+"seconds": 97.7
 },
 {
 "source": "Nestle",
@@ -233,7 +346,9 @@
 "note": "10 rows",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 40.2
+"seconds": 40.3,
+"req_read": 3,
+"req_tried": 3
 },
 {
 "source": "SAP",
@@ -251,7 +366,7 @@
 "note": "orange cards",
 "proof": "44 jobs read",
 "status": "OK",
-"seconds": 60.2
+"seconds": 60.3
 },
 {
 "source": "P&G",
@@ -260,7 +375,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.6
+"seconds": 10.7
 },
 {
 "source": "Talabat",
@@ -269,7 +384,7 @@
 "note": "21 tiles on the page",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.1
+"seconds": 10.0
 },
 {
 "source": "Odoo",
@@ -278,7 +393,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.2
+"seconds": 60.4
 },
 {
 "source": "Canonical (page check)",
@@ -287,16 +402,16 @@
 "note": "317 titles on the page",
 "proof": "317 jobs read",
 "status": "OK",
-"seconds": 10.6
+"seconds": 13.2
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "606 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 606 in its list",
+"note": "607 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 607 in its list",
 "status": "OK",
-"seconds": 1.7
+"seconds": 1.5
 },
 {
 "source": "IBM",
@@ -305,7 +420,7 @@
 "note": "ibm list loaded",
 "proof": "18 jobs read",
 "status": "OK",
-"seconds": 10.4
+"seconds": 10.7
 },
 {
 "source": "Mastercard",
@@ -314,7 +429,7 @@
 "note": "mastercard cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.2
+"seconds": 11.3
 },
 {
 "source": "Unilever Egypt",
@@ -332,7 +447,7 @@
 "note": "accenture cards (5 own links)",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.8
+"seconds": 10.6
 },
 {
 "source": "Google",
@@ -341,7 +456,7 @@
 "note": "0 jobs matched",
 "proof": "page says 0 jobs",
 "status": "OK",
-"seconds": 9.7
+"seconds": 9.8
 },
 {
 "source": "Noon",
@@ -350,7 +465,7 @@
 "note": "noon cards",
 "proof": "25 jobs read",
 "status": "OK",
-"seconds": 29.8
+"seconds": 29.9
 },
 {
 "source": "Vezeeta",
@@ -359,7 +474,7 @@
 "note": "vezeeta rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.2
+"seconds": 11.3
 },
 {
 "source": "MNT-Halan",
@@ -368,7 +483,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 10.0
+"seconds": 9.7
 },
 {
 "source": "Fawry",
@@ -377,7 +492,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.3
+"seconds": 12.1
 },
 {
 "source": "Vertextech",
@@ -395,7 +510,7 @@
 "note": "rabbit rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.6
+"seconds": 10.5
 },
 {
 "source": "Luciq",
@@ -404,7 +519,7 @@
 "note": "luciq lines (2 with their own link)",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.7
+"seconds": 9.8
 },
 {
 "source": "PayTabs",
@@ -413,7 +528,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.6
+"seconds": 13.2
 },
 {
 "source": "Buckhill",
@@ -437,16 +552,16 @@
 "source": "LinkedIn: product manager week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Product Manager Jobs in Egypt (102 Open Roles) | L",
+"note": "title: Product Manager Jobs in Egypt (98 Open Roles) | Li",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.7
+"seconds": 15.2
 },
 {
 "source": "LinkedIn: business analyst week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Business Analyst Jobs in Egypt (421 Open Roles) | ",
+"note": "title: Business Analyst Jobs in Egypt (412 Open Roles) | ",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 15.9
@@ -455,16 +570,16 @@
 "source": "LinkedIn: odoo erp week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Odoo Erp Jobs in Egypt (86 Open Roles) | LinkedIn",
+"note": "title: Odoo Erp Jobs in Egypt (85 Open Roles) | LinkedIn",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.7
+"seconds": 15.8
 },
 {
 "source": "LinkedIn: graduate program week",
 "jobs_read": 59,
 "errors": [],
-"note": "title: Graduate Program Jobs in Egypt (310 Open Roles) | ",
+"note": "title: Graduate Program Jobs in Egypt (305 Open Roles) | ",
 "proof": "59 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 15.9
