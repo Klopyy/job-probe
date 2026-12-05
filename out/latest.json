@@ -1,200 +1,193 @@
 {
-"run": "2026-12-05 04:01 UTC",
+"run": "2026-12-05 12:52 UTC",
 "mode": "normal",
 "new": [
 {
-"src": "Nestle",
-"key": "1455140233",
-"title": "NCE (Nestl\u00e9 Continuous Excellence) Associate Trainee",
-"loc": "KARACABEY / BURSA, TR",
-"posted": "2026-12-05",
-"posted_text": "Dec 5, 2026",
-"url": "https://jobdetails.nestle.com/job/KARACABEY-BURSA-NCE-%28Nestl%C3%A9-Continuous-Excellence%29-Associate-Trainee/1455140233/",
+"src": "LinkedIn",
+"key": "4497732956",
+"title": "Accountant - I2P",
+"loc": "ACCA Careers | Cairo, Cairo, Egypt",
+"posted": "2026-12-04",
+"posted_text": "2026-12-04",
+"url": "https://eg.linkedin.com/jobs/view/accountant-i2p-at-acca-careers-4497732956",
 "info": "",
-"req": "Yrs: 2+ yrs | Lang: English | Degree: university degree",
-"yrs": "2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4498903219",
+"title": "Information Technology Project Manager",
+"loc": "Nahdet Misr Publishing Group | El Mohandessin, Al Jizah, Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/information-technology-project-manager-at-nahdet-misr-publishing-group-4498903219",
+"info": "",
+"req": "Yrs: not stated | Level: Mid-Senior level | Degree: degree in information technology, computer science, or a rel",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "* Bachel o r\u2019s degree in Information Technology, Computer Science, or a related field.* 5\u201310 ye ars of experience in IT Project Management within a corporate environment.* PMP, PR INCE2, or equivalent certification is strongly preferred.* Strong knowledge of Agile, Scrum, and Waterfall methodologies.* Profici ency in project man",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "degree in information technology, computer science, or a rel",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4498901149",
+"title": "Odoo Implementor",
+"loc": "Smart Store Tech Solutions | New Cairo, Cairo, Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/odoo-implementor-at-smart-store-tech-solutions-4498901149",
+"info": "",
+"req": "Yrs: not stated | Level: Mid-Senior level",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "and translate them into effective Odoo solutions. \u2022 Configure Bills of Materials (BoMs), Work Centers, Manufacturing Orders, and Routings. \u2022 Manage production planning, scheduling, and manufacturing workflows. \u2022 Configure manufacturing costing, inventory valuation, and quality control processes. \u2022 Ensure seamless integration bet",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "",
+"grad": "",
+"entry": false,
+"prio": "2",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
+},
+{
+"src": "LinkedIn",
+"key": "4497738018",
+"title": "IT Operations and Process Coordinator",
+"loc": "Living Stones Group | Cairo, Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/it-operations-and-process-coordinator-at-living-stones-group-4497738018",
+"info": "",
+"req": "Yrs: not stated | Lang: English | Level: Entry level | Degree: bachelor's; degree in information systems, it, business administration,",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
 "langs": "English",
 "langs_req": "English",
-"excerpt": "re we looking for? University degree (Industrial Engineering, Mechanical Engineering, Electrical/Electronic etc.) Newly graduated or maximum 2 years of work experience in related operations (Technical, Production, Construction Operations) Excellent command of both written and spoken English Good MS Office skills Strong written a",
+"excerpt": "and Requirements: Experience Two (2) years of experience in IT operations, service desk, IT support coordination, or a similar role. Experience in MSP environment is a strong plus. Hands-on experience with ServiceDesk Plus or another ITSM/ticket system (e.g., Jira Service Management, ConnectWise, Autotask). Education and Certifi",
 "req_status": "ok",
-"req_via": "page",
-"deg": "university degree",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "bachelor's; degree in information systems, it, business administration,",
 "grad": "",
 "entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4498882349",
+"title": "Business Business Development - Education Sector (ERP Consultant)Development - Education Sector (ERP Consultant)",
+"loc": "SchoolEveryWhere | Alexandria, Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/business-business-development-%E2%80%93-education-sector-erp-consultant-development-%E2%80%93-education-sector-erp-consultant-at-schooleverywhere-4498882349",
+"info": "",
+"req": "Yrs: not stated | Level: Mid-Senior level | Degree: bachelor",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "\u00b7 A valid driving license and your own car is an advantage (as the role may require visiting schools across Oman). \u00b7 Bachelor\u2019s degree. \u00b7 Understanding of school workflows is an advantage. \u00b7 Ability to configure and customize ERP systems. \u00b7 Strong communication and problem-solving skills. Ideal for someone who enjoys working wit",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "bachelor",
+"grad": "",
+"entry": false,
+"prio": "2",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
+},
+{
+"src": "LinkedIn",
+"key": "4498891889",
+"title": "Data Operations Specialist",
+"loc": "Gini Talent | Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/data-operations-specialist-at-gini-talent-4498891889",
+"info": "",
+"req": "Yrs: 3-5 yrs | Level: Mid-Senior level | Degree: master",
+"yrs": "3-5 yrs",
+"yrs_min": 3,
+"yrs_hi": 5,
+"langs": "",
+"langs_req": "",
+"excerpt": "3\u20135 years of professional experience in Data Operations, Master Data Management, ERP/PIM Administration, Product Data Management, E-commerce Catalogue Operations, or a comparable data-focused back-office environment. At least 2 years of hands-on experience independently managing recurring data-processing activities such as data ",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "master",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4498906089",
+"title": "Junior Accountant (Fresh Graduate)",
+"loc": "Trio Group | Alexandria, Egypt",
+"posted": "2026-12-05",
+"posted_text": "2026-12-05",
+"url": "https://eg.linkedin.com/jobs/view/junior-accountant-fresh-graduate-at-trio-group-4498906089",
+"info": "",
+"req": "Yrs: entry level | Lang: English | Level: Entry level | Degree: bachelor's; degree in accounting, commerce",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "English",
+"langs_req": "English",
+"excerpt": "& Requirements Bachelor's degree in Accounting, Commerce (Accounting Section), or a related field. Good understanding of basic accounting principles and financial reporting. Good knowledge of Microsoft Office, particularly Excel. Familiarity with accounting software or ERP systems is a plus. Good command of English. Strong analy",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "bachelor's; degree in accounting, commerce",
+"grad": "",
+"entry": true,
 "prio": "3",
-"fit_draft": "X",
-"fit_why": "location is KARACABEY / BURSA, TR (not Egypt or remote)"
+"fit_draft": "B",
+"fit_why": "years ok, priority 3 role"
 },
 {
 "src": "Nestle",
-"key": "1455253133",
-"title": "Mechanical Maintenance Technician - Starting Pay $40.18 per Hour",
-"loc": "Davenport, IA, US, 52802",
+"key": "1435392433",
+"title": "Vendeur - Stage (H/F)",
+"loc": "Strasbourg, FR",
 "posted": "2026-12-05",
 "posted_text": "Dec 5, 2026",
-"url": "https://jobdetails.nestle.com/job/Davenport-Mechanical-Maintenance-Technician-Starting-Pay-%2440_18-per-Hour-IA-52802/1455253133/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1455231633",
-"title": "Customer Experience & Sales Trainer Boutique regio Amsterdam",
-"loc": "AMSTERDAM, NL, 1071 AZ",
-"posted": "2026-12-05",
-"posted_text": "Dec 5, 2026",
-"url": "https://jobdetails.nestle.com/job/AMSTERDAM-Customer-Experience-&-Sales-Trainer-Boutique-regio-Amsterdam-1071-AZ/1455231633/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1455272433",
-"title": "Maintenance Technician | Starting Pay at $32.03 + $2,500 Bonus Eligible",
-"loc": "Bloomfield, MO, US, 63825",
-"posted": "2026-12-05",
-"posted_text": "Dec 5, 2026",
-"url": "https://jobdetails.nestle.com/job/Bloomfield-Maintenance-Technician-Starting-Pay-at-%2432_03-%2B-%242%2C500-Bonus-Eligible-MO-63825/1455272433/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1445634133",
-"title": "R & F Inspector",
-"loc": "Fort Smith, AR, US, 72904",
-"posted": "2026-12-05",
-"posted_text": "Dec 5, 2026",
-"url": "https://jobdetails.nestle.com/job/Fort-Smith-R-&-F-Inspector-AR-72904/1445634133/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1455333033",
-"title": "Production Supervisor - 2nd Shift",
-"loc": "Burlington, WI, US, 53105",
-"posted": "2026-12-05",
-"posted_text": "Dec 5, 2026",
-"url": "https://jobdetails.nestle.com/job/Burlington-Production-Supervisor-2nd-Shift-WI-53105/1455333033/",
-"info": "",
-"req": "Yrs: 1+ yrs",
-"yrs": "1+ yrs",
-"yrs_min": 1,
-"yrs_hi": 1,
-"langs": "",
-"langs_req": "",
-"excerpt": "5%. Ensure smooth operations through effective staffing, team deployment, and performance management. Maintain a properly skilled crew while minimizing overtime. Manage attendance through proactive coaching and counseling, as needed. Ensure assigned team duties are completed while continuing to build skills and capabilities. Mai",
-"req_status": "ok",
-"req_via": "page",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1445632433",
-"title": "Sales Controlling Specialist - (w/m/d)",
-"loc": "Wien, AT",
-"posted": "2026-12-05",
-"posted_text": "Dec 5, 2026",
-"url": "https://jobdetails.nestle.com/job/Wien-Sales-Controlling-Specialist-%28wmd%29/1445632433/",
-"info": "",
-"req": "Yrs: not stated",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "Skip to main content View Profile Employee Login View Profile Employee Login View Profile Employee Login Search by Keyword Search by Location Show More Options Loading... Function All Company All City All Country/Region All Select how often (in days) to receive an alert: Create Alert \u00d7 Select how often (in days) to rec",
-"req_status": "ok",
-"req_via": "page",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1455331633",
-"title": "Sales Manager (Veterinary Sales) - Tampa",
-"loc": "Tampa, FL, US, 33602",
-"posted": "2026-12-05",
-"posted_text": "Dec 5, 2026",
-"url": "https://jobdetails.nestle.com/job/Tampa-Sales-Manager-%28Veterinary-Sales%29-Tampa-FL-33602/1455331633/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1455351033",
-"title": "Supply Planner",
-"loc": "Montreal, CA",
-"posted": "2026-12-05",
-"posted_text": "Dec 5, 2026",
-"url": "https://jobdetails.nestle.com/job/Montreal-Supply-Planner-QC/1455351033/",
+"url": "https://jobdetails.nestle.com/job/Strasbourg-Vendeur-Stage-%28HF%29/1435392433/",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -218,7 +211,7 @@
 "note": "87 Egypt jobs reported",
 "proof": "87 jobs read",
 "status": "OK",
-"seconds": 1.4
+"seconds": 1.8
 },
 {
 "source": "Capgemini",
@@ -227,7 +220,7 @@
 "note": "105 jobs reported (kept the junior-style ones)",
 "proof": "26 jobs read",
 "status": "OK",
-"seconds": 4.6
+"seconds": 4.8
 },
 {
 "source": "Orascom",
@@ -236,7 +229,7 @@
 "note": "11 jobs total",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 1.6
+"seconds": 1.8
 },
 {
 "source": "Oracle (eeho)",
@@ -245,7 +238,7 @@
 "note": "20 jobs total",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 1.9
+"seconds": 2.5
 },
 {
 "source": "Vodafone",
@@ -254,18 +247,16 @@
 "note": "count 34",
 "proof": "34 jobs read",
 "status": "OK",
-"seconds": 6.4
+"seconds": 7.1
 },
 {
 "source": "Microsoft",
-"jobs_read": 0,
-"errors": [
-"429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c"
-],
+"jobs_read": 4,
+"errors": [],
 "note": "count 4",
-"proof": "site reports 4 in its list",
-"status": "UNREADABLE",
-"seconds": 124.1
+"proof": "4 jobs read",
+"status": "OK",
+"seconds": 3.9
 },
 {
 "source": "valU",
@@ -274,7 +265,7 @@
 "note": "9 total",
 "proof": "9 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.3
 },
 {
 "source": "Canonical",
@@ -283,7 +274,7 @@
 "note": "318 jobs on the board",
 "proof": "318 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Careem",
@@ -301,16 +292,16 @@
 "note": "25 taleo rows",
 "proof": "124 jobs read",
 "status": "OK",
-"seconds": 24.8
+"seconds": 25.3
 },
 {
 "source": "PwC ETIC",
-"jobs_read": 11,
+"jobs_read": 0,
 "errors": [],
 "note": "workday cards",
-"proof": "11 jobs read",
-"status": "OK",
-"seconds": 19.9
+"proof": "page says no jobs",
+"status": "SUSPICIOUS (fewer jobs than usual)",
+"seconds": 20.0
 },
 {
 "source": "Valeo",
@@ -328,7 +319,7 @@
 "note": "deloitte cards",
 "proof": "39 jobs read",
 "status": "OK",
-"seconds": 87.3
+"seconds": 89.0
 },
 {
 "source": "Deloitte",
@@ -337,7 +328,7 @@
 "note": "deloitte cards",
 "proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 97.7
+"seconds": 98.7
 },
 {
 "source": "Nestle",
@@ -346,9 +337,7 @@
 "note": "10 rows",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 40.3,
-"req_read": 3,
-"req_tried": 3
+"seconds": 41.4
 },
 {
 "source": "SAP",
@@ -357,7 +346,7 @@
 "note": "1 rows",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.2
+"seconds": 12.3
 },
 {
 "source": "Orange Business",
@@ -366,7 +355,7 @@
 "note": "orange cards",
 "proof": "44 jobs read",
 "status": "OK",
-"seconds": 60.3
+"seconds": 59.4
 },
 {
 "source": "P&G",
@@ -375,7 +364,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.7
+"seconds": 10.5
 },
 {
 "source": "Talabat",
@@ -384,7 +373,7 @@
 "note": "21 tiles on the page",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.0
+"seconds": 10.3
 },
 {
 "source": "Odoo",
@@ -393,7 +382,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.4
+"seconds": 60.0
 },
 {
 "source": "Canonical (page check)",
@@ -402,16 +391,16 @@
 "note": "317 titles on the page",
 "proof": "317 jobs read",
 "status": "OK",
-"seconds": 13.2
+"seconds": 11.3
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "607 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 607 in its list",
+"note": "600 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 600 in its list",
 "status": "OK",
-"seconds": 1.5
+"seconds": 2.3
 },
 {
 "source": "IBM",
@@ -420,7 +409,7 @@
 "note": "ibm list loaded",
 "proof": "18 jobs read",
 "status": "OK",
-"seconds": 10.7
+"seconds": 10.4
 },
 {
 "source": "Mastercard",
@@ -438,7 +427,7 @@
 "note": "unilever cards",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.0
+"seconds": 9.9
 },
 {
 "source": "Accenture",
@@ -447,7 +436,7 @@
 "note": "accenture cards (5 own links)",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.6
+"seconds": 11.1
 },
 {
 "source": "Google",
@@ -456,7 +445,7 @@
 "note": "0 jobs matched",
 "proof": "page says 0 jobs",
 "status": "OK",
-"seconds": 9.8
+"seconds": 9.7
 },
 {
 "source": "Noon",
@@ -465,7 +454,7 @@
 "note": "noon cards",
 "proof": "25 jobs read",
 "status": "OK",
-"seconds": 29.9
+"seconds": 30.5
 },
 {
 "source": "Vezeeta",
@@ -474,7 +463,7 @@
 "note": "vezeeta rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.3
+"seconds": 11.2
 },
 {
 "source": "MNT-Halan",
@@ -483,7 +472,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 9.7
+"seconds": 10.2
 },
 {
 "source": "Fawry",
@@ -492,7 +481,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.1
+"seconds": 12.2
 },
 {
 "source": "Vertextech",
@@ -510,7 +499,7 @@
 "note": "rabbit rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.5
+"seconds": 11.0
 },
 {
 "source": "Luciq",
@@ -528,7 +517,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.2
+"seconds": 13.6
 },
 {
 "source": "Buckhill",
@@ -537,52 +526,52 @@
 "note": "12 departments say No open positions (expected 12)",
 "proof": "site reports 12 in its list",
 "status": "OK (no open positions)",
-"seconds": 10.0
+"seconds": 10.1
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 0,
-"errors": [],
-"note": "title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)",
-"proof": "",
-"status": "UNREADABLE",
-"seconds": 15.1
-},
-{
-"source": "LinkedIn: product manager week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Product Manager Jobs in Egypt (98 Open Roles) | Li",
+"note": "title: Product Owner Jobs in Egypt (121 Open Roles) | Lin",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 15.2
 },
 {
-"source": "LinkedIn: business analyst week",
+"source": "LinkedIn: product manager week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Business Analyst Jobs in Egypt (412 Open Roles) | ",
+"note": "title: Product Manager Jobs in Egypt (99 Open Roles) | Li",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 15.9
+},
+{
+"source": "LinkedIn: business analyst week",
+"jobs_read": 60,
+"errors": [],
+"note": "title: Business Analyst Jobs in Egypt (413 Open Roles) | ",
+"proof": "60 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 16.0
 },
 {
 "source": "LinkedIn: odoo erp week",
 "jobs_read": 60,
 "errors": [],
-"note": "title: Odoo Erp Jobs in Egypt (85 Open Roles) | LinkedIn",
+"note": "title: Odoo Erp Jobs in Egypt (88 Open Roles) | LinkedIn",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.8
+"seconds": 15.7
 },
 {
 "source": "LinkedIn: graduate program week",
 "jobs_read": 59,
 "errors": [],
-"note": "title: Graduate Program Jobs in Egypt (305 Open Roles) | ",
+"note": "title: Graduate Program Jobs in Egypt (304 Open Roles) | ",
 "proof": "59 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 15.9
+"seconds": 15.1
 }
 ]
 }

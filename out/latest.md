@@ -1,35 +1,36 @@
-# Scan output 2026-12-05 04:01 UTC (normal)
+# Scan output 2026-12-05 12:52 UTC (normal)
 
-New jobs after the cheap rules: 9. Dropped by the rules (listed in dropped.txt): 1. Sources read: 41. Problems: 2.
+New jobs after the cheap rules: 8. Dropped by the rules (listed in dropped.txt): 0. Sources read: 41. Problems: 1.
 
 ## Sources with problems (say so in the report)
 
-- Microsoft: UNREADABLE 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c count 4
-- LinkedIn: product owner week: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
+- PwC ETIC: SUSPICIOUS (fewer jobs than usual)  workday cards
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| Nestle | NCE (Nestlé Continuous Excellence) Associate Trainee | KARACABEY / BURSA, TR | 2026-12-05 | X location is KARACABEY / BURSA, TR (not Egypt or remote) | Yrs: 2+ yrs / Lang: English / Degree: university degree | https://jobdetails.nestle.com/job/KARACABEY-BURSA-NCE-%28Nestl%C3%A9-Continuous-Excellence%29-Associate-Trainee/1455140233/ |
-| Nestle | Mechanical Maintenance Technician - Starting Pay $40.18 per Hour | Davenport, IA, US, 52802 | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Davenport-Mechanical-Maintenance-Technician-Starting-Pay-%2440_18-per-Hour-IA-52802/1455253133/ |
-| Nestle | Customer Experience & Sales Trainer Boutique regio Amsterdam | AMSTERDAM, NL, 1071 AZ | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/AMSTERDAM-Customer-Experience-&-Sales-Trainer-Boutique-regio-Amsterdam-1071-AZ/1455231633/ |
-| Nestle | Maintenance Technician / Starting Pay at $32.03 + $2,500 Bonus Eligible | Bloomfield, MO, US, 63825 | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Bloomfield-Maintenance-Technician-Starting-Pay-at-%2432_03-%2B-%242%2C500-Bonus-Eligible-MO-63825/1455272433/ |
-| Nestle | R & F Inspector | Fort Smith, AR, US, 72904 | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Fort-Smith-R-&-F-Inspector-AR-72904/1445634133/ |
-| Nestle | Production Supervisor - 2nd Shift | Burlington, WI, US, 53105 | 2026-12-05 | - not a target role | Yrs: 1+ yrs | https://jobdetails.nestle.com/job/Burlington-Production-Supervisor-2nd-Shift-WI-53105/1455333033/ |
-| Nestle | Sales Controlling Specialist - (w/m/d) | Wien, AT | 2026-12-05 | - not a target role | Yrs: not stated | https://jobdetails.nestle.com/job/Wien-Sales-Controlling-Specialist-%28wmd%29/1445632433/ |
-| Nestle | Sales Manager (Veterinary Sales) - Tampa | Tampa, FL, US, 33602 | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Tampa-Sales-Manager-%28Veterinary-Sales%29-Tampa-FL-33602/1455331633/ |
-| Nestle | Supply Planner | Montreal, CA | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Montreal-Supply-Planner-QC/1455351033/ |
+| LinkedIn | Accountant - I2P | ACCA Careers / Cairo, Cairo, Egypt | 2026-12-04 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accountant-i2p-at-acca-careers-4497732956 |
+| LinkedIn | Information Technology Project Manager | Nahdet Misr Publishing Group / El Mohandessin, Al Jizah, Egy | 2026-12-05 | - not a target role | Yrs: not stated / Level: Mid-Senior level / Degree: degree in information technology, computer science, or a rel | https://eg.linkedin.com/jobs/view/information-technology-project-manager-at-nahdet-misr-publishing-group-4498903219 |
+| LinkedIn | Odoo Implementor | Smart Store Tech Solutions / New Cairo, Cairo, Egypt | 2026-12-05 | B no years stated in the posting | Yrs: not stated / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/odoo-implementor-at-smart-store-tech-solutions-4498901149 |
+| LinkedIn | IT Operations and Process Coordinator | Living Stones Group / Cairo, Egypt | 2026-12-05 | - not a target role | Yrs: not stated / Lang: English / Level: Entry level / Degree: bachelor's; degree in information systems, it, business administration, | https://eg.linkedin.com/jobs/view/it-operations-and-process-coordinator-at-living-stones-group-4497738018 |
+| LinkedIn | Business Business Development - Education Sector (ERP Consultant)Development - Education Sector (ERP Consultant) | SchoolEveryWhere / Alexandria, Egypt | 2026-12-05 | B no years stated in the posting | Yrs: not stated / Level: Mid-Senior level / Degree: bachelor | https://eg.linkedin.com/jobs/view/business-business-development-%E2%80%93-education-sector-erp-consultant-development-%E2%80%93-education-sector-erp-consultant-at-schooleverywhere-4498882349 |
+| LinkedIn | Data Operations Specialist | Gini Talent / Egypt | 2026-12-05 | - not a target role | Yrs: 3-5 yrs / Level: Mid-Senior level / Degree: master | https://eg.linkedin.com/jobs/view/data-operations-specialist-at-gini-talent-4498891889 |
+| LinkedIn | Junior Accountant (Fresh Graduate) | Trio Group / Alexandria, Egypt | 2026-12-05 | B years ok, priority 3 role | Yrs: entry level / Lang: English / Level: Entry level / Degree: bachelor's; degree in accounting, commerce | https://eg.linkedin.com/jobs/view/junior-accountant-fresh-graduate-at-trio-group-4498906089 |
+| Nestle | Vendeur - Stage (H/F) | Strasbourg, FR | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Strasbourg-Vendeur-Stage-%28HF%29/1435392433/ |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- Nestle | NCE (Nestlé Continuous Excellence) Associate Trainee: re we looking for? University degree (Industrial Engineering, Mechanical Engineering, Electrical/Electronic etc.) Newly graduated or maximum 2 years of work experience in related operations (Technical, Production, Construction Operations) Excellent command of both written and spoken English Good MS Office skills Strong written a
-- Nestle | Production Supervisor - 2nd Shift: 5%. Ensure smooth operations through effective staffing, team deployment, and performance management. Maintain a properly skilled crew while minimizing overtime. Manage attendance through proactive coaching and counseling, as needed. Ensure assigned team duties are completed while continuing to build skills and capabilities. Mai
-- Nestle | Sales Controlling Specialist - (w/m/d): Skip to main content View Profile Employee Login View Profile Employee Login View Profile Employee Login Search by Keyword Search by Location Show More Options Loading... Function All Company All City All Country/Region All Select how often (in days) to receive an alert: Create Alert × Select how often (in days) to rec
+- LinkedIn | Information Technology Project Manager: * Bachel o r’s degree in Information Technology, Computer Science, or a related field.* 5–10 ye ars of experience in IT Project Management within a corporate environment.* PMP, PR INCE2, or equivalent certification is strongly preferred.* Strong knowledge of Agile, Scrum, and Waterfall methodologies.* Profici ency in project man
+- LinkedIn | Odoo Implementor: and translate them into effective Odoo solutions. • Configure Bills of Materials (BoMs), Work Centers, Manufacturing Orders, and Routings. • Manage production planning, scheduling, and manufacturing workflows. • Configure manufacturing costing, inventory valuation, and quality control processes. • Ensure seamless integration bet
+- LinkedIn | IT Operations and Process Coordinator: and Requirements: Experience Two (2) years of experience in IT operations, service desk, IT support coordination, or a similar role. Experience in MSP environment is a strong plus. Hands-on experience with ServiceDesk Plus or another ITSM/ticket system (e.g., Jira Service Management, ConnectWise, Autotask). Education and Certifi
+- LinkedIn | Business Business Development - Education Sector (ERP Consul: · A valid driving license and your own car is an advantage (as the role may require visiting schools across Oman). · Bachelor’s degree. · Understanding of school workflows is an advantage. · Ability to configure and customize ERP systems. · Strong communication and problem-solving skills. Ideal for someone who enjoys working wit
+- LinkedIn | Data Operations Specialist: 3–5 years of professional experience in Data Operations, Master Data Management, ERP/PIM Administration, Product Data Management, E-commerce Catalogue Operations, or a comparable data-focused back-office environment. At least 2 years of hands-on experience independently managing recurring data-processing activities such as data 
+- LinkedIn | Junior Accountant (Fresh Graduate): & Requirements Bachelor's degree in Accounting, Commerce (Accounting Section), or a related field. Good understanding of basic accounting principles and financial reporting. Good knowledge of Microsoft Office, particularly Excel. Familiarity with accounting software or ERP systems is a plus. Good command of English. Strong analy
 
 ## Requirements read rate
 
-Requirements were read for 3 of 3 jobs opened (100 percent).
+Requirements were read for 6 of 6 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -41,23 +42,23 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Orascom | OK | 11 | - | 11 jobs total |
 | Oracle (eeho) | OK | 20 | - | 20 jobs total |
 | Vodafone | OK | 34 | - | count 34 |
-| Microsoft | UNREADABLE | 0 | - | count 4 |
+| Microsoft | OK | 4 | - | count 4 |
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 318 | - | 318 jobs on the board |
 | Careem | OK | 0 | - | 9 jobs on the board |
 | e& (Etisalat Misr) | OK | 124 | - | 25 taleo rows |
-| PwC ETIC | OK | 11 | - | workday cards |
+| PwC ETIC | SUSPICIOUS (fewer jobs than usual) | 0 | - | workday cards |
 | Valeo | OK | 19 | - | workday cards |
 | Deloitte | OK | 39 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 43 | - | deloitte cards |
-| Nestle | OK | 20 | 3 of 3 | 10 rows |
+| Nestle | OK | 20 | - | 10 rows |
 | SAP | OK (has jobs now) | 1 | - | 1 rows |
 | Orange Business | OK | 44 | - | orange cards |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 5 | - | 21 tiles on the page |
 | Odoo | OK (has jobs now) | 8 | - | odoo cards (Egypt or remote or EMEA only) |
 | Canonical (page check) | OK | 317 | - | 317 titles on the page |
-| Dell Technologies | OK | 0 | - | 607 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 600 Dell jobs worldwide, 0 in Egypt |
 | IBM | OK | 18 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 2 | - | mastercard cards |
 | Unilever Egypt | OK (has jobs now) | 1 | - | unilever cards |
@@ -72,11 +73,11 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Luciq | OK (has jobs now) | 5 | - | luciq lines (2 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| LinkedIn: product owner week | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
-| LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (98 Open Roles) / Li |
-| LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (412 Open Roles) /  |
-| LinkedIn: odoo erp week | OK (has jobs now) | 60 | - | title: Odoo Erp Jobs in Egypt (85 Open Roles) / LinkedIn |
-| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (305 Open Roles) /  |
+| LinkedIn: product owner week | OK (has jobs now) | 60 | - | title: Product Owner Jobs in Egypt (121 Open Roles) / Lin |
+| LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (99 Open Roles) / Li |
+| LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (413 Open Roles) /  |
+| LinkedIn: odoo erp week | OK (has jobs now) | 60 | - | title: Odoo Erp Jobs in Egypt (88 Open Roles) / LinkedIn |
+| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (304 Open Roles) /  |
 
 ## Known gaps (not readable directly, covered by other tools)
 
