@@ -1,14 +1,1 @@
-Amazon | WHS Officer, WHS | Cairo, EGY | 2026-10-15 | older than 14 days
-Canonical | Tax Senior Associate | Home based - EMEA | 2026-12-07 | senior or 2027 or coordinator title
-Orange Business | Sr Security Consultant | Egypt |  | senior or 2027 or coordinator title
-Orange Business | Sr Security Consultant | Egypt |  | senior or 2027 or coordinator title
-LinkedIn | Principal Presales Architect | EJADA Egypt | Cairo, Egypt | 2026-12-07 | senior or 2027 or coordinator title
-LinkedIn | Senior Odoo Functional Consultant | Boutiqaat | Heliopolis, Cairo, Egypt | 2026-12-07 | senior or 2027 or coordinator title
-LinkedIn | Oracle Consulting - SaaS Consultant (Contractor for Pharos team) - French Speaking | Oracle | Cairo, Cairo, Egypt | 2026-12-07 | language the candidate lacks
-LinkedIn | Senior Purchasing Specialist | Tawzef for Recruitment & HR Consultancy | Alexandria, Egypt | 2026-12-07 | senior or 2027 or coordinator title
-LinkedIn | Senior Payables Accountant | Tawzef for Recruitment & HR Consultancy | Qesm 1st El Raml, Alexandria, Egypt | 2026-12-07 | senior or 2027 or coordinator title
-LinkedIn | Finance Director - Agriculture | Premier Services and Recruitment | El Sheikh Zaid, Al Jizah, Egypt | 2026-12-07 | senior or 2027 or coordinator title
-LinkedIn | Senior Procurement Engineer | ELSEWEDY ELECTRIC | 10th of Ramadan, Sharkia, Egypt | 2026-12-07 | senior or 2027 or coordinator title
-LinkedIn | Senior Record to Report Services Specialist | Azadea Group | Cairo, Egypt | 2026-12-07 | senior or 2027 or coordinator title
-LinkedIn | ETIC, MS Dynamics CRM Graduate Program (German Speaker) | PwC Egypt Technology and Innovation Centre (ETIC) | Cairo, Cairo, Egypt | 2026-12-01 | language the candidate lacks
-LinkedIn | Software Test Engineer - German Speaker | Expleo Group | Cairo, Cairo, Egypt | 2026-12-02 | language the candidate lacks
+LinkedIn | Senior civil procurement Engineer | ELsoadaa Group | New Cairo, Cairo, Egypt | 2026-12-07 | senior or 2027 or coordinator title
