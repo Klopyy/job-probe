@@ -536,6 +536,46 @@ def p_buckhill(h, **k):
     return [], "%d departments say No open positions (expected 12)" % n
 
 
+def p_workable(body, name="", **k):
+    """Workable public widget feed: every open job of one company in one request, with date, place and full text."""
+    d = json.loads(body)
+    out = []
+    for x in d.get("jobs", []):
+        loc = ", ".join(v for v in (x.get("city"), x.get("country")) if v)
+        if x.get("telecommuting"):
+            loc = (loc + " (remote)").strip()
+        j = job(name, x.get("shortcode"), x.get("title"), loc, x.get("published_on") or x.get("created_at") or "",
+                x.get("url") or "https://apply.workable.com/j/%s" % x.get("shortcode"), x.get("employment_type") or "")
+        j["desc"] = " ".join(str(x.get(f) or "") for f in ("description", "requirements", "benefits"))
+        out.append(j)
+    return out, "workable feed %d jobs" % len(out)
+
+
+def p_manatal(body, name="", slug="", **k):
+    """Manatal careers-page.com feed (no posting dates). A job in the list is open: closed jobs are removed."""
+    d = json.loads(body)
+    out = []
+    for x in d.get("results", []):
+        loc = x.get("location_display") or ", ".join(v for v in (x.get("city"), x.get("country")) if v)
+        j = job(name, x.get("hash"), x.get("position_name"), loc, "", "https://careers-page.com/%s/job/%s" % (slug, x.get("hash")), x.get("organization_name") or "")
+        j["desc"] = str(x.get("description") or "")
+        out.append(j)
+    return out, "manatal feed %d of %s jobs" % (len(out), d.get("count"))
+
+
+def p_applytojob(h, name="", **k):
+    """JazzHR applytojob.com list page (no posting dates)."""
+    out = []
+    for li in soup(h).select("li.list-group-item"):
+        a = li.find("a", href=re.compile(r"/apply/[A-Za-z0-9]{8,12}/"))
+        if not a:
+            continue
+        m = re.search(r"/apply/([A-Za-z0-9]{8,12})/", a["href"])
+        loc = li.select_one("ul li")
+        out.append(job(name, m.group(1), a.get_text(), loc.get_text() if loc else "", "", a["href"].split("?")[0], ""))
+    return out, "applytojob list %d jobs" % len(out)
+
+
 # ---------------------------------------------------------------- source table
 
 PARSERS = {k[2:]: v for k, v in list(globals().items()) if k.startswith("p_")}
@@ -582,11 +622,19 @@ SOURCES = [
     dict(name="Luciq", kind="page", urls=["https://www.luciq.ai/careers"], parser="luciq", min=0, zero_ok=True),
     dict(name="PayTabs", kind="page", urls=["https://ai.paytabs.com/en/career/"], parser="paytabs", min=0, zero_ok=True),
     dict(name="Buckhill", kind="page", urls=["https://www.buckhill.co.uk/about/careers/departments-and-positions#open-positions"], parser="buckhill", min=0, zero_ok=True, buckhill=True),
+    dict(name="Orascom (careers-page)", kind="http", urls=["https://api.manatal.com/open/v3/career-page/orascom-investment-holding/jobs/?page_size=100"], parser="manatal", args=dict(name="Orascom (careers-page)", slug="orascom-investment-holding"), min=1),
+    dict(name="Sarmad", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/sarmad?details=true"], parser="workable", args=dict(name="Sarmad"), min=1),
+    dict(name="Octopus by RTG", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/robusta?details=true"], parser="workable", args=dict(name="Octopus by RTG"), min=5),
+    dict(name="Infomineo", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/infomineo?details=true"], parser="workable", args=dict(name="Infomineo"), min=1),
+    dict(name="Misr Technology Services", kind="http", urls=["https://misrtechnologyservices.applytojob.com/apply"], parser="applytojob", args=dict(name="Misr Technology Services"), min=1),
     dict(name="LinkedIn: product owner week", kind="page", urls=[LI + "keywords=product%20owner&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: product manager week", kind="page", urls=[LI + "keywords=product%20manager&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: business analyst week", kind="page", urls=[LI + "keywords=business%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: odoo erp week", kind="page", urls=[LI + "keywords=odoo%20erp&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: graduate program week", kind="page", urls=[LI + "keywords=graduate%20program&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: product entry week", kind="page", urls=[LI + "keywords=product%20manager%20OR%20product%20owner%20OR%20product%20analyst&location=Egypt&f_TPR=r604800&f_E=2%2C3&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: ai entry week", kind="page", urls=[LI + "keywords=ai%20product%20OR%20ai%20analyst%20OR%20generative%20ai&location=Egypt&f_TPR=r604800&f_E=2%2C3&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: ba erp entry week", kind="page", urls=[LI + "keywords=business%20analyst%20OR%20odoo%20OR%20erp%20OR%20functional%20consultant&location=Egypt&f_TPR=r604800&f_E=2%2C3&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
 ]
 
 # ---------------------------------------------------------------- rules (title level only, nothing is hidden: dropped titles are listed)
@@ -615,6 +663,27 @@ def http_get(url):
         return e.code, e.read().decode("utf-8", "replace")[:300]
     except Exception as e:
         return 0, repr(e)[:200]
+
+
+def li_guest(url, args):
+    """LinkedIn public guest list first (plain request, no login wall, same cards). None means: use the browser instead."""
+    base = url.replace("https://www.linkedin.com/jobs/search?", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?")
+    if base == url:
+        return None
+    got = []
+    for start in (0, 10, 20, 30):
+        status, body = http_get(base + "&start=%d" % start)
+        if status == 429:
+            time.sleep(15)
+            status, body = http_get(base + "&start=%d" % start)
+        if status != 200 or "base-search-card" not in body:
+            break
+        g, _note = p_linkedin(body, **args)
+        if not g:
+            break
+        got += g
+        time.sleep(1.5)
+    return (got, "guest list, %d jobs" % len(got)) if got else None
 
 
 MORE_RE = re.compile(r"^\s*(load more|show more|see more|view more|more jobs|show all|load more jobs|see more jobs)\s*$", re.I)
@@ -718,7 +787,10 @@ def read_source(src, ctx):
                 got, note = parser(body, **args)
             else:
                 got, note = [], ""
-                for h in render(ctx, url, src):
+                guest_try = li_guest(url, args) if src.get("li") else None
+                if guest_try:
+                    got, note = guest_try
+                for h in ([] if guest_try else render(ctx, url, src)):
                     g, note = parser(h, **args)
                     got += g
                     if not g:
