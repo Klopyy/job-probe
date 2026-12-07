@@ -1,36 +1,40 @@
-# Scan output 2026-12-06 22:18 UTC (normal)
+# Scan output 2026-12-07 04:00 UTC (normal)
 
-New jobs after the cheap rules: 12. Dropped by the rules (listed in dropped.txt): 3. Sources read: 41. Problems: 0.
+New jobs after the cheap rules: 11. Dropped by the rules (listed in dropped.txt): 3. Sources read: 41. Problems: 1.
+
+## Sources with problems (say so in the report)
+
+- LinkedIn: product owner week: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Junior UPS Engineer | Wadi Degla Trading & Engineering Projects - Egypro / Qesm El | 2026-11-30 | - not a target role | Yrs: 0-2 yrs / Degree: bachelor; degree in electrical, mechanical engineering, or a related f | https://eg.linkedin.com/jobs/view/junior-ups-engineer-at-wadi-degla-trading-engineering-projects-egypro-4494530875 |
-| LinkedIn | Winter Internship Program | EDECS / New Cairo, Cairo, Egypt | 2026-11-30 | B years ok, priority 3 role | Yrs: entry level / Level: Internship | https://eg.linkedin.com/jobs/view/winter-internship-program-at-edecs-4494534395 |
-| LinkedIn | Healthcare Systems Integration Engineer | Tekvya Technologies / Heliopolis, Cairo, Egypt | 2026-12-06 | - not a target role | Yrs: 2-5 yrs / Lang: English / Degree: bachelor's; degree in computer engineering, computer science, informatio | https://eg.linkedin.com/jobs/view/healthcare-systems-integration-engineer-at-tekvya-technologies-4498986021 |
-| LinkedIn | Business Intelligence Developer II | TP / Qesm El Maadi, Cairo, Egypt | 2026-12-06 | B requirements not read, check the link | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/business-intelligence-developer-ii-at-tp-4439713927 |
-| LinkedIn | Reservation Data Analyst | MTS Globe / Hurghada, Al Bahr al Ahmar, Egypt | 2026-12-06 | B range 2-3 caps at B | Yrs: 2-3 yrs / Lang: English / Level: Not Applicable / Degree: bachelor's; degree in tourism & hospitality, business administration, st | https://eg.linkedin.com/jobs/view/reservation-data-analyst-at-mts-globe-4496416228 |
-| LinkedIn | Accounting Manager | Egypt Express / Cairo, Egypt | 2026-12-06 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accounting-manager-at-egypt-express-4498973358 |
-| LinkedIn | Product Cost Analyst | General Motors Africa & Middle East / Giza, Al Jizah, Egypt | 2026-12-06 | X needs 6+ years | Yrs: 6+ yrs / Level: Not Applicable / Degree: bachelor; degree in accounting, business or finance | https://eg.linkedin.com/jobs/view/product-cost-analyst-at-general-motors-africa-middle-east-4498990076 |
-| LinkedIn | Data Entry Specialist | Pet Point For pet supplies / Cairo, Cairo, Egypt | 2026-12-06 | - not a target role | Yrs: 2+ yrs / Lang: English, Arabic (preferred) / Degree: master; bachelor's | https://eg.linkedin.com/jobs/view/data-entry-specialist-at-pet-point-for-pet-supplies-4496413413 |
-| LinkedIn | Procurement Supervisor | Abdul Latif Jameel / Egypt | 2026-12-06 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/procurement-supervisor-at-abdul-latif-jameel-4498976263 |
-| LinkedIn | Airlines CS | TP / New Cairo, Cairo, Egypt | 2026-12-06 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/airlines-cs-at-tp-4496409616 |
-| LinkedIn | Motion Graphic Designer | MICO WORLD MENA / Qesm El Maadi, Cairo, Egypt | 2026-12-06 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/motion-graphic-designer-at-mico-world-mena-4498966989 |
-| LinkedIn | Medical Sales Representative | NutriMed / Qesm El Maadi, Cairo, Egypt | 2026-12-06 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/medical-sales-representative-at-nutrimed-4498959771 |
+| LinkedIn | Associate Scientist, Formulation Development | Hikma Pharmaceuticals / 6th of October, Al Jizah, Egypt | 2026-11-30 | - not a target role | Yrs: 2 yrs / Lang: English / Level: Entry level / Degree: bachelor; degree in pharmacy with grade very good or excellent experie | https://eg.linkedin.com/jobs/view/associate-scientist-formulation-development-at-hikma-pharmaceuticals-4494535020 |
+| LinkedIn | Operations Manager | DiDi / Cairo, Cairo, Egypt | 2026-12-01 | - not a target role | Yrs: not stated / Lang: English / Level: Not Applicable / Degree: bachelor's | https://eg.linkedin.com/jobs/view/operations-manager-at-didi-4488136310 |
+| LinkedIn | (Junior) Technical and Partnership engineer (Furniture and Finishing) | Marfy Touch / Cairo, Cairo, Egypt | 2026-12-05 | - not a target role | Yrs: 0-2 yrs / Degree: bachelor; degree in applied arts or architecture / architectural engin | https://eg.linkedin.com/jobs/view/junior-technical-and-partnership-engineer-furniture-and-finishing-at-marfy-touch-4498890559 |
+| Nestle | Brand Manager | PETALING JAYA, MY, 47810 | 2026-12-07 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/PETALING-JAYA-Brand-Manager-47810/1436027133/ |
+| Nestle | Nestlè Purina PetCare - Project Engineer Filling & Retorts (Greenfield Project) - Mantova | Mantova, IT, 46100 | 2026-12-07 | - not a target role | Yrs: 3+ yrs / Lang: English, Italian (preferred) | https://jobdetails.nestle.com/job/Mantova-Nestl%C3%A8-Purina-PetCare-Project-Engineer-Filling-&-Retorts-%28Greenfield-Project%29-Mantova-46100/1436063333/ |
+| Nestle | Nestlé Purina PetCare - Project Engineer Process (Greenfield Project) - Mantova | Mantova, IT, 46100 | 2026-12-07 | - not a target role | Yrs: 3+ yrs / Lang: English, Italian (preferred) | https://jobdetails.nestle.com/job/Mantova-Nestl%C3%A9-Purina-PetCare-Project-Engineer-Process-%28Greenfield-Project%29-Mantova-46100/1436064633/ |
+| Nestle | Retail Sales Supervisor | Bloomington, MN, US, 55425 | 2026-12-07 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Bloomington-Retail-Sales-Supervisor-MN-55425/1436381433/ |
+| Nestle | R&D Specialist (Systems Biology of Aging) | JURONG R&D, SG, 618802 | 2026-12-07 | - not a target role | Yrs: 5-7 yrs | https://jobdetails.nestle.com/job/JURONG-R&D-R&D-Specialist-%28Systems-Biology-of-Aging%29-618802/1436021033/ |
+| Nestle | Termelési Technikus | Bük, HU | 2026-12-07 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/B%C3%BCk-Termel%C3%A9si-Technikus/1436169333/ |
+| Nestle | Maintenance Technician / Starting Pay at $31.95hr | Fort Dodge, IA, US, 50501 | 2026-12-07 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Fort-Dodge-Maintenance-Technician-Starting-Pay-at-%2431_95hr-IA-50501/1436323533/ |
+| Nestle | Młodszy Specjalista ds. Systemów Logistycznych (m/k) | Nowa Wies Wroclawska, PL | 2026-12-07 | - not a target role | Yrs: not stated | https://jobdetails.nestle.com/job/Nowa-Wies-Wroclawska-M%C5%82odszy-Specjalista-ds_-System%C3%B3w-Logistycznych-%28mk%29/1436271833/ |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | Junior UPS Engineer: Educational background and previous experience: Bachelor’s degree in Electrical, Mechanical Engineering, or a related field . 0-2 years of experience in maintenance, troubleshooting, and operation of UPS systems and Data Center (DC) infrastructure . Show more Show less
-- LinkedIn | Winter Internship Program: to Apply: Minimum GPA of 3.4 Must be a Graduate or Undergraduate-Senior Strong Communication and Teamwork Skills Proactive and Solution-Oriented Enthusiasm for Learning and Contributing We look forward to hearing from you and potentially welcoming you to the EDECS team! About EDECS EDECS is a leading organization with over 30 ye
-- LinkedIn | Healthcare Systems Integration Engineer: and support the implementation of healthcare technology solutions. Key Responsibilities Assess hospital IT environments, including Hospital Information Systems (HIS), Electronic Medical Records (EMR), and information systems. Support the integration of automation with existing healthcare facility infrastructure. Work with APIs, 
-- LinkedIn | Reservation Data Analyst: Education Bachelor's Degree in Tourism & Hospitality, Business Administration, Statistics, Data Analytics, Information Technology, Commerce, or a related field. Experience 2-3 years of experience in Reservations, Revenue Management, Yielding, Tourism Analytics, or Hotel Operations is a must. Experience working with reservation s
-- LinkedIn | Product Cost Analyst: , financial accounting standards, audit requirements, and SOX controls. Manage and interpret cost-audit results, investigate issues, and support appropriate follow-up. Coordinate auditor communications and support annual financial reviews with accurate, timely records and explanations. Carry out other related responsibilities as
-- LinkedIn | Data Entry Specialist: Bachelor's degree or equivalent 2+ years of experience in data entry and data management Advanced Excel and Google Sheets skills (VLOOKUP, XLOOKUP, INDEX-MATCH, PivotTables, macros) Practical Python scripting for data manipulation and automation Experience with web scraping tools and AI tools (e.g., ChatGPT) Experience with Powe
+- LinkedIn | Associate Scientist, Formulation Development: Bachelor’s degree in Pharmacy with grade Very good or Excellent Experience from 1:2 years in the same field. Fluency in English, both written and verbal Show more Show less
+- LinkedIn | Operations Manager: of the candidate. We do not discriminate against any employee or applicant based on their gender, age, sexual orientation, nationality, marital status, pregnancy/maternity, disability, race, religion and beliefs, or any other status protected by applicable laws wherever we operate. We are committed to building inclusive and dive
+- LinkedIn | (Junior) Technical and Partnership engineer (Furniture and F: . Marfy Touch values craftsmanship, innovation, and a personalized experience throughout the design and production process. The company continues to grow by combining contemporary design with high-quality materials and attention to detail, driven forward by both exceptional in-house creation and strategic external collaborations
+- Nestle | Nestlè Purina PetCare - Project Engineer Filling & Retorts (: Specifications, project schedules, cost estimates, installation, testing and commissioning activities for filling and packing equipment, line integration and related controls / automation requirements, while monitoring progress, resolving operational issues, minimising delays and escalating risks when needed. Within the Filling 
+- Nestle | Nestlé Purina PetCare - Project Engineer Process (Greenfield: specifications and managing bidding activities, P&ID and BoQ / BoM-related deliverables, schedules and cost estimates, installation, testing and commissioning activities for process lines and related utilities / automation interfaces. Monitors progress against plan, resolves operational issues, minimises delays and ensures compl
+- Nestle | R&D Specialist (Systems Biology of Aging): Position Snapshot R&D Specialist (Systems Biology of Aging) Location: Jurong, Singapore Company: Nestle R&D, Singapore Job Type: Full Time 5-7 years PhD or MD/PhD with recognized scientific expertise in Biochemistry, Microbiology, Metabolism, Systems Biology Position Summary Joining Nestlé means you are joining the largest Food 
+- Nestle | Młodszy Specjalista ds. Systemów Logistycznych (m/k): Przejdź do głównej zawartości Wyświetl profil Login pracownika Wyświetl profil Login pracownika Wyświetl profil Login pracownika Wyszukiwanie według słów kluczowych Wyszukiwanie według lokalizacji Pokaż więcej opcji Ładowanie... Pole niestandardowe 3 Wszystko Pole niestandardowe 1 Wszystko Miasto Wszystko Kraj/region W
 
 ## Requirements read rate
 
-Requirements were read for 6 of 6 jobs opened (100 percent).
+Requirements were read for 7 of 7 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -41,7 +45,7 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Capgemini | OK | 24 | - | 99 jobs reported (kept the junior-style ones) |
 | Orascom | OK | 10 | - | 10 jobs total |
 | Oracle (eeho) | OK | 20 | - | 20 jobs total |
-| Vodafone | OK | 34 | - | count 34 |
+| Vodafone | OK | 26 | - | count 34 |
 | Microsoft | OK | 4 | - | count 4 |
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 318 | - | 318 jobs on the board |
@@ -51,17 +55,17 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Valeo | OK | 20 | - | workday cards |
 | Deloitte | OK | 39 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 43 | - | deloitte cards |
-| Nestle | OK | 20 | - | 10 rows |
+| Nestle | OK | 19 | 4 of 4 | 9 rows; 10 rows |
 | SAP | OK (has jobs now) | 1 | - | 1 rows |
 | Orange Business | OK | 44 | - | orange cards |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 6 | - | 21 tiles on the page |
 | Odoo | OK (has jobs now) | 8 | - | odoo cards (Egypt or remote or EMEA only) |
 | Canonical (page check) | OK | 317 | - | 317 titles on the page |
-| Dell Technologies | OK | 0 | - | 598 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 596 Dell jobs worldwide, 0 in Egypt |
 | IBM | OK | 18 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 2 | - | mastercard cards |
-| Unilever Egypt | OK (has jobs now) | 1 | - | unilever cards |
+| Unilever Egypt | OK | 0 | - | unilever cards |
 | Accenture | OK (has jobs now) | 4 | - | accenture cards (5 own links) |
 | Google | OK | 0 | - | 0 jobs matched |
 | Noon | OK | 25 | - | noon cards |
@@ -73,11 +77,11 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Luciq | OK (has jobs now) | 5 | - | luciq lines (2 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| LinkedIn: product owner week | OK (has jobs now) | 60 | - | title: Product Owner Jobs in Egypt (124 Open Roles) / Lin |
-| LinkedIn: product manager week | OK (has jobs now) | 59 | - | title: Product Manager Jobs in Egypt (99 Open Roles) / Li |
+| LinkedIn: product owner week | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
+| LinkedIn: product manager week | OK (has jobs now) | 59 | - | title: Product Manager Jobs in Egypt (95 Open Roles) / Li |
 | LinkedIn: business analyst week | OK (has jobs now) | 60 | - | title: Business Analyst Jobs in Egypt (405 Open Roles) /  |
-| LinkedIn: odoo erp week | OK (has jobs now) | 60 | - | title: Odoo Erp Jobs in Egypt (86 Open Roles) / LinkedIn |
-| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (302 Open Roles) /  |
+| LinkedIn: odoo erp week | OK (has jobs now) | 60 | - | title: Odoo Erp Jobs in Egypt (83 Open Roles) / LinkedIn |
+| LinkedIn: graduate program week | OK (has jobs now) | 59 | - | title: Graduate Program Jobs in Egypt (301 Open Roles) /  |
 
 ## Known gaps (not readable directly, covered by other tools)
 
