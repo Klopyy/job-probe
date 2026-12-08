@@ -1,70 +1,49 @@
-# Scan output 2026-12-07 15:44 UTC (normal)
+# Scan output 2026-12-08 04:04 UTC (normal)
 
-New jobs after the cheap rules: 29. Dropped by the rules (listed in dropped.txt): 97. Sources read: 49. Problems: 1.
+New jobs after the cheap rules: 19. Dropped by the rules (listed in dropped.txt): 3. Sources read: 49. Problems: 1.
 
 ## Sources with problems (say so in the report)
 
-- LinkedIn: product owner week: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
+- LinkedIn: business analyst week: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Material Planner Professional | BSH Home Appliances Egypt / Cairo, Cairo, Egypt | 2026-11-30 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/material-planner-professional-at-bsh-home-appliances-egypt-4494567716 |
-| LinkedIn | AI Data Quality Analyst | Alignerr / Egypt | 2026-12-01 | B no years stated in the posting | Yrs: not stated / Lang: English | https://eg.linkedin.com/jobs/view/ai-data-quality-analyst-at-alignerr-4496570869 |
-| LinkedIn | Catalog Specialist, Amazon Now | Amazon / Cairo, Cairo, Egypt | 2026-12-01 | - not a target role | Yrs: 1+ yrs (preferred) / Level: Not Applicable / Degree: bachelor's | https://eg.linkedin.com/jobs/view/catalog-specialist-amazon-now-at-amazon-4489477104 |
-| LinkedIn | AI Loop Engineer | SearchApi / Egypt | 2026-12-05 | - not a target role | Yrs: not stated / Lang: English | https://eg.linkedin.com/jobs/view/ai-loop-engineer-at-searchapi-4498922630 |
-| LinkedIn | AI Search Engineer | SearchApi / Egypt | 2026-12-05 | - not a target role | Yrs: not stated / Lang: English / Level: Not Applicable / Degree: bsc | https://eg.linkedin.com/jobs/view/ai-search-engineer-at-searchapi-4498925510 |
-| LinkedIn | Data Scientist - Remote | YO HR Consultancy / Egypt | 2026-12-05 | - not a target role | Yrs: 3 yrs, 5 yrs / Lang: English / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/data-scientist-remote-at-yo-hr-consultancy-4496171417 |
-| LinkedIn | Data Annotator - Remote | YO HR Consultancy / Egypt | 2026-12-05 | - not a target role | Yrs: not stated / Lang: English / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/data-annotator-remote-at-yo-hr-consultancy-4493421585 |
-| LinkedIn | RTR Manager | Legrand / Giza, Al Jizah, Egypt | 2026-12-06 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/rtr-manager-at-legrand-4498981291 |
-| LinkedIn | Shift Engineer (Fresh) | BetterMix / Cairo, Egypt | 2026-12-07 | - not a target role | Yrs: 0-1 yrs / Lang: English / Degree: bachelor; degree in mechatronics, electrical, or civil engineering onl | https://eg.linkedin.com/jobs/view/shift-engineer-fresh-at-bettermix-4496485135 |
-| LinkedIn | AI Designer [UI & Display] | Algomarketing / Cairo, Cairo, Egypt | 2026-12-07 | - not a target role | Yrs: not stated / Lang: Arabic (preferred), English / Level: Mid-Senior level / Degree: master | https://eg.linkedin.com/jobs/view/ai-designer-ui-display-at-algomarketing-4499246723 |
-| LinkedIn | Marketing Development Specialist / Software Solutions / Egypt | Rawaj-HCM / Cairo, Egypt | 2026-12-07 | - not a target role | Yrs: not stated / Lang: English / Degree: bachelor's; degree in marketing, business administration, digital media, | https://eg.linkedin.com/jobs/view/marketing-development-specialist-software-solutions-egypt-at-rawaj-hcm-4498466198 |
-| LinkedIn | QOS & UX business analyst | Orange Business / Cairo, Cairo, Egypt | 2026-12-07 | B no years stated in the posting | Yrs: not stated / Level: Not Applicable | https://eg.linkedin.com/jobs/view/qos-ux-business-analyst-at-orange-business-4498420561 |
-| LinkedIn | Life Safety Project & Order Manager | Eaton / New Heliopolis, Cairo, Egypt | 2026-12-07 | - not a target role | Yrs: 3-5 yrs / Lang: English / Degree: bachelor's; degree in electrical engineering, manufacturing engineering, | https://eg.linkedin.com/jobs/view/life-safety-project-order-manager-at-eaton-4463484674 |
-| LinkedIn | SAP Basis Consultant | HCLTech / Cairo, Egypt | 2026-12-07 | - not a target role | Yrs: 5+ yrs / Lang: Arabic, English / Level: Associate | https://eg.linkedin.com/jobs/view/sap-basis-consultant-at-hcltech-4499228594 |
-| Misr Technology Services | HR Specialist - El Sokhna | El Sokhna, El Sokhna, Egypt |  | - not a target role | Yrs: 2-3 yrs / Lang: English, Arabic / Degree: bachelor; degree in human resources, business administration, or a rel | https://misrtechnologyservices.applytojob.com/apply/wKYNFw2vtT/HR-Specialist-El-Sokhna |
-| Misr Technology Services | SAP Basis Consultant | Heliopolis, Cairo, Egypt |  | - not a target role | Yrs: 3-5 yrs / Lang: English, Arabic (preferred) / Degree: bachelor's; degree in accounting, business, computer science, engineerin | https://misrtechnologyservices.applytojob.com/apply/9NQ7rPPnaM/SAP-Basis-Consultant |
-| Misr Technology Services | SAP FICO Consultant | Heliopolis, Cairo, Egypt |  | - not a target role | Yrs: 3-5 yrs / Lang: English, Arabic (preferred) / Degree: bachelor's; degree in accounting, business, computer science, engineerin | https://misrtechnologyservices.applytojob.com/apply/DaI7SlHH8V/SAP-FICO-Consultant |
-| Misr Technology Services | SAP HCM / SuccessFactors Consultant | Heliopolis, Cairo, Egypt |  | - not a target role | Yrs: 3-5 yrs / Lang: English, Arabic (preferred) / Degree: bachelor's; degree in accounting, business, computer science, engineerin | https://misrtechnologyservices.applytojob.com/apply/kyRuKDTdxl/SAP-HCM-SuccessFactors-Consultant |
-| Octopus by RTG | Motion Designer - Remote - RTG (Immediate Hire) | Cairo, Egypt (remote) | 2026-11-29 | - not a target role | not read (title not in the target areas) | https://apply.workable.com/j/9A30574E04 |
-| Octopus by RTG | QA Analyst - Mobile, Web & Content Testing - 3 Months (Extendable) | Cairo, Egypt (remote) | 2026-11-29 | X needs 3+ years | Yrs: 3-5 yrs / Lang: Arabic / Degree: bachelor's; degree in computer science, software engineering, informatio | https://apply.workable.com/j/0DA713AF95 |
-| Octopus by RTG | UX Researcher - Onsite - Riyadh - 3 Months (Extendable) | Riyadh, Saudi Arabia | 2026-11-29 | - not a target role | not read (title not in the target areas) | https://apply.workable.com/j/42102BE5B6 |
-| Octopus by RTG | Branch Manager - Coworker - RTG | Cairo, Egypt | 2026-12-01 | - not a target role | not read (title not in the target areas) | https://apply.workable.com/j/FBA3C47DBB |
-| Orascom (careers-page) | Accountant / Revenue Assurance Specialist - Blu Ev | Cairo, Egypt |  | - not a target role | Yrs: not stated / Degree: bachelor's; degree in finance, accounting, or a related field; diploma | https://careers-page.com/orascom-investment-holding/job/4RX58V4V |
-| Orascom (careers-page) | Aftersales Manager - Blu EV | Cairo, Egypt |  | - not a target role | not read (title not in the target areas) | https://careers-page.com/orascom-investment-holding/job/5WY63Y3R |
-| Orascom (careers-page) | Electrical Manager - OSL | Giza, Egypt |  | - not a target role | not read (title not in the target areas) | https://careers-page.com/orascom-investment-holding/job/7X596V53 |
-| Orascom (careers-page) | Hardware Engineer - Blu Ev | Cairo, Egypt |  | - not a target role | Yrs: 0-2 yrs / Degree: bachelor's; degree in electrical engineering, electronics engineering, o | https://careers-page.com/orascom-investment-holding/job/V6WVY6V8 |
-| Orascom (careers-page) | Network Manager - Blu EV | Cairo, Egypt |  | - not a target role | not read (title not in the target areas) | https://careers-page.com/orascom-investment-holding/job/4RV5YVW7 |
-| Orascom (careers-page) | Procurement Supervisor - Blu Ev | Cairo, Egypt |  | - not a target role | not read (title not in the target areas) | https://careers-page.com/orascom-investment-holding/job/4R44Y6X5 |
-| Vodafone | Vodafone Egypt- Customer Care Advisor | Giza, Egypt | 2026-12-07 | - not a target role | not read (title not in the target areas) | https://jobs.vodafone.com/careers/job/563018698449142 |
+| LinkedIn | Odoo Functional Consultant | Excaliburs / Egypt | 2026-12-06 | B no years stated in the posting | Yrs: not stated | https://eg.linkedin.com/jobs/view/odoo-functional-consultant-at-excaliburs-4496197383 |
+| LinkedIn | CRM Implementation Consultant | Bright Brains Information Technology / Cairo, Egypt | 2026-12-06 | B no years stated in the posting | Yrs: 5 yrs (preferred) / Lang: English | https://eg.linkedin.com/jobs/view/crm-implementation-consultant-at-bright-brains-information-technology-4496402853 |
+| LinkedIn | Associate AI Product Manager | Specright / Egypt | 2026-12-07 | A years ok (entry level), role priority 1A | Yrs: entry level / Lang: English | https://eg.linkedin.com/jobs/view/associate-ai-product-manager-at-specright-4499440604 |
+| LinkedIn | Accounts Payable | Novotel Hotels / Marsa Alam, Al Bahr al Ahmar, Egypt | 2026-12-07 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accounts-payable-at-novotel-hotels-4498495212 |
+| LinkedIn | Accountant | DP World / Ataka-El Sokhna, As Suways, Egypt | 2026-12-07 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accountant-at-dp-world-4496480930 |
+| LinkedIn | Process Engineer Manufacturing - Cairo & October 6th Plants- 0 to 3 years of experience | Procter & Gamble / 6th of October, Cairo, Egypt | 2026-12-07 | - not a target role | Yrs: 0-5 yrs (preferred) / Level: Not Applicable | https://eg.linkedin.com/jobs/view/process-engineer-manufacturing-cairo-october-6th-plants-0-to-3-years-of-experience-at-procter-gamble-4489798442 |
+| LinkedIn | Junior sales - Fresh Grade | Talent Growth EGY / Qesm 1st Nasser City, Cairo, Egypt | 2026-12-07 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/junior-sales-fresh-grade-at-talent-growth-egy-4499454460 |
+| LinkedIn | Finance Project Manager (Project Controller) | Alstom / Cairo, Cairo, Egypt | 2026-12-07 | - not a target role | Yrs: 5+ yrs / Lang: English / Degree: degree in finance, accounting, or a related field minimum of | https://eg.linkedin.com/jobs/view/finance-project-manager-project-controller-at-alstom-4496481538 |
+| LinkedIn | Product Manager | Upscend / Cairo, Egypt | 2026-12-08 | B no years stated in the posting | Yrs: 3+ yrs (preferred) / Lang: English | https://eg.linkedin.com/jobs/view/product-manager-at-upscend-4496836242 |
+| LinkedIn | PwC, ETIC - SAP FICO - Associate | PwC / Cairo, Cairo, Egypt | 2026-12-08 | - not a target role | Yrs: not stated / Level: Associate | https://eg.linkedin.com/jobs/view/pwc-etic-sap-fico-associate-at-pwc-4499468835 |
+| Nestle | Auxiliar de Embalagem / Afirmativa para pessoas com Deficiência | Araçatuba, SP, BR, 16021-900 | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Ara%C3%A7atuba-Auxiliar-de-Embalagem-Afirmativa-para-pessoas-com-Defici%C3%AAncia-SP-16021-900/1017942901/ |
+| Nestle | Banco de Talentos / Reposição Merchandising / MG | Brasilia, DF, BR, 70390-078 | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Brasilia-Banco-de-Talentos-Reposi%C3%A7%C3%A3o-Merchandising-MG-DF-70390-078/857996801/ |
+| Nestle | Quality Assurance Executive | SIJANGKANG, MY, 41050 | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/SIJANGKANG-Quality-Assurance-Executive-41050/1248850001/ |
+| Nestle | Cloud Expert- Oracle | Bangalore, IN, 560103 | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Bangalore-Cloud-Expert-Oracle-560103/1435165333/ |
+| Nestle | Casual Merchandiser - Deer Park area, VIC | Melbourne, VIC, AU, 3000 | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Melbourne-Casual-Merchandiser-Deer-Park-area%2C-VIC-VIC-3000/1455452833/ |
+| Nestle | Sales Associate - Square One | Mississauga, CA, L5B 2C9 | 2026-12-08 | - not a target role | Yrs: not stated | https://jobdetails.nestle.com/job/Mississauga-Sales-Associate-Square-One-ON-L5B-2C9/1455752433/ |
+| Nestle | Casual Merchandiser - Coburg area, VIC | Melbourne, VIC, AU, 3000 | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Melbourne-Casual-Merchandiser-Coburg-area%2C-VIC-VIC-3000/1455455533/ |
+| Nestle | Commercial Development Manager | PETALING JAYA, MY, 47810 | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/PETALING-JAYA-Commercial-Development-Manager-47810/1196955701/ |
+| Nestle | Mechanisch Monteur Processing (5-ploegendienst) | NUNSPEET, NL | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/NUNSPEET-Mechanisch-Monteur-Processing-%285-ploegendienst%29/1415668733/ |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | AI Data Quality Analyst: Sharp eye for detail with strong analytical thinking Comfortable reading, evaluating, and critiquing written content Able to follow structured guidelines consistently and accurately Self-motivated and reliable — you manage your own time well Clear written communicator in English No prior AI, data, or technical experience require
-- LinkedIn | Catalog Specialist, Amazon Now: Bachelor's degree Experience with Microsoft Office (especially Excel) Knowledge of SQL 1+ years of work experience Preferred Qualifications Experience in written and oral communication, including the ability to communicate with all levels in the organization (technical, business, executive) Knowledge of general AI tools Our incl
-- LinkedIn | AI Loop Engineer: Engineer first. A strong software engineer who happens to be very good with LLMs. You've shipped automation people depend on. It ran unattended for months, and people relied on it. Evals mindset. You measure before you trust, and you keep measuring. Vendor-neutral and cost-aware. You've used several harnesses and providers serio
-- LinkedIn | AI Search Engineer: You've built search that real users hit. Well beyond a RAG demo over a folder of PDFs. Comfortable at both ends. IR and ML on one side, distributed systems and performance on the other. You measure everything. Including whether your evals deserve your trust. Cost-aware. You know roughly what embedding a billion documents costs, 
-- LinkedIn | Data Scientist - Remote: Minimum 3 years of relevant full-time professional experience within the past 5 years. Strong professional written English. Experience selecting or reviewing analytical methods. Ability to interpret results and communicate findings. Experience creating or reviewing complex, client-facing deliverables. Expertise in at least one o
-- LinkedIn | Data Annotator - Remote: . Follow project guidelines and complete assignments within agreed timelines. Required Qualifications Currently residing in with a local phone number, payment card, and residential address. Native or fluent English speaker with strong written and verbal communication skills. Comfortable using e-commerce and digital platforms for
-- LinkedIn | Shift Engineer (Fresh): Bachelor’s degree in Mechatronics, Electrical, or Civil Engineering Only. 0-1 Years of Experience in ready mix concrete industry. Very Good English Language is required. Why Join Us? A solid platform to grow your technical and leadership skills. Hands-on exposure to production, quality, and operations management. Be part of a le
-- LinkedIn | AI Designer [UI & Display]: Display and static design: design display, social and static creative across the formats and sizes each media plan calls for. Master layouts: build master layouts and templates so large volumes of resizes and versions can be produced quickly and accurately. Spec delivery: deliver final files to exact specifications fo
-- LinkedIn | Marketing Development Specialist / Software Solutions / Egyp: will focus on leveraging AI-powered tools and emerging technologies to create engaging marketing content, develop creative campaigns, and strengthen the company's brand presence across different markets. Work Location: Maadi, Cairo, Egypt. Key Accountabilities Lead the planning, development, and execution of marketing
-- LinkedIn | QOS & UX business analyst: Join us as an IT QoS & Data Analyst, where your analytical expertise will drive actionable insights and foster service excellence across teams. Lead governance reviews and performance meetings with internal teams and suppliers. Develop and enhance Power BI dashboards and performance reporting capabilities. Identify au
-- LinkedIn | Life Safety Project & Order Manager: in partnership with Finance. Act as the primary customer contact and escalation focal point, ensuring timely resolution of customer issues. Support tendering, quotation, and project qualification activities for new business opportunities. Coordinate quality claims and Voice of Customer feedback to improve customer experience. Pr
-- LinkedIn | SAP Basis Consultant: about their SAP Landscape and facilitate solutions, technical services with alignment of SAP backend support (TechOps) team on SAP RISE Platform dCEM is primary SPOC for RISE customers and will engage with customers on regular basis to provide guidance about their SAP Landscape functioning OR any maintenances (planned/ unplanned
-- Misr Technology Services | HR Specialist - El Sokhna: . HR Specialist - El Sokhna El Sokhna, El Sokhna, Egypt Full Time Senior Executive Share Department Location Reports To Experience Human Resources Royal International Inspection Labs Human Resource Manager 2–3 Years JOB SUMMARY We are seeking a proactive, highly organized, and detail-oriented HR Specialist based at Royal Interna
-- Misr Technology Services | SAP Basis Consultant: . SAP Basis Consultant Heliopolis, Cairo, Egypt Full Time Finance Senior Executive Share Role Summary We are looking for an SAP Basis Consultant to install, administer, upgrade and monitor our SAP S/4HANA 2023 landscape on SAP HANA. The role keeps the SAP systems stable, secure and fast, and supports projects from build to go-li
-- Misr Technology Services | SAP FICO Consultant: . SAP FICO Consultant Heliopolis, Cairo, Egypt Full Time Finance Senior Executive Share Role Summary We are looking for an SAP FICO Consultant to design, configure and support Finance and Controlling processes on SAP S/4HANA 2023. The role covers end-to-end finance processes, with a strong focus on Margin Analysis, and works clo
-- Misr Technology Services | SAP HCM / SuccessFactors Consultant: . SAP HCM / SuccessFactors Consultant Heliopolis, Cairo, Egypt Full Time Finance Senior Executive Share Role Summary We are looking for an SAP HCM / SuccessFactors Consultant to implement, configure and support HR processes on SAP SuccessFactors and their integration with SAP S/4HANA 2023. The role needs strong SuccessFactors ex
-- Octopus by RTG | QA Analyst - Mobile, Web & Content Testing - 3 Months (Exten: , user stories, and design specifications. Develop structured test plans, test cases, and test scenarios covering functional, regression, and edge-case testing. 2. Mobile Application Testing Perform testing across iOS and Android applications, covering multiple devices, screen sizes, and operating system versions. Validate funct
-- Orascom (careers-page) | Accountant / Revenue Assurance Specialist - Blu Ev: Bachelor's degree in finance, Accounting, or a related field. Minimum of 2-3 years in Revenue assurance. Strong analytical and problem-solving skills. Proficiency in data analysis tools (e.g., Excel, Power BI). Knowledge of revenue recognition principles and accounting standards. Excellent communication and interpersonal skills.
-- Orascom (careers-page) | Hardware Engineer - Blu Ev: Bachelor's degree in electrical engineering, Electronics Engineering, or a related technical field. 0-2 years of hands-on experience in an electrical engineering (electronics is plus) or related fields. Fundamental understanding of batteries, electronics. Fundamental knowledge of embedded systems and hardware design. Skilled in 
+- LinkedIn | Odoo Functional Consultant: , translating them into effective Odoo functional solutions, supporting project implementation, and working closely with clients and internal teams to ensure successful project delivery.This is a functional role, and coding or software development experience is not required. Key Responsibilities Analyze and understand clients’ b
+- LinkedIn | CRM Implementation Consultant: 5+ years of hands-on experience customizing and configuring CRM platforms such as Microsoft Dynamics 365, Salesforce or a comparable enterprise CRM. Experience with business process analysis and optimization, including mapping, documenting, and improving customer-facing and internal workflows. Strong analytical skills to assess 
+- LinkedIn | Associate AI Product Manager: , testing and collaboration with engineering, and you'll also own well-scoped improvements from the first problem statement through release and follow-up, with experienced PMs guiding priorities. If you like understanding how people work, finding what breaks, and explaining it clearly, this role is for you. What You'll Do Unders
+- LinkedIn | Process Engineer Manufacturing - Cairo & October 6th Plants-: We are looking for: Recent Graduate in one of the following engineering majors: Mechanical, Electrical, Electronics, Industrial, Mechatronics or any relevant engineering degree with 0 – 5 years of relevant experience (preferred) We are also considering the following majors: Actuarial Sciences, Computer Science, Data Science, Mat
+- LinkedIn | Finance Project Manager (Project Controller): We value passion and attitude over experience. That’s why we don’t expect you to have every single skill. Instead, we’ve listed some that we think will help you succeed and grow in this role: A degree in Finance, Accounting, or a related field Minimum of 5 years of experience in finance and controlling Proficiency in tools such 
+- LinkedIn | Product Manager: * 3+ years of experience in Product Management, preferably within EdTech, SaaS, or B2B/B2C web platforms. * Proven track record of shipping end-to-end digital products and working effectively in Agile/Scrum environments. * Strong analytical mindset with hands-on experience using product analytics and roadmap tools (e.g., Jira, L
+- LinkedIn | PwC, ETIC - SAP FICO - Associate: . Education (if blank, degree and/or field of study not specified) Degrees/Field of Study required: Degrees/Field of Study preferred: Certifications (if blank, certifications not specified) Required Skills Optional Skills Accepting Feedback, Accepting Feedback, Active Listening, Application Software, Business Model Development, 
+- Nestle | Sales Associate - Square One: Skip to main content View Profile Employee Login View Profile Employee Login View Profile Employee Login Search by Keyword Search by Location Show More Options Loading... Function All Company All City All Country/Region All Select how often (in days) to receive an alert: Create Alert × Select how often (in days) to rec
 
 ## Requirements read rate
 
-Requirements were read for 19 of 19 jobs opened (100 percent).
+Requirements were read for 8 of 8 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -73,9 +52,9 @@ Sources where fewer than half were readable (requirements not verified, open the
 |---|---|---|---|---|
 | Amazon | OK | 84 | - | 84 Egypt jobs reported |
 | Capgemini | OK | 24 | - | 98 jobs reported (kept the junior-style ones) |
-| Orascom | OK | 10 | 2 of 2 | 10 jobs total |
-| Oracle (eeho) | OK | 20 | - | 20 jobs total |
-| Vodafone | OK | 36 | - | count 36 |
+| Orascom | OK | 10 | - | 10 jobs total |
+| Oracle (eeho) | OK | 19 | - | 19 jobs total |
+| Vodafone | OK | 35 | - | count 35 |
 | Microsoft | OK | 4 | - | count 4 |
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 319 | - | 319 jobs on the board |
@@ -85,14 +64,14 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Valeo | OK | 20 | - | workday cards |
 | Deloitte | OK | 39 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 43 | - | deloitte cards |
-| Nestle | OK | 20 | - | 10 rows |
+| Nestle | OK | 20 | 1 of 1 | 10 rows |
 | SAP | OK (has jobs now) | 1 | - | 1 rows |
 | Orange Business | OK | 49 | - | orange cards |
 | P&G | OK | 10 | - | pg cards |
-| Talabat | OK (has jobs now) | 7 | - | 21 tiles on the page |
+| Talabat | OK (has jobs now) | 6 | - | 21 tiles on the page |
 | Odoo | OK (has jobs now) | 8 | - | odoo cards (Egypt or remote or EMEA only) |
 | Canonical (page check) | OK | 318 | - | 318 titles on the page |
-| Dell Technologies | OK | 0 | - | 602 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 613 Dell jobs worldwide, 0 in Egypt |
 | IBM | OK | 18 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 2 | - | mastercard cards |
 | Unilever Egypt | OK | 0 | - | unilever cards |
@@ -107,18 +86,18 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Luciq | OK (has jobs now) | 5 | - | luciq lines (2 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| Orascom (careers-page) | OK | 9 | 2 of 2 | manatal feed 9 of 9 jobs |
+| Orascom (careers-page) | OK | 9 | - | manatal feed 9 of 9 jobs |
 | Sarmad | OK | 12 | - | workable feed 12 jobs |
-| Octopus by RTG | OK | 61 | 1 of 1 | workable feed 87 jobs |
+| Octopus by RTG | OK | 61 | - | workable feed 87 jobs |
 | Infomineo | OK | 11 | - | workable feed 11 jobs |
-| Misr Technology Services | OK | 5 | 4 of 4 | applytojob list 5 jobs |
-| LinkedIn: product owner week | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
-| LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (94 Open Roles) / Li |
-| LinkedIn: business analyst week | OK (has jobs now) | 30 | - | guest list, 30 jobs |
+| Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
+| LinkedIn: product owner week | OK (has jobs now) | 10 | - | guest list, 10 jobs |
+| LinkedIn: product manager week | OK (has jobs now) | 20 | - | guest list, 20 jobs |
+| LinkedIn: business analyst week | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
 | LinkedIn: odoo erp week | OK (has jobs now) | 29 | - | guest list, 29 jobs |
-| LinkedIn: graduate program week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: product entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: ai entry week | OK (has jobs now) | 60 | - | title: Ai Product OR Ai Analyst OR Generative Ai Jobs in  |
+| LinkedIn: graduate program week | OK (has jobs now) | 30 | - | guest list, 30 jobs |
+| LinkedIn: product entry week | OK (has jobs now) | 30 | - | guest list, 30 jobs |
+| LinkedIn: ai entry week | OK (has jobs now) | 30 | - | guest list, 30 jobs |
 | LinkedIn: ba erp entry week | OK (has jobs now) | 60 | - | title: Business Analyst OR Odoo OR Erp OR Functional Cons |
 
 ## Known gaps (not readable directly, covered by other tools)
