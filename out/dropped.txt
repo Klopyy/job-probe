@@ -1,19 +1,6 @@
-Amazon | Technical Care Tier 2 Supervisor, Leo Customer Support | Cairo, EGY | 2026-11-10 | older than 14 days
-Vodafone | VOIS EG Work Experience Programme 2027 - HR Operations - Turkish Speaker | Egypt | 2026-12-08 | senior or 2027 or coordinator title
-Vodafone | VOIS EG Work Experience Programme 2027 - HR Operations - Spanish Speaker | Egypt | 2026-12-08 | senior or 2027 or coordinator title
-Vodafone | Talent Acquisition Senior Specialist | Giza, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-Vodafone | Home Wireless Sr. Specialist | Giza, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-Vodafone | Pricing Strategy Lead - VOIS | Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-Octopus by RTG | Salesforce Marketing Cloud Lead - Remote - 1 Year - Immediate Hiring - RTG | Egypt (remote) | 2026-12-08 | senior or 2027 or coordinator title
-LinkedIn | Sales Reporting & Decision Support Senior Specialist | etisalat Egypt | Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-LinkedIn | Senior Application Consultant (HCM) | A1softech | Qesm El Maadi, Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-LinkedIn | ETIC, SAP - MDG Techno Functional - Senior Associate | PwC | Cairo, Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-LinkedIn | Oracle Projects & Order costing, Senior Functional Consultant | Arcsen | Qesm El Maadi, Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-LinkedIn | PwC, ETIC - SAP PS/EPPM - Senior Associate | PwC Egypt Technology and Innovation Centre (ETIC) | Cairo, Cairo, Egypt | 2026-12-07 | senior or 2027 or coordinator title
-LinkedIn | Oracle Maintenance & Inventory, Senior Functional Consultant | Arcsen | Qesm El Maadi, Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-LinkedIn | Senior ERP Sales Account Manager - Odoo | NOK Human Capital | Qesm El Maadi, Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-LinkedIn | ETIC, SAP - Ariba - Senior Associate | PwC Egypt Technology and Innovation Centre (ETIC) | Cairo, Cairo, Egypt | 2026-12-07 | senior or 2027 or coordinator title
-LinkedIn | Head of Procurement | Soar | Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-LinkedIn | Lead (Data Science) | Raya Holding for Financial Investments | Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
-LinkedIn | Quality Assurance Rater - Arabic speakers in Egypt | TELUS Digital AI Community | Abū Kabīr, Sharkia, Egypt | 2026-12-02 | language the candidate lacks
-LinkedIn | 1123 - Senior Python Backend Engineer (AI/LLM) | Intetics | Egypt | 2026-12-07 | senior or 2027 or coordinator title
+Orange Business | Senior ServiceNow Developer - Lead | Egypt |  | senior or 2027 or coordinator title
+LinkedIn | Senior Technical Product Manager | Khazna | Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
+LinkedIn | Senior Master Data Specialist | Coca-Cola HBC | Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
+LinkedIn | Senior Data Analyst | Money Fellows | New Cairo, Cairo, Egypt | 2026-12-09 | senior or 2027 or coordinator title
+LinkedIn | Senior Data Scientist I - QuantumBlack | QuantumBlack, AI by McKinsey | Cairo, Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
+LinkedIn | Principal Oracle SCM Consultant | Nexttec Technology Outsourcing | Cairo, Cairo, Egypt | 2026-12-08 | senior or 2027 or coordinator title
