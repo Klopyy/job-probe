@@ -1,10 +1,9 @@
-# Scan output 2026-12-09 01:20 UTC (normal)
+# Scan output 2026-12-09 04:03 UTC (normal)
 
-New jobs after the cheap rules: 28. Dropped by the rules (listed in dropped.txt): 6. Sources read: 49. Problems: 4.
+New jobs after the cheap rules: 12. Dropped by the rules (listed in dropped.txt): 5. Sources read: 49. Problems: 3.
 
 ## Sources with problems (say so in the report)
 
-- Microsoft: UNREADABLE 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c; 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c count 4
 - PwC ETIC: SUSPICIOUS (fewer jobs than usual)  workday cards
 - Valeo: SUSPICIOUS (fewer jobs than usual)  workday cards
 - LinkedIn: product owner week: UNREADABLE  title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
@@ -13,58 +12,30 @@ New jobs after the cheap rules: 28. Dropped by the rules (listed in dropped.txt)
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Accountant | ALTEK / Qesm El Maadi, Cairo, Egypt | 2026-12-05 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accountant-at-altek-4498891077 |
-| LinkedIn | ETIC, SAP - ABAP Consultant - Associate | PwC Egypt Technology and Innovation Centre (ETIC) / Cairo, C | 2026-12-07 | - not a target role | Yrs: not stated | https://eg.linkedin.com/jobs/view/etic-sap-abap-consultant-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4496810856 |
-| LinkedIn | Associate, Media, Egypt | WPP Media / Cairo, Cairo, Egypt | 2026-12-07 | - not a target role | Yrs: 1+ yrs / Level: Not Applicable / Degree: bachelor; degree in marketing, communications, digital media, or a rel | https://eg.linkedin.com/jobs/view/associate-media-egypt-at-wpp-media-4493010995 |
-| LinkedIn | Product Manager | Optimasa Pharma / Giza, Al Jizah, Egypt | 2026-12-08 | A years ok (2 yrs), role priority 1 | Yrs: 2 yrs / Lang: English / Degree: bachelor; degree in pharmacy or any related field | https://eg.linkedin.com/jobs/view/product-manager-at-optimasa-pharma-4500041887 |
-| LinkedIn | Product Manager | Atlas Copco Group / Cairo, Cairo, Egypt | 2026-12-08 | X needs 5+ years | Yrs: 5+ yrs / Lang: English / Degree: bachelor's; degree in mechanical engineering or a related technical univ | https://eg.linkedin.com/jobs/view/product-manager-at-atlas-copco-group-4499021388 |
-| LinkedIn | ERP Sales Specialist | Innovative Digital Solutions(IDS) / 10th of Ramadan, Sharkia | 2026-12-08 | B range 1-3 caps at B | Yrs: 1-3 yrs / Lang: English / Degree: bachelor's; degree in business administration, marketing, information te | https://eg.linkedin.com/jobs/view/erp-sales-specialist-at-innovative-digital-solutions-ids-4497442755 |
-| LinkedIn | Ecommerce Business Owner | Opal Cosmetics / Tanta, Al Gharbiyah, Egypt | 2026-12-08 | - not a target role | Yrs: not stated / Level: Executive / Degree: bachelor; degree in business, marketing, ecommerce, or a related field | https://eg.linkedin.com/jobs/view/ecommerce-business-owner-at-opal-cosmetics-4500063365 |
-| LinkedIn | ERPNext Implementer / Functional Consulting (Accounting) | DataSoft / Qesm 1st 6 October, Al Jizah, Egypt | 2026-12-08 | - not a target role | Yrs: 1-3 yrs / Level: Mid-Senior level / Degree: bachelor's; degree in commerce | https://eg.linkedin.com/jobs/view/erpnext-implementer-functional-consulting-accounting-at-datasoft-4499881880 |
-| LinkedIn | Commercial Officer - Field Service - External | Omterra / Cairo, Cairo, Egypt | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/commercial-officer-%E2%80%93-field-service-external-at-omterra-4499024499 |
-| LinkedIn | Compensation and Benefits Specialist | Hudl Statsbomb / Cairo, Cairo, Egypt | 2026-12-08 | - not a target role | Yrs: 2-4 yrs, 2+ yrs / Lang: English / Level: Mid-Senior level / Degree: bachelor | https://eg.linkedin.com/jobs/view/compensation-and-benefits-specialist-at-hudl-statsbomb-4499075160 |
-| LinkedIn | Data Scientist I - QuantumBlack | QuantumBlack, AI by McKinsey / Cairo, Cairo, Egypt | 2026-12-08 | - not a target role | Yrs: not stated / Level: Entry level / Degree: degree in mathematics, statistics, physics, engineering; master's | https://eg.linkedin.com/jobs/view/data-scientist-i-quantumblack-at-quantumblack-ai-by-mckinsey-4500042118 |
-| LinkedIn | Process Safety Engineer | Value and Trust / New Cairo, Cairo, Egypt | 2026-12-08 | - not a target role | Yrs: 1+ yrs / Lang: English / Level: Entry level / Degree: bachelor's; degree in chemical or petroleum engineering | https://eg.linkedin.com/jobs/view/process-safety-engineer-at-value-and-trust-4499842640 |
-| LinkedIn | Fresh Collection Officer (Excellent English) | EgyBell / Qesm El Maadi, Cairo, Egypt | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/fresh-collection-officer-excellent-english-at-egybell-4500055240 |
-| LinkedIn | Marketing Executive | The HR Game / Cairo, Cairo, Egypt | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/marketing-executive-at-the-hr-game-4497406641 |
-| LinkedIn | Design Engineer | Mantrac Group / Alexandria, Egypt | 2026-12-08 | - not a target role | Yrs: 0-3 yrs / Degree: bachelor's; degree in electrical engineering, electromechanical engineer | https://eg.linkedin.com/jobs/view/design-engineer-at-mantrac-group-4497447300 |
-| LinkedIn | Dental Representative | Photon / Giza, Al Jizah, Egypt | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/dental-representative-at-photon-4499874916 |
-| LinkedIn | Junior Document Controller | The HR Game / Nasr City, Cairo, Egypt | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/junior-document-controller-at-the-hr-game-4500067427 |
-| LinkedIn | Logistics Intern (Graduate Internship) | Linah Farms / Ad-Duqqi, Al Jizah, Egypt | 2026-12-08 | B years ok, priority 3 role | Yrs: entry level / Lang: English / Degree: bachelor's; degree in logistics and supply chain management, internation | https://eg.linkedin.com/jobs/view/logistics-intern-graduate-internship-at-linah-farms-4497412715 |
-| LinkedIn | Sales & Business Development | Wisely Insure / Nasr City, Cairo, Egypt | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/sales-business-development-at-wisely-insure-4499836331 |
-| LinkedIn | Customer Support / B2 English Speakers - Graduates | Alorica / Giza, Al Jizah, Egypt | 2026-12-08 | B years ok, priority 3 role | Yrs: entry level / Lang: English / Level: Entry level | https://eg.linkedin.com/jobs/view/customer-support-b2-english-speakers-graduates-at-alorica-4500001805 |
-| LinkedIn | Sales Training Advisor | SES / Qesm 1st Nasser City, Cairo, Egypt | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/sales-training-advisor-at-ses-4497445642 |
-| LinkedIn | Production Engineer | DEALS Group / New El Salahaia, Sharkia, Egypt | 2026-12-08 | - not a target role | Yrs: 1+ yrs | https://eg.linkedin.com/jobs/view/production-engineer-at-deals-group-4499224870 |
-| LinkedIn | Customer Experience Strategy Manager-Egypt- Client Experience and Conduct Group-MBEGP | Mashreq / Egypt | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/customer-experience-strategy-manager-egypt-client-experience-and-conduct-group-mbegp-at-mashreq-4499896442 |
-| LinkedIn | Marketing Excellence Manager | The HEINEKEN Company / Cairo, Cairo, Egypt | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/marketing-excellence-manager-at-the-heineken-company-4482956324 |
-| LinkedIn | AI Engineer - Deep Tech AI Security | Nexttec Technology Outsourcing / Cairo, Cairo, Egypt | 2026-12-08 | - not a target role | Yrs: not stated / Level: Not Applicable / Degree: bachelor's; master's; degree in computer science, electrical engineering, mathemat | https://eg.linkedin.com/jobs/view/ai-engineer-%E2%80%94-deep-tech-ai-security-at-nexttec-technology-outsourcing-4499003784 |
-| LinkedIn | Deloitte Innovation Hub I OMP Implementation Consultant, Cairo, Egypt | Deloitte / Cairo, Cairo, Egypt | 2026-12-08 | X needs 3+ years | Yrs: 3+ yrs / Lang: English / Level: Not Applicable / Degree: master's | https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-omp-implementation-consultant-cairo-egypt-at-deloitte-4438666471 |
-| Orange Business | Security Technical Management Engineer | Egypt |  | - not a target role | Yrs: 5 yrs / Lang: English, French / Degree: b.sc; degree in computer/communications sciences or mis | https://orange.jobs/gb/en/job/ICM-587342/Security-Technical-Management-Engineer |
-| Orange Business | Security Incident Manager | Egypt |  | - not a target role | not read (title not in the target areas) | https://orange.jobs/gb/en/job/ICM-589789/Security-Incident-Manager |
+| LinkedIn | Community Engineer (multiple roles and seniority levels) | Canonical / Cairo, Cairo, Egypt | 2026-12-02 | - not a target role | Yrs: not stated | https://eg.linkedin.com/jobs/view/community-engineer-multiple-roles-and-seniority-levels-at-canonical-4487860732 |
+| LinkedIn | Sales Operation Specialist | Ingram Micro Czech Republic / Cairo, Cairo, Egypt | 2026-12-03 | - not a target role | Yrs: not stated | https://eg.linkedin.com/jobs/view/sales-operation-specialist-at-ingram-micro-czech-republic-4500011199 |
+| LinkedIn | Co-Founder: 3D Product Curation & Content Growth (40% Profit-Share | BOHUB • Official / Egypt | 2026-12-08 | B no years stated in the posting | Yrs: not stated / Level: Executive | https://eg.linkedin.com/jobs/view/co-founder-3d-product-curation-content-growth-40%25-profit-share-at-bohub-%E2%80%A2-official-4500042550 |
+| LinkedIn | Operations Projects Manager.Egypt- Operations.Operations | Mashreq / Egypt | 2026-12-08 | - not a target role | Yrs: 5-10 yrs | https://eg.linkedin.com/jobs/view/operations-projects-manager-egypt-operations-operations-at-mashreq-4499875609 |
+| LinkedIn | Parts Sales & Marketing Manager | Mercedes-Benz Egypt / New Cairo, Cairo, Egypt | 2026-12-08 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/parts-sales-marketing-manager-at-mercedes-benz-egypt-4497408640 |
+| Nestle | Crew Leiter/-in Special Products | Konolfingen, CH | 2026-12-09 | - not a target role | Yrs: not stated | https://jobdetails.nestle.com/job/Konolfingen-Crew-Leiter-in-Special-Products/1455943233/ |
+| Nestle | Gestionnaire de l'activation eCommerce (Contrat de 15 mois) | Montreal, CA | 2026-12-09 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Montreal-Gestionnaire-de-l&apos;activation-eCommerce-%28Contrat-de-15-mois%29-QC/1454924233/ |
+| Nestle | E-Commerce Activation Manager (15-month contract) | Montreal, CA | 2026-12-09 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Montreal-E-Commerce-Activation-Manager-%2815-month-contract%29-QC/1454924333/ |
+| Nestle | Maintenance Coordinator | Fort Dodge, IA, US, 50501 | 2026-12-09 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Fort-Dodge-Maintenance-Coordinator-IA-50501/1456194233/ |
+| Nestle | מנהל/ת מצוינות תפעולית למרכז הלוגיסטי של אסם נסטלה | Industrial Zone Hevel Modiin, IL, 7314200 | 2026-12-09 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Industrial-Zone-Hevel-Modiin-%D7%9E%D7%A0%D7%94%D7%9C%D7%AA-%D7%9E%D7%A6%D7%95%D7%99%D7%A0%D7%95%D7%AA-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C%D7%99%D7%AA-%D7%9C%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99-%D7%A9%D7%9C-%D7%90%D7%A1%D7%9D-%D7%A0%D7%A1%D7%98%D7%9C%D7%94-7314200/1455848633/ |
+| Nestle | Quality Manager | Dammam, SA, 21577 | 2026-12-09 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Dammam-Quality-Manager-21577/1455951733/ |
+| Nestle | Supervisão Fabricação Bebidas | Araras, SP, BR, 13601-901 | 2026-12-09 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Araras-Supervis%C3%A3o-Fabrica%C3%A7%C3%A3o-Bebidas-SP-13601-901/1456223033/ |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | ETIC, SAP - ABAP Consultant - Associate: . Education (if blank, degree and/or field of study not specified) Degrees/Field Of Study Required Degrees/Field of Study preferred: Certifications (if blank, certifications not specified) Required Skills Optional Skills Accepting Feedback, Accepting Feedback, Active Listening, Analytical Reasoning, Application Software, Busines
-- LinkedIn | Associate, Media, Egypt: At WPP Media, we believe in the power of our culture and our people. It’s what elevates us to deliver exceptional experiences for both our clients and each other. In this role it will be critical to embrace WPP & WPP Media’s shared core values: Be Extraordinary by Leading Collectively to Inspire transformational Creativity. Crea
-- LinkedIn | Product Manager: . Key Responsibilities • Develop and implement comprehensive marketing strategies and annual brand plans. • Conduct market research, competitor analysis, and identify new business opportunities. • Analyze market trends, sales performance, and prescription data to identify growth opportunities. • Develop effective product positio
-- LinkedIn | Product Manager: Bachelor's degree in Mechanical Engineering or a related technical university degree Experience in product management, technical sales, business development, or product marketing within an industrial environment. Good understanding of industrial equipment, aftermarket services, and customer applications. Strong commercial awaren
-- LinkedIn | ERP Sales Specialist: , presenting ERP solutions, and managing the sales cycle from lead generation to deal closure. Key Responsibilities: Identify and generate new business opportunities through prospecting, networking, and outbound sales activities. Understand customers' business needs and recommend suitable ERP solutions. Conduct sales meetings an
-- LinkedIn | Ecommerce Business Owner: Strong ecommerce management skills, including online store operations, product listing optimization, and order fulfillment coordination. Experience with digital marketing and online sales strategies, such as social media campaigns, SEO/SEM, email marketing, and performance tracking. Solid business and financial acumen, including
-- LinkedIn | ERPNext Implementer / Functional Consulting (Accounting): gathering, system configuration, user training, and support. This is a functional, client-facing role, not a software development position. You'll configure ERPNext to match how clients work, and flag what needs custom development to the technical team. You'll work under the guidance of the Project Manager, with room to grow int
-- LinkedIn | Compensation and Benefits Specialist: · 2–4 years of relevant experience, including at least 2 years of direct payroll experience. · Strong practical knowledge of Egyptian payroll practices, income tax, and Social Insurance regulations. · Advanced Microsoft Excel skills, including strong formulas, PivotTables, data validation, and payroll data analysis. Strong HR an
-- LinkedIn | Data Scientist I - QuantumBlack: of clients’ key operational processes while continually improving the impact of these processes. You will be based in Cairo as part of QuantumBlack Studio, partnering with consultants, clients, and other colleagues. Your Qualifications and Skills Undergraduate degree in mathematics, statistics, physics, engineering; master's deg
-- LinkedIn | Process Safety Engineer: Bachelor's degree in Chemical or Petroleum Engineering. Fresh graduate or up to 1 year of experience. Basic knowledge of process safety and risk assessment. Good analytical, communication, and teamwork skills. Good command of written and spoken English. Proficiency in Microsoft Office. Willingness to learn and develop within the
-- LinkedIn | Design Engineer: , preparing accurate costing and pricing, coordinating with suppliers and internal stakeholders, and supporting the sales process from opportunity identification through project handover to ensure customer satisfaction and business profitability. Key Responsibilities: Proposal & Tender Management Analyze customer requirements, s
-- LinkedIn | Logistics Intern (Graduate Internship): Job Requirements: Bachelor's degree in Logistics and Supply Chain Management, International Transport and Logistics, or a related discipline. (Preferably from the Arab Academy for Science, Technology & Maritime Transport (AAST)) Fresh graduate or maximum one year of relevant experience Good understanding of logistics operations,
-- LinkedIn | Customer Support / B2 English Speakers - Graduates: Candidates should possess strong skills in Customer Service and Customer Support to handle inquiries, troubleshoot issues, and provide clear information. Candidates should possess skills in Customer Experience and Customer Satisfaction to ensure positive interactions and encourage loyalty. Candidates should possess skills releva
-- LinkedIn | Production Engineer: * Fresh Graduates up to 1 year of experience. Benefits: * 1 Rotational Day Off per week. * Medical Insurance. * Social Insurance. * Accommodation available for engineers. 📩 To apply: Kindly send your updated CV via WhatsApp to 01001445008 and mention “Production Engineer” in your message. Show more Show less recaptcha.anchor.Mai
-- LinkedIn | AI Engineer - Deep Tech AI Security: Bachelor's or Master's degree in Computer Science, Electrical Engineering, Mathematics, Data Science, or related field Proficiency in Python and at least one modern web/app development stack (e.g., React, Node.js, Swift, Kotlin) Working knowledge of LLM architectures, prompt engineering, and RAG system design Solid understanding
-- LinkedIn | Deloitte Innovation Hub I OMP Implementation Consultant, Cai: and onwards into a working solution. Determining innovative ways to tackle the client’s business problem with OMP’s functionalities, in close collaboration with the Lead Solution Consultant, Solution Architect, and OMP Functional Experts. Solution parameterization and configuration. Writing macros (basic programming logic). Func
-- Orange Business | Security Technical Management Engineer: M ust have: B.Sc. degree in Computer/Communications sciences or MIS. At least 5 years of IT/Network security technical support experience. Very good understanding of networking concepts and protocols (TCP/IP, protocols, routing, switching). Very good understanding of Security Concepts solutions. Hands on experience (administrati
+- LinkedIn | Community Engineer (multiple roles and seniority levels): of a Community Engineer The Community team at Canonical enables community leaders and participants to get things done, co-ordinating with Canonical teams and ensuring that community processes are efficient and well run. We don't do the work of the community, but we facilitate that work to ensure that energetic and amb
+- LinkedIn | Sales Operation Specialist: . Let's shape tomorrow. Your ambition empowers tomorrow's technology, today. Show more Show less
+- LinkedIn | Co-Founder: 3D Product Curation & Content Growth (40% Profit: Understanding of 3D Printing: You don't need to be a CAD engineer, but you must understand FDM 3D printing—how print orientation, layer lines, print duration, and material usage affect whether a product is profitable and practical to sell. Eye for Viral Products: You know how to spot trending physical gadgets, aesthetic home ite
+- LinkedIn | Operations Projects Manager.Egypt- Operations.Operations: , and budgetary constraints. The role acts as the central coordination point between Operations, Technology, Business Units, Control Functions, Vendors, and Senior Management to ensure successful project delivery through effective planning, stakeholder management, governance, risk management, and execution oversight. - Key Resul
+- Nestle | Crew Leiter/-in Special Products: Skip to main content View Profile Employee Login View Profile Employee Login View Profile Employee Login Search by Keyword Search by Location Show More Options Loading... Function All Company All City All Country/Region All Select how often (in days) to receive an alert: Create Alert × Select how often (in days) to rec
 
 ## Requirements read rate
 
-Requirements were read for 17 of 17 jobs opened (100 percent).
+Requirements were read for 5 of 5 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -76,7 +47,7 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Orascom | OK | 10 | - | 10 jobs total |
 | Oracle (eeho) | OK | 18 | - | 18 jobs total |
 | Vodafone | OK | 37 | - | count 37 |
-| Microsoft | UNREADABLE | 0 | - | count 4 |
+| Microsoft | OK | 4 | - | count 4 |
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 319 | - | 319 jobs on the board |
 | Careem | OK | 0 | - | 8 jobs on the board |
@@ -85,14 +56,14 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Valeo | SUSPICIOUS (fewer jobs than usual) | 0 | - | workday cards |
 | Deloitte | OK | 40 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 44 | - | deloitte cards |
-| Nestle | OK | 19 | - | 9 rows; 10 rows |
+| Nestle | OK | 19 | 1 of 1 | 9 rows; 10 rows |
 | SAP | OK (has jobs now) | 2 | - | 2 rows |
-| Orange Business | OK | 51 | 1 of 1 | orange cards |
+| Orange Business | OK | 51 | - | orange cards |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 5 | - | 21 tiles on the page |
 | Odoo | OK (has jobs now) | 9 | - | odoo cards (Egypt or remote or EMEA only) |
 | Canonical (page check) | OK | 318 | - | 318 titles on the page |
-| Dell Technologies | OK | 0 | - | 632 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 633 Dell jobs worldwide, 0 in Egypt |
 | IBM | OK | 17 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 2 | - | mastercard cards |
 | Unilever Egypt | OK | 0 | - | unilever cards |
@@ -113,13 +84,13 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Infomineo | OK | 11 | - | workable feed 11 jobs |
 | Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
 | LinkedIn: product owner week | UNREADABLE | 0 | - | title: Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
-| LinkedIn: product manager week | OK (has jobs now) | 20 | - | guest list, 20 jobs |
-| LinkedIn: business analyst week | OK (has jobs now) | 10 | - | guest list, 10 jobs |
-| LinkedIn: odoo erp week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
-| LinkedIn: graduate program week | OK (has jobs now) | 60 | - | title: Graduate Program Jobs in Egypt (272 Open Roles) /  |
+| LinkedIn: product manager week | OK (has jobs now) | 60 | - | title: Product Manager Jobs in Egypt (91 Open Roles) / Li |
+| LinkedIn: business analyst week | OK (has jobs now) | 30 | - | guest list, 30 jobs |
+| LinkedIn: odoo erp week | OK (has jobs now) | 20 | - | guest list, 20 jobs |
+| LinkedIn: graduate program week | OK (has jobs now) | 30 | - | guest list, 30 jobs |
 | LinkedIn: product entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: ba erp entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: ba erp entry week | OK (has jobs now) | 30 | - | guest list, 30 jobs |
 
 ## Known gaps (not readable directly, covered by other tools)
 

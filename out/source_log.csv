@@ -812,3 +812,52 @@ run,source,status,jobs_read,proof,why
 2026-12-09 01:20 UTC,LinkedIn: product entry week,OK,40,40 jobs read,guest list; 40 jobs
 2026-12-09 01:20 UTC,LinkedIn: ai entry week,OK,40,40 jobs read,guest list; 40 jobs
 2026-12-09 01:20 UTC,LinkedIn: ba erp entry week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-09 04:03 UTC,Amazon,OK,84,84 jobs read,84 Egypt jobs reported
+2026-12-09 04:03 UTC,Capgemini,OK,19,19 jobs read,98 jobs reported (kept the junior-style ones)
+2026-12-09 04:03 UTC,Orascom,OK,10,10 jobs read,10 jobs total
+2026-12-09 04:03 UTC,Oracle (eeho),OK,18,18 jobs read,18 jobs total
+2026-12-09 04:03 UTC,Vodafone,OK,37,37 jobs read,count 37
+2026-12-09 04:03 UTC,Microsoft,OK,4,4 jobs read,count 4
+2026-12-09 04:03 UTC,valU,OK,9,9 jobs read,9 total
+2026-12-09 04:03 UTC,Canonical,OK,319,319 jobs read,319 jobs on the board
+2026-12-09 04:03 UTC,Careem,OK,0,site reports 8 in its list,8 jobs on the board
+2026-12-09 04:03 UTC,e& (Etisalat Misr),OK,125,125 jobs read,25 taleo rows
+2026-12-09 04:03 UTC,PwC ETIC,SUSPICIOUS,0,page says no jobs,workday cards
+2026-12-09 04:03 UTC,Valeo,SUSPICIOUS,0,none,workday cards
+2026-12-09 04:03 UTC,Deloitte,OK,40,40 jobs read,deloitte cards
+2026-12-09 04:03 UTC,Deloitte,OK,44,44 jobs read,deloitte cards
+2026-12-09 04:03 UTC,Nestle,OK,19,19 jobs read,9 rows; 10 rows
+2026-12-09 04:03 UTC,SAP,OK,2,2 jobs read,2 rows
+2026-12-09 04:03 UTC,Orange Business,OK,51,51 jobs read,orange cards
+2026-12-09 04:03 UTC,P&G,OK,10,10 jobs read,pg cards
+2026-12-09 04:03 UTC,Talabat,OK,5,5 jobs read,21 tiles on the page
+2026-12-09 04:03 UTC,Odoo,OK,9,9 jobs read,odoo cards (Egypt or remote or EMEA only)
+2026-12-09 04:03 UTC,Canonical (page check),OK,318,318 jobs read,318 titles on the page
+2026-12-09 04:03 UTC,Dell Technologies,OK,0,site reports 633 in its list,633 Dell jobs worldwide; 0 in Egypt
+2026-12-09 04:03 UTC,IBM,OK,17,17 jobs read,ibm list loaded
+2026-12-09 04:03 UTC,Mastercard,OK,2,2 jobs read,mastercard cards
+2026-12-09 04:03 UTC,Unilever Egypt,OK,0,page says no jobs,unilever cards
+2026-12-09 04:03 UTC,Accenture,OK,3,3 jobs read,accenture cards (4 own links)
+2026-12-09 04:03 UTC,Google,OK,0,page says 0 jobs,0 jobs matched
+2026-12-09 04:03 UTC,Noon,OK,25,25 jobs read,noon cards
+2026-12-09 04:03 UTC,Vezeeta,OK,3,3 jobs read,vezeeta rows
+2026-12-09 04:03 UTC,MNT-Halan,OK,16,16 jobs read,halan cards
+2026-12-09 04:03 UTC,Fawry,OK,12,12 jobs read,fawry rows
+2026-12-09 04:03 UTC,Vertextech,OK,10,10 jobs read,vertextech cards
+2026-12-09 04:03 UTC,Rabbit,OK,3,3 jobs read,rabbit rows
+2026-12-09 04:03 UTC,Luciq,OK,7,7 jobs read,luciq lines (3 with their own link)
+2026-12-09 04:03 UTC,PayTabs,OK,2,2 jobs read,paytabs vacancies
+2026-12-09 04:03 UTC,Buckhill,OK,0,site reports 12 in its list,12 departments say No open positions (expected 12)
+2026-12-09 04:03 UTC,Orascom (careers-page),OK,9,9 jobs read,manatal feed 9 of 9 jobs
+2026-12-09 04:03 UTC,Sarmad,OK,12,12 jobs read,workable feed 12 jobs
+2026-12-09 04:03 UTC,Octopus by RTG,OK,60,60 jobs read,workable feed 86 jobs
+2026-12-09 04:03 UTC,Infomineo,OK,11,11 jobs read,workable feed 11 jobs
+2026-12-09 04:03 UTC,Misr Technology Services,OK,5,5 jobs read,applytojob list 5 jobs
+2026-12-09 04:03 UTC,LinkedIn: product owner week,UNREADABLE,0,none,title: Sign Up | LinkedIn (LinkedIn asked for a login; page not readable)
+2026-12-09 04:03 UTC,LinkedIn: product manager week,OK,60,60 jobs read,title: Product Manager Jobs in Egypt (91 Open Roles) | Li
+2026-12-09 04:03 UTC,LinkedIn: business analyst week,OK,30,30 jobs read,guest list; 30 jobs
+2026-12-09 04:03 UTC,LinkedIn: odoo erp week,OK,20,20 jobs read,guest list; 20 jobs
+2026-12-09 04:03 UTC,LinkedIn: graduate program week,OK,30,30 jobs read,guest list; 30 jobs
+2026-12-09 04:03 UTC,LinkedIn: product entry week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-09 04:03 UTC,LinkedIn: ai entry week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-09 04:03 UTC,LinkedIn: ba erp entry week,OK,30,30 jobs read,guest list; 30 jobs
