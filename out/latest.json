@@ -1,49 +1,26 @@
 {
-"run": "2026-12-11 15:13 UTC",
+"run": "2026-12-11 19:31 UTC",
 "mode": "normal",
 "new": [
 {
 "src": "LinkedIn",
-"key": "4501037016",
-"title": "Sap B1 developer",
-"loc": "Cairo Roads & Constructions | Heliopolis, Cairo, Egypt",
-"posted": "2026-12-10",
-"posted_text": "2026-12-10",
-"url": "https://eg.linkedin.com/jobs/view/sap-b1-developer-at-cairo-roads-constructions-4501037016",
+"key": "4481836922",
+"title": "Oracle Banking Project Manager - Egypt (Contractor)",
+"loc": "Oracle | Egypt",
+"posted": "2026-12-09",
+"posted_text": "2026-12-09",
+"url": "https://eg.linkedin.com/jobs/view/oracle-banking-project-manager-egypt-contractor-at-oracle-4481836922",
 "info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
+"req": "Yrs: 12-20 yrs",
+"yrs": "12-20 yrs",
+"yrs_min": 12,
+"yrs_hi": 20,
 "langs": "",
 "langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4499702326",
-"title": "Human Resources Information System Specialist",
-"loc": "Keys Recruiters | Qesm El Maadi, Cairo, Egypt",
-"posted": "2026-12-10",
-"posted_text": "2026-12-10",
-"url": "https://eg.linkedin.com/jobs/view/human-resources-information-system-specialist-at-keys-recruiters-4499702326",
-"info": "",
-"req": "Yrs: 3-5 yrs | Level: Associate | Degree: bachelor's; degree in information systems, computer science, business ad",
-"yrs": "3-5 yrs",
-"yrs_min": 3,
-"yrs_hi": 5,
-"langs": "",
-"langs_req": "",
-"excerpt": ". Serve as the interim Data Protection Officer (DPO), overseeing data protection processes, compliance records, and data privacy requirements. Key Qualifications: Bachelor's degree in Information Systems, Computer Science, Business Administration, Human Resources, or a related field. 3-5 years of experience administering HR or p",
+"excerpt": "workshops, fit-gap assessments and solution decisions across banking operations, finance, risk, compliance and IT. Manage implementation workstreams covering product configuration, extensions, interfaces, reporting and operational readiness. Oversee integrations with banking channels, payment systems, general ledger and other en",
 "req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Associate",
-"deg": "bachelor's; degree in information systems, computer science, business ad",
+"req_via": "page",
+"deg": "",
 "grad": "",
 "entry": false,
 "prio": "-",
@@ -52,22 +29,23 @@
 },
 {
 "src": "LinkedIn",
-"key": "4448206049",
-"title": "SAP SD Consultant",
-"loc": "DXC Technology | Egypt",
-"posted": "2026-12-11",
-"posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/sap-sd-consultant-at-dxc-technology-4448206049",
+"key": "4498371876",
+"title": "Technical Project Manager",
+"loc": "Auxo Talent | Cairo, Egypt",
+"posted": "2026-12-10",
+"posted_text": "2026-12-10",
+"url": "https://eg.linkedin.com/jobs/view/technical-project-manager-at-auxo-talent-4498371876",
 "info": "",
-"req": "Yrs: 8+ yrs | Degree: master",
-"yrs": "8+ yrs",
-"yrs_min": 8,
-"yrs_hi": 8,
+"req": "Yrs: 10-15 yrs, 10+ yrs (preferred) | Level: Mid-Senior level | Degree: master",
+"yrs": "10-15 yrs, 10+ yrs (preferred)",
+"yrs_min": 10,
+"yrs_hi": 15,
 "langs": "",
 "langs_req": "",
-"excerpt": "and translate them into SAP SD solutions. Configure SAP SD processes in alignment with business and operational needs. Prepare functional specifications for RICEFW objects, test scripts, user manuals, and process documentation. Support implementation, enhancement, testing, deployment, and post-go-live activities. Investigate and",
+"excerpt": ", processor connectivity, CMS integration, and scheme certification. Lead card production and digital issuance activities, including card design, personalisation, production, fulfilment, and digital provisioning. Drive digital payment implementations, including Apple Pay, Google Pay, digital wallets, tokenisation, MDES enablemen",
 "req_status": "ok",
-"req_via": "page",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
 "deg": "master",
 "grad": "",
 "entry": false,
@@ -77,45 +55,48 @@
 },
 {
 "src": "LinkedIn",
-"key": "4501366457",
-"title": "Accounting Section Head",
-"loc": "EL Alameya For Car Plastics Auto plast | 10th of Ramadan, Sharkia, Egypt",
-"posted": "2026-12-11",
-"posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/accounting-section-head-at-el-alameya-for-car-plastics-auto-plast-4501366457",
+"key": "4499717507",
+"title": "Simulation/AI Product Engineer",
+"loc": "Siemens | Cairo, Cairo, Egypt",
+"posted": "2026-12-10",
+"posted_text": "2026-12-10",
+"url": "https://eg.linkedin.com/jobs/view/simulation-ai-product-engineer-at-siemens-4499717507",
 "info": "",
-"req": "not read (title not in the target areas)",
+"req": "Yrs: not stated | Lang: English | Level: Mid-Senior level | Degree: bachelor's; degree in computer engineering, computer science, or a relat",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
+"langs": "English",
+"langs_req": "English",
+"excerpt": "are optimally met, particularly regarding deployability and quality. Collaborate closely with worldwide software engineering, product marketing, WTO, and customers. Engage early adopters and ensure successful adoption of key new developments and features. Develop use models and test cases for customers in the US, Europe, and the",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "bachelor's; degree in computer engineering, computer science, or a relat",
+"grad": "",
+"entry": false,
+"prio": "1A",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
 },
 {
 "src": "LinkedIn",
-"key": "4501373128",
-"title": "Saudi VAT Invoice Collection and Quality Control Specialist",
-"loc": "WebBeds | Cairo, Cairo, Egypt",
-"posted": "2026-12-11",
-"posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/saudi-vat-invoice-collection-and-quality-control-specialist-at-webbeds-4501373128",
+"key": "4500809903",
+"title": "ETIC, SAP - Datasphere Consultant - Manager",
+"loc": "PwC | Cairo, Cairo, Egypt",
+"posted": "2026-12-10",
+"posted_text": "2026-12-10",
+"url": "https://eg.linkedin.com/jobs/view/etic-sap-datasphere-consultant-manager-at-pwc-4500809903",
 "info": "",
-"req": "Yrs: not stated | Level: Not Applicable",
+"req": "Yrs: not stated",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
 "langs": "",
 "langs_req": "",
-"excerpt": "and ZATCA guidelines, identify eligible input VAT for recovery and ensure all supporting documentation is available. Outstanding invoice monitoring: Monitor outstanding VAT invoices and follow up proactively to minimise delays in VAT recovery, and maintain an updated tracker of received, pending, rejected and recovered VAT invoi",
+"excerpt": ". Education (if blank, degree and/or field of study not specified) Degrees/Field of Study required: Degrees/Field of Study preferred: Certifications (if blank, certifications not specified) Required Skills Optional Skills Accepting Feedback, Accepting Feedback, Active Listening, Analytical Thinking, Application Software, Busines",
 "req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
+"req_via": "page",
 "deg": "",
 "grad": "",
 "entry": false,
@@ -125,114 +106,63 @@
 },
 {
 "src": "LinkedIn",
-"key": "4499799454",
-"title": "Associate Product Manager, Partnerships",
-"loc": "Paymob | Cairo, Cairo, Egypt",
+"key": "4500186322",
+"title": "AI Automation & Agent Operations Specialist \ud83e\udd16\u2699\ufe0f\ud83e\udde0 (American AI Consulting | Business Analyst, No-Code Automation Specialist | Agent Building, Workflow Automation, Client Delivery, SOPs | Remote)",
+"loc": "Goodwork | Egypt",
 "posted": "2026-12-11",
 "posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/associate-product-manager-partnerships-at-paymob-4499799454",
+"url": "https://eg.linkedin.com/jobs/view/ai-automation-agent-operations-specialist-%F0%9F%A4%96%E2%9A%99%EF%B8%8F%F0%9F%A7%A0-american-ai-consulting-business-analyst-no-code-automation-specialist-agent-building-workflow-automation-client-delivery-sops-remote-at-goodwork-4500186322",
 "info": "",
-"req": "Yrs: 1-3 yrs",
-"yrs": "1-3 yrs",
-"yrs_min": 1,
-"yrs_hi": 3,
+"req": "Yrs: 3-5 yrs | Level: Entry level | Degree: bachelor",
+"yrs": "3-5 yrs",
+"yrs_min": 3,
+"yrs_hi": 5,
 "langs": "",
 "langs_req": "",
-"excerpt": "1 to 3 years of experience in product, partnerships, business development or community building. Recent graduates are welcome. Something you have built with modern tools, including AI tools. Show us the app, the prototype or the project. Curiosity about APIs and how online payments work. You do not need to be an expert yet. Stro",
+"excerpt": "into working solutions, and you\u2019re comfortable vibe coding when a build calls for it. You build with the end user in mind, because tools a client\u2019s team won\u2019t use don\u2019t last. You\u2019re dependable: once you take something on, we can stop thinking about it. You take feedback well and bring a positive, cheerful energy. Performance Met",
 "req_status": "ok",
-"req_via": "page",
-"deg": "",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "bachelor",
 "grad": "",
-"entry": true,
-"prio": "1",
-"fit_draft": "B",
-"fit_why": "range 1-3 caps at B"
+"entry": false,
+"prio": "2",
+"fit_draft": "X",
+"fit_why": "needs 3+ years"
 },
 {
 "src": "LinkedIn",
-"key": "4501374099",
-"title": "Data Engineer",
-"loc": "Coca-Cola HBC | Cairo, Egypt",
+"key": "4501500624",
+"title": "Client Consulting Analyst; Client Consulting",
+"loc": "Visa | Cairo, Egypt",
 "posted": "2026-12-11",
 "posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/data-engineer-at-coca-cola-hbc-4501374099",
+"url": "https://eg.linkedin.com/jobs/view/client-consulting-analyst-client-consulting-at-visa-4501500624",
 "info": "",
-"req": "Yrs: 2+ yrs | Degree: degree in computer science, data science, engineering or equ",
+"req": "Yrs: 2+ yrs | Degree: bachelor; masters; mba",
 "yrs": "2+ yrs",
 "yrs_min": 2,
 "yrs_hi": 2,
 "langs": "",
 "langs_req": "",
-"excerpt": "Experience with MLflow, Databricks Workflows/Asset Bundles, Delta Lake and Unity Catalog. Knowledge of Azure Machine Learning, infrastructure-as-code, Docker and API-based model serving. Azure Data Engineer certification and experience working in Agile teams. ABOUT YOUR NEW TEAM: We are Coca-Cola Hellenic, a growth-focused consu",
+"excerpt": "Basic Qualifications: 2 or more years of work experience with a bachelor\u2019s degree or an Advanced Degree (e.g. Masters, MBA, JD, MD, or PhD). Experience in applying solutions to business problems in analytics, business consulting, product ownership, or data science. Background in payments, financial institutions, consumer lending",
 "req_status": "ok",
 "req_via": "page",
-"deg": "degree in computer science, data science, engineering or equ",
+"deg": "bachelor; masters; mba",
 "grad": "",
 "entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "years ok, priority 3 role"
 },
 {
 "src": "LinkedIn",
-"key": "4448206048",
-"title": "SF SAP Consultant",
-"loc": "DXC Technology | Egypt",
+"key": "4478538966",
+"title": "Software Development Manager",
+"loc": "VeriPark | Egypt",
 "posted": "2026-12-11",
 "posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/sf-sap-consultant-at-dxc-technology-4448206048",
-"info": "",
-"req": "Yrs: 10-12 yrs | Level: Not Applicable",
-"yrs": "10-12 yrs",
-"yrs_min": 10,
-"yrs_hi": 12,
-"langs": "",
-"langs_req": "",
-"excerpt": "from a client's point of view Capacity to work in a group domain, viably cooperating with others Must be results-oriented with full ownership Capacity to perform multiple tasks and deal with different expectations and undertakings simultaneously Strong fundamental knowledge in domain areas Strong communication skills At DXC Tech",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4483065692",
-"title": "Oracle Consulting - Cloud / Fusion Financial (ERP) Consultant (Contractor for Pharos team)",
-"loc": "Oracle | Egypt",
-"posted": "2026-12-11",
-"posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-fusion-financial-erp-consultant-contractor-for-pharos-team-at-oracle-4483065692",
-"info": "",
-"req": "Yrs: 5+ yrs | Level: Mid-Senior level | Degree: university degree",
-"yrs": "5+ yrs",
-"yrs_min": 5,
-"yrs_hi": 5,
-"langs": "",
-"langs_req": "",
-"excerpt": "University degree in relevant field Your enthusiasm, knowledge, and customer-centricity will help us remain become the number one cloud company in the world. Strong Financial and Functional background Over 5 years of proven professional experience as practitioner and/or implementation consultant/Lead, working with Oracle Financi",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "2",
-"fit_draft": "X",
-"fit_why": "needs 5+ years"
-},
-{
-"src": "Orange Business",
-"key": "588150",
-"title": "Security & SDWAN Expert",
-"loc": "Egypt",
-"posted": "",
-"posted_text": "",
-"url": "https://orange.jobs/gb/en/job/ICM-588150/Security-SDWAN-Expert",
+"url": "https://eg.linkedin.com/jobs/view/software-development-manager-at-veripark-4478538966",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -243,6 +173,79 @@
 "excerpt": "",
 "req_status": "skipped (title not relevant)",
 "req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4494281878",
+"title": "Warehouse Accountant",
+"loc": "Iconic Food Industries | Cairo, Egypt",
+"posted": "2026-12-11",
+"posted_text": "2026-12-11",
+"url": "https://eg.linkedin.com/jobs/view/warehouse-accountant-at-iconic-food-industries-4494281878",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4448835794",
+"title": "Deloitte Innovation Hub I Cyber Security I Identity and Access Management Engineer, Cairo, Egypt",
+"loc": "Deloitte | Cairo, Cairo, Egypt",
+"posted": "2026-12-11",
+"posted_text": "2026-12-11",
+"url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-cyber-security-i-identity-and-access-management-engineer-cairo-egypt-at-deloitte-4448835794",
+"info": "",
+"req": "Yrs: 0-3 yrs | Level: Not Applicable | Degree: bachelor; degree in information technology, cybersecurity, computer sc",
+"yrs": "0-3 yrs",
+"yrs_min": 0,
+"yrs_hi": 3,
+"langs": "",
+"langs_req": "",
+"excerpt": "and support the IAM environment. Connect To Your Skills And Professional Experience. To succeed in this role, you will need the following: 0 to 3 years of hands-on experience in the Cyber security, preferably the identity domain. Bachelor\u2019s degree in information technology, Cybersecurity, computer science or a related field. Fam",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Not Applicable",
+"deg": "bachelor; degree in information technology, cybersecurity, computer sc",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4500172745",
+"title": "AIML QA/Test Engineer",
+"loc": "Siemens EDA (Siemens Digital Industries Software) | Cairo, Cairo, Egypt",
+"posted": "2026-12-11",
+"posted_text": "2026-12-11",
+"url": "https://eg.linkedin.com/jobs/view/aiml-qa-test-engineer-at-siemens-eda-siemens-digital-industries-software-4500172745",
+"info": "",
+"req": "Yrs: not stated | Lang: English",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "English",
+"langs_req": "English",
+"excerpt": "activities. Communicate release risks and provide clear quality statements to stakeholders. Develop test plans for new features in the agentic toolkit, execute tests, and report results with accurate severity and impact assessments. Work with the team to prioritize defects and plan appropriate fixes. Qualifications Proficiency i",
+"req_status": "ok",
+"req_via": "page",
+"deg": "",
+"grad": "",
+"entry": false,
 "prio": "-",
 "fit_draft": "-",
 "fit_why": "not a target role"
@@ -256,7 +259,7 @@
 "note": "88 Egypt jobs reported",
 "proof": "88 jobs read",
 "status": "OK",
-"seconds": 2.2
+"seconds": 1.9
 },
 {
 "source": "Capgemini",
@@ -268,7 +271,7 @@
 "note": "",
 "proof": "",
 "status": "UNREADABLE",
-"seconds": 1.2
+"seconds": 1.3
 },
 {
 "source": "Orascom",
@@ -277,7 +280,7 @@
 "note": "7 jobs total",
 "proof": "7 jobs read",
 "status": "OK",
-"seconds": 1.8
+"seconds": 1.7
 },
 {
 "source": "Oracle (eeho)",
@@ -295,19 +298,16 @@
 "note": "count 37",
 "proof": "37 jobs read",
 "status": "OK",
-"seconds": 6.8
+"seconds": 6.4
 },
 {
 "source": "Microsoft",
-"jobs_read": 0,
-"errors": [
-"429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c",
-"429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c"
-],
+"jobs_read": 4,
+"errors": [],
 "note": "count 4",
-"proof": "site reports 4 in its list",
-"status": "UNREADABLE",
-"seconds": 367.0
+"proof": "4 jobs read",
+"status": "OK",
+"seconds": 64.2
 },
 {
 "source": "valU",
@@ -325,7 +325,7 @@
 "note": "320 jobs on the board",
 "proof": "320 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Careem",
@@ -343,7 +343,7 @@
 "note": "25 taleo rows",
 "proof": "125 jobs read",
 "status": "OK",
-"seconds": 25.0
+"seconds": 25.4
 },
 {
 "source": "PwC ETIC",
@@ -352,7 +352,7 @@
 "note": "workday cards",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 20.0
+"seconds": 20.2
 },
 {
 "source": "Valeo",
@@ -361,7 +361,7 @@
 "note": "workday cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 10.0
+"seconds": 9.9
 },
 {
 "source": "Deloitte",
@@ -370,7 +370,7 @@
 "note": "deloitte cards",
 "proof": "39 jobs read",
 "status": "OK",
-"seconds": 89.8
+"seconds": 89.6
 },
 {
 "source": "Deloitte",
@@ -379,7 +379,7 @@
 "note": "deloitte cards",
 "proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 100.7
+"seconds": 99.2
 },
 {
 "source": "Nestle",
@@ -388,16 +388,16 @@
 "note": "10 rows",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 40.9
+"seconds": 42.3
 },
 {
 "source": "SAP",
-"jobs_read": 2,
+"jobs_read": 0,
 "errors": [],
-"note": "2 rows",
-"proof": "2 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 11.5
+"note": "0 rows",
+"proof": "",
+"status": "UNVERIFIED (0 jobs and nothing on the page confirms the list was read)",
+"seconds": 12.1
 },
 {
 "source": "Orange Business",
@@ -406,7 +406,7 @@
 "note": "orange cards",
 "proof": "54 jobs read",
 "status": "OK",
-"seconds": 72.4
+"seconds": 70.5
 },
 {
 "source": "P&G",
@@ -415,7 +415,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 11.0
+"seconds": 10.7
 },
 {
 "source": "Talabat",
@@ -424,7 +424,7 @@
 "note": "21 tiles on the page",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.3
+"seconds": 10.2
 },
 {
 "source": "Odoo",
@@ -433,7 +433,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.1
+"seconds": 60.7
 },
 {
 "source": "Canonical (page check)",
@@ -442,25 +442,25 @@
 "note": "319 titles on the page",
 "proof": "319 jobs read",
 "status": "OK",
-"seconds": 19.4
+"seconds": 10.8
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "698 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 698 in its list",
+"note": "700 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 700 in its list",
 "status": "OK",
-"seconds": 1.6
+"seconds": 1.4
 },
 {
 "source": "IBM",
-"jobs_read": 0,
+"jobs_read": 15,
 "errors": [],
-"note": "IBM job list did not load, needs another method",
-"proof": "",
-"status": "SUSPICIOUS (fewer jobs than usual)",
-"seconds": 10.6
+"note": "ibm list loaded",
+"proof": "15 jobs read",
+"status": "OK",
+"seconds": 10.7
 },
 {
 "source": "Mastercard",
@@ -469,7 +469,7 @@
 "note": "mastercard cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4
+"seconds": 10.3
 },
 {
 "source": "Unilever Egypt",
@@ -478,7 +478,7 @@
 "note": "unilever cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4
+"seconds": 10.5
 },
 {
 "source": "Accenture",
@@ -487,7 +487,7 @@
 "note": "accenture cards (4 own links)",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.9
+"seconds": 10.6
 },
 {
 "source": "Google",
@@ -505,7 +505,7 @@
 "note": "noon cards",
 "proof": "25 jobs read",
 "status": "OK",
-"seconds": 29.6
+"seconds": 31.7
 },
 {
 "source": "Vezeeta",
@@ -514,7 +514,7 @@
 "note": "vezeeta rows",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.5
+"seconds": 11.7
 },
 {
 "source": "MNT-Halan",
@@ -523,7 +523,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 10.1
+"seconds": 10.5
 },
 {
 "source": "Fawry",
@@ -532,7 +532,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.2
+"seconds": 16.0
 },
 {
 "source": "Vertextech",
@@ -550,7 +550,7 @@
 "note": "rabbit rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.3
+"seconds": 10.6
 },
 {
 "source": "Luciq",
@@ -568,7 +568,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.9
+"seconds": 11.7
 },
 {
 "source": "Buckhill",
@@ -577,7 +577,7 @@
 "note": "12 departments say No open positions (expected 12)",
 "proof": "site reports 12 in its list",
 "status": "OK (no open positions)",
-"seconds": 10.0
+"seconds": 10.3
 },
 {
 "source": "Orascom (careers-page)",
@@ -586,7 +586,7 @@
 "note": "manatal feed 9 of 9 jobs",
 "proof": "9 jobs read",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.4
 },
 {
 "source": "Sarmad",
@@ -595,7 +595,7 @@
 "note": "workable feed 12 jobs",
 "proof": "12 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Octopus by RTG",
@@ -604,7 +604,7 @@
 "note": "workable feed 86 jobs",
 "proof": "60 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.3
 },
 {
 "source": "Infomineo",
@@ -613,7 +613,7 @@
 "note": "workable feed 11 jobs",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Misr Technology Services",
@@ -626,30 +626,30 @@
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 0,
+"jobs_read": 60,
 "errors": [],
-"note": "title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)",
-"proof": "",
-"status": "UNREADABLE",
-"seconds": 30.3
+"note": "title: Product Owner Jobs in Egypt (156 Open Roles) | Lin",
+"proof": "60 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 31.4
 },
 {
 "source": "LinkedIn: product manager week",
-"jobs_read": 10,
+"jobs_read": 40,
 "errors": [],
-"note": "guest list, 10 jobs",
-"proof": "10 jobs read",
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 32.1
+"seconds": 22.9
 },
 {
 "source": "LinkedIn: business analyst week",
-"jobs_read": 30,
+"jobs_read": 40,
 "errors": [],
-"note": "guest list, 30 jobs",
-"proof": "30 jobs read",
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 21.0
+"seconds": 37.9
 },
 {
 "source": "LinkedIn: odoo erp week",
@@ -658,7 +658,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 52.9
+"seconds": 53.0
 },
 {
 "source": "LinkedIn: graduate program week",
@@ -667,34 +667,34 @@
 "note": "guest list, 20 jobs",
 "proof": "20 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 34.0
+"seconds": 34.1
 },
 {
 "source": "LinkedIn: product entry week",
-"jobs_read": 30,
+"jobs_read": 20,
 "errors": [],
-"note": "guest list, 30 jobs",
-"proof": "30 jobs read",
+"note": "guest list, 20 jobs",
+"proof": "20 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 36.1
+"seconds": 19.0
 },
 {
 "source": "LinkedIn: ai entry week",
+"jobs_read": 20,
+"errors": [],
+"note": "guest list, 20 jobs",
+"proof": "20 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 18.9
+},
+{
+"source": "LinkedIn: ba erp entry week",
 "jobs_read": 30,
 "errors": [],
 "note": "guest list, 30 jobs",
 "proof": "30 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 35.9
-},
-{
-"source": "LinkedIn: ba erp entry week",
-"jobs_read": 40,
-"errors": [],
-"note": "guest list, 40 jobs",
-"proof": "40 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 22.9
+"seconds": 51.1
 }
 ]
 }
