@@ -587,7 +587,7 @@ LI = "https://www.linkedin.com/jobs/search?"
 # kind: http (plain request) or page (real browser). urls may hold {n} for page numbers (pages: list of n).
 SOURCES = [
     dict(name="Amazon", kind="http", urls=["https://www.amazon.jobs/en/search.json?normalized_country_code[]=EGY&sort=recent&result_limit=100&offset=0"], parser="amazon", min=20),
-    dict(name="Capgemini", kind="http", urls=["https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=1&size=100", "https://www.capgemini.com/wp-json/macs/v1/jobs?country_code=eg-en&page=2&size=100"], parser="capgemini", min=3),
+    dict(name="Capgemini", kind="http", urls=["https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code=eg-en&page=1&size=100", "https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code=eg-en&page=2&size=100"], parser="capgemini", min=3),
     dict(name="Orascom", kind="http", urls=[ORASCOM + "/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1,limit=25,sortBy=POSTING_DATES_DESC"], parser="oracle", args=dict(name="Orascom", base=ORASCOM, site="CX_1"), min=1),
     dict(name="Oracle (eeho)", kind="http", urls=[EEHO + "/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_45001,limit=25,locationId=300000000106827,sortBy=POSTING_DATES_DESC"], parser="oracle", args=dict(name="Oracle (eeho)", base=EEHO, site="CX_45001"), min=1),
     dict(name="Vodafone", kind="http", urls=["https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=&location=Egypt&start=%d" % n for n in (0, 10, 20, 30, 40)], parser="pcsx", args=dict(name="Vodafone", base="https://jobs.vodafone.com"), min=1),
