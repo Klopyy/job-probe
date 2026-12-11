@@ -576,6 +576,66 @@ def p_applytojob(h, name="", **k):
     return out, "applytojob list %d jobs" % len(out)
 
 
+# Remote job boards (added 2026-12-11). Belal can work from Egypt, so remote roles that allow Egypt are welcome.
+REMOTE_KEEP = re.compile(r"product|business analy|analy|\berp\b|odoo|implementation|consult|program|\bai\b|artificial|machine learning|\bml\b|operations|\bops\b|customer success|solutions|associate|graduate|trainee|intern\b|internship|junior|\bjr\b", re.I)
+REMOTE_SKIP = re.compile(r"annotat|translat|linguist|language specialist|rater|tutor|transcri|moderator|recruit|sales|closer|developer|engineer|designer|writer|editor|nurse|teacher|driver|accountant|clerk|cashier", re.I)
+REMOTE_RESCUE = re.compile(r"implementation|product|business analy|solutions", re.I)
+
+
+def remote_title_ok(title):
+    """Title screen for the big remote boards: keep target-style titles, skip obvious noise (annotators, sales, developers)."""
+    if not REMOTE_KEEP.search(title):
+        return False
+    return not REMOTE_SKIP.search(title) or bool(REMOTE_RESCUE.search(title))
+
+
+def p_himalayas(body, name="", **k):
+    """Himalayas public API. The search URL already limits to jobs open to Egypt and to entry level, newest first."""
+    d = json.loads(body)
+    out, n = [], 0
+    for x in d.get("jobs", []):
+        n += 1
+        title = x.get("title") or ""
+        if not remote_title_ok(title):
+            continue
+        link = (x.get("applicationLink") or "").split("?")[0]
+        j = job(name, x.get("guid") or link, title, "Remote (Egypt eligible)", str(x.get("pubDate") or ""), link,
+                "%s | %s" % (x.get("companyName") or "", "/".join(x.get("seniority") or [])))
+        j["desc"] = T(BeautifulSoup(x.get("description") or "", "lxml").get_text(" "))
+        out.append(j)
+    return out, "himalayas: %d listed of %s, kept %d" % (n, d.get("totalCount"), len(out))
+
+
+def p_wwr(body, name="", **k):
+    """We Work Remotely RSS. Keeps only roles open to anywhere in the world (or EMEA, Africa, Middle East)."""
+    from email.utils import parsedate_to_datetime
+    sp = BeautifulSoup(body, "xml")
+    out, n = [], 0
+    for it in sp.find_all("item"):
+        n += 1
+        def tx(tag):
+            e = it.find(tag)
+            return T(e.get_text()) if e else ""
+        region = tx("region")
+        if region and not re.search(r"anywhere|worldwide|emea|africa|middle east", region, re.I):
+            continue
+        raw = tx("title")
+        company, _, title = raw.partition(": ")
+        if not title:
+            company, title = "", raw
+        if not remote_title_ok(title):
+            continue
+        try:
+            posted = parsedate_to_datetime(tx("pubDate")).date().isoformat()
+        except Exception:
+            posted = ""
+        link = tx("link") or tx("guid")
+        j = job(name, tx("guid") or link, title, "Remote (%s)" % (region or "worldwide"), posted, link, "%s | %s" % (company, tx("type")))
+        j["desc"] = T(BeautifulSoup(it.find("description").get_text() if it.find("description") else "", "lxml").get_text(" "))
+        out.append(j)
+    return out, "wwr: %d listed, kept %d" % (n, len(out))
+
+
 # ---------------------------------------------------------------- source table
 
 PARSERS = {k[2:]: v for k, v in list(globals().items()) if k.startswith("p_")}
@@ -627,6 +687,11 @@ SOURCES = [
     dict(name="Octopus by RTG", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/robusta?details=true"], parser="workable", args=dict(name="Octopus by RTG"), min=5),
     dict(name="Infomineo", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/infomineo?details=true"], parser="workable", args=dict(name="Infomineo"), min=1),
     dict(name="Misr Technology Services", kind="http", urls=["https://misrtechnologyservices.applytojob.com/apply"], parser="applytojob", args=dict(name="Misr Technology Services"), min=1),
+    dict(name="Himalayas: product entry", kind="http", urls=["https://himalayas.app/jobs/api/search?q=product&country=EG&seniority=Entry-level&sort=recent&limit=20&offset=%d" % n for n in (0, 20)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True),
+    dict(name="Himalayas: analyst entry", kind="http", urls=["https://himalayas.app/jobs/api/search?q=analyst&country=EG&seniority=Entry-level&sort=recent&limit=20&offset=%d" % n for n in (0, 20)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True),
+    dict(name="Himalayas: ai entry", kind="http", urls=["https://himalayas.app/jobs/api/search?q=ai&country=EG&seniority=Entry-level&sort=recent&limit=20&offset=%d" % n for n in (0, 20)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True),
+    dict(name="Himalayas: operations entry", kind="http", urls=["https://himalayas.app/jobs/api/search?q=operations&country=EG&seniority=Entry-level&sort=recent&limit=20&offset=%d" % n for n in (0, 20)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True),
+    dict(name="We Work Remotely: product", kind="http", urls=["https://weworkremotely.com/categories/remote-product-jobs.rss"], parser="wwr", args=dict(name="We Work Remotely"), min=0, zero_ok=True),
     dict(name="LinkedIn: product owner week", kind="page", urls=[LI + "keywords=product%20owner&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: product manager week", kind="page", urls=[LI + "keywords=product%20manager&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: business analyst week", kind="page", urls=[LI + "keywords=business%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
@@ -671,10 +736,13 @@ def li_guest(url, args):
     if base == url:
         return None
     got = []
+    time.sleep(6)  # be gentle: LinkedIn answers 429 (too many requests) when searches come back to back
     for start in (0, 10, 20, 30):
         status, body = http_get(base + "&start=%d" % start)
-        if status == 429:
-            time.sleep(15)
+        for wait in (15, 30, 45):
+            if status != 429:
+                break
+            time.sleep(wait)
             status, body = http_get(base + "&start=%d" % start)
         if status != 200 or "base-search-card" not in body:
             break
@@ -910,7 +978,7 @@ def main(mode):
                 print(h, flush=True)
                 continue
             health.append(h)
-            bucket = seen.setdefault(src["name"] if not src["name"].startswith("LinkedIn") else "LinkedIn", {})
+            bucket = seen.setdefault("LinkedIn" if src["name"].startswith("LinkedIn") else "Himalayas" if src["name"].startswith("Himalayas") else src["name"], {})
             readable = h["status"] != "UNREADABLE"
             for j in jobs:
                 if j["posted"] and j["posted"] < cutoff and mode == "baseline" and False:
