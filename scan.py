@@ -580,6 +580,7 @@ def p_applytojob(h, name="", **k):
 REMOTE_KEEP = re.compile(r"product|business analy|analy|\berp\b|odoo|implementation|consult|program|\bai\b|artificial|machine learning|\bml\b|operations|\bops\b|customer success|solutions|associate|graduate|trainee|intern\b|internship|junior|\bjr\b", re.I)
 REMOTE_SKIP = re.compile(r"annotat|translat|linguist|language specialist|rater|tutor|transcri|moderator|recruit|sales|closer|developer|engineer|designer|writer|editor|nurse|teacher|driver|accountant|clerk|cashier", re.I)
 REMOTE_RESCUE = re.compile(r"implementation|product|business analy|solutions", re.I)
+WWR_JUNIOR = re.compile(r"intern\b|internship|junior|\bjr\b|associate|graduate|trainee|entry|apprentice|assistant|practicante|\banalyst", re.I)  # We Work Remotely lists every level, so only junior style titles pass
 
 
 def remote_title_ok(title):
@@ -624,6 +625,8 @@ def p_wwr(body, name="", **k):
         if not title:
             company, title = "", raw
         if not remote_title_ok(title):
+            continue
+        if not WWR_JUNIOR.search(title):
             continue
         try:
             posted = parsedate_to_datetime(tx("pubDate")).date().isoformat()
