@@ -10,8 +10,8 @@ OK_LANGS = {"english", "arabic"}
 P_PRODUCT = re.compile(r"\bproduct\b", re.I)
 P_AI = re.compile(r"\bai\b|artificial intelligence|machine learning|\bml\b|\bllm\b|generative|genai|automation|data product", re.I)
 P_ONE = re.compile(r"product (owner|manager|analyst|operations|specialist|associate|management|graduate|intern)|technical product|(associate|junior|jr\.?|assistant) product|product (owner|manager)", re.I)
-P_TWO = re.compile(r"\berp\b|odoo|business analy|systems? analy|implementation (specialist|consultant|engineer|analyst)|functional (consultant|specialist|analyst|support)|\bbusiness systems\b", re.I)
-P_THREE = re.compile(r"(junior|jr\.?|assistant|associate).*(project|program)|data analy|\bbi\b|business intelligence|graduate|trainee|intern\b|internship|analyst", re.I)
+P_TWO = re.compile(r"\berp\b|odoo|business analy|systems? analy|implementation (specialist|consultant|engineer|analyst)|functional (consultant|specialist|analyst|support)|\bbusiness systems\b|dynamics 365|\bd365\b|netsuite|techno[- ]functional|sap (functional|consultant|analyst|fico|fi/co|mm|sd|hcm)|oracle (fusion|cloud|erp) (functional|analyst|consultant)", re.I)
+P_THREE = re.compile(r"(junior|jr\.?|assistant|associate).*(project|program)|data analy|\bbi\b|business intelligence|graduate|trainee|intern\b|internship|analyst|solutions? (analyst|consultant)|customer success|business operations|\bbiz ?ops\b|strategy (and|&) operations|product support|technical account|digital transformation|process (analyst|improvement)|crm (analyst|specialist)|salesforce (admin|analyst|business)|power platform|low[- ]code|\brpa\b", re.I)
 
 
 def prio(title):
