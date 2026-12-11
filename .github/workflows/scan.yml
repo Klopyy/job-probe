@@ -26,9 +26,18 @@ jobs:
           python-version: "3.12"
       - name: Install the browser and tools
         run: |
+          # 2026-12-11: the runner image ships a Microsoft apt source that sometimes answers 403,
+          # which stopped "apt-get update" and failed the whole run in 14 seconds. We do not need it.
+          sudo grep -l "packages.microsoft.com" /etc/apt/sources.list /etc/apt/sources.list.d/* 2>/dev/null | xargs -r sudo rm -f
+          echo 'Acquire::Retries "3";' | sudo tee /etc/apt/apt.conf.d/99retries
           pip install playwright beautifulsoup4 lxml
-          python3 -m playwright install --with-deps chromium
-          sudo apt-get install -y xvfb
+          ok=""
+          for try in 1 2 3 4; do
+            if python3 -m playwright install --with-deps chromium && sudo apt-get install -y xvfb; then ok=yes; break; fi
+            echo "install attempt $try failed, waiting before the next one"
+            sleep $((try * 30))
+          done
+          test -n "$ok"
       - name: Read every source
         run: xvfb-run -a python3 scan.py "${{ github.event.inputs.mode || 'normal' }}"
       - name: Save results
