@@ -6,16 +6,16 @@
   "note": "88 Egypt jobs reported",
   "proof": "88 jobs read",
   "status": "OK",
-  "seconds": 1.6
+  "seconds": 1.8
  },
  {
   "source": "Capgemini",
   "jobs_read": 19,
   "errors": [],
-  "note": "100 jobs reported (kept the junior-style ones)",
+  "note": "99 jobs reported (kept the junior-style ones)",
   "proof": "19 jobs read",
   "status": "OK",
-  "seconds": 2.4
+  "seconds": 3.0
  },
  {
   "source": "Orascom",
@@ -24,7 +24,7 @@
   "note": "7 jobs total",
   "proof": "7 jobs read",
   "status": "OK",
-  "seconds": 1.7
+  "seconds": 2.0
  },
  {
   "source": "Oracle (eeho)",
@@ -33,7 +33,7 @@
   "note": "16 jobs total",
   "proof": "16 jobs read",
   "status": "OK",
-  "seconds": 2.0
+  "seconds": 2.1
  },
  {
   "source": "Vodafone",
@@ -42,18 +42,16 @@
   "note": "count 37",
   "proof": "37 jobs read",
   "status": "OK",
-  "seconds": 6.4
+  "seconds": 6.6
  },
  {
   "source": "Microsoft",
-  "jobs_read": 0,
-  "errors": [
-   "429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c"
-  ],
-  "note": "count 4",
-  "proof": "site reports 4 in its list",
-  "status": "UNREADABLE",
-  "seconds": 124.4
+  "jobs_read": 3,
+  "errors": [],
+  "note": "count 3",
+  "proof": "3 jobs read",
+  "status": "OK",
+  "seconds": 3.5
  },
  {
   "source": "valU",
@@ -89,7 +87,7 @@
   "note": "25 taleo rows",
   "proof": "125 jobs read",
   "status": "OK",
-  "seconds": 25.6
+  "seconds": 25.3
  },
  {
   "source": "PwC ETIC",
@@ -98,7 +96,7 @@
   "note": "workday cards",
   "proof": "11 jobs read",
   "status": "OK",
-  "seconds": 19.8
+  "seconds": 20.0
  },
  {
   "source": "Valeo",
@@ -116,7 +114,7 @@
   "note": "deloitte cards",
   "proof": "39 jobs read",
   "status": "OK",
-  "seconds": 87.7
+  "seconds": 88.3
  },
  {
   "source": "Deloitte",
@@ -125,7 +123,7 @@
   "note": "deloitte cards",
   "proof": "43 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 97.8
+  "seconds": 97.6
  },
  {
   "source": "Nestle",
@@ -134,16 +132,18 @@
   "note": "10 rows",
   "proof": "20 jobs read",
   "status": "OK",
-  "seconds": 40.4
+  "seconds": 42.1,
+  "req_read": 1,
+  "req_tried": 1
  },
  {
   "source": "SAP",
-  "jobs_read": 0,
+  "jobs_read": 2,
   "errors": [],
-  "note": "0 rows",
-  "proof": "",
-  "status": "UNVERIFIED (0 jobs and nothing on the page confirms the list was read)",
-  "seconds": 11.3
+  "note": "2 rows",
+  "proof": "2 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 12.2
  },
  {
   "source": "Orange Business",
@@ -152,7 +152,7 @@
   "note": "orange cards",
   "proof": "54 jobs read",
   "status": "OK",
-  "seconds": 69.8
+  "seconds": 70.2
  },
  {
   "source": "P&G",
@@ -161,7 +161,7 @@
   "note": "pg cards",
   "proof": "10 jobs read",
   "status": "OK",
-  "seconds": 10.6
+  "seconds": 10.8
  },
  {
   "source": "Talabat",
@@ -170,7 +170,7 @@
   "note": "21 tiles on the page",
   "proof": "8 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 10.0
+  "seconds": 10.4
  },
  {
   "source": "Odoo",
@@ -179,7 +179,7 @@
   "note": "odoo cards (Egypt or remote or EMEA only)",
   "proof": "9 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 60.1
+  "seconds": 60.3
  },
  {
   "source": "Canonical (page check)",
@@ -188,14 +188,14 @@
   "note": "319 titles on the page",
   "proof": "319 jobs read",
   "status": "OK",
-  "seconds": 10.3
+  "seconds": 10.9
  },
  {
   "source": "Dell Technologies",
   "jobs_read": 0,
   "errors": [],
-  "note": "701 Dell jobs worldwide, 0 in Egypt",
-  "proof": "site reports 701 in its list",
+  "note": "696 Dell jobs worldwide, 0 in Egypt",
+  "proof": "site reports 696 in its list",
   "status": "OK",
   "seconds": 1.4
  },
@@ -215,7 +215,7 @@
   "note": "mastercard cards",
   "proof": "2 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 10.3
+  "seconds": 10.4
  },
  {
   "source": "Unilever Egypt",
@@ -224,7 +224,7 @@
   "note": "unilever cards",
   "proof": "2 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 10.9
+  "seconds": 10.1
  },
  {
   "source": "Accenture",
@@ -233,7 +233,7 @@
   "note": "accenture cards (4 own links)",
   "proof": "3 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 10.4
+  "seconds": 10.8
  },
  {
   "source": "Google",
@@ -242,7 +242,7 @@
   "note": "0 jobs matched",
   "proof": "page says 0 jobs",
   "status": "OK",
-  "seconds": 9.7
+  "seconds": 9.8
  },
  {
   "source": "Noon",
@@ -251,7 +251,7 @@
   "note": "noon cards",
   "proof": "25 jobs read",
   "status": "OK",
-  "seconds": 29.4
+  "seconds": 31.3
  },
  {
   "source": "Vezeeta",
@@ -260,7 +260,7 @@
   "note": "vezeeta rows",
   "proof": "4 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 11.1
+  "seconds": 11.5
  },
  {
   "source": "MNT-Halan",
@@ -278,7 +278,7 @@
   "note": "fawry rows",
   "proof": "12 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 10.1
+  "seconds": 12.5
  },
  {
   "source": "Vertextech",
@@ -296,7 +296,7 @@
   "note": "rabbit rows",
   "proof": "3 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 10.2
+  "seconds": 10.4
  },
  {
   "source": "Luciq",
@@ -314,7 +314,7 @@
   "note": "paytabs vacancies",
   "proof": "2 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 11.1
+  "seconds": 11.2
  },
  {
   "source": "Buckhill",
@@ -323,7 +323,7 @@
   "note": "12 departments say No open positions (expected 12)",
   "proof": "site reports 12 in its list",
   "status": "OK (no open positions)",
-  "seconds": 9.9
+  "seconds": 10.2
  },
  {
   "source": "Orascom (careers-page)",
@@ -332,7 +332,7 @@
   "note": "manatal feed 9 of 9 jobs",
   "proof": "9 jobs read",
   "status": "OK",
-  "seconds": 1.2
+  "seconds": 1.6
  },
  {
   "source": "Sarmad",
@@ -341,7 +341,7 @@
   "note": "workable feed 12 jobs",
   "proof": "12 jobs read",
   "status": "OK",
-  "seconds": 1.1
+  "seconds": 1.2
  },
  {
   "source": "Octopus by RTG",
@@ -350,7 +350,7 @@
   "note": "workable feed 86 jobs",
   "proof": "60 jobs read",
   "status": "OK",
-  "seconds": 1.1
+  "seconds": 1.3
  },
  {
   "source": "Infomineo",
@@ -359,7 +359,7 @@
   "note": "workable feed 11 jobs",
   "proof": "11 jobs read",
   "status": "OK",
-  "seconds": 1.1
+  "seconds": 1.2
  },
  {
   "source": "Misr Technology Services",
@@ -368,7 +368,7 @@
   "note": "applytojob list 5 jobs",
   "proof": "5 jobs read",
   "status": "OK",
-  "seconds": 1.2
+  "seconds": 1.6
  },
  {
   "source": "Himalayas: product entry",
@@ -377,13 +377,13 @@
   "note": "himalayas: 20 listed of 25, kept 9",
   "proof": "9 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 2.5
+  "seconds": 2.3
  },
  {
   "source": "Himalayas: analyst entry",
   "jobs_read": 9,
   "errors": [],
-  "note": "himalayas: 20 listed of 32, kept 9",
+  "note": "himalayas: 20 listed of 31, kept 9",
   "proof": "9 jobs read",
   "status": "OK (has jobs now)",
   "seconds": 2.3
@@ -392,28 +392,28 @@
   "source": "Himalayas: ai entry",
   "jobs_read": 7,
   "errors": [],
-  "note": "himalayas: 20 listed of 151, kept 7",
+  "note": "himalayas: 20 listed of 150, kept 7",
   "proof": "7 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 2.4
+  "seconds": 2.3
  },
  {
   "source": "Himalayas: operations entry",
   "jobs_read": 9,
   "errors": [],
-  "note": "himalayas: 20 listed of 35, kept 9",
+  "note": "himalayas: 20 listed of 34, kept 9",
   "proof": "9 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 2.5
+  "seconds": 2.4
  },
  {
   "source": "We Work Remotely: product",
-  "jobs_read": 123,
+  "jobs_read": 7,
   "errors": [],
-  "note": "wwr: 231 listed, kept 129",
-  "proof": "123 jobs read",
+  "note": "wwr: 232 listed, kept 7",
+  "proof": "7 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 1.5
+  "seconds": 1.9
  },
  {
   "source": "LinkedIn: product owner week",
@@ -422,7 +422,7 @@
   "note": "guest list, 40 jobs",
   "proof": "40 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 194.1
+  "seconds": 13.6
  },
  {
   "source": "LinkedIn: product manager week",
@@ -431,7 +431,7 @@
   "note": "guest list, 40 jobs",
   "proof": "40 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 209.0
+  "seconds": 118.9
  },
  {
   "source": "LinkedIn: business analyst week",
@@ -440,16 +440,16 @@
   "note": "guest list, 40 jobs",
   "proof": "40 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 194.1
+  "seconds": 58.8
  },
  {
   "source": "LinkedIn: odoo erp week",
-  "jobs_read": 39,
+  "jobs_read": 40,
   "errors": [],
   "note": "guest list, 40 jobs",
-  "proof": "39 jobs read",
+  "proof": "40 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 88.8
+  "seconds": 194.2
  },
  {
   "source": "LinkedIn: graduate program week",
@@ -458,16 +458,16 @@
   "note": "guest list, 40 jobs",
   "proof": "40 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 119.0
+  "seconds": 133.8
  },
  {
   "source": "LinkedIn: product entry week",
-  "jobs_read": 0,
+  "jobs_read": 40,
   "errors": [],
-  "note": "title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)",
-  "proof": "",
-  "status": "UNREADABLE",
-  "seconds": 111.3
+  "note": "guest list, 40 jobs",
+  "proof": "40 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 134.1
  },
  {
   "source": "LinkedIn: ai entry week",
@@ -476,14 +476,14 @@
   "note": "guest list, 40 jobs",
   "proof": "40 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 73.8
+  "seconds": 178.9
  },
  {
   "source": "LinkedIn: ba erp entry week",
-  "jobs_read": 40,
+  "jobs_read": 38,
   "errors": [],
   "note": "guest list, 40 jobs",
-  "proof": "40 jobs read",
+  "proof": "38 jobs read",
   "status": "OK (has jobs now)",
   "seconds": 104.0
  }
