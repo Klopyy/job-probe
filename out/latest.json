@@ -1,90 +1,17 @@
 {
-"run": "2026-12-12 04:14 UTC",
+"run": "2026-12-12 07:51 UTC",
 "mode": "normal",
 "new": [
 {
 "src": "LinkedIn",
-"key": "4500687939",
-"title": "Global AI Digital Marketing Specialist",
-"loc": "ABB | Cairo, Cairo, Egypt",
-"posted": "2026-12-10",
-"posted_text": "2026-12-10",
-"url": "https://eg.linkedin.com/jobs/view/global-ai-digital-marketing-specialist-at-abb-4500687939",
-"info": "",
-"req": "Yrs: 8+ yrs | Lang: English | Degree: bachelor; degree in marketing, digital marketing, business, communicat",
-"yrs": "8+ yrs",
-"yrs_min": 8,
-"yrs_hi": 8,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "Bachelor\u2019s degree in Marketing, Digital Marketing, Business, Communications, or a related field. 8 years of practical digital marketing experience, including digital platforms, web optimization, marketing automation, ABM (Account Based Marketing) and AI-enabled marketing. Solid English communication skills; additional language s",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor; degree in marketing, digital marketing, business, communicat",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4501535088",
-"title": "(Direct) (Sales Banking) (Executive).",
-"loc": "Trilogy | Cairo, Egypt",
-"posted": "2026-12-11",
-"posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/direct-sales-banking-executive-at-trilogy-4501535088",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4501385707",
-"title": "Market Intelligence Analyst",
-"loc": "Henkel | Cairo, Cairo, Egypt",
-"posted": "2026-12-11",
-"posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/market-intelligence-analyst-at-henkel-4501385707",
-"info": "",
-"req": "Yrs: 1-2 yrs | Lang: English | Level: Entry level | Degree: bachelor's; degree in business administration or any relevant study",
-"yrs": "1-2 yrs",
-"yrs_min": 1,
-"yrs_hi": 2,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "o system enhancements and process improvements What makes you a good fit Bachelor's Degree in Business Administration or any relevant study 1-2 years of relevant work experience Proficient user of MS Office applications (Advanced Excel, PowerPoint, Word) with reporting background Power BI experience is required including Power Q",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Entry level",
-"deg": "bachelor's; degree in business administration or any relevant study",
-"grad": "",
-"entry": false,
-"prio": "3",
-"fit_draft": "B",
-"fit_why": "years ok, priority 3 role"
-},
-{
-"src": "LinkedIn",
-"key": "4499500970",
+"key": "4501546900",
 "title": "Microsoft D365 F&O Support Analyst FR/EN",
-"loc": "Concentrix | Egypt",
+"loc": "Concentrix | Cairo, Cairo, Egypt",
 "posted": "2026-12-11",
 "posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4499500970",
+"url": "https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4501546900",
 "info": "",
-"req": "Yrs: not stated | Lang: French, French (preferred), English (preferred) | Level: Not Applicable",
+"req": "Yrs: not stated | Lang: French, French (preferred), English (preferred)",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
@@ -92,171 +19,13 @@
 "langs_req": "French",
 "excerpt": "Strong customer service, communication, and problem-solving skills. Experience supporting ERP or financial systems, preferably Microsoft D365 F&O. Understanding of accounting concepts, including reconciliations, journal entries, invoicing, and financial transactions. Experience investigating system, data, and process-related iss",
 "req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
+"req_via": "page",
 "deg": "",
 "grad": "",
 "entry": false,
 "prio": "2",
 "fit_draft": "X",
 "fit_why": "requires French"
-},
-{
-"src": "LinkedIn",
-"key": "4501561927",
-"title": "Accountant",
-"loc": "Al Sharkawy Advanced Systems | Cairo, Egypt",
-"posted": "2026-12-12",
-"posted_text": "2026-12-12",
-"url": "https://eg.linkedin.com/jobs/view/accountant-at-al-sharkawy-advanced-systems-4501561927",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4501091091",
-"title": "Pharmacist",
-"loc": "Abdel maksoud pharmacies \u0635\u064a\u062f\u0644\u064a\u0627\u062a \u0639\u0628\u062f \u0627\u0644\u0645\u0642\u0635\u0648\u062f | Cairo, Cairo, Egypt",
-"posted": "2026-12-12",
-"posted_text": "2026-12-12",
-"url": "https://eg.linkedin.com/jobs/view/pharmacist-at-abdel-maksoud-pharmacies-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D9%82%D8%B5%D9%88%D8%AF-4501091091",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1457342633",
-"title": "Assistant Procurement Manager - Packaging",
-"loc": "Panama, PA",
-"posted": "2026-12-12",
-"posted_text": "Dec 12, 2026",
-"url": "https://jobdetails.nestle.com/job/Panama-Assistant-Procurement-Manager-Packaging/1457342633/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1457106833",
-"title": "Specjalista/Specjalistka ds. Copackingu i Wsparcia Dystrybucji",
-"loc": "Gr\u0119bocin, PL",
-"posted": "2026-12-12",
-"posted_text": "Dec 12, 2026",
-"url": "https://jobdetails.nestle.com/job/Gr%C4%99bocin-SpecjalistaSpecjalistka-ds_-Copackingu-i-Wsparcia-Dystrybucji/1457106833/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1457352333",
-"title": "Financial Reporting Analyst",
-"loc": "St. Louis, MO, US, 63164",
-"posted": "2026-12-12",
-"posted_text": "Dec 12, 2026",
-"url": "https://jobdetails.nestle.com/job/St_-Louis-Financial-Reporting-Analyst-MO-63164/1457352333/",
-"info": "",
-"req": "Yrs: 2+ yrs, 1+ yrs | Degree: bachelor; degree in accounting; master",
-"yrs": "2+ yrs, 1+ yrs",
-"yrs_min": 1,
-"yrs_hi": 1,
-"langs": "",
-"langs_req": "",
-"excerpt": "to support compliant accounting treatment. Provide documentation and analysis required for interim and annual external audits, including PBCs and other audit support. Support accounting-oriented projects, process changes, reporting improvements, controls, standardization, and automation opportunities. Collaborate with internal a",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor; degree in accounting; master",
-"grad": "",
-"entry": false,
-"prio": "3",
-"fit_draft": "X",
-"fit_why": "location is St. Louis, MO, US, 63164 (not Egypt or remote)"
-},
-{
-"src": "Nestle",
-"key": "1448254133",
-"title": "Safety Coordinator",
-"loc": "Eden, NC, US, 27288",
-"posted": "2026-12-12",
-"posted_text": "Dec 12, 2026",
-"url": "https://jobdetails.nestle.com/job/Eden-Safety-Coordinator-NC-27288/1448254133/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1457342833",
-"title": "Manager Corporate Chef/Culinary Strategy",
-"loc": "Solon, OH, US, 44139",
-"posted": "2026-12-12",
-"posted_text": "Dec 12, 2026",
-"url": "https://jobdetails.nestle.com/job/Solon-Manager-Corporate-ChefCulinary-Strategy-OH-44139/1457342833/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
 }
 ],
 "health": [
@@ -267,7 +36,7 @@
 "note": "88 Egypt jobs reported",
 "proof": "88 jobs read",
 "status": "OK",
-"seconds": 1.8
+"seconds": 1.5
 },
 {
 "source": "Capgemini",
@@ -276,7 +45,7 @@
 "note": "99 jobs reported (kept the junior-style ones)",
 "proof": "19 jobs read",
 "status": "OK",
-"seconds": 3.0
+"seconds": 3.4
 },
 {
 "source": "Orascom",
@@ -285,16 +54,18 @@
 "note": "7 jobs total",
 "proof": "7 jobs read",
 "status": "OK",
-"seconds": 2.0
+"seconds": 1.7
 },
 {
 "source": "Oracle (eeho)",
-"jobs_read": 16,
-"errors": [],
-"note": "16 jobs total",
-"proof": "16 jobs read",
-"status": "OK",
-"seconds": 2.1
+"jobs_read": 0,
+"errors": [
+"503 on https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recrui"
+],
+"note": "",
+"proof": "",
+"status": "UNREADABLE",
+"seconds": 121.1
 },
 {
 "source": "Vodafone",
@@ -312,7 +83,7 @@
 "note": "count 3",
 "proof": "3 jobs read",
 "status": "OK",
-"seconds": 3.5
+"seconds": 144.5
 },
 {
 "source": "valU",
@@ -330,7 +101,7 @@
 "note": "320 jobs on the board",
 "proof": "320 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Careem",
@@ -352,21 +123,21 @@
 },
 {
 "source": "PwC ETIC",
-"jobs_read": 11,
+"jobs_read": 0,
 "errors": [],
 "note": "workday cards",
-"proof": "11 jobs read",
-"status": "OK",
-"seconds": 20.0
+"proof": "",
+"status": "SUSPICIOUS (fewer jobs than usual)",
+"seconds": 21.4
 },
 {
 "source": "Valeo",
-"jobs_read": 16,
+"jobs_read": 0,
 "errors": [],
 "note": "workday cards",
-"proof": "16 jobs read",
-"status": "OK",
-"seconds": 9.8
+"proof": "",
+"status": "SUSPICIOUS (fewer jobs than usual)",
+"seconds": 10.5
 },
 {
 "source": "Deloitte",
@@ -375,7 +146,7 @@
 "note": "deloitte cards",
 "proof": "39 jobs read",
 "status": "OK",
-"seconds": 88.3
+"seconds": 88.7
 },
 {
 "source": "Deloitte",
@@ -384,7 +155,7 @@
 "note": "deloitte cards",
 "proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 97.6
+"seconds": 98.1
 },
 {
 "source": "Nestle",
@@ -393,9 +164,7 @@
 "note": "10 rows",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 42.1,
-"req_read": 1,
-"req_tried": 1
+"seconds": 41.9
 },
 {
 "source": "SAP",
@@ -404,7 +173,7 @@
 "note": "2 rows",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.2
+"seconds": 12.0
 },
 {
 "source": "Orange Business",
@@ -413,7 +182,7 @@
 "note": "orange cards",
 "proof": "54 jobs read",
 "status": "OK",
-"seconds": 70.2
+"seconds": 69.6
 },
 {
 "source": "P&G",
@@ -422,7 +191,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.8
+"seconds": 10.4
 },
 {
 "source": "Talabat",
@@ -431,7 +200,7 @@
 "note": "21 tiles on the page",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4
+"seconds": 10.1
 },
 {
 "source": "Odoo",
@@ -440,7 +209,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.3
+"seconds": 59.9
 },
 {
 "source": "Canonical (page check)",
@@ -449,14 +218,14 @@
 "note": "319 titles on the page",
 "proof": "319 jobs read",
 "status": "OK",
-"seconds": 10.9
+"seconds": 10.7
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "696 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 696 in its list",
+"note": "693 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 693 in its list",
 "status": "OK",
 "seconds": 1.4
 },
@@ -467,7 +236,7 @@
 "note": "ibm list loaded",
 "proof": "15 jobs read",
 "status": "OK",
-"seconds": 10.6
+"seconds": 10.4
 },
 {
 "source": "Mastercard",
@@ -476,7 +245,7 @@
 "note": "mastercard cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4
+"seconds": 10.1
 },
 {
 "source": "Unilever Egypt",
@@ -485,7 +254,7 @@
 "note": "unilever cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.1
+"seconds": 10.2
 },
 {
 "source": "Accenture",
@@ -494,7 +263,7 @@
 "note": "accenture cards (4 own links)",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.8
+"seconds": 10.4
 },
 {
 "source": "Google",
@@ -512,7 +281,7 @@
 "note": "noon cards",
 "proof": "25 jobs read",
 "status": "OK",
-"seconds": 31.3
+"seconds": 31.1
 },
 {
 "source": "Vezeeta",
@@ -521,7 +290,7 @@
 "note": "vezeeta rows",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.5
+"seconds": 11.1
 },
 {
 "source": "MNT-Halan",
@@ -530,7 +299,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 10.2
+"seconds": 9.6
 },
 {
 "source": "Fawry",
@@ -539,7 +308,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.5
+"seconds": 12.0
 },
 {
 "source": "Vertextech",
@@ -557,7 +326,7 @@
 "note": "rabbit rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4
+"seconds": 10.3
 },
 {
 "source": "Luciq",
@@ -566,7 +335,7 @@
 "note": "luciq lines (3 with their own link)",
 "proof": "7 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.7
+"seconds": 9.6
 },
 {
 "source": "PayTabs",
@@ -575,7 +344,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.2
+"seconds": 11.1
 },
 {
 "source": "Buckhill",
@@ -584,7 +353,7 @@
 "note": "12 departments say No open positions (expected 12)",
 "proof": "site reports 12 in its list",
 "status": "OK (no open positions)",
-"seconds": 10.2
+"seconds": 10.1
 },
 {
 "source": "Orascom (careers-page)",
@@ -593,7 +362,7 @@
 "note": "manatal feed 9 of 9 jobs",
 "proof": "9 jobs read",
 "status": "OK",
-"seconds": 1.6
+"seconds": 1.5
 },
 {
 "source": "Sarmad",
@@ -602,7 +371,7 @@
 "note": "workable feed 12 jobs",
 "proof": "12 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Octopus by RTG",
@@ -629,7 +398,7 @@
 "note": "applytojob list 5 jobs",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 1.6
+"seconds": 1.5
 },
 {
 "source": "Himalayas: product entry",
@@ -638,7 +407,7 @@
 "note": "himalayas: 20 listed of 25, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.3
+"seconds": 2.2
 },
 {
 "source": "Himalayas: analyst entry",
@@ -647,7 +416,7 @@
 "note": "himalayas: 20 listed of 31, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.3
+"seconds": 2.2
 },
 {
 "source": "Himalayas: ai entry",
@@ -656,7 +425,7 @@
 "note": "himalayas: 20 listed of 150, kept 7",
 "proof": "7 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.3
+"seconds": 2.5
 },
 {
 "source": "Himalayas: operations entry",
@@ -665,16 +434,16 @@
 "note": "himalayas: 20 listed of 34, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.4
+"seconds": 2.2
 },
 {
 "source": "We Work Remotely: product",
 "jobs_read": 7,
 "errors": [],
-"note": "wwr: 232 listed, kept 7",
+"note": "wwr: 229 listed, kept 7",
 "proof": "7 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.9
+"seconds": 1.3
 },
 {
 "source": "LinkedIn: product owner week",
@@ -683,7 +452,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.6
+"seconds": 28.5
 },
 {
 "source": "LinkedIn: product manager week",
@@ -692,7 +461,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 118.9
+"seconds": 208.9
 },
 {
 "source": "LinkedIn: business analyst week",
@@ -701,7 +470,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 58.8
+"seconds": 134.0
 },
 {
 "source": "LinkedIn: odoo erp week",
@@ -710,7 +479,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 194.2
+"seconds": 209.0
 },
 {
 "source": "LinkedIn: graduate program week",
@@ -719,7 +488,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 133.8
+"seconds": 74.1
 },
 {
 "source": "LinkedIn: product entry week",
@@ -728,7 +497,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 134.1
+"seconds": 148.8
 },
 {
 "source": "LinkedIn: ai entry week",
@@ -737,16 +506,16 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 178.9
+"seconds": 164.0
 },
 {
 "source": "LinkedIn: ba erp entry week",
-"jobs_read": 38,
+"jobs_read": 40,
 "errors": [],
 "note": "guest list, 40 jobs",
-"proof": "38 jobs read",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 104.0
+"seconds": 179.0
 }
 ]
 }
