@@ -1,31 +1,126 @@
 {
-"run": "2026-12-12 07:51 UTC",
+"run": "2026-12-12 15:17 UTC",
 "mode": "normal",
 "new": [
 {
 "src": "LinkedIn",
-"key": "4501546900",
-"title": "Microsoft D365 F&O Support Analyst FR/EN",
-"loc": "Concentrix | Cairo, Cairo, Egypt",
-"posted": "2026-12-11",
-"posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4501546900",
+"key": "4477802293",
+"title": "Finance Graduate",
+"loc": "Nissan Motor Corporation | 6th of October, Al Jizah, Egypt",
+"posted": "2026-12-12",
+"posted_text": "2026-12-12",
+"url": "https://eg.linkedin.com/jobs/view/finance-graduate-at-nissan-motor-corporation-4477802293",
 "info": "",
-"req": "Yrs: not stated | Lang: French, French (preferred), English (preferred)",
+"req": "Yrs: 0-1 yrs | Lang: English, Arabic | Degree: bachelors; degree in finance / accounting",
+"yrs": "0-1 yrs",
+"yrs_min": 0,
+"yrs_hi": 1,
+"langs": "English, Arabic",
+"langs_req": "English, Arabic",
+"excerpt": "Degree in Finance / Accounting 0 - 1 Year of Experience High communication and problem-solving skills Good interpersonal relations and positive thinking Fluency in English and Arabic A high degree of accountability and commitment Giza Egypt Show more Show less",
+"req_status": "ok",
+"req_via": "page",
+"deg": "bachelors; degree in finance / accounting",
+"grad": "",
+"entry": true,
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "years ok, priority 3 role"
+},
+{
+"src": "LinkedIn",
+"key": "4501726026",
+"title": "Funded traineeship for young graduates at the EU Delegation to Sudan",
+"loc": "EUBAM Libya | Cairo, Cairo, Egypt",
+"posted": "2026-12-12",
+"posted_text": "2026-12-12",
+"url": "https://eg.linkedin.com/jobs/view/funded-traineeship-for-young-graduates-at-the-eu-delegation-to-sudan-at-eubam-libya-4501726026",
+"info": "",
+"req": "Yrs: not stated | Lang: English, Arabic | Level: Not Applicable | Degree: diploma",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
-"langs": "French, French (preferred), English (preferred)",
-"langs_req": "French",
-"excerpt": "Strong customer service, communication, and problem-solving skills. Experience supporting ERP or financial systems, preferably Microsoft D365 F&O. Understanding of accounting concepts, including reconciliations, journal entries, invoicing, and financial transactions. Experience investigating system, data, and process-related iss",
+"langs": "English, Arabic",
+"langs_req": "English, Arabic",
+"excerpt": "Or Special Requirements Considering the local health and security conditions, only applicants (Egyptian citizens, Sudanese citizens with Egyptian work permits, European citizens with work permits) currently residing in the Arab Republic of Egypt will be considered. University degree in Political Sciences, Communications, Busines",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Not Applicable",
+"deg": "diploma",
+"grad": "",
+"entry": false,
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
+},
+{
+"src": "Orange Business",
+"key": "587688",
+"title": "Expert DevOps",
+"loc": "Egypt",
+"posted": "",
+"posted_text": "",
+"url": "https://orange.jobs/gb/en/job/ICM-587688/Expert-DevOps",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Orange Business",
+"key": "587321",
+"title": "Software engineer",
+"loc": "Egypt",
+"posted": "",
+"posted_text": "",
+"url": "https://orange.jobs/gb/en/job/ICM-587321/Software-engineer",
+"info": "",
+"req": "Yrs: not stated",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "Description Publication date : Mar 04, 2026, 12:00AM Lorsque vous \u00eates pr\u00eat, Orange Business est l\u00e0 pour vous accompagner ! Nous sommes un int\u00e9grateur r\u00e9seau et digital qui comprend l\u2019ensemble de la cha\u00eene de valeur du monde num\u00e9rique, permettant \u00e0 nos clients de se concentrer sur les initiatives strat\u00e9giques qui fa\u00e7on",
 "req_status": "ok",
 "req_via": "page",
 "deg": "",
 "grad": "",
 "entry": false,
-"prio": "2",
-"fit_draft": "X",
-"fit_why": "requires French"
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Orange Business",
+"key": "588031",
+"title": "Manager Finance",
+"loc": "Egypt",
+"posted": "",
+"posted_text": "",
+"url": "https://orange.jobs/gb/en/job/ICM-588031/Manager-Finance",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
 }
 ],
 "health": [
@@ -36,7 +131,7 @@
 "note": "88 Egypt jobs reported",
 "proof": "88 jobs read",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.6
 },
 {
 "source": "Capgemini",
@@ -45,7 +140,7 @@
 "note": "99 jobs reported (kept the junior-style ones)",
 "proof": "19 jobs read",
 "status": "OK",
-"seconds": 3.4
+"seconds": 2.3
 },
 {
 "source": "Orascom",
@@ -54,18 +149,16 @@
 "note": "7 jobs total",
 "proof": "7 jobs read",
 "status": "OK",
-"seconds": 1.7
+"seconds": 1.6
 },
 {
 "source": "Oracle (eeho)",
-"jobs_read": 0,
-"errors": [
-"503 on https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recrui"
-],
-"note": "",
-"proof": "",
-"status": "UNREADABLE",
-"seconds": 121.1
+"jobs_read": 16,
+"errors": [],
+"note": "16 jobs total",
+"proof": "16 jobs read",
+"status": "OK",
+"seconds": 2.0
 },
 {
 "source": "Vodafone",
@@ -83,7 +176,7 @@
 "note": "count 3",
 "proof": "3 jobs read",
 "status": "OK",
-"seconds": 144.5
+"seconds": 45.3
 },
 {
 "source": "valU",
@@ -92,7 +185,7 @@
 "note": "9 total",
 "proof": "9 jobs read",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.2
 },
 {
 "source": "Canonical",
@@ -101,7 +194,7 @@
 "note": "320 jobs on the board",
 "proof": "320 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Careem",
@@ -119,25 +212,25 @@
 "note": "25 taleo rows",
 "proof": "125 jobs read",
 "status": "OK",
-"seconds": 25.3
+"seconds": 24.7
 },
 {
 "source": "PwC ETIC",
 "jobs_read": 0,
 "errors": [],
 "note": "workday cards",
-"proof": "",
+"proof": "page says no jobs",
 "status": "SUSPICIOUS (fewer jobs than usual)",
-"seconds": 21.4
+"seconds": 19.8
 },
 {
 "source": "Valeo",
-"jobs_read": 0,
+"jobs_read": 16,
 "errors": [],
 "note": "workday cards",
-"proof": "",
-"status": "SUSPICIOUS (fewer jobs than usual)",
-"seconds": 10.5
+"proof": "16 jobs read",
+"status": "OK",
+"seconds": 9.8
 },
 {
 "source": "Deloitte",
@@ -146,7 +239,7 @@
 "note": "deloitte cards",
 "proof": "39 jobs read",
 "status": "OK",
-"seconds": 88.7
+"seconds": 87.3
 },
 {
 "source": "Deloitte",
@@ -155,7 +248,7 @@
 "note": "deloitte cards",
 "proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 98.1
+"seconds": 96.6
 },
 {
 "source": "Nestle",
@@ -164,7 +257,7 @@
 "note": "10 rows",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 41.9
+"seconds": 40.4
 },
 {
 "source": "SAP",
@@ -173,16 +266,18 @@
 "note": "2 rows",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.0
+"seconds": 11.3
 },
 {
 "source": "Orange Business",
-"jobs_read": 54,
+"jobs_read": 57,
 "errors": [],
 "note": "orange cards",
-"proof": "54 jobs read",
+"proof": "57 jobs read",
 "status": "OK",
-"seconds": 69.6
+"seconds": 80.0,
+"req_read": 1,
+"req_tried": 1
 },
 {
 "source": "P&G",
@@ -191,7 +286,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.4
+"seconds": 10.8
 },
 {
 "source": "Talabat",
@@ -200,7 +295,7 @@
 "note": "21 tiles on the page",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.1
+"seconds": 9.9
 },
 {
 "source": "Odoo",
@@ -209,7 +304,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 59.9
+"seconds": 59.5
 },
 {
 "source": "Canonical (page check)",
@@ -218,14 +313,14 @@
 "note": "319 titles on the page",
 "proof": "319 jobs read",
 "status": "OK",
-"seconds": 10.7
+"seconds": 10.2
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "693 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 693 in its list",
+"note": "696 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 696 in its list",
 "status": "OK",
 "seconds": 1.4
 },
@@ -236,7 +331,7 @@
 "note": "ibm list loaded",
 "proof": "15 jobs read",
 "status": "OK",
-"seconds": 10.4
+"seconds": 10.2
 },
 {
 "source": "Mastercard",
@@ -254,7 +349,7 @@
 "note": "unilever cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 10.0
 },
 {
 "source": "Accenture",
@@ -263,7 +358,7 @@
 "note": "accenture cards (4 own links)",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4
+"seconds": 10.6
 },
 {
 "source": "Google",
@@ -272,7 +367,7 @@
 "note": "0 jobs matched",
 "proof": "page says 0 jobs",
 "status": "OK",
-"seconds": 9.8
+"seconds": 9.6
 },
 {
 "source": "Noon",
@@ -281,7 +376,7 @@
 "note": "noon cards",
 "proof": "25 jobs read",
 "status": "OK",
-"seconds": 31.1
+"seconds": 29.6
 },
 {
 "source": "Vezeeta",
@@ -308,7 +403,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.0
+"seconds": 11.7
 },
 {
 "source": "Vertextech",
@@ -326,7 +421,7 @@
 "note": "rabbit rows",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.3
+"seconds": 10.0
 },
 {
 "source": "Luciq",
@@ -344,7 +439,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.1
+"seconds": 11.4
 },
 {
 "source": "Buckhill",
@@ -353,7 +448,7 @@
 "note": "12 departments say No open positions (expected 12)",
 "proof": "site reports 12 in its list",
 "status": "OK (no open positions)",
-"seconds": 10.1
+"seconds": 9.9
 },
 {
 "source": "Orascom (careers-page)",
@@ -362,7 +457,7 @@
 "note": "manatal feed 9 of 9 jobs",
 "proof": "9 jobs read",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.1
 },
 {
 "source": "Sarmad",
@@ -371,7 +466,7 @@
 "note": "workable feed 12 jobs",
 "proof": "12 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.4
 },
 {
 "source": "Octopus by RTG",
@@ -380,7 +475,7 @@
 "note": "workable feed 86 jobs",
 "proof": "60 jobs read",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.1
 },
 {
 "source": "Infomineo",
@@ -389,7 +484,7 @@
 "note": "workable feed 11 jobs",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Misr Technology Services",
@@ -398,7 +493,7 @@
 "note": "applytojob list 5 jobs",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.2
 },
 {
 "source": "Himalayas: product entry",
@@ -407,7 +502,7 @@
 "note": "himalayas: 20 listed of 25, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.3
 },
 {
 "source": "Himalayas: analyst entry",
@@ -420,18 +515,18 @@
 },
 {
 "source": "Himalayas: ai entry",
-"jobs_read": 7,
+"jobs_read": 6,
 "errors": [],
-"note": "himalayas: 20 listed of 150, kept 7",
-"proof": "7 jobs read",
+"note": "himalayas: 20 listed of 147, kept 6",
+"proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.5
+"seconds": 2.2
 },
 {
 "source": "Himalayas: operations entry",
 "jobs_read": 9,
 "errors": [],
-"note": "himalayas: 20 listed of 34, kept 9",
+"note": "himalayas: 20 listed of 35, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 2.2
@@ -440,28 +535,28 @@
 "source": "We Work Remotely: product",
 "jobs_read": 7,
 "errors": [],
-"note": "wwr: 229 listed, kept 7",
+"note": "wwr: 231 listed, kept 7",
 "proof": "7 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.3
+"seconds": 1.2
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 40,
+"jobs_read": 0,
 "errors": [],
-"note": "guest list, 40 jobs",
-"proof": "40 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 28.5
+"note": "title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)",
+"proof": "",
+"status": "UNREADABLE",
+"seconds": 111.3
 },
 {
 "source": "LinkedIn: product manager week",
-"jobs_read": 40,
+"jobs_read": 30,
 "errors": [],
-"note": "guest list, 40 jobs",
-"proof": "40 jobs read",
+"note": "guest list, 30 jobs",
+"proof": "30 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 208.9
+"seconds": 177.0
 },
 {
 "source": "LinkedIn: business analyst week",
@@ -470,16 +565,16 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 134.0
+"seconds": 59.1
 },
 {
 "source": "LinkedIn: odoo erp week",
-"jobs_read": 40,
+"jobs_read": 38,
 "errors": [],
-"note": "guest list, 40 jobs",
-"proof": "40 jobs read",
+"note": "guest list, 38 jobs",
+"proof": "38 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 209.0
+"seconds": 148.8
 },
 {
 "source": "LinkedIn: graduate program week",
@@ -488,7 +583,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 74.1
+"seconds": 163.9
 },
 {
 "source": "LinkedIn: product entry week",
@@ -497,7 +592,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 148.8
+"seconds": 89.2
 },
 {
 "source": "LinkedIn: ai entry week",
@@ -506,7 +601,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 164.0
+"seconds": 119.0
 },
 {
 "source": "LinkedIn: ba erp entry week",
@@ -515,7 +610,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 179.0
+"seconds": 224.0
 }
 ]
 }
