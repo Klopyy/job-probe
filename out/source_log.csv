@@ -1955,3 +1955,57 @@ run,source,status,jobs_read,proof,why
 2026-12-15 12:14 UTC,LinkedIn: product entry week,OK,40,40 jobs read,guest list; 40 jobs
 2026-12-15 12:14 UTC,LinkedIn: ai entry week,OK,40,40 jobs read,guest list; 40 jobs
 2026-12-15 12:14 UTC,LinkedIn: ba erp entry week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-15 15:13 UTC,Amazon,OK,81,81 jobs read,81 Egypt jobs reported
+2026-12-15 15:13 UTC,Capgemini,OK,19,19 jobs read,96 jobs reported (kept the junior-style ones)
+2026-12-15 15:13 UTC,Orascom,OK,7,7 jobs read,7 jobs total
+2026-12-15 15:13 UTC,Oracle (eeho),OK,18,18 jobs read,18 jobs total
+2026-12-15 15:13 UTC,Vodafone,OK,43,43 jobs read,count 43
+2026-12-15 15:13 UTC,Microsoft,OK,5,5 jobs read,count 5
+2026-12-15 15:13 UTC,valU,OK,9,9 jobs read,9 total
+2026-12-15 15:13 UTC,Canonical,OK,320,320 jobs read,320 jobs on the board
+2026-12-15 15:13 UTC,Careem,OK,0,site reports 7 in its list,7 jobs on the board
+2026-12-15 15:13 UTC,e& (Etisalat Misr),OK,125,125 jobs read,25 taleo rows
+2026-12-15 15:13 UTC,PwC ETIC,OK,11,11 jobs read,workday cards
+2026-12-15 15:13 UTC,Valeo,OK,17,17 jobs read,workday cards
+2026-12-15 15:13 UTC,Deloitte,OK,40,40 jobs read,deloitte cards
+2026-12-15 15:13 UTC,Deloitte,OK,44,44 jobs read,deloitte cards
+2026-12-15 15:13 UTC,Nestle,OK,23,23 jobs read,10 rows; 3 rows
+2026-12-15 15:13 UTC,SAP,OK,2,2 jobs read,2 rows
+2026-12-15 15:13 UTC,Orange Business,OK,54,54 jobs read,orange cards
+2026-12-15 15:13 UTC,P&G,OK,10,10 jobs read,pg cards
+2026-12-15 15:13 UTC,Talabat,OK,7,7 jobs read,21 tiles on the page
+2026-12-15 15:13 UTC,Odoo,OK,2,2 jobs read,odoo cards (Egypt or remote or EMEA only)
+2026-12-15 15:13 UTC,Canonical (page check),OK,319,319 jobs read,319 titles on the page
+2026-12-15 15:13 UTC,Dell Technologies,OK,0,site reports 692 in its list,692 Dell jobs worldwide; 0 in Egypt
+2026-12-15 15:13 UTC,IBM,OK,16,16 jobs read,ibm list loaded
+2026-12-15 15:13 UTC,Mastercard,OK,2,2 jobs read,mastercard cards
+2026-12-15 15:13 UTC,Unilever Egypt,OK,2,2 jobs read,unilever cards
+2026-12-15 15:13 UTC,Accenture,OK,3,3 jobs read,accenture cards (4 own links)
+2026-12-15 15:13 UTC,Google,OK,0,page says 0 jobs,0 jobs matched
+2026-12-15 15:13 UTC,Noon,OK,25,25 jobs read,noon cards
+2026-12-15 15:13 UTC,Vezeeta,OK,4,4 jobs read,vezeeta rows
+2026-12-15 15:13 UTC,MNT-Halan,OK,16,16 jobs read,halan cards
+2026-12-15 15:13 UTC,Fawry,OK,12,12 jobs read,fawry rows
+2026-12-15 15:13 UTC,Vertextech,OK,10,10 jobs read,vertextech cards
+2026-12-15 15:13 UTC,Rabbit,OK,5,5 jobs read,rabbit rows
+2026-12-15 15:13 UTC,Luciq,OK,7,7 jobs read,luciq lines (3 with their own link)
+2026-12-15 15:13 UTC,PayTabs,OK,2,2 jobs read,paytabs vacancies
+2026-12-15 15:13 UTC,Buckhill,OK,0,site reports 12 in its list,12 departments say No open positions (expected 12)
+2026-12-15 15:13 UTC,Orascom (careers-page),OK,9,9 jobs read,manatal feed 9 of 9 jobs
+2026-12-15 15:13 UTC,Sarmad,OK,12,12 jobs read,workable feed 12 jobs
+2026-12-15 15:13 UTC,Octopus by RTG,OK,59,59 jobs read,workable feed 84 jobs
+2026-12-15 15:13 UTC,Infomineo,OK,9,9 jobs read,workable feed 9 jobs
+2026-12-15 15:13 UTC,Misr Technology Services,OK,5,5 jobs read,applytojob list 5 jobs
+2026-12-15 15:13 UTC,Himalayas: product entry,OK,10,10 jobs read,himalayas: 20 listed of 25; kept 10
+2026-12-15 15:13 UTC,Himalayas: analyst entry,OK,9,9 jobs read,himalayas: 20 listed of 30; kept 9
+2026-12-15 15:13 UTC,Himalayas: ai entry,OK,2,2 jobs read,himalayas: 20 listed of 144; kept 2
+2026-12-15 15:13 UTC,Himalayas: operations entry,OK,9,9 jobs read,himalayas: 20 listed of 37; kept 9
+2026-12-15 15:13 UTC,We Work Remotely: product,OK,7,7 jobs read,wwr: 216 listed; kept 7
+2026-12-15 15:13 UTC,LinkedIn: product owner week,OK,39,39 jobs read,guest list; 39 jobs
+2026-12-15 15:13 UTC,LinkedIn: product manager week,OK,39,39 jobs read,guest list; 39 jobs
+2026-12-15 15:13 UTC,LinkedIn: business analyst week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-15 15:13 UTC,LinkedIn: odoo erp week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-15 15:13 UTC,LinkedIn: graduate program week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-15 15:13 UTC,LinkedIn: product entry week,OK,39,39 jobs read,guest list; 39 jobs
+2026-12-15 15:13 UTC,LinkedIn: ai entry week,OK,39,39 jobs read,guest list; 39 jobs
+2026-12-15 15:13 UTC,LinkedIn: ba erp entry week,OK,40,40 jobs read,guest list; 40 jobs
