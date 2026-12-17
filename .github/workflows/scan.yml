@@ -19,7 +19,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,16 +42,35 @@ jobs:
           done
           test -n "$ok"
       - name: Read every source
-        run: xvfb-run -a python3 scan.py "${{ github.event.inputs.mode || 'normal' }}"
+        # exec, without the xvfb-run wrapper: on cancel GitHub signals only this process, which must be python.
+        run: |
+          Xvfb :99 -screen 0 1366x850x24 >/dev/null 2>&1 &
+          export DISPLAY=:99
+          sleep 3
+          exec python3 scan.py "${{ github.event.inputs.mode || 'normal' }}"
       - name: Save results
         if: always()
         run: |
           git config user.name "scan-bot"
           git config user.email "scan-bot@users.noreply.github.com"
-          git add state out
+          git add state out ':(exclude,glob)**/*.tmp'
           git diff --cached --quiet || git commit -m "scan results"
-          git pull --rebase || true
-          git push
+          for try in 1 2 3 4; do
+            git pull --rebase && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            echo "push attempt $try failed"
+            if [ "$try" -lt 4 ]; then sleep 15; fi
+          done
+          exit 1
+      - name: Keep a backup copy of the results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scan-results-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            state/
+            out/
+          retention-days: 7
   retry:
     # If the scan job fails for any reason (for example a GitHub or package outage), wait a few
     # minutes and start the scan once more. A second failure sends the failure email as usual.

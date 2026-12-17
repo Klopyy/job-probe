@@ -10,7 +10,10 @@ import html as htmllib
 import json
 import os
 import re
+import signal
+import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -68,6 +71,83 @@ def to_date(s):
 def job(src, key, title, loc="", posted="", url="", info=""):
     return dict(src=src, key=str(key), title=T(title), loc=T(loc), posted=to_date(posted) or "", posted_text=T(posted)[:40],
                 url=url, info=T(info)[:160])
+
+
+# ---------------------------------------------------------------- never lose a run: time budget, cancel signals, safe files
+
+BUDGET_SECONDS = int(os.environ.get("SCAN_BUDGET_SECONDS") or 55 * 60)  # the workflow itself is killed at 75 minutes
+STARTED = time.monotonic()
+STOP_SIGNAL = ""       # set when GitHub (or a person) cancels the run
+INTERRUPTIBLE = False  # True only while reading a source or enriching: work that may be thrown away
+
+
+class Stop(KeyboardInterrupt):
+    """Raised by the signal handler. A KeyboardInterrupt, so "except Exception" and asyncio do not swallow it."""
+
+
+def on_signal(signum, frame):
+    global STOP_SIGNAL
+    STOP_SIGNAL = signal.Signals(signum).name
+    if INTERRUPTIBLE:  # GitHub kills the process about 10 seconds after the first signal, so do not wait
+        raise Stop()
+
+
+def stop_reason():
+    if STOP_SIGNAL:
+        return "run cancelled (%s)" % STOP_SIGNAL
+    if time.monotonic() - STARTED > BUDGET_SECONDS:
+        return "over the %g minute budget" % round(BUDGET_SECONDS / 60, 1)
+    return ""
+
+
+def interruptible(fn, *args):
+    global INTERRUPTIBLE
+    INTERRUPTIBLE = True
+    try:
+        return fn(*args)
+    finally:
+        INTERRUPTIBLE = False
+
+
+def write_atomic(path, text):
+    """Write to a temporary file in the same folder, then swap it in: a killed run never leaves half a file."""
+    fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path) or ".", prefix=".", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(text)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, path)
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
+
+
+def load_json(path, default):
+    """Read a saved JSON file. A missing file gives the default. A damaged one is kept as <path>.bad and the
+    last committed version is used instead; if that is unreadable too the run stops rather than start empty."""
+    if not os.path.exists(path):
+        return default
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, type(default)):
+            return data
+    except ValueError:
+        pass
+    with open(path, "rb") as f, open(path + ".bad", "wb") as bad:
+        bad.write(f.read())
+    print("%s is damaged: copied to %s.bad, loading the last committed version" % (path, path), flush=True)
+    text = subprocess.run(["git", "show", "HEAD:" + path], capture_output=True, check=True).stdout.decode("utf-8")
+    data = json.loads(text)
+    if not isinstance(data, type(default)):
+        raise ValueError("committed %s is not usable either" % path)
+    write_atomic(path, text)
+    return data
+
+
+def skipped_health(name, why):
+    return dict(source=name, jobs_read=0, errors=[], note="not read: " + why, proof="", status="SKIPPED (time budget)", seconds=0)
 
 
 # ---------------------------------------------------------------- parsers: data feeds (JSON)
@@ -776,6 +856,22 @@ SOURCES = [
     dict(name="LinkedIn: business operations analyst week", kind="page", urls=[LI + "keywords=business%20operations%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
 ]
 
+# Read order: cheap and important first, so a cut-short run still covers them. (sorted() keeps the table order within a group.)
+LI_CORE = ("product entry", "product owner", "product manager", "business analyst", "ba erp entry", "associate product manager", "product analyst", "junior product owner")
+SLOW_PAGES = ("Deloitte", "Orange Business", "Odoo", "Nestle")
+
+
+def read_order(src):
+    if src["kind"] == "http":
+        return (0, 0)  # plain requests, seconds each: employer feeds and remote boards
+    if src.get("li"):
+        label = src["name"].split(": ", 1)[1].rsplit(" week", 1)[0]
+        return (2, LI_CORE.index(label)) if label in LI_CORE else (3, 0)
+    return (4, 0) if src["name"] in SLOW_PAGES else (1, 0)
+
+
+SOURCES.sort(key=read_order)
+
 # ---------------------------------------------------------------- rules (title level only, nothing is hidden: dropped titles are listed)
 
 EXCLUDE_TITLE = re.compile(r"\b(senior|sr\.?|lead|principal|head of|director|architect|vp|vice president|chief|staff|distinguished|fellow)\b|\b2027\b|project coordinator", re.I)
@@ -881,10 +977,11 @@ def render(ctx, url, src):
             htmls.append(pg.content())
         return htmls
     finally:
-        try:
-            pg.close()
-        except Exception:
-            pass
+        if not STOP_SIGNAL:  # after a cancel the browser may not answer, and there is no time to wait
+            try:
+                pg.close()
+            except Exception:
+                pass
 
 
 EMPTY_RE = re.compile(r"\b(no (open |current |matching |available |active )?(jobs|positions|vacancies|openings|results|roles)( found| available| matched)?|0 (jobs|results|positions|vacancies|openings)|nothing (found|matches)|currently (have )?no )", re.I)
@@ -985,10 +1082,10 @@ def read_source(src, ctx):
 def main(mode):
     os.makedirs("state", exist_ok=True)
     os.makedirs("out", exist_ok=True)
-    try:
-        seen = json.load(open("state/seen.json"))
-    except (OSError, ValueError):
-        seen = {}
+    signal.signal(signal.SIGTERM, on_signal)
+    signal.signal(signal.SIGINT, on_signal)
+    seen = load_json("state/seen.json", {})
+    history = load_json("out/history.json", [])
     def timer_note(action):
         """Proof that GitHub's timer fired: one line per scheduled start in out/timer.json (last 20)."""
         try:
@@ -997,14 +1094,14 @@ def main(mode):
             except (OSError, ValueError):
                 tl = []
             tl.append(dict(fired=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), action=action))
-            json.dump(tl[-20:], open("out/timer.json", "w"), indent=0)
+            write_atomic("out/timer.json", json.dumps(tl[-20:], indent=0))
         except Exception:
             pass
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
         timer_note("timer fired")
     if mode == "normal" and os.environ.get("GITHUB_EVENT_NAME") == "schedule":
         try:  # backup timers: skip when a real run finished less than 3 hours ago
-            last = json.load(open("out/history.json"))[-1]["run"]
+            last = history[-1]["run"]
             age = datetime.now(timezone.utc) - datetime.strptime(last, "%Y-%m-%d %H:%M UTC").replace(tzinfo=timezone.utc)
             if age < timedelta(hours=3):
                 print("backup timer: last run %s is only %s old, nothing to do" % (last, str(age)[:7]), flush=True)
@@ -1015,79 +1112,89 @@ def main(mode):
     from playwright.sync_api import sync_playwright
     all_new, dropped, health, kept_total = [], [], [], 0
     cutoff = (TODAY - timedelta(days=MAX_AGE_DAYS)).isoformat()
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=False, args=["--disable-blink-features=AutomationControlled"])
-        ctx = browser.new_context(user_agent=UA, viewport={"width": 1366, "height": 850}, locale="en-US")
-        if mode == "linkprobe":
-            import probe
-            probe.run(ctx)
-            browser.close()
-            return
-        if mode == "enrichtest":
-            import enrich
-            def live():
-                res = []
-                for src in SOURCES:
-                    if src["name"] in ("e& (Etisalat Misr)", "Accenture", "Noon", "Luciq"):
-                        jj, hh = read_source(src, ctx)
-                        for _try in range(2):
-                            if jj:
-                                break
-                            time.sleep(8)
-                            jj, hh = read_source(src, ctx)
-                        print("live", src["name"], len(jj), jj[0]["url"] if jj else "-", str(hh)[:150], flush=True)
-                        enrich.LIVE_NOTES.append("%s: %d jobs, first link %s | %s" % (src["name"], len(jj), jj[0]["url"] if jj else "-", str(hh)[:150]))
-                        enrich.LIVE_NOTES.append("%s: %d of %d links are direct (not the list page); examples: %s" % (src["name"], len([x for x in jj if "jobdetail" in x["url"] or "#job-" in x["url"] or "jobdetails" in x["url"] or "bamboohr" in x["url"]]), len(jj), " ; ".join("%s -> %s" % (x["title"][:30], x["url"][-60:]) for x in jj[:4])))
-                        res.append((src["name"], jj))
-                return res
-            enrich.selftest(ctx, http_get, live)
-            browser.close()
-            return
-        for src in SOURCES:
-            t0 = time.time()
-            try:
-                jobs, h = read_source(src, ctx)
-            except Exception as e:
-                jobs, h = [], dict(source=src["name"], jobs_read=0, errors=[repr(e)[:150]], note="", status="UNREADABLE")
-            h["seconds"] = round(time.time() - t0, 1)
-            if src.get("check_only"):
-                health.append(h)
-                print(h, flush=True)
-                continue
-            health.append(h)
-            bucket = seen.setdefault("LinkedIn" if src["name"].startswith("LinkedIn") else "Himalayas" if src["name"].startswith("Himalayas") else src["name"], {})
-            readable = h["status"] != "UNREADABLE"
-            for j in jobs:
-                if j["posted"] and j["posted"] < cutoff and mode == "baseline" and False:
-                    continue
-                is_new = j["key"] not in bucket
-                if not is_new:
-                    continue
-                if readable:
-                    bucket[j["key"]] = dict(first=TODAY.isoformat(), title=j["title"][:80])
-                why = drop_reason(j)
-                if j["posted"] and j["posted"] < cutoff:
-                    why = why or "older than %d days" % MAX_AGE_DAYS
-                if why:
-                    dropped.append("%s | %s | %s | %s | %s" % (j["src"], j["title"], j["loc"], j["posted"], why))
-                else:
-                    all_new.append(j)
-            print(h, flush=True)
-        if mode != "baseline" and all_new:
-            try:
-                import enrich
-                enrich.run(all_new, ctx, http_get)
-            except Exception as e:
-                print("enrich failed", repr(e)[:200], flush=True)
-        for j in all_new:
-            j.pop("desc", None)
-        try:
-            import grade
-            for j in all_new:
-                grade.apply(j)
-        except Exception as e:
-            print("grade failed", repr(e)[:200], flush=True)
+    p = sync_playwright().start()  # not "with": after a cancel the files are written without waiting for the browser
+    browser = p.chromium.launch(headless=False, args=["--disable-blink-features=AutomationControlled"])
+    ctx = browser.new_context(user_agent=UA, viewport={"width": 1366, "height": 850}, locale="en-US")
+    if mode == "linkprobe":
+        import probe
+        probe.run(ctx)
         browser.close()
+        return
+    if mode == "enrichtest":
+        import enrich
+        def live():
+            res = []
+            for src in SOURCES:
+                if src["name"] in ("e& (Etisalat Misr)", "Accenture", "Noon", "Luciq"):
+                    jj, hh = read_source(src, ctx)
+                    for _try in range(2):
+                        if jj:
+                            break
+                        time.sleep(8)
+                        jj, hh = read_source(src, ctx)
+                    print("live", src["name"], len(jj), jj[0]["url"] if jj else "-", str(hh)[:150], flush=True)
+                    enrich.LIVE_NOTES.append("%s: %d jobs, first link %s | %s" % (src["name"], len(jj), jj[0]["url"] if jj else "-", str(hh)[:150]))
+                    enrich.LIVE_NOTES.append("%s: %d of %d links are direct (not the list page); examples: %s" % (src["name"], len([x for x in jj if "jobdetail" in x["url"] or "#job-" in x["url"] or "jobdetails" in x["url"] or "bamboohr" in x["url"]]), len(jj), " ; ".join("%s -> %s" % (x["title"][:30], x["url"][-60:]) for x in jj[:4])))
+                    res.append((src["name"], jj))
+            return res
+        enrich.selftest(ctx, http_get, live)
+        browser.close()
+        return
+    for src in SOURCES:
+        why_stop = stop_reason()
+        if why_stop:  # not read, so nothing goes into seen: the next run catches these jobs
+            health.append(skipped_health(src["name"], why_stop))
+            continue
+        t0 = time.time()
+        try:
+            jobs, h = interruptible(read_source, src, ctx)
+        except Stop:
+            health.append(skipped_health(src["name"], stop_reason()))
+            print(health[-1], flush=True)
+            continue
+        except Exception as e:
+            jobs, h = [], dict(source=src["name"], jobs_read=0, errors=[repr(e)[:150]], note="", status="UNREADABLE")
+        h["seconds"] = round(time.time() - t0, 1)
+        if src.get("check_only"):
+            health.append(h)
+            print(h, flush=True)
+            continue
+        health.append(h)
+        bucket = seen.setdefault("LinkedIn" if src["name"].startswith("LinkedIn") else "Himalayas" if src["name"].startswith("Himalayas") else src["name"], {})
+        readable = h["status"] != "UNREADABLE"
+        for j in jobs:
+            if j["posted"] and j["posted"] < cutoff and mode == "baseline" and False:
+                continue
+            is_new = j["key"] not in bucket
+            if not is_new:
+                continue
+            if readable:
+                bucket[j["key"]] = dict(first=TODAY.isoformat(), title=j["title"][:80])
+            why = drop_reason(j)
+            if j["posted"] and j["posted"] < cutoff:
+                why = why or "older than %d days" % MAX_AGE_DAYS
+            if why:
+                dropped.append("%s | %s | %s | %s | %s" % (j["src"], j["title"], j["loc"], j["posted"], why))
+            else:
+                all_new.append(j)
+        print(h, flush=True)
+    if mode != "baseline" and all_new and not stop_reason():
+        try:
+            import enrich
+            enrich.MAX_SECONDS = min(enrich.MAX_SECONDS, BUDGET_SECONDS - (time.monotonic() - STARTED))
+            interruptible(enrich.run, all_new, ctx, http_get)
+        except Stop:
+            print("enrich stopped: " + stop_reason(), flush=True)
+        except Exception as e:
+            print("enrich failed", repr(e)[:200], flush=True)
+    for j in all_new:
+        j.pop("desc", None)
+    try:
+        import grade
+        for j in all_new:
+            grade.apply(j)
+    except Exception as e:
+        print("grade failed", repr(e)[:200], flush=True)
     read_stats, tot_read, tot_tried = {}, 0, 0
     try:
         for j in all_new:
@@ -1106,11 +1213,10 @@ def main(mode):
         tot_tried = sum(v[1] for v in read_stats.values())
     except Exception as e:
         print("read stats failed", repr(e)[:100], flush=True)
-    json.dump(seen, open("state/seen.json", "w"), indent=0)
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     all_new.sort(key=lambda j: (j["src"], j["posted"] or "0"), reverse=False)
-    json.dump(dict(run=stamp, mode=mode, new=all_new, health=health), open("out/latest.json", "w"), indent=0)
-    json.dump(health, open("out/health.json", "w"), indent=1)
+    write_atomic("out/latest.json", json.dumps(dict(run=stamp, mode=mode, new=all_new, health=health), indent=0))
+    write_atomic("out/health.json", json.dumps(health, indent=1))
     try:  # one line per source per normal run, kept for about a month, so problems can be seen over time
         if mode == "normal":
             old_lines = []
@@ -1133,20 +1239,19 @@ def main(mode):
                 why = re.sub(r"https?://\S+", "", why).replace(",", ";").replace("\n", " ").strip()[:90]
                 old_lines.append("%s,%s,%s,%d,%s,%s" % (stamp, h["source"].replace(",", ";"), h["status"].split(" (")[0].replace(",", ";"), h["jobs_read"], (h.get("proof") or "none").replace(",", ";"), why))
             keep = [old_lines[0]] + old_lines[1:][-3500:]
-            open("out/source_log.csv", "w", encoding="utf-8").write("\n".join(keep) + "\n")
+            write_atomic("out/source_log.csv", "\n".join(keep) + "\n")
     except Exception as e:
         print("source log failed", repr(e)[:100], flush=True)
-    try:
-        history = json.load(open("out/history.json"))
-    except (OSError, ValueError):
-        history = []
     history.append(dict(run=stamp, mode=mode, new=all_new, req_read=tot_read, req_tried=tot_tried))
     history = history[-6:]
-    json.dump(history, open("out/history.json", "w"), indent=0)
-    open("out/dropped.txt", "w").write("\n".join(dropped) + "\n")
+    write_atomic("out/history.json", json.dumps(history, indent=0))
+    write_atomic("out/dropped.txt", "\n".join(dropped) + "\n")
     bad = [h for h in health if h["status"].startswith(("UNREADABLE", "SUSPICIOUS", "ALERT", "UNVERIFIED"))]
-    L = ["# Scan output %s (%s)" % (stamp, mode), "",
-         "New jobs after the cheap rules: %d. Dropped by the rules (listed in dropped.txt): %d. Sources read: %d. Problems: %d." % (len(all_new), len(dropped), len(health), len(bad)), ""]
+    skipped = [h["source"] for h in health if h["status"].startswith("SKIPPED")]
+    L = ["# Scan output %s (%s)" % (stamp, mode), ""]
+    if len(skipped) > 0.2 * len(health):
+        L += ["**INCOMPLETE RUN: %d of %d sources were not read (%s). The next run catches their jobs.**" % (len(skipped), len(health), stop_reason() or "stopped early"), ""]
+    L += ["New jobs after the cheap rules: %d. Dropped by the rules (listed in dropped.txt): %d. Sources read: %d. Problems: %d." % (len(all_new), len(dropped), len(health) - len(skipped), len(bad)), ""]
     if bad:
         L += ["## Sources with problems (say so in the report)", ""] + ["- %s: %s %s %s" % (h["source"], h["status"], "; ".join(h["errors"]), h["note"]) for h in bad] + [""]
     L += ["## New jobs", "", "| Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |", "|---|---|---|---|---|---|---|"]
@@ -1170,14 +1275,19 @@ def main(mode):
           "- Wuzzuf: blocked from GitHub, read with Firecrawl. Indeed: Indeed connector.",
           "- EY: certificate error on their site, use jobs_search for ey.com. KPMG: no job list, use jobs_search for kpmg.com. Breadfast: its job feed is dead, use jobs_search for breadfast.com.",
           "- IBM: see its row above if it says the list did not load."]
-    open("out/latest.md", "w").write("\n".join(L) + "\n")
+    write_atomic("out/latest.md", "\n".join(L) + "\n")
     R = ["# Recent new jobs, last %d runs (newest run last). Skip any job you already judged." % len(history), "",
          "| Run | Source | Title | Location | Posted | Requirements | Link |", "|---|---|---|---|---|---|---|"]
     for r in history:
         for j in r["new"]:
             R.append("| %s | %s | %s | %s | %s | %s | %s |" % (r["run"][5:16], j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:50], j["posted"] or j["posted_text"], (j.get("fit_draft", "") + " " + (j.get("req") or j["info"])).replace("|", "/")[:130], j["url"]))
-    open("out/recent.md", "w").write("\n".join(R) + "\n")
-    print("done: %d new, %d dropped, %d problems" % (len(all_new), len(dropped), len(bad)))
+    write_atomic("out/recent.md", "\n".join(R) + "\n")
+    write_atomic("state/seen.json", json.dumps(seen, indent=0))  # last: if killed before this, jobs repeat instead of vanish
+    print("done: %d new, %d dropped, %d problems, %d skipped" % (len(all_new), len(dropped), len(bad), len(skipped)), flush=True)
+    if STOP_SIGNAL:
+        os._exit(0)  # everything is saved; closing the browser could outlast the few seconds left
+    browser.close()
+    p.stop()
 
 
 if __name__ == "__main__":
