@@ -75,7 +75,7 @@ def job(src, key, title, loc="", posted="", url="", info=""):
 
 # ---------------------------------------------------------------- never lose a run: time budget, cancel signals, safe files
 
-BUDGET_SECONDS = int(os.environ.get("SCAN_BUDGET_SECONDS") or 55 * 60)  # the workflow itself is killed at 75 minutes
+BUDGET_SECONDS = int(os.environ.get("SCAN_BUDGET_SECONDS") or 65 * 60)  # the workflow itself is killed at 90 minutes
 STARTED = time.monotonic()
 STOP_SIGNAL = ""       # set when GitHub (or a person) cancels the run
 INTERRUPTIBLE = False  # True only while reading a source or enriching: work that may be thrown away
@@ -1010,6 +1010,7 @@ def read_source(src, ctx):
     parser = PARSERS[src["parser"]]
     args = dict(src.get("args", {}))
     jobs, notes, errors = [], [], []
+    walled = []  # LinkedIn locations that gave nothing but the sign-up page
     empty_seen = False
     for url in src["urls"]:
         try:
@@ -1038,10 +1039,10 @@ def read_source(src, ctx):
                                 empty_seen = True
                         except Exception:
                             pass
-            if src.get("li") and jobs and not got and "login" in note:
-                # an extra location with no postings ends on the sign-up page; the jobs already read still count
-                note = "no results for " + urllib.parse.unquote(url.split("location=")[1].split("&")[0])
-            notes.append(note)
+            if src.get("li") and not got and "login" in note:  # judged after all locations are read
+                walled.append((urllib.parse.unquote(url.split("location=")[1].split("&")[0]), note))
+            else:
+                notes.append(note)
             jobs += got
             if src.get("stop_when_empty") and not got:
                 break
@@ -1055,6 +1056,8 @@ def read_source(src, ctx):
             continue
         seen.add(j["key"])
         uniq.append(j)
+    if walled:  # the source is unreadable only if no location gave jobs
+        notes = ["sign-up page for " + " and ".join(w for w, _ in walled)] + notes if jobs else notes + [n for _, n in walled]
     if src.get("remote_filter"):
         uniq = [j for j in uniq if REMOTE_OK.search(j["loc"] + " " + j["title"])]
     health = dict(source=name, jobs_read=len(uniq), errors=errors[:3], note="; ".join(dict.fromkeys(n for n in notes if n))[:160])
