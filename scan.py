@@ -639,6 +639,66 @@ def p_wwr(body, name="", **k):
     return out, "wwr: %d listed, kept %d" % (n, len(out))
 
 
+# Places that include Egypt. A remote job is kept only when its location is empty (no restriction) or names one of these.
+OPEN_PLACE = {"anywhere", "worldwide", "global", "anywhere in the world", "egypt", "emea", "mena", "middle east", "africa"}
+
+
+def open_to_egypt(place):
+    """True for '', 'Worldwide', 'Europe, EMEA' or '..., the Middle East'; False for 'UK', 'USA only' or 'South Africa'."""
+    place = T(re.sub(r"\([^)]*\)", " ", str(place or "")))
+    if not place:
+        return True
+    parts = re.split(r"[,;/|]|\band\b|&", place.lower())
+    return any(re.sub(r"^\s*(remote\s*-\s*)?(the\s+)?|(\s*-\s*remote)?\s*$", "", x) in OPEN_PLACE for x in parts)
+
+
+def keep_remote(src, rows):
+    """Shared screen for the remote feeds, same rules as We Work Remotely: junior style, target-style title, open to Egypt.
+    rows: (key, title, company, place, posted, url, extra info, description html)."""
+    out = []
+    for key, title, company, place, posted, url, extra, desc in rows:
+        title = T(title)
+        if not (open_to_egypt(place) and remote_title_ok(title) and WWR_JUNIOR.search(title)):
+            continue
+        j = job(src, key or url, title, "Remote (%s)" % (T(place)[:80] or "worldwide"), str(posted or ""), url or "",
+                "%s | %s" % (company or "", extra or ""))
+        j["desc"] = T(BeautifulSoup(desc or "", "lxml").get_text(" "))
+        out.append(j)
+    return out
+
+
+def p_remotive(body, name="", **k):
+    """Remotive public API."""
+    d = json.loads(body).get("jobs", [])
+    out = keep_remote(name, [(x.get("id"), x.get("title"), x.get("company_name"), x.get("candidate_required_location"),
+                              x.get("publication_date"), x.get("url"), x.get("job_type"), x.get("description")) for x in d])
+    return out, "remotive: %d listed, kept %d" % (len(d), len(out))
+
+
+def p_jobicy(body, name="", **k):
+    """Jobicy public API."""
+    d = json.loads(body).get("jobs", [])
+    out = keep_remote(name, [(x.get("id"), x.get("jobTitle"), x.get("companyName"), x.get("jobGeo"),
+                              x.get("pubDate"), x.get("url"), x.get("jobLevel"), x.get("jobDescription")) for x in d])
+    return out, "jobicy: %d listed, kept %d" % (len(d), len(out))
+
+
+def p_remoteok(body, name="", **k):
+    """RemoteOK JSON feed. The first item is a legal notice, not a job."""
+    d = [x for x in json.loads(body) if x.get("position")]
+    out = keep_remote(name, [(x.get("id"), x.get("position"), x.get("company"), x.get("location"),
+                              x.get("date"), x.get("url"), "", x.get("description")) for x in d])
+    return out, "remoteok: %d listed, kept %d" % (len(d), len(out))
+
+
+def p_workingnomads(body, name="", **k):
+    """Working Nomads public API (a plain list, no job ids, so the link is the key)."""
+    d = json.loads(body)
+    out = keep_remote(name, [(x.get("url"), x.get("title"), x.get("company_name"), x.get("location"),
+                              x.get("pub_date"), x.get("url"), x.get("category_name"), x.get("description")) for x in d])
+    return out, "workingnomads: %d listed, kept %d" % (len(d), len(out))
+
+
 # ---------------------------------------------------------------- source table
 
 PARSERS = {k[2:]: v for k, v in list(globals().items()) if k.startswith("p_")}
@@ -646,6 +706,7 @@ PARSERS = {k[2:]: v for k, v in list(globals().items()) if k.startswith("p_")}
 ORASCOM = "https://fa-esco-saasfaprod1.fa.ocs.oraclecloud.com"
 EEHO = "https://eeho.fa.us2.oraclecloud.com"
 LI = "https://www.linkedin.com/jobs/search?"
+LI_PRODUCT_PLACES = ("Egypt", "Alexandria%2C%20Egypt", "Giza%2C%20Egypt")
 
 # kind: http (plain request) or page (real browser). urls may hold {n} for page numbers (pages: list of n).
 SOURCES = [
@@ -695,14 +756,24 @@ SOURCES = [
     dict(name="Himalayas: ai entry", kind="http", urls=["https://himalayas.app/jobs/api/search?q=ai&country=EG&seniority=Entry-level&sort=recent&limit=20&offset=%d" % n for n in (0, 20)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True),
     dict(name="Himalayas: operations entry", kind="http", urls=["https://himalayas.app/jobs/api/search?q=operations&country=EG&seniority=Entry-level&sort=recent&limit=20&offset=%d" % n for n in (0, 20)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True),
     dict(name="We Work Remotely: product", kind="http", urls=["https://weworkremotely.com/categories/remote-product-jobs.rss"], parser="wwr", args=dict(name="We Work Remotely"), min=0, zero_ok=True),
-    dict(name="LinkedIn: product owner week", kind="page", urls=[LI + "keywords=product%20owner&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
-    dict(name="LinkedIn: product manager week", kind="page", urls=[LI + "keywords=product%20manager&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="Remotive: product and business", kind="http", urls=["https://remotive.com/api/remote-jobs?category=%s" % c for c in ("product", "business")], parser="remotive", args=dict(name="Remotive"), min=0, zero_ok=True),
+    dict(name="Jobicy: anywhere and EMEA", kind="http", urls=["https://jobicy.com/api/v2/remote-jobs?count=100&geo=%s" % g for g in ("anywhere", "emea")], parser="jobicy", args=dict(name="Jobicy"), min=0, zero_ok=True),
+    dict(name="RemoteOK", kind="http", urls=["https://remoteok.com/api"], parser="remoteok", args=dict(name="RemoteOK"), min=0, zero_ok=True),
+    dict(name="Working Nomads", kind="http", urls=["https://www.workingnomads.com/api/exposed_jobs/"], parser="workingnomads", args=dict(name="Working Nomads"), min=0, zero_ok=True),
+    dict(name="LinkedIn: product owner week", kind="page", urls=[LI + "keywords=product%%20owner&location=%s&f_TPR=r604800&sortBy=DD" % loc for loc in LI_PRODUCT_PLACES], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: product manager week", kind="page", urls=[LI + "keywords=product%%20manager&location=%s&f_TPR=r604800&sortBy=DD" % loc for loc in LI_PRODUCT_PLACES], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: business analyst week", kind="page", urls=[LI + "keywords=business%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: odoo erp week", kind="page", urls=[LI + "keywords=odoo%20erp&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: graduate program week", kind="page", urls=[LI + "keywords=graduate%20program&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
-    dict(name="LinkedIn: product entry week", kind="page", urls=[LI + "keywords=product%20manager%20OR%20product%20owner%20OR%20product%20analyst&location=Egypt&f_TPR=r604800&f_E=2%2C3&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: product entry week", kind="page", urls=[LI + "keywords=product%%20manager%%20OR%%20product%%20owner%%20OR%%20product%%20analyst&location=%s&f_TPR=r604800&f_E=2%%2C3&sortBy=DD" % loc for loc in LI_PRODUCT_PLACES], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: ai entry week", kind="page", urls=[LI + "keywords=ai%20product%20OR%20ai%20analyst%20OR%20generative%20ai&location=Egypt&f_TPR=r604800&f_E=2%2C3&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: ba erp entry week", kind="page", urls=[LI + "keywords=business%20analyst%20OR%20odoo%20OR%20erp%20OR%20functional%20consultant&location=Egypt&f_TPR=r604800&f_E=2%2C3&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: associate product manager week", kind="page", urls=[LI + "keywords=associate%20product%20manager&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: product analyst week", kind="page", urls=[LI + "keywords=product%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: junior product owner week", kind="page", urls=[LI + "keywords=junior%20product%20owner&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: implementation consultant week", kind="page", urls=[LI + "keywords=implementation%20consultant&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: customer success week", kind="page", urls=[LI + "keywords=customer%20success&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="LinkedIn: business operations analyst week", kind="page", urls=[LI + "keywords=business%20operations%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
 ]
 
 # ---------------------------------------------------------------- rules (title level only, nothing is hidden: dropped titles are listed)
@@ -870,6 +941,9 @@ def read_source(src, ctx):
                                 empty_seen = True
                         except Exception:
                             pass
+            if src.get("li") and jobs and not got and "login" in note:
+                # an extra location with no postings ends on the sign-up page; the jobs already read still count
+                note = "no results for " + urllib.parse.unquote(url.split("location=")[1].split("&")[0])
             notes.append(note)
             jobs += got
             if src.get("stop_when_empty") and not got:
