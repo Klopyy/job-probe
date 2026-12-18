@@ -1,45 +1,46 @@
-# Scan output 2026-12-18 04:32 UTC (normal)
+# Scan output 2026-12-18 10:41 UTC (normal)
 
-New jobs after the cheap rules: 16. Dropped by the rules (listed in dropped.txt): 4. Sources read: 64. Problems: 2.
+New jobs after the cheap rules: 14. Dropped by the rules (listed in dropped.txt): 1. Sources read: 64. Problems: 4.
 
 ## Sources with problems (say so in the report)
 
 - Sarmad: SUSPICIOUS (fewer jobs than usual)  workable feed 0 jobs
 - Octopus by RTG: UNREADABLE 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true 
+- PwC ETIC: SUSPICIOUS (fewer jobs than usual)  workday cards
+- Valeo: SUSPICIOUS (fewer jobs than usual)  workday cards
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Temporary Power BI Specialist | Language Services Associates / Egypt | 2026-12-14 | B no years stated in the posting | Yrs: not stated | https://eg.linkedin.com/jobs/view/temporary-power-bi-specialist-at-language-services-associates-4500320352 |
-| LinkedIn | EL- LVS Product Marketing Specialist | ABB / Cairo, Cairo, Egypt | 2026-12-17 | X needs 10+ years | Yrs: 10+ yrs / Lang: English, Arabic / Level: Not Applicable | https://eg.linkedin.com/jobs/view/el-lvs-product-marketing-specialist-at-abb-4503788494 |
-| LinkedIn | Microsoft D365 F&O Support Analyst FR/EN | Concentrix / Cairo, Cairo, Egypt | 2026-12-17 | X requires French | Yrs: not stated / Lang: French, French (preferred), English (preferred) / Level: Not Applicable | https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4503912127 |
-| LinkedIn | Account Manager (Non-Life) | Wisely Insure / Nasr City, Cairo, Egypt | 2026-12-17 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/account-manager-non-life-at-wisely-insure-4502464919 |
-| LinkedIn | Nawy / Sales Associate Certification Program | Nawy / Cairo, Egypt | 2026-12-18 | B years ok, priority 3 role | Yrs: 0-2 yrs | https://eg.linkedin.com/jobs/view/nawy-sales-associate-certification-program-at-nawy-4503925277 |
-| LinkedIn | Customer Success Specialist | mazeed / Giza, Al Jizah, Egypt | 2026-12-18 | B no years stated in the posting | Yrs: not stated / Degree: bachelor's; degree in accounting, finance, or business administration wi | https://eg.linkedin.com/jobs/view/customer-success-specialist-at-mazeed-4502061315 |
-| Nestle | Field Sales Representative | Cochabamba, BO | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Cochabamba-Field-Sales-Representative/1458824233/ |
-| Nestle | Impiegato/a Logistica e Materie Prime _ Nestlé Waters | Valdisotto, IT | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Valdisotto-Impiegatoa-Logistica-e-Materie-Prime-_-Nestl%C3%A9-Waters/1458893833/ |
-| Nestle | Quality Assurance Executive | CHEMBONG, MY, 71300 | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/CHEMBONG-Quality-Assurance-Executive-71300/1287137201/ |
-| Nestle | Retail Manager | Santiago, CL, 8320000 | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Santiago-Retail-Manager-8320000/1458979533/ |
-| Nestle | Mechatroniker / Technical Operator (m/w/d) | Euskirchen, DE | 2026-12-18 | - not a target role | Yrs: not stated | https://jobdetails.nestle.com/job/Euskirchen-Mechatroniker-Technical-Operator-%28mwd%29/1285209001/ |
-| Nestle | Medical Delegate Animal Health - Flanders | Brussels, BE | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Brussels-Medical-Delegate-Animal-Health-Flanders/1450014533/ |
-| Nestle | Research Assistant in Fermentation | Lausanne, CH | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Lausanne-Research-Assistant-in-Fermentation/1423017533/ |
-| Nestle | Line Manager (on-site) | Franklin Park, IL, US, 60131 | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Franklin-Park-Line-Manager-%28on-site%29-IL-60131/1458988833/ |
-| Nestle | Distribution Supervisor | Riyadh, SA, 31488 | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Riyadh-Distribution-Supervisor-31488/1385849033/ |
-| Nestle | 3rd Shift Warehouse & Distribution Center Supervisor | Fort Worth, TX, US, 76177 | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Fort-Worth-3rd-Shift-Warehouse-&-Distribution-Center-Supervisor-TX-76177/1458921233/ |
+| LinkedIn | Risk Analyst | Tabby / تابي / Egypt | 2026-12-11 | B range 2-4 caps at B | Yrs: 2-4 yrs / Level: Not Applicable / Degree: bachelor; master; degree in finance, economics, statistics, or a related field | https://eg.linkedin.com/jobs/view/risk-analyst-at-tabby-%D8%AA%D8%A7%D8%A8%D9%8A-4501342575 |
+| LinkedIn | AI Language Specialist / Arabic L2 Expertise | Volga Partners / Egypt | 2026-12-11 | - not a target role | Yrs: 4+ yrs / Lang: English, Hindi, Japanese, Mandarin, Korean, Arabic | https://eg.linkedin.com/jobs/view/ai-language-specialist-arabic-l2-expertise-at-volga-partners-4501522153 |
+| LinkedIn | Professional Service Specialist POS/ERP (SaaS) | OSOSS™ / Heliopolis, Cairo, Egypt | 2026-12-18 | X needs 5+ years | Yrs: 5+ yrs / Lang: English / Degree: bachelor; degree in business administration, commerce, information sys | https://eg.linkedin.com/jobs/view/professional-service-specialist-pos-erp-saas-at-ososs%E2%84%A2-4502096409 |
+| Nestle | Project Engineering Superintendent (Filling & Packing) - Samut Prakan | Bangkok, TH | 2026-12-18 | - not a target role | Yrs: 3+ yrs / Degree: bachelor; master; degree in engineering | https://jobdetails.nestle.com/job/Bangkok-Project-Engineering-Superintendent-%28Filling-&-Packing%29-Samut-Prakan/1439951033/ |
+| Nestle | Electrical & Automation Engineering Superintendent (Warehouse Automation) - Samut Prakan | Bangkok, TH | 2026-12-18 | - not a target role | Yrs: 5+ yrs / Degree: bachelor's; degree in electrical engineering, automation engineering, me | https://jobdetails.nestle.com/job/Bangkok-Electrical-&-Automation-Engineering-Superintendent-%28Warehouse-Automation%29-Samut-Prakan/1439959933/ |
+| Nestle | Project Engineering Superintendent (Food processing) - Samut Prakan | Bangkok, TH | 2026-12-18 | - not a target role | Yrs: 3+ yrs / Lang: English / Degree: bachelor; degree in mechanical engineering, chemical engineering, food | https://jobdetails.nestle.com/job/Bangkok-Project-Engineering-Superintendent-%28Food-processing%29-Samut-Prakan/1439979533/ |
+| Nestle | Boiler Operator | Denver, CO, US, 80216 | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Denver-Boiler-Operator-CO-80216/1440191133/ |
+| Nestle | מתכנן/ת ביקושים ואספקות זמני/ת קבוצת אסם נסטלה | Industrial Zone Hevel Modiin, IL, 7314200 | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Industrial-Zone-Hevel-Modiin-%D7%9E%D7%AA%D7%9B%D7%A0%D7%9F%D7%AA-%D7%91%D7%99%D7%A7%D7%95%D7%A9%D7%99%D7%9D-%D7%95%D7%90%D7%A1%D7%A4%D7%A7%D7%95%D7%AA-%D7%96%D7%9E%D7%A0%D7%99%D7%AA-%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%90%D7%A1%D7%9D-%D7%A0%D7%A1%D7%98%D7%9C%D7%94-7314200/1440081233/ |
+| Nestle | Retail Sales Associate - San Jose | Santa Clara, CA, US, 95050 | 2026-12-18 | - not a target role | Yrs: not stated | https://jobdetails.nestle.com/job/Santa-Clara-Retail-Sales-Associate-San-Jose-CA-95050/1440266533/ |
+| Nestle | Retail Store Manager, Prudential Center Mall | Boston, MA, US, 02199 | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Boston-Retail-Store-Manager%2C-Prudential-Center-Mall-MA-02199/1450033333/ |
+| Nestle | External Pet Caretaker-CONTRACTOR | St. Joseph, MO, US, 64503 | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/St_-Joseph-External-Pet-Caretaker-CONTRACTOR-MO-64503/1450049433/ |
+| Nestle | Assistente SAV - São Paulo/SP | São Paulo, SP, BR, 04730-000 | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/S%C3%A3o-Paulo-Assistente-SAV-S%C3%A3o-PauloSP-SP-04730-000/1450844433/ |
+| Nestle | Stagiair Microbiologisch Analist | NUNSPEET, NL | 2026-12-18 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/NUNSPEET-Stagiair-Microbiologisch-Analist/1449737833/ |
+| Odoo | Outbound Sales Executive - Africa | Outbound Sales Executive - Africa / 2 / open positions / Sta |  | - not a target role | not read (title not in the target areas) | https://www.odoo.com/jobs/outbound-sales-executive-africa-2877 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | Temporary Power BI Specialist: into accurate, intuitive, and visually effective reporting solutions. Work will be assigned based on specific project needs, with defined deliverables, timelines, and expectations. Responsibilities Design, develop, and enhance interactive Power BI dashboards and reports based on defined business requirements. Use Power Query and
-- LinkedIn | EL- LVS Product Marketing Specialist: For The Role Professional experience of at least 10+ years’ experience in related work experience. Relevant qualifications with additional experience in communication systems is a must. Excellent presentation, interpersonal skills and customer-oriented mindset. Must have strong technical skills and willingness to learn and profi
-- LinkedIn | Microsoft D365 F&O Support Analyst FR/EN: Strong customer service, communication, and problem-solving skills. Experience supporting ERP or financial systems, preferably Microsoft D365 F&O. Understanding of accounting concepts, including reconciliations, journal entries, invoicing, and financial transactions. Experience investigating system, data, and process-related iss
-- LinkedIn | Nawy / Sales Associate Certification Program: . Have you ever imagined a personally and financially rewarding real estate career? If yes, keep reading, we have an exciting opportunity for you! Nawy’s Sales Associate Certification / Program Overview This fast-track program equips ambitious, motivated individuals with real estate knowledge, essential skills, and a strong care
-- LinkedIn | Customer Success Specialist: Bachelor's degree in accounting, Finance, or Business Administration with a strong accounting background. C1 or above in English level 2-3-year Experience Customer facing role. Previous experience in accounting, or financial services is a Must. Proficient in Excel and Power Point Upselling and Cross selling experience Hands-on e
-- Nestle | Mechatroniker / Technical Operator (m/w/d): Zum Hauptinhalt Profil anzeigen Mitarbeiter-Anmeldung Profil anzeigen Mitarbeiter-Anmeldung Profil anzeigen Mitarbeiter-Anmeldung Nach Stichwort suchen Nach Standort suchen Mehr Optionen anzeigen Laden... Funktion Alle Gesellschaft Alle Ort Alle Land/Region Alle Wähle aus, wie oft (in Tagen) du eine Benachrichtigung er
+- LinkedIn | Risk Analyst: Bachelor’s or Master’s degree in Finance, Economics, Statistics, or a related field. 2–4 years of experience in risk management, fraud analytics, or a related data-driven role preferably in the Fintech sector or related financial services. Strong analytical skills and experience with SQL, Python or similar tools Understanding of
+- LinkedIn | AI Language Specialist / Arabic L2 Expertise: Key Responsibilities Perform high-accuracy multilingual transcription and speech recognition auditing. Execute structured AI data annotation and linguistic tagging tasks. Evaluate and grade LLM outputs for naturalness, accuracy, and cultural nuance in your native language. Maintain consistent quality standards across long-term p
+- LinkedIn | Professional Service Specialist POS/ERP (SaaS): and collect the necessary business information for system setup. •⁠ ⁠Support product configuration, including store setup, product catalogs, SKUs, pricing, inventory, and user access. •⁠ ⁠Coordinate POS hardware delivery, installation, and deployment, including printers, barcode scanners, cash drawers, and other related devices.
+- Nestle | Project Engineering Superintendent (Filling & Packing) - Sam: and objectives, ensuring a clear understanding of the desired outcomes. Writing Basic User Requirement Specifications: responsible for drafting user requirement specifications (URS) that outline the necessary features and functionalities of the project, ensuring alignment with hygienic design principles. Supplier Consultation an
+- Nestle | Electrical & Automation Engineering Superintendent (Warehous: Automation) - Samut Prakan POSITION SNAPSHOT Location: Samut Prakan Company: Nestlé Thailand Business Unit/Division: Engineering Full Time Minimum 5 years of relevant experience in Industrial Automation, Warehouse Automation, Logistics Automation, or Capital Project Execution A DAY IN THE LIFE … Lead electrical and automation en
+- Nestle | Project Engineering Superintendent (Food processing) - Samut: into clear technical specifications and fit-for-purpose engineering solutions. Support project planning activities, including scope definition, CAPEX estimation, scheduling, resource planning, and technical risk management. Provide engineering expertise for food processing systems and production equipment, ensuring effective pro
+- Nestle | Retail Sales Associate - San Jose: . You will be supported in personal development and empowered to take ownership of your career journey. Purposeful work – As a B Corp we view coffee as a force for good. Enjoy work that is making a positive impact for humans and our planet. WHAT WE OFFER: Nespresso offers retail employees performance-based incentives and a total
 
 ## Requirements read rate
 
-Requirements were read for 6 of 6 jobs opened (100 percent).
+Requirements were read for 7 of 7 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -55,7 +56,7 @@ Sources where fewer than half were readable (requirements not verified, open the
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 320 | - | 320 jobs on the board |
 | Careem | OK | 0 | - | 7 jobs on the board |
-| Dell Technologies | OK | 0 | - | 697 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 700 Dell jobs worldwide, 0 in Egypt |
 | Orascom (careers-page) | OK | 11 | - | manatal feed 11 of 11 jobs |
 | Sarmad | SUSPICIOUS (fewer jobs than usual) | 0 | - | workable feed 0 jobs |
 | Octopus by RTG | UNREADABLE | 0 | - | 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true |
@@ -63,21 +64,21 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
 | Himalayas: product entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 23, kept 10 |
 | Himalayas: analyst entry | OK (has jobs now) | 9 | - | himalayas: 20 listed of 27, kept 9 |
-| Himalayas: ai entry | OK (has jobs now) | 2 | - | himalayas: 20 listed of 133, kept 2 |
+| Himalayas: ai entry | OK (has jobs now) | 2 | - | himalayas: 20 listed of 133, kept 2; himalayas: 20 listed of 134, kept 2 |
 | Himalayas: operations entry | OK (has jobs now) | 9 | - | himalayas: 20 listed of 37, kept 9 |
-| We Work Remotely: product | OK (has jobs now) | 7 | - | wwr: 207 listed, kept 7 |
-| Remotive: product and business | OK | 0 | - | remotive: 12 listed, kept 0 |
-| Jobicy: anywhere and EMEA | OK (has jobs now) | 2 | - | jobicy: 30 listed, kept 2; jobicy: 100 listed, kept 0 |
+| We Work Remotely: product | OK (has jobs now) | 6 | - | wwr: 202 listed, kept 6 |
+| Remotive: product and business | OK | 0 | - | remotive: 13 listed, kept 0 |
+| Jobicy: anywhere and EMEA | OK (has jobs now) | 2 | - | jobicy: 31 listed, kept 2; jobicy: 100 listed, kept 0 |
 | RemoteOK | OK | 0 | - | remoteok: 100 listed, kept 0 |
 | Working Nomads | OK | 0 | - | workingnomads: 43 listed, kept 0 |
 | e& (Etisalat Misr) | OK | 125 | - | 25 taleo rows |
-| PwC ETIC | OK | 11 | - | workday cards |
-| Valeo | OK | 17 | - | workday cards |
+| PwC ETIC | SUSPICIOUS (fewer jobs than usual) | 0 | - | workday cards |
+| Valeo | SUSPICIOUS (fewer jobs than usual) | 0 | - | workday cards |
 | SAP | OK (has jobs now) | 2 | - | 2 rows |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 6 | - | 21 tiles on the page |
 | Canonical (page check) | OK | 319 | - | 319 titles on the page |
-| IBM | OK | 16 | - | ibm list loaded |
+| IBM | OK | 15 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 5 | - | mastercard cards |
 | Unilever Egypt | OK (has jobs now) | 2 | - | unilever cards |
 | Accenture | OK (has jobs now) | 3 | - | accenture cards (4 own links) |
@@ -91,25 +92,25 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Luciq | OK (has jobs now) | 7 | - | luciq lines (3 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| LinkedIn: product entry week | OK (has jobs now) | 47 | - | sign-up page for Alexandria, Egypt; guest list, 40 jobs |
-| LinkedIn: product owner week | OK (has jobs now) | 49 | - | guest list, 40 jobs; title: Product Owner Jobs in Alexandria / LinkedIn |
+| LinkedIn: product entry week | OK (has jobs now) | 46 | - | sign-up page for Alexandria, Egypt; guest list, 40 jobs |
+| LinkedIn: product owner week | OK (has jobs now) | 68 | - | guest list, 40 jobs; title: Product Owner Jobs in Alexandria / LinkedIn; title: Product Owner Jobs i |
 | LinkedIn: product manager week | OK (has jobs now) | 46 | - | guest list, 40 jobs; title: Product Manager Jobs in Alexandria / LinkedIn |
 | LinkedIn: business analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: ba erp entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: associate product manager week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: product analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: junior product owner week | OK (has jobs now) | 38 | - | guest list, 38 jobs |
+| LinkedIn: junior product owner week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
 | LinkedIn: odoo erp week | OK (has jobs now) | 38 | - | guest list, 38 jobs |
-| LinkedIn: graduate program week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: ai entry week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
+| LinkedIn: graduate program week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
+| LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: implementation consultant week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: customer success week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: business operations analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | Deloitte | OK | 39 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 43 | - | deloitte cards |
-| Nestle | OK | 21 | 1 of 1 | 10 rows; 1 rows |
+| Nestle | OK | 21 | 4 of 4 | 10 rows; 1 rows |
 | Orange Business | OK | 68 | - | orange cards |
-| Odoo | OK (has jobs now) | 9 | - | odoo cards (Egypt or remote or EMEA only) |
+| Odoo | OK (has jobs now) | 10 | - | odoo cards (Egypt or remote or EMEA only) |
 
 ## Known gaps (not readable directly, covered by other tools)
 
