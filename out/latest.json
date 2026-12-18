@@ -1,100 +1,101 @@
 {
-"run": "2026-12-18 15:49 UTC",
+"run": "2026-12-18 20:04 UTC",
 "mode": "normal",
 "new": [
 {
-"src": "Canonical",
-"key": "8456286",
-"title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
-"loc": "Home based - Worldwide",
+"src": "LinkedIn",
+"key": "4504136487",
+"title": "Microsoft D365 F&O Support Analyst FR/EN",
+"loc": "Concentrix | Cairo, Cairo, Egypt",
 "posted": "2026-12-18",
-"posted_text": "2026-12-18T08:07:35-05:00",
-"url": "https://job-boards.greenhouse.io/canonical/jobs/8456286",
+"posted_text": "2026-12-18",
+"url": "https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4504136487",
 "info": "",
-"req": "Yrs: not stated | Lang: English | Degree: master; degree in computer science, business informatics, mathematic | Grad: 2027",
+"req": "Yrs: not stated | Lang: French, French (preferred), English (preferred) | Level: Not Applicable",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "</li> <li>Developing skills and awareness of security in software design and implementation</li> </ul> <h3>What we are looking for in you</h3> <ul> <li>Exceptional academic track record from both high school and university</li> <li>Undergraduate degree in Computer Science, Business Informatics, Mathematics or another STEM discip",
+"langs": "French, French (preferred), English (preferred)",
+"langs_req": "French",
+"excerpt": "Strong customer service, communication, and problem-solving skills. Experience supporting ERP or financial systems, preferably Microsoft D365 F&O. Understanding of accounting concepts, including reconciliations, journal entries, invoicing, and financial transactions. Experience investigating system, data, and process-related iss",
 "req_status": "ok",
-"req_via": "api",
-"deg": "master; degree in computer science, business informatics, mathematic",
-"grad": "2027",
+"req_via": "linkedin guest page",
+"level": "Not Applicable",
+"deg": "",
+"grad": "",
+"entry": false,
+"prio": "2",
+"fit_draft": "X",
+"fit_why": "requires French"
+},
+{
+"src": "LinkedIn",
+"key": "4503999936",
+"title": "Solutions Associate Interns",
+"loc": "FLAPP | Cairo, Egypt",
+"posted": "2026-12-18",
+"posted_text": "2026-12-18",
+"url": "https://eg.linkedin.com/jobs/view/solutions-associate-interns-at-flapp-4503999936",
+"info": "",
+"req": "Yrs: entry level | Level: Internship",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": ". Learn how factories/businesses operate and how technology can improve their day-to-day processes. Translate client needs into actionable system requirements. Handle system configurations, amendments, and client requests. Coordinate with the technical team to implement solutions. Take ownership of tasks and follow through until",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Internship",
+"deg": "",
+"grad": "",
+"entry": true,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4504123337",
+"title": "UN Women JPO - Programme Analyst - Peace and Security, Humanitarian Action",
+"loc": "UNDP Careers | Cairo, Cairo, Egypt",
+"posted": "2026-12-18",
+"posted_text": "2026-12-18",
+"url": "https://eg.linkedin.com/jobs/view/un-women-jpo-programme-analyst-peace-and-security-humanitarian-action-at-undp-careers-4504123337",
+"info": "",
+"req": "Yrs: 4+ yrs (preferred) | Lang: English, Arabic (preferred) | Level: Not Applicable | Degree: master's; bachelor; master",
+"yrs": "4+ yrs (preferred)",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "English, Arabic (preferred)",
+"langs_req": "English",
+"excerpt": "requirements see the website of Nedworc Foundation: Junior Professional Officer Programme - Nedworc Foundation Eligibility is restricted to candidates who are 32 years of age or below as of 31 December of the application year (i.e. born on or after 1 January 1994). Please read the criteria and FAQ section carefully before consid",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Not Applicable",
+"deg": "master's; bachelor; master",
+"grad": "",
 "entry": false,
 "prio": "3",
-"fit_draft": "X",
-"fit_why": "graduation 2027 or later"
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
 },
 {
 "src": "LinkedIn",
-"key": "4490723998",
-"title": "QA Engineer - AI-Native",
-"loc": "Storyteller | Egypt",
-"posted": "2026-12-11",
-"posted_text": "2026-12-11",
-"url": "https://eg.linkedin.com/jobs/view/qa-engineer-ai-native-at-storyteller-4490723998",
+"key": "4502971238",
+"title": "AI Solution Engineer (Forward Deployed)",
+"loc": "Velents.ai | Cairo, Cairo, Egypt",
+"posted": "2026-12-18",
+"posted_text": "2026-12-18",
+"url": "https://eg.linkedin.com/jobs/view/ai-solution-engineer-forward-deployed-at-velents-ai-4502971238",
 "info": "",
-"req": "Yrs: not stated | Level: Not Applicable",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "What we\u2019re looking for AI-native execution \u2013 You use AI to do substantive technical work, not only to write or summarise. You can give an agent useful context, break down an ambiguous problem, inspect its work, redirect it when necessary and keep going when the first approach fails. Quality and validation judgment \u2013 You can deci",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4500990155",
-"title": "Application Engineer - Dental - Egypt",
-"loc": "SHINING 3D | Cairo, Egypt",
-"posted": "2026-12-14",
-"posted_text": "2026-12-14",
-"url": "https://eg.linkedin.com/jobs/view/application-engineer-dental-egypt-at-shining-3d-4500990155",
-"info": "",
-"req": "Yrs: not stated | Lang: Arabic, English | Level: Mid-Senior level",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
+"req": "Yrs: 4+ yrs | Lang: Arabic, English | Level: Not Applicable",
+"yrs": "4+ yrs",
+"yrs_min": 4,
+"yrs_hi": 4,
 "langs": "Arabic, English",
 "langs_req": "Arabic, English",
-"excerpt": "Technical Support Provide comprehensive pre-sales and after-sales technical support services, including but not limited to pre-sales demonstrations, product installation and debugging, equipment usage training, after-sales problem solving, and equipment maintenance; Responsible for training clients on newly launched ap",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4501278798",
-"title": "Customer Care Specialist",
-"loc": "Preply | Egypt",
-"posted": "2026-12-14",
-"posted_text": "2026-12-14",
-"url": "https://eg.linkedin.com/jobs/view/customer-care-specialist-at-preply-4501278798",
-"info": "",
-"req": "Yrs: not stated | Lang: English | Level: Not Applicable",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "r background, experience, and your motivation. Technical Interview with the CS Team Lead: The final step is a technical interview with one of our CS Team Leads. Don\u2019t worry\u2014this is where we\u2019ll dive into your skills and see how they align with the job, making sure you\u2019re set up for success. Each stage is designed to help us learn",
+"excerpt": ". Make Arabic work. Tune prompts, evaluation sets and flows for Saudi, Gulf, Egyptian and Levantine dialects as well as MSA, and measure quality with real customer data instead of benchmarks. Lead technical pre-sales. Run discovery workshops, build tailored POCs in days rather than months, write solution architectures and techni",
 "req_status": "ok",
 "req_via": "linkedin guest page",
 "level": "Not Applicable",
@@ -107,599 +108,50 @@
 },
 {
 "src": "LinkedIn",
-"key": "4499981416",
-"title": "Elite - Relationship Manager (Alexandria)",
-"loc": "First Abu Dhabi Bank Misr (FABMISR) | Alexandria, Egypt",
-"posted": "2026-12-14",
-"posted_text": "2026-12-14",
-"url": "https://eg.linkedin.com/jobs/view/elite-relationship-manager-alexandria-at-first-abu-dhabi-bank-misr-fabmisr-4499981416",
+"key": "4502960646",
+"title": "SW QA Engineer",
+"loc": "Siemens EDA (Siemens Digital Industries Software) | Qesm 2nd New Cairo, Cairo, Egypt",
+"posted": "2026-12-18",
+"posted_text": "2026-12-18",
+"url": "https://eg.linkedin.com/jobs/view/sw-qa-engineer-at-siemens-eda-siemens-digital-industries-software-4502960646",
 "info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4500392838",
-"title": "Diamond Relationship Manager",
-"loc": "Abu Dhabi Islamic Bank - Egypt | Cairo, Egypt",
-"posted": "2026-12-15",
-"posted_text": "2026-12-15",
-"url": "https://eg.linkedin.com/jobs/view/diamond-relationship-manager-at-abu-dhabi-islamic-bank-egypt-4500392838",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4503247576",
-"title": "ETIC, Service Delivery Manager - Manager",
-"loc": "PwC | Cairo, Cairo, Egypt",
-"posted": "2026-12-16",
-"posted_text": "2026-12-16",
-"url": "https://eg.linkedin.com/jobs/view/etic-service-delivery-manager-manager-at-pwc-4503247576",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4502667479",
-"title": "English Customer Service Representative",
-"loc": "Sutherland | Cairo, Cairo, Egypt",
-"posted": "2026-12-16",
-"posted_text": "2026-12-16",
-"url": "https://eg.linkedin.com/jobs/view/english-customer-service-representative-at-sutherland-4502667479",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4478795221",
-"title": "Acceptance Solutions Growth Marketing Manager",
-"loc": "Visa | Cairo, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eg.linkedin.com/jobs/view/acceptance-solutions-growth-marketing-manager-at-visa-4478795221",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4503067095",
-"title": "Sales Account Specialist",
-"loc": "Brisk Bites For Food Industries | Qesm El Obour, Al Qalyubiyah, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eg.linkedin.com/jobs/view/sales-account-specialist-at-brisk-bites-for-food-industries-4503067095",
-"info": "",
-"req": "Yrs: not stated | Level: Entry level | Degree: diploma; bachelor; degree in business, marketing, or a related field is preferr",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "Strong sales skills with the ability to identify opportunities, promote products, and meet or exceed targets. Effective communication skills for engaging with clients, presenting solutions, and collaborating with internal teams. Experience in Account Management, including handling multiple clients, tracking performance, and main",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Entry level",
-"deg": "diploma; bachelor; degree in business, marketing, or a related field is preferr",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4503468823",
-"title": "UAE Customer consultant (B2 English)",
-"loc": "FlairsTech | Qesm El Maadi, Cairo, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eg.linkedin.com/jobs/view/uae-customer-consultant-b2-english-at-flairstech-4503468823",
-"info": "",
-"req": "Yrs: not stated | Lang: English | Level: Mid-Senior level | Degree: diploma; bachelor; degree in a relevant field",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "Strong customer interaction skills, including Customer Contact and Customer Support, with a service-oriented mindset. Ability to drive Customer Satisfaction through attentive listening, problem solving, and follow-up. Experience in Client Counseling, providing clear, structured guidance tailored to customer needs. Excellent Comm",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "diploma; bachelor; degree in a relevant field",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4503469553",
-"title": "B2B Coordinator",
-"loc": "Arrow Food Trading, Nespresso Exclusive Distributor EGYPT | Cairo, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eg.linkedin.com/jobs/view/b2b-coordinator-at-arrow-food-trading-nespresso-exclusive-distributor-egypt-4503469553",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4486042972",
-"title": "Associate Operations",
-"loc": "talabat | Qesm El Maadi, Cairo, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eg.linkedin.com/jobs/view/associate-operations-at-talabat-4486042972",
-"info": "",
-"req": "Yrs: 2+ yrs | Level: Associate",
+"req": "Yrs: 2+ yrs | Lang: English | Level: Mid-Senior level | Degree: b.sc; m.sc",
 "yrs": "2+ yrs",
 "yrs_min": 2,
 "yrs_hi": 2,
+"langs": "English",
+"langs_req": "English",
+"excerpt": "studies for the automation of test routines and software programs with focus on surpassing customer expectations, on achieving high quality and on-time delivery. Develops test programs based on R&D released test and verification diagnostics. Plans, documents, and implements product tests and verifications, operating in an AI-fir",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "b.sc; m.sc",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4502564023",
+"title": "Associate Manager,Strategic Business Initiatives",
+"loc": "SC Johnson | Cairo, Cairo, Egypt",
+"posted": "2026-12-18",
+"posted_text": "2026-12-18",
+"url": "https://eg.linkedin.com/jobs/view/associate-manager-strategic-business-initiatives-at-sc-johnson-4502564023",
+"info": "",
+"req": "Yrs: 5+ yrs | Level: Associate | Degree: bachelor's; degree in supply chain management, industrial or manufacturi",
+"yrs": "5+ yrs",
+"yrs_min": 5,
+"yrs_hi": 5,
 "langs": "",
 "langs_req": "",
-"excerpt": "You have at least 2+ years of experience within data recording and the administrative field You are very detail-oriented, structured and know how to prioritize -- you consider yourself as someone who delivers solutions and not bottlenecks to be solved. You are able to interact with senior-level executives and can manage the expe",
+"excerpt": "ring Bachelor's degree in Supply Chain Management, Industrial or Manufacturing Engineering, Operations, Finance or a closely related field. Minimum of 5 years of relevant experience in Supply Chain Strategy, Manufacturing, Strategic Sourcing, Procurement or Operations, preferably in a multi-country or regional environment. Demon",
 "req_status": "ok",
 "req_via": "linkedin guest page",
 "level": "Associate",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4502934013",
-"title": "AP Accountant",
-"loc": "Paymob | Cairo, Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/ap-accountant-at-paymob-4502934013",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4503967798",
-"title": "Service Delivery Manager",
-"loc": "ZainTECH | New Cairo, Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/service-delivery-manager-at-zaintech-4503967798",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4502530761",
-"title": "English customer service account",
-"loc": "Mosla Pioneers | Qesm El Maadi, Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/english-customer-service-account-at-mosla-pioneers-4502530761",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4492925113",
-"title": "Premium Partner Support Team Leader",
-"loc": "Property Finder | Cairo, Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/premium-partner-support-team-leader-at-property-finder-4492925113",
-"info": "",
-"req": "Yrs: not stated | Lang: English, Arabic | Level: Not Applicable | Degree: bachelor; degree in business or a related field",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English, Arabic",
-"langs_req": "English, Arabic",
-"excerpt": "Bachelor\u2019s degree in Business or a related field. 5+ years in Customer Support or Customer Operations, including 2+ years as a frontline Team Leader, ideally in tech, SaaS or marketplace businesses. Proven track record of meeting SLA, quality and CSAT targets in a multi-channel environment. Practical experience with AI tools, ch",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "bachelor; degree in business or a related field",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4485530869",
-"title": "English Sales Customer support",
-"loc": "TaskUs | Giza, Al Jizah, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/english-sales-customer-support-at-taskus-4485530869",
-"info": "",
-"req": "Yrs: not stated | Lang: English | Level: Not Applicable",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "Proven experience in a customer service, BPO, or contact center environment is preferred. Strong verbal and written communication skills in English. The client's minimum requirement for the English language is B2. Ability to work independently and as part of a team in a fast-paced environment. Proficiency with desktop applicatio",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4499244539",
-"title": "Key Account Specialist",
-"loc": "Abbott | Cairo, Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/key-account-specialist-at-abbott-4499244539",
-"info": "",
-"req": "Yrs: not stated | Lang: English, Arabic | Level: Not Applicable | Degree: bachelor's; degree in pharmacy, science, business, or a related field",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English, Arabic",
-"langs_req": "English, Arabic",
-"excerpt": ". Qualifications Bachelor's degree in Pharmacy, Science, Business, or a related field. Minimum 3 years of sales, key account management, or trade marketing experience. Experience working with pharmacy chains within the pharmaceutical industry is preferred. Strong commercial acumen and relationship management skills. Ability to a",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "bachelor's; degree in pharmacy, science, business, or a related field",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4478466410",
-"title": "Supply Chain Planner (Egypt)",
-"loc": "iNova Pharmaceuticals | New Cairo, Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/supply-chain-planner-egypt-at-inova-pharmaceuticals-4478466410",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Oracle (eeho)",
-"key": "354600",
-"title": "Oracle Consulting - HCM Fusion Consultant - Contractor for Pharos team",
-"loc": "CAIRO, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354600",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "api",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Oracle (eeho)",
-"key": "354601",
-"title": "Oracle Consulting - HCM Fusion Consultant - Contractor for Pharos team",
-"loc": "CAIRO, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354601",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "api",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Oracle (eeho)",
-"key": "354604",
-"title": "Oracle Consulting - HCM Fusion Consultant - Contractor for Pharos team",
-"loc": "CAIRO, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354604",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "api",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Oracle (eeho)",
-"key": "354607",
-"title": "Oracle Consulting - Cloud SCM FreshGrad (Contractor for Pharos team)",
-"loc": "CAIRO, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354607",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "api",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Oracle (eeho)",
-"key": "354605",
-"title": "Oracle Consulting - Cloud SCM Consultant (Contractor for Pharos team)",
-"loc": "CAIRO, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354605",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "api",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Oracle (eeho)",
-"key": "354606",
-"title": "Oracle Consulting - Cloud SCM Consultant (Contractor for Pharos team)",
-"loc": "CAIRO, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354606",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "api",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Oracle (eeho)",
-"key": "354608",
-"title": "Oracle Consulting - HCM Fusion FreshGrad - Contractor for Pharos team",
-"loc": "CAIRO, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354608",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "api",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Oracle (eeho)",
-"key": "354609",
-"title": "Oracle Consulting - SaaS Consultant (Contractor for Pharos team)",
-"loc": "CAIRO, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354609",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "api",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Oracle (eeho)",
-"key": "354612",
-"title": "Oracle Consulting - SaaS Consultant (Contractor for Pharos team)",
-"loc": "CAIRO, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354612",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "api",
-"deg": "university degree",
+"deg": "bachelor's; degree in supply chain management, industrial or manufacturi",
 "grad": "",
 "entry": false,
 "prio": "-",
@@ -710,12 +162,12 @@
 "health": [
 {
 "source": "Amazon",
-"jobs_read": 78,
+"jobs_read": 77,
 "errors": [],
-"note": "78 Egypt jobs reported",
-"proof": "78 jobs read",
+"note": "77 Egypt jobs reported",
+"proof": "77 jobs read",
 "status": "OK",
-"seconds": 1.4
+"seconds": 1.6
 },
 {
 "source": "Capgemini",
@@ -724,7 +176,7 @@
 "note": "94 jobs reported (kept the junior-style ones)",
 "proof": "17 jobs read",
 "status": "OK",
-"seconds": 2.3
+"seconds": 2.5
 },
 {
 "source": "Orascom",
@@ -733,7 +185,7 @@
 "note": "7 jobs total",
 "proof": "7 jobs read",
 "status": "OK",
-"seconds": 2.2
+"seconds": 1.6
 },
 {
 "source": "Oracle (eeho)",
@@ -742,9 +194,7 @@
 "note": "29 jobs total",
 "proof": "25 jobs read",
 "status": "OK",
-"seconds": 2.2,
-"req_read": 9,
-"req_tried": 9
+"seconds": 2.2
 },
 {
 "source": "Vodafone",
@@ -753,19 +203,16 @@
 "note": "count 34",
 "proof": "34 jobs read",
 "status": "OK",
-"seconds": 6.1
+"seconds": 6.4
 },
 {
 "source": "Microsoft",
-"jobs_read": 0,
-"errors": [
-"429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c",
-"429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c"
-],
-"note": "count 3",
-"proof": "site reports 3 in its list",
-"status": "UNREADABLE",
-"seconds": 365.0
+"jobs_read": 5,
+"errors": [],
+"note": "count 5",
+"proof": "5 jobs read",
+"status": "OK",
+"seconds": 4.1
 },
 {
 "source": "valU",
@@ -783,9 +230,7 @@
 "note": "320 jobs on the board",
 "proof": "320 jobs read",
 "status": "OK",
-"seconds": 1.1,
-"req_read": 1,
-"req_tried": 1
+"seconds": 1.1
 },
 {
 "source": "Careem",
@@ -794,16 +239,16 @@
 "note": "7 jobs on the board",
 "proof": "site reports 7 in its list",
 "status": "OK",
-"seconds": 1.0
+"seconds": 1.1
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "706 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 706 in its list",
+"note": "703 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 703 in its list",
 "status": "OK",
-"seconds": 1.4
+"seconds": 1.6
 },
 {
 "source": "Orascom (careers-page)",
@@ -832,7 +277,7 @@
 "note": "",
 "proof": "",
 "status": "UNREADABLE",
-"seconds": 0.0
+"seconds": 0.1
 },
 {
 "source": "Infomineo",
@@ -850,7 +295,7 @@
 "note": "applytojob list 5 jobs",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.4
 },
 {
 "source": "Himalayas: product entry",
@@ -859,7 +304,7 @@
 "note": "himalayas: 20 listed of 23, kept 10",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.3
 },
 {
 "source": "Himalayas: analyst entry",
@@ -868,16 +313,16 @@
 "note": "himalayas: 20 listed of 25, kept 10",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.3
+"seconds": 2.2
 },
 {
 "source": "Himalayas: ai entry",
 "jobs_read": 1,
 "errors": [],
-"note": "himalayas: 20 listed of 132, kept 1",
+"note": "himalayas: 20 listed of 130, kept 1",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.3
 },
 {
 "source": "Himalayas: operations entry",
@@ -886,16 +331,16 @@
 "note": "himalayas: 20 listed of 37, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.3
 },
 {
 "source": "We Work Remotely: product",
 "jobs_read": 6,
 "errors": [],
-"note": "wwr: 202 listed, kept 6",
+"note": "wwr: 205 listed, kept 6",
 "proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.2
+"seconds": 1.8
 },
 {
 "source": "Remotive: product and business",
@@ -904,7 +349,7 @@
 "note": "remotive: 13 listed, kept 0",
 "proof": "site reports 13 in its list",
 "status": "OK",
-"seconds": 2.1
+"seconds": 2.3
 },
 {
 "source": "Jobicy: anywhere and EMEA",
@@ -913,7 +358,7 @@
 "note": "jobicy: 21 listed, kept 1; jobicy: 100 listed, kept 0",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.5
+"seconds": 3.0
 },
 {
 "source": "RemoteOK",
@@ -928,10 +373,10 @@
 "source": "Working Nomads",
 "jobs_read": 0,
 "errors": [],
-"note": "workingnomads: 43 listed, kept 0",
-"proof": "site reports 43 in its list",
+"note": "workingnomads: 42 listed, kept 0",
+"proof": "site reports 42 in its list",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "e& (Etisalat Misr)",
@@ -940,7 +385,7 @@
 "note": "25 taleo rows",
 "proof": "125 jobs read",
 "status": "OK",
-"seconds": 24.7
+"seconds": 24.9
 },
 {
 "source": "PwC ETIC",
@@ -949,7 +394,7 @@
 "note": "workday cards",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 19.8
+"seconds": 19.9
 },
 {
 "source": "Valeo",
@@ -962,14 +407,12 @@
 },
 {
 "source": "SAP",
-"jobs_read": 0,
-"errors": [
-"TimeoutError('Page.goto: Timeout 50000ms exceeded.\\nCall log:\\n  - navigating to \"https://careers.sa on https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=ref"
-],
-"note": "",
-"proof": "",
-"status": "UNREADABLE",
-"seconds": 50.1
+"jobs_read": 2,
+"errors": [],
+"note": "2 rows",
+"proof": "2 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 11.6
 },
 {
 "source": "P&G",
@@ -978,7 +421,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.6
+"seconds": 10.8
 },
 {
 "source": "Talabat",
@@ -987,18 +430,16 @@
 "note": "21 tiles on the page",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.9
+"seconds": 10.0
 },
 {
 "source": "Canonical (page check)",
-"jobs_read": 0,
-"errors": [
-"TimeoutError('Page.goto: Timeout 50000ms exceeded.\\nCall log:\\n  - navigating to \"https://canonical. on https://canonical.com/careers/all"
-],
-"note": "",
-"proof": "",
-"status": "UNREADABLE",
-"seconds": 50.1
+"jobs_read": 319,
+"errors": [],
+"note": "319 titles on the page",
+"proof": "319 jobs read",
+"status": "OK",
+"seconds": 11.8
 },
 {
 "source": "IBM",
@@ -1007,7 +448,7 @@
 "note": "ibm list loaded",
 "proof": "15 jobs read",
 "status": "OK",
-"seconds": 10.4
+"seconds": 10.5
 },
 {
 "source": "Mastercard",
@@ -1016,7 +457,7 @@
 "note": "mastercard cards",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.1
+"seconds": 11.1
 },
 {
 "source": "Unilever Egypt",
@@ -1025,7 +466,7 @@
 "note": "unilever cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4
+"seconds": 10.2
 },
 {
 "source": "Accenture",
@@ -1034,7 +475,7 @@
 "note": "accenture cards (4 own links)",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.5
+"seconds": 11.2
 },
 {
 "source": "Google",
@@ -1043,7 +484,7 @@
 "note": "0 jobs matched",
 "proof": "page says 0 jobs",
 "status": "OK",
-"seconds": 9.7
+"seconds": 9.8
 },
 {
 "source": "Noon",
@@ -1052,7 +493,7 @@
 "note": "noon cards",
 "proof": "28 jobs read",
 "status": "OK",
-"seconds": 29.7
+"seconds": 30.2
 },
 {
 "source": "Vezeeta",
@@ -1061,7 +502,7 @@
 "note": "vezeeta rows",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.1
+"seconds": 10.9
 },
 {
 "source": "MNT-Halan",
@@ -1070,7 +511,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 10.1
+"seconds": 10.2
 },
 {
 "source": "Fawry",
@@ -1079,7 +520,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.0
+"seconds": 11.7
 },
 {
 "source": "Vertextech",
@@ -1088,7 +529,7 @@
 "note": "vertextech cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 9.4
+"seconds": 9.7
 },
 {
 "source": "Rabbit",
@@ -1097,7 +538,7 @@
 "note": "rabbit rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.7
+"seconds": 10.6
 },
 {
 "source": "Luciq",
@@ -1106,7 +547,7 @@
 "note": "luciq lines (3 with their own link)",
 "proof": "7 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.7
+"seconds": 9.8
 },
 {
 "source": "PayTabs",
@@ -1115,7 +556,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 14.7
+"seconds": 12.2
 },
 {
 "source": "Buckhill",
@@ -1128,12 +569,12 @@
 },
 {
 "source": "LinkedIn: product entry week",
-"jobs_read": 46,
+"jobs_read": 47,
 "errors": [],
 "note": "sign-up page for Alexandria, Egypt; guest list, 40 jobs",
-"proof": "46 jobs read",
+"proof": "47 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 63.3
+"seconds": 138.3
 },
 {
 "source": "LinkedIn: product owner week",
@@ -1142,16 +583,16 @@
 "note": "guest list, 40 jobs; title: Product Owner Jobs in Alexandria | LinkedIn",
 "proof": "48 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 455.0
+"seconds": 154.0
 },
 {
 "source": "LinkedIn: product manager week",
-"jobs_read": 66,
+"jobs_read": 46,
 "errors": [],
-"note": "guest list, 40 jobs; title: Product Manager Jobs in Alexandria | LinkedIn; title: Product Manager Jobs in Giza (73 Open Roles) | Lin",
-"proof": "66 jobs read",
+"note": "guest list, 40 jobs; title: Product Manager Jobs in Alexandria | LinkedIn",
+"proof": "46 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 478.0
+"seconds": 109.0
 },
 {
 "source": "LinkedIn: business analyst week",
@@ -1160,16 +601,16 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 89.1
+"seconds": 209.1
 },
 {
 "source": "LinkedIn: ba erp entry week",
-"jobs_read": 30,
+"jobs_read": 40,
 "errors": [],
-"note": "guest list, 30 jobs",
-"proof": "30 jobs read",
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 116.9
+"seconds": 163.9
 },
 {
 "source": "LinkedIn: associate product manager week",
@@ -1178,7 +619,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 133.9
+"seconds": 88.9
 },
 {
 "source": "LinkedIn: product analyst week",
@@ -1187,16 +628,16 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 149.0
+"seconds": 179.0
 },
 {
 "source": "LinkedIn: junior product owner week",
-"jobs_read": 30,
+"jobs_read": 37,
 "errors": [],
-"note": "guest list, 30 jobs",
-"proof": "30 jobs read",
+"note": "guest list, 37 jobs",
+"proof": "37 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 207.2
+"seconds": 178.9
 },
 {
 "source": "LinkedIn: odoo erp week",
@@ -1205,7 +646,7 @@
 "note": "guest list, 39 jobs",
 "proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 133.8
+"seconds": 239.1
 },
 {
 "source": "LinkedIn: graduate program week",
@@ -1214,7 +655,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 119.2
+"seconds": 104.0
 },
 {
 "source": "LinkedIn: ai entry week",
@@ -1223,7 +664,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 194.1
+"seconds": 239.0
 },
 {
 "source": "LinkedIn: implementation consultant week",
@@ -1232,25 +673,25 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 58.7
+"seconds": 119.1
 },
 {
 "source": "LinkedIn: customer success week",
-"jobs_read": 60,
+"jobs_read": 39,
 "errors": [],
-"note": "title: Customer Success Jobs in Egypt (506 Open Roles) | ",
-"proof": "60 jobs read",
+"note": "guest list, 39 jobs",
+"proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 112.0
+"seconds": 74.0
 },
 {
 "source": "LinkedIn: business operations analyst week",
-"jobs_read": 59,
+"jobs_read": 40,
 "errors": [],
-"note": "title: Business Operations Analyst Jobs in Egypt (332 Ope",
-"proof": "59 jobs read",
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 112.1
+"seconds": 118.8
 },
 {
 "source": "Deloitte",
@@ -1259,7 +700,7 @@
 "note": "deloitte cards",
 "proof": "39 jobs read",
 "status": "OK",
-"seconds": 88.0
+"seconds": 88.4
 },
 {
 "source": "Deloitte",
@@ -1268,20 +709,16 @@
 "note": "deloitte cards",
 "proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 98.1
+"seconds": 99.0
 },
 {
 "source": "Nestle",
-"jobs_read": 0,
-"errors": [
-"TimeoutError('Page.goto: Timeout 50000ms exceeded.\\nCall log:\\n  - navigating to \"https://jobdetails on https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColu",
-"TimeoutError('Page.goto: Timeout 50000ms exceeded.\\nCall log:\\n  - navigating to \"https://jobdetails on https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColu",
-"Error('Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://jobdetails.nestle.com/search/?q=&location on https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColu"
-],
-"note": "",
-"proof": "",
-"status": "UNREADABLE",
-"seconds": 185.2
+"jobs_read": 21,
+"errors": [],
+"note": "10 rows; 1 rows",
+"proof": "21 jobs read",
+"status": "OK",
+"seconds": 41.0
 },
 {
 "source": "Orange Business",
@@ -1290,7 +727,7 @@
 "note": "orange cards",
 "proof": "68 jobs read",
 "status": "OK",
-"seconds": 79.4
+"seconds": 80.8
 },
 {
 "source": "Odoo",
@@ -1299,7 +736,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 59.8
+"seconds": 60.4
 }
 ]
 }
