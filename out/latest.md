@@ -1,35 +1,37 @@
-# Scan output 2026-12-19 15:11 UTC (normal)
+# Scan output 2026-12-19 19:18 UTC (normal)
 
-New jobs after the cheap rules: 7. Dropped by the rules (listed in dropped.txt): 6. Sources read: 64. Problems: 3.
+New jobs after the cheap rules: 8. Dropped by the rules (listed in dropped.txt): 1. Sources read: 64. Problems: 2.
 
 ## Sources with problems (say so in the report)
 
 - Sarmad: SUSPICIOUS (fewer jobs than usual)  workable feed 0 jobs
 - Octopus by RTG: UNREADABLE 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true 
-- SAP: UNVERIFIED (0 jobs and nothing on the page confirms the list was read)  0 rows
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| Himalayas | Arabic (Egypt) / Legal Subject Matter Expert (SME) - AI Evaluator | Remote (Egypt eligible) | 2026-12-19 | - not a target role | Yrs: 0-6 yrs / Lang: Arabic, Chinese, English / Degree: master | https://himalayas.app/companies/volga-partners/jobs/arabic-egypt-legal-subject-matter-expert-sme-ai-evaluator |
-| LinkedIn | Product Manager - Enterprise Applications | 2P Perfect Presentation / Giza, Al Jizah, Egypt | 2026-12-19 | X needs 3+ years | Yrs: 3-5 yrs / Lang: English, Arabic / Level: Mid-Senior level / Degree: bachelor's; degree in information systems, computer science, business or | https://eg.linkedin.com/jobs/view/product-manager-%E2%80%93-enterprise-applications-at-2p-perfect-presentation-4502588502 |
-| LinkedIn | Customer Support Specialist | Levntura / New Cairo, Cairo, Egypt | 2026-12-19 | - not a target role | Yrs: 1-3 yrs / Lang: English, Arabic / Degree: bachelor's | https://eg.linkedin.com/jobs/view/customer-support-specialist-at-levntura-4504342359 |
-| Nestle | Human Resources Manager | Hereford, TX, US, 79045 | 2026-12-19 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Hereford-Human-Resources-Manager-TX-79045/1459349233/ |
-| Nestle | Vendeur CDD (H/F) | Lyon, FR | 2026-12-19 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Lyon-Vendeur-CDD-%28HF%29/1459356033/ |
-| Nestle | Training Manager | St. Louis, MO, US, 63164 | 2026-12-19 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/St_-Louis-Training-Manager-MO-63164/1459440333/ |
-| Nestle | Production Operator - 12h Shifts (2-2-3) | Anderson, IN, US, 46011 | 2026-12-19 | - not a target role | Yrs: not stated / Degree: diploma | https://jobdetails.nestle.com/job/Anderson-Production-Operator-12h-Shifts-%282-2-3%29-IN-46011/1459428933/ |
+| LinkedIn | Financial Analyst | Premier Services and Recruitment / Cairo, Egypt | 2026-12-14 | X needs 4+ years | Yrs: 4-6 yrs / Lang: English, Arabic / Degree: bachelor's; degree in accounting, finance, or a related field | https://eg.linkedin.com/jobs/view/financial-analyst-at-premier-services-and-recruitment-4501971383 |
+| LinkedIn | Accounting Manager - Retail | Talaat Moustafa Group / Giza, Al Jizah, Egypt | 2026-12-16 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accounting-manager-retail-at-talaat-moustafa-group-4503099552 |
+| LinkedIn | Oracle Consulting - HCM Fusion Consultant - Contractor for Pharos team | Oracle / Egypt | 2026-12-19 | - not a target role | Yrs: 4-5 yrs (preferred), 2+ yrs / Degree: university degree | https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-hcm-fusion-consultant-contractor-for-pharos-team-at-oracle-4502584201 |
+| LinkedIn | Oracle Consulting - Cloud SCM Consultant (Contractor for Pharos team) | Oracle / Egypt | 2026-12-19 | - not a target role | Yrs: 4-5 yrs (preferred), 2+ yrs / Level: Mid-Senior level / Degree: university degree | https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-scm-consultant-contractor-for-pharos-team-at-oracle-4502578342 |
+| LinkedIn | AI Engineer | Nafham - نفهم / Cairo, Egypt | 2026-12-19 | - not a target role | Yrs: not stated / Level: Entry level / Degree: bachelor's; degree in computer science, software engineering, or a relat | https://eg.linkedin.com/jobs/view/ai-engineer-at-nafham-%D9%86%D9%81%D9%87%D9%85-4502803021 |
+| LinkedIn | Junior Technical Office Engineer | EnergyX - Egypt / Egypt | 2026-12-19 | - not a target role | Yrs: entry level / Level: Entry level / Degree: bachelor's; degree in electrical engineering | https://eg.linkedin.com/jobs/view/junior-technical-office-engineer-at-energyx-egypt-4502590764 |
+| LinkedIn | Sales Account Manager | Ritual Coffee Company / Cairo, Egypt | 2026-12-19 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/sales-account-manager-at-ritual-coffee-company-4502598156 |
+| LinkedIn | Planning Specialist | Saveto Group / 10th of Ramadan, Sharkia, Egypt | 2026-12-19 | - not a target role | Yrs: not stated / Level: Mid-Senior level / Degree: bachelor; degree in industrial engineering, business, supply chain, or | https://eg.linkedin.com/jobs/view/planning-specialist-at-saveto-group-4504364849 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- Himalayas | Arabic (Egypt) / Legal Subject Matter Expert (SME) - AI Eval: completed relevant education and/or obtained relevant professional work experience in the country associated with their language, and must be able to evaluate and draft legal content at an advanced, primary level in that language. This is not a traditional legal practice, attorney, or compliance position. Instead, you will apply
-- LinkedIn | Product Manager - Enterprise Applications: , user journeys, or a definition of done. This role closes that gap: you will be the single owner of what we build and why, while engineering continues to own how. You will bring structure first—a clear inventory, a roadmap, a backlog people trust, and a repeatable discovery-to-delivery process—and then keep the products moving 
-- LinkedIn | Customer Support Specialist: 1–3 years of experience in customer support, customer service or customer success (call center, e-commerce, telecom, banking, travel or education) Strong spoken and written English; native Arabic High attention to detail; you notice when a name, date or document doesn't match Experience with a CRM or ticketing system (e.g., Zend
-- Nestle | Production Operator - 12h Shifts (2-2-3): : Manage packaging materials, including repackaging and returning unused items to the warehouse. Supply and operate packaging equipment (case packer, shrink wrapper, palletizer, stretch wrapper, labelers). Perform cleaning, servicing, and preventative maintenance on packaging equipment. Execute efficient changeovers an
+- LinkedIn | Financial Analyst: . Utilize ERP systems to ensure accurate financial reporting and improve accounting processes. Job Requirements Bachelor's degree in Accounting, Finance, or a related field. 4–6 years of relevant experience in finance, accounting, and financial analysis. Strong practical experience in financial accounting, closing, consolidation
+- LinkedIn | Oracle Consulting - HCM Fusion Consultant - Contractor for P: , define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer’s needs Work with offshore and/or local team to configure the solution Support business
+- LinkedIn | Oracle Consulting - Cloud SCM Consultant (Contractor for Pha: , define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer’s needs Work with offshore and/or local team to configure the solution Support business
+- LinkedIn | AI Engineer: Bachelor's degree in Computer Science, Software Engineering, or a related field. Strong programming and development skills. Experience in website development and maintenance. Good knowledge of frontend and backend development. Knowledge of AI tools, LLMs, and AI integrations. Strong problem-solving and troubleshooting skills. Ab
+- LinkedIn | Junior Technical Office Engineer: , and assist with equipment selection. Support AutoCAD drawing updates, site surveys, and testing or commissioning when needed. What we're looking for Bachelor's degree in Electrical Engineering. Fresh graduates are welcome. Ability to read basic electrical drawings and single-line diagrams, with working knowledge of AutoCAD and
+- LinkedIn | Planning Specialist: Candidates should possess strong Analytical Skills, including data interpretation, forecasting, and problem-solving. Candidates should possess solid Planning abilities, such as production planning, demand planning, and scheduling. Candidates should possess effective Communication skills for collaboration with cross-functional te
 
 ## Requirements read rate
 
-Requirements were read for 4 of 4 jobs opened (100 percent).
+Requirements were read for 6 of 6 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -51,11 +53,11 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Octopus by RTG | UNREADABLE | 0 | - | 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true |
 | Infomineo | OK | 10 | - | workable feed 10 jobs |
 | Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
-| Himalayas: product entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 21, kept 10 |
+| Himalayas: product entry | OK (has jobs now) | 11 | - | himalayas: 20 listed of 21, kept 10; himalayas: 20 listed of 20, kept 10 |
 | Himalayas: analyst entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 25, kept 10 |
-| Himalayas: ai entry | OK (has jobs now) | 2 | - | himalayas: 20 listed of 127, kept 2 |
-| Himalayas: operations entry | OK (has jobs now) | 9 | - | himalayas: 20 listed of 37, kept 9 |
-| We Work Remotely: product | OK (has jobs now) | 3 | - | wwr: 196 listed, kept 3 |
+| Himalayas: ai entry | OK (has jobs now) | 2 | - | himalayas: 20 listed of 127, kept 2; himalayas: 20 listed of 123, kept 2 |
+| Himalayas: operations entry | OK (has jobs now) | 9 | - | himalayas: 20 listed of 37, kept 9; himalayas: 20 listed of 36, kept 8 |
+| We Work Remotely: product | OK (has jobs now) | 3 | - | wwr: 194 listed, kept 3 |
 | Remotive: product and business | OK | 0 | - | remotive: 13 listed, kept 0 |
 | Jobicy: anywhere and EMEA | OK (has jobs now) | 1 | - | jobicy: 26 listed, kept 1; jobicy: 100 listed, kept 0 |
 | RemoteOK | OK | 0 | - | remoteok: 99 listed, kept 0 |
@@ -63,7 +65,7 @@ Sources where fewer than half were readable (requirements not verified, open the
 | e& (Etisalat Misr) | OK | 125 | - | 25 taleo rows |
 | PwC ETIC | OK | 11 | - | workday cards |
 | Valeo | OK | 17 | - | workday cards |
-| SAP | UNVERIFIED (0 jobs and nothing on the page confirms the list was read) | 0 | - | 0 rows |
+| SAP | OK (has jobs now) | 2 | - | 2 rows |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 4 | - | 21 tiles on the page |
 | Canonical (page check) | OK | 319 | - | 319 titles on the page |
@@ -85,19 +87,19 @@ Sources where fewer than half were readable (requirements not verified, open the
 | LinkedIn: product owner week | OK (has jobs now) | 48 | - | guest list, 40 jobs; title: Product Owner Jobs in Alexandria / LinkedIn |
 | LinkedIn: product manager week | OK (has jobs now) | 46 | - | guest list, 40 jobs; title: Product Manager Jobs in Alexandria / LinkedIn |
 | LinkedIn: business analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: ba erp entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: ba erp entry week | OK (has jobs now) | 60 | - | title: Business Analyst OR Odoo OR Erp OR Functional Cons |
 | LinkedIn: associate product manager week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: product analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: junior product owner week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
-| LinkedIn: odoo erp week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
+| LinkedIn: junior product owner week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: odoo erp week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: graduate program week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: implementation consultant week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: customer success week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: business operations analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| Deloitte | OK | 39 | - | deloitte cards |
+| Deloitte | OK | 38 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 43 | - | deloitte cards |
-| Nestle | OK | 21 | 1 of 1 | 10 rows; 1 rows |
+| Nestle | OK | 21 | - | 10 rows; 1 rows |
 | Orange Business | OK | 68 | - | orange cards |
 | Odoo | OK (has jobs now) | 10 | - | odoo cards (Egypt or remote or EMEA only) |
 
