@@ -1,117 +1,40 @@
 {
-"run": "2026-12-19 04:24 UTC",
+"run": "2026-12-19 10:01 UTC",
 "mode": "normal",
 "new": [
 {
-"src": "Himalayas",
-"key": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
-"title": "NetSuite Functional Consultant",
-"loc": "Remote (Egypt eligible)",
-"posted": "2026-12-18",
-"posted_text": "1797630063",
-"url": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
-"info": "OWOW | Mid-level/Entry-level",
-"req": "Yrs: not stated",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
+"src": "LinkedIn",
+"key": "4503290608",
+"title": "AI Evaluator - Musicologists, Music Theorists, Research (3-7 Yrs) | Middle East",
+"loc": "Volga Partners | Egypt",
+"posted": "2026-12-16",
+"posted_text": "2026-12-16",
+"url": "https://eg.linkedin.com/jobs/view/ai-evaluator-musicologists-music-theorists-research-3-7-yrs-middle-east-at-volga-partners-4503290608",
+"info": "",
+"req": "Yrs: 3-7 yrs",
+"yrs": "3-7 yrs",
+"yrs_min": 3,
+"yrs_hi": 7,
 "langs": "",
 "langs_req": "",
-"excerpt": "workshops with client finance teams Configure the general ledger, chart of accounts, AP and AR Design and support period close and consolidation, including multi-subsidiary and intercompany setups Set up and support revenue recognition Migrate finance data, test, train users and support go-live Work with technical consultants on",
+"excerpt": ", and experience. Middle East & Other Eligible Countries: $23-$25 USD/per hour Project Details & Availability Location: Fully Remote Engagement Type: Freelance / Independent Contractor Anticipated Start Date: Within the next 5-7 business days Project Duration: TBD - Based on task availability and project demand Estimated Weekly ",
 "req_status": "ok",
-"req_via": "list feed",
+"req_via": "page",
 "deg": "",
 "grad": "",
 "entry": false,
-"prio": "2",
-"fit_draft": "B",
-"fit_why": "no years stated in the posting"
-},
-{
-"src": "LinkedIn",
-"key": "4502567949",
-"title": "Oracle Consulting - SaaS Consultant (Contractor for Pharos team)",
-"loc": "Oracle | Cairo, Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-saas-consultant-contractor-for-pharos-team-at-oracle-4502567949",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Level: Mid-Senior level | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "university degree",
-"grad": "",
-"entry": false,
 "prio": "-",
 "fit_draft": "-",
 "fit_why": "not a target role"
 },
 {
 "src": "LinkedIn",
-"key": "4502574467",
-"title": "Oracle Consulting - SaaS Consultant (Contractor for Pharos team)",
-"loc": "Oracle | Cairo, Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-saas-consultant-contractor-for-pharos-team-at-oracle-4502574467",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Level: Mid-Senior level | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4502586025",
+"key": "4502573639",
 "title": "Oracle Consulting - HCM Fusion Consultant - Contractor for Pharos team",
 "loc": "Oracle | Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-hcm-fusion-consultant-contractor-for-pharos-team-at-oracle-4502586025",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "page",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4502572695",
-"title": "Oracle Consulting - Cloud SCM FreshGrad (Contractor for Pharos team)",
-"loc": "Oracle | Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-scm-freshgrad-contractor-for-pharos-team-at-oracle-4502572695",
+"posted": "2026-12-19",
+"posted_text": "2026-12-19",
+"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-hcm-fusion-consultant-contractor-for-pharos-team-at-oracle-4502573639",
 "info": "",
 "req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Level: Mid-Senior level | Degree: university degree",
 "yrs": "4-5 yrs (preferred), 2+ yrs",
@@ -132,37 +55,12 @@
 },
 {
 "src": "LinkedIn",
-"key": "4502585063",
-"title": "Oracle Consulting - Cloud SCM FreshGrad (Contractor for Pharos team)",
-"loc": "Oracle | Cairo, Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-scm-freshgrad-contractor-for-pharos-team-at-oracle-4502585063",
-"info": "",
-"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Degree: university degree",
-"yrs": "4-5 yrs (preferred), 2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "",
-"langs_req": "",
-"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
-"req_status": "ok",
-"req_via": "page",
-"deg": "university degree",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4501954551",
-"title": "ERPNext Administrator: On-site, New Cairo (6-month contract)",
-"loc": "OnTime Solutions | Qesm 1st New Cairo, Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/erpnext-administrator-on-site-new-cairo-6-month-contract-at-ontime-solutions-4501954551",
+"key": "4504340299",
+"title": "Brand Manager",
+"loc": "RAW Healthcare | Cairo, Cairo, Egypt",
+"posted": "2026-12-19",
+"posted_text": "2026-12-19",
+"url": "https://eg.linkedin.com/jobs/view/brand-manager-at-raw-healthcare-4504340299",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -179,26 +77,240 @@
 },
 {
 "src": "LinkedIn",
-"key": "4502155797",
-"title": "Regional Marketing Specialist",
-"loc": "QHSSE PLATFORM | Cairo, Egypt",
-"posted": "2026-12-18",
-"posted_text": "2026-12-18",
-"url": "https://eg.linkedin.com/jobs/view/regional-marketing-specialist-at-qhsse-platform-4502155797",
+"key": "4502572693",
+"title": "Oracle Consulting - HCM Fusion FreshGrad - Contractor for Pharos team",
+"loc": "Oracle | Cairo, Cairo, Egypt",
+"posted": "2026-12-19",
+"posted_text": "2026-12-19",
+"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-hcm-fusion-freshgrad-contractor-for-pharos-team-at-oracle-4502572693",
 "info": "",
-"req": "Yrs: entry level | Lang: English | Level: Entry level",
+"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Level: Mid-Senior level | Degree: university degree",
+"yrs": "4-5 yrs (preferred), 2+ yrs",
+"yrs_min": 2,
+"yrs_hi": 2,
+"langs": "",
+"langs_req": "",
+"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "university degree",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4502564941",
+"title": "Oracle Consulting - HCM Fusion FreshGrad - Contractor for Pharos team",
+"loc": "Oracle | Egypt",
+"posted": "2026-12-19",
+"posted_text": "2026-12-19",
+"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-hcm-fusion-freshgrad-contractor-for-pharos-team-at-oracle-4502564941",
+"info": "",
+"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Level: Mid-Senior level | Degree: university degree",
+"yrs": "4-5 yrs (preferred), 2+ yrs",
+"yrs_min": 2,
+"yrs_hi": 2,
+"langs": "",
+"langs_req": "",
+"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "university degree",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4504326867",
+"title": "Sales Account Manager (SaaS Software)",
+"loc": "Bexel Inspection Software | Cairo, Egypt",
+"posted": "2026-12-19",
+"posted_text": "2026-12-19",
+"url": "https://eg.linkedin.com/jobs/view/sales-account-manager-saas-software-at-bexel-inspection-software-4504326867",
+"info": "",
+"req": "not read (title not in the target areas)",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "\u2022 Social media or digital marketing experience through work, training or a practical project. \u2022 Good spoken and written English. \u2022 Based in Greater Cairo and able to commute to our office at Rayhana Plaza Business Complex, Zahraa El Maadi. \u2022 Available for full-time hybrid work, including office attendance. \u2022 Willingness to learn",
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1459378633",
+"title": "Human Resources Generalist (onsite)",
+"loc": "Sudbury, MA, US, 01776",
+"posted": "2026-12-19",
+"posted_text": "Dec 19, 2026",
+"url": "https://jobdetails.nestle.com/job/Sudbury-Human-Resources-Generalist-%28onsite%29-MA-01776/1459378633/",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1459445733",
+"title": "Associate Technician Trainee, Animal Care",
+"loc": "St. Joseph, MO, US, 64503",
+"posted": "2026-12-19",
+"posted_text": "Dec 19, 2026",
+"url": "https://jobdetails.nestle.com/job/St_-Joseph-Associate-Technician-Trainee%2C-Animal-Care-MO-64503/1459445733/",
+"info": "",
+"req": "Yrs: not stated | Degree: diploma; bachelors; degree in animal science/zoology or related field is preferr",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "High School Diploma (or GED) 2+ years of professional animal handling/husbandry and/or regular care of animals Other Bachelors degree in Animal Science/Zoology or related field is preferred Must be willing to have regular, hands-on interaction with cats and dogs Salary: $44,272.80 to $58,473.00 per year Bonus Eligibility: Yes Th",
 "req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Entry level",
-"deg": "",
+"req_via": "page",
+"deg": "diploma; bachelors; degree in animal science/zoology or related field is preferr",
 "grad": "",
-"entry": true,
+"entry": false,
+"prio": "3",
+"fit_draft": "X",
+"fit_why": "location is St. Joseph, MO, US, 64503 (not Egypt or remote)"
+},
+{
+"src": "Nestle",
+"key": "1459435833",
+"title": "Maintenance Supervisor",
+"loc": "Hereford, TX, US, 79045",
+"posted": "2026-12-19",
+"posted_text": "Dec 19, 2026",
+"url": "https://jobdetails.nestle.com/job/Hereford-Maintenance-Supervisor-TX-79045/1459435833/",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1459440933",
+"title": "Product Safety Quality Technician",
+"loc": "Eden, NC, US, 27288",
+"posted": "2026-12-19",
+"posted_text": "Dec 19, 2026",
+"url": "https://jobdetails.nestle.com/job/Eden-Product-Safety-Quality-Technician-NC-27288/1459440933/",
+"info": "",
+"req": "Yrs: 1+ yrs | Degree: master; diploma",
+"yrs": "1+ yrs",
+"yrs_min": 1,
+"yrs_hi": 1,
+"langs": "",
+"langs_req": "",
+"excerpt": "High School Diploma or GED equivalent. 1+ years of quality assurance or related experience in a manufacturing, production, warehouse, military, or related environment. Other Strong digital aptitude with the ability to learn and navigate computer systems, Microsoft Office applications, and electronic documentation tools. Basic kn",
+"req_status": "ok",
+"req_via": "page",
+"deg": "master; diploma",
+"grad": "",
+"entry": false,
+"prio": "1",
+"fit_draft": "X",
+"fit_why": "location is Eden, NC, US, 27288 (not Egypt or remote)"
+},
+{
+"src": "Nestle",
+"key": "1459362133",
+"title": "Controls Technical Specialist I (Industrial Automation)",
+"loc": "Edmond, OK, US, 73013-3409",
+"posted": "2026-12-19",
+"posted_text": "Dec 19, 2026",
+"url": "https://jobdetails.nestle.com/job/Edmond-Controls-Technical-Specialist-I-%28Industrial-Automation%29-OK-73013-3409/1459362133/",
+"info": "",
+"req": "Yrs: 3+ yrs, 1+ yrs | Degree: diploma; degree in a technical discipline and",
+"yrs": "3+ yrs, 1+ yrs",
+"yrs_min": 1,
+"yrs_hi": 1,
+"langs": "",
+"langs_req": "",
+"excerpt": "High School Diploma or GED equivalent AND 3+ years of applicable experience in PLC software and hardware troubleshooting and/or HMI systems in controls, automation, electrical, or industrial maintenance environments OR Associate\u2019s Degree in a technical discipline AND 1+ years of applicable experience in PLC software and hardware",
+"req_status": "ok",
+"req_via": "page",
+"deg": "diploma; degree in a technical discipline and",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1459459933",
+"title": "Facility Quality Manager",
+"loc": "Allentown, PA, US, 18104",
+"posted": "2026-12-19",
+"posted_text": "Dec 19, 2026",
+"url": "https://jobdetails.nestle.com/job/Allentown-Facility-Quality-Manager-PA-18104/1459459933/",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1459447333",
+"title": "Electrical & Automation Engineer",
+"loc": "Medford, WI, US, 54451",
+"posted": "2026-12-19",
+"posted_text": "Dec 19, 2026",
+"url": "https://jobdetails.nestle.com/job/Medford-Electrical-&-Automation-Engineer-WI-54451/1459447333/",
+"info": "",
+"req": "Yrs: 3+ yrs, 5+ yrs | Degree: bachelor's; degree in electrical engineering or an equivalent field and",
+"yrs": "3+ yrs, 5+ yrs",
+"yrs_min": 3,
+"yrs_hi": 3,
+"langs": "",
+"langs_req": "",
+"excerpt": ", costs, and supporting documentation. Prepare bid specifications and coordinate with vendors. Participate in design reviews and factory acceptance testing. Oversee installations and verify compliance with NFPA, OSHA, and Nestl\u00e9 requirements. Support commissioning and startup of new or modified electrical equipment and processes",
+"req_status": "ok",
+"req_via": "page",
+"deg": "bachelor's; degree in electrical engineering or an equivalent field and",
+"grad": "",
+"entry": false,
 "prio": "-",
 "fit_draft": "-",
 "fit_why": "not a target role"
@@ -212,7 +324,7 @@
 "note": "77 Egypt jobs reported",
 "proof": "77 jobs read",
 "status": "OK",
-"seconds": 1.8
+"seconds": 1.5
 },
 {
 "source": "Capgemini",
@@ -221,7 +333,7 @@
 "note": "94 jobs reported (kept the junior-style ones)",
 "proof": "17 jobs read",
 "status": "OK",
-"seconds": 2.6
+"seconds": 2.3
 },
 {
 "source": "Orascom",
@@ -230,7 +342,7 @@
 "note": "7 jobs total",
 "proof": "7 jobs read",
 "status": "OK",
-"seconds": 1.7
+"seconds": 1.6
 },
 {
 "source": "Oracle (eeho)",
@@ -239,7 +351,7 @@
 "note": "29 jobs total",
 "proof": "25 jobs read",
 "status": "OK",
-"seconds": 2.0
+"seconds": 2.1
 },
 {
 "source": "Vodafone",
@@ -248,7 +360,7 @@
 "note": "count 34",
 "proof": "34 jobs read",
 "status": "OK",
-"seconds": 6.7
+"seconds": 6.2
 },
 {
 "source": "Microsoft",
@@ -257,7 +369,7 @@
 "note": "count 5",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 4.1
+"seconds": 24.6
 },
 {
 "source": "valU",
@@ -266,7 +378,7 @@
 "note": "9 total",
 "proof": "9 jobs read",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.2
 },
 {
 "source": "Canonical",
@@ -275,7 +387,7 @@
 "note": "320 jobs on the board",
 "proof": "320 jobs read",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.1
 },
 {
 "source": "Careem",
@@ -290,10 +402,10 @@
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "702 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 702 in its list",
+"note": "696 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 696 in its list",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.6
 },
 {
 "source": "Orascom (careers-page)",
@@ -322,7 +434,7 @@
 "note": "",
 "proof": "",
 "status": "UNREADABLE",
-"seconds": 0.1
+"seconds": 0.0
 },
 {
 "source": "Infomineo",
@@ -331,7 +443,7 @@
 "note": "workable feed 10 jobs",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Misr Technology Services",
@@ -340,7 +452,7 @@
 "note": "applytojob list 5 jobs",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.2
 },
 {
 "source": "Himalayas: product entry",
@@ -349,25 +461,25 @@
 "note": "himalayas: 20 listed of 21, kept 10",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.5
+"seconds": 2.2
 },
 {
 "source": "Himalayas: analyst entry",
 "jobs_read": 10,
 "errors": [],
-"note": "himalayas: 20 listed of 26, kept 10",
+"note": "himalayas: 20 listed of 25, kept 10",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.4
+"seconds": 2.2
 },
 {
 "source": "Himalayas: ai entry",
 "jobs_read": 1,
 "errors": [],
-"note": "himalayas: 20 listed of 130, kept 1",
+"note": "himalayas: 20 listed of 126, kept 1",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.4
+"seconds": 2.1
 },
 {
 "source": "Himalayas: operations entry",
@@ -376,16 +488,16 @@
 "note": "himalayas: 20 listed of 37, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.1
 },
 {
 "source": "We Work Remotely: product",
-"jobs_read": 6,
+"jobs_read": 3,
 "errors": [],
-"note": "wwr: 204 listed, kept 6",
-"proof": "6 jobs read",
+"note": "wwr: 196 listed, kept 3",
+"proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.1
+"seconds": 1.2
 },
 {
 "source": "Remotive: product and business",
@@ -400,10 +512,10 @@
 "source": "Jobicy: anywhere and EMEA",
 "jobs_read": 1,
 "errors": [],
-"note": "jobicy: 21 listed, kept 1; jobicy: 100 listed, kept 0",
+"note": "jobicy: 26 listed, kept 1; jobicy: 100 listed, kept 0",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.5
+"seconds": 2.3
 },
 {
 "source": "RemoteOK",
@@ -412,16 +524,16 @@
 "note": "remoteok: 99 listed, kept 0",
 "proof": "site reports 99 in its list",
 "status": "OK",
-"seconds": 1.6
+"seconds": 1.4
 },
 {
 "source": "Working Nomads",
 "jobs_read": 0,
 "errors": [],
-"note": "workingnomads: 42 listed, kept 0",
-"proof": "site reports 42 in its list",
+"note": "workingnomads: 39 listed, kept 0",
+"proof": "site reports 39 in its list",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.1
 },
 {
 "source": "e& (Etisalat Misr)",
@@ -437,29 +549,27 @@
 "jobs_read": 0,
 "errors": [],
 "note": "workday cards",
-"proof": "",
+"proof": "page says no jobs",
 "status": "SUSPICIOUS (fewer jobs than usual)",
-"seconds": 19.8
+"seconds": 19.6
 },
 {
 "source": "Valeo",
 "jobs_read": 0,
 "errors": [],
 "note": "workday cards",
-"proof": "page says no jobs",
+"proof": "",
 "status": "SUSPICIOUS (fewer jobs than usual)",
-"seconds": 9.8
+"seconds": 9.6
 },
 {
 "source": "SAP",
-"jobs_read": 0,
-"errors": [
-"TimeoutError('Page.goto: Timeout 50000ms exceeded.\\nCall log:\\n  - navigating to \"https://careers.sa on https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=ref"
-],
-"note": "",
-"proof": "",
-"status": "UNREADABLE",
-"seconds": 50.1
+"jobs_read": 2,
+"errors": [],
+"note": "2 rows",
+"proof": "2 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 11.2
 },
 {
 "source": "P&G",
@@ -468,7 +578,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 11.3
+"seconds": 10.8
 },
 {
 "source": "Talabat",
@@ -477,7 +587,7 @@
 "note": "21 tiles on the page",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 10.1
 },
 {
 "source": "Canonical (page check)",
@@ -486,7 +596,7 @@
 "note": "319 titles on the page",
 "proof": "319 jobs read",
 "status": "OK",
-"seconds": 10.9
+"seconds": 10.4
 },
 {
 "source": "IBM",
@@ -495,7 +605,7 @@
 "note": "ibm list loaded",
 "proof": "15 jobs read",
 "status": "OK",
-"seconds": 10.3
+"seconds": 10.5
 },
 {
 "source": "Mastercard",
@@ -504,7 +614,7 @@
 "note": "mastercard cards",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 10.3
 },
 {
 "source": "Unilever Egypt",
@@ -522,7 +632,7 @@
 "note": "accenture cards (4 own links)",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.9
+"seconds": 10.3
 },
 {
 "source": "Google",
@@ -531,7 +641,7 @@
 "note": "0 jobs matched",
 "proof": "page says 0 jobs",
 "status": "OK",
-"seconds": 9.7
+"seconds": 9.8
 },
 {
 "source": "Noon",
@@ -549,7 +659,7 @@
 "note": "vezeeta rows",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.8
+"seconds": 10.9
 },
 {
 "source": "MNT-Halan",
@@ -558,7 +668,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 10.2
+"seconds": 9.6
 },
 {
 "source": "Fawry",
@@ -567,7 +677,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 11.7
 },
 {
 "source": "Vertextech",
@@ -576,7 +686,7 @@
 "note": "vertextech cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 9.6
+"seconds": 9.5
 },
 {
 "source": "Rabbit",
@@ -585,7 +695,7 @@
 "note": "rabbit rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.9
+"seconds": 10.2
 },
 {
 "source": "Luciq",
@@ -594,7 +704,7 @@
 "note": "luciq lines (3 with their own link)",
 "proof": "7 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.8
+"seconds": 9.7
 },
 {
 "source": "PayTabs",
@@ -603,7 +713,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.3
+"seconds": 12.2
 },
 {
 "source": "Buckhill",
@@ -612,34 +722,34 @@
 "note": "12 departments say No open positions (expected 12)",
 "proof": "site reports 12 in its list",
 "status": "OK (no open positions)",
-"seconds": 10.0
+"seconds": 9.9
 },
 {
 "source": "LinkedIn: product entry week",
 "jobs_read": 47,
 "errors": [],
-"note": "sign-up page for Alexandria, Egypt; guest list, 40 jobs",
+"note": "guest list, 40 jobs; title: Product Manager OR Product Owner OR Product Analys",
 "proof": "47 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 48.4
+"seconds": 63.9
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 50,
+"jobs_read": 48,
 "errors": [],
 "note": "guest list, 40 jobs; title: Product Owner Jobs in Alexandria | LinkedIn",
-"proof": "50 jobs read",
+"proof": "48 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 154.8
+"seconds": 64.3
 },
 {
 "source": "LinkedIn: product manager week",
-"jobs_read": 47,
+"jobs_read": 46,
 "errors": [],
 "note": "guest list, 40 jobs; title: Product Manager Jobs in Alexandria | LinkedIn",
-"proof": "47 jobs read",
+"proof": "46 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 230.0
+"seconds": 49.4
 },
 {
 "source": "LinkedIn: business analyst week",
@@ -648,7 +758,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 74.3
+"seconds": 28.7
 },
 {
 "source": "LinkedIn: ba erp entry week",
@@ -657,7 +767,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.9
+"seconds": 59.0
 },
 {
 "source": "LinkedIn: associate product manager week",
@@ -666,7 +776,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 118.9
+"seconds": 58.8
 },
 {
 "source": "LinkedIn: product analyst week",
@@ -675,7 +785,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 74.0
+"seconds": 13.5
 },
 {
 "source": "LinkedIn: junior product owner week",
@@ -684,16 +794,16 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 103.9
+"seconds": 28.6
 },
 {
 "source": "LinkedIn: odoo erp week",
-"jobs_read": 37,
+"jobs_read": 39,
 "errors": [],
-"note": "guest list, 38 jobs",
-"proof": "37 jobs read",
+"note": "guest list, 39 jobs",
+"proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 58.8
+"seconds": 13.4
 },
 {
 "source": "LinkedIn: graduate program week",
@@ -702,7 +812,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.5
+"seconds": 73.8
 },
 {
 "source": "LinkedIn: ai entry week",
@@ -711,7 +821,7 @@
 "note": "guest list, 40 jobs",
 "proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 73.7
+"seconds": 28.8
 },
 {
 "source": "LinkedIn: implementation consultant week",
@@ -720,7 +830,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 73.9
+"seconds": 58.8
 },
 {
 "source": "LinkedIn: customer success week",
@@ -729,7 +839,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 119.0
+"seconds": 13.2
 },
 {
 "source": "LinkedIn: business operations analyst week",
@@ -738,7 +848,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 179.3
+"seconds": 13.7
 },
 {
 "source": "Deloitte",
@@ -747,7 +857,7 @@
 "note": "deloitte cards",
 "proof": "39 jobs read",
 "status": "OK",
-"seconds": 88.9
+"seconds": 88.0
 },
 {
 "source": "Deloitte",
@@ -756,20 +866,18 @@
 "note": "deloitte cards",
 "proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 98.1
+"seconds": 98.2
 },
 {
 "source": "Nestle",
-"jobs_read": 0,
-"errors": [
-"TimeoutError('Page.goto: Timeout 50000ms exceeded.\\nCall log:\\n  - navigating to \"https://jobdetails on https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColu",
-"TimeoutError('Page.goto: Timeout 50000ms exceeded.\\nCall log:\\n  - navigating to \"https://jobdetails on https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColu",
-"Error('Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://jobdetails.nestle.com/search/?q=&location on https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColu"
-],
-"note": "",
-"proof": "",
-"status": "UNREADABLE",
-"seconds": 182.9
+"jobs_read": 21,
+"errors": [],
+"note": "10 rows; 1 rows",
+"proof": "21 jobs read",
+"status": "OK",
+"seconds": 40.9,
+"req_read": 4,
+"req_tried": 4
 },
 {
 "source": "Orange Business",
@@ -778,7 +886,7 @@
 "note": "orange cards",
 "proof": "68 jobs read",
 "status": "OK",
-"seconds": 78.9
+"seconds": 80.0
 },
 {
 "source": "Odoo",
@@ -787,7 +895,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.1
+"seconds": 60.3
 }
 ]
 }
