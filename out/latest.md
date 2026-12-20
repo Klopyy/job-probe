@@ -1,37 +1,35 @@
-# Scan output 2026-12-19 19:18 UTC (normal)
+# Scan output 2026-12-20 04:20 UTC (normal)
 
-New jobs after the cheap rules: 8. Dropped by the rules (listed in dropped.txt): 1. Sources read: 64. Problems: 2.
+New jobs after the cheap rules: 5. Dropped by the rules (listed in dropped.txt): 3. Sources read: 64. Problems: 4.
 
 ## Sources with problems (say so in the report)
 
 - Sarmad: SUSPICIOUS (fewer jobs than usual)  workable feed 0 jobs
 - Octopus by RTG: UNREADABLE 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true 
+- SAP: UNREADABLE TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to "https://careers.sa on https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=ref 
+- Nestle: UNREADABLE TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to "https://jobdetails on https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColu; TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to "https://jobdetails on https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColu; Error('Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://jobdetails.nestle.com/search/?q=&location on https://jobdetails.nestle.com/search/?q=&locationsearch=Egypt&sortColu 
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Financial Analyst | Premier Services and Recruitment / Cairo, Egypt | 2026-12-14 | X needs 4+ years | Yrs: 4-6 yrs / Lang: English, Arabic / Degree: bachelor's; degree in accounting, finance, or a related field | https://eg.linkedin.com/jobs/view/financial-analyst-at-premier-services-and-recruitment-4501971383 |
-| LinkedIn | Accounting Manager - Retail | Talaat Moustafa Group / Giza, Al Jizah, Egypt | 2026-12-16 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accounting-manager-retail-at-talaat-moustafa-group-4503099552 |
-| LinkedIn | Oracle Consulting - HCM Fusion Consultant - Contractor for Pharos team | Oracle / Egypt | 2026-12-19 | - not a target role | Yrs: 4-5 yrs (preferred), 2+ yrs / Degree: university degree | https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-hcm-fusion-consultant-contractor-for-pharos-team-at-oracle-4502584201 |
-| LinkedIn | Oracle Consulting - Cloud SCM Consultant (Contractor for Pharos team) | Oracle / Egypt | 2026-12-19 | - not a target role | Yrs: 4-5 yrs (preferred), 2+ yrs / Level: Mid-Senior level / Degree: university degree | https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-scm-consultant-contractor-for-pharos-team-at-oracle-4502578342 |
-| LinkedIn | AI Engineer | Nafham - نفهم / Cairo, Egypt | 2026-12-19 | - not a target role | Yrs: not stated / Level: Entry level / Degree: bachelor's; degree in computer science, software engineering, or a relat | https://eg.linkedin.com/jobs/view/ai-engineer-at-nafham-%D9%86%D9%81%D9%87%D9%85-4502803021 |
-| LinkedIn | Junior Technical Office Engineer | EnergyX - Egypt / Egypt | 2026-12-19 | - not a target role | Yrs: entry level / Level: Entry level / Degree: bachelor's; degree in electrical engineering | https://eg.linkedin.com/jobs/view/junior-technical-office-engineer-at-energyx-egypt-4502590764 |
-| LinkedIn | Sales Account Manager | Ritual Coffee Company / Cairo, Egypt | 2026-12-19 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/sales-account-manager-at-ritual-coffee-company-4502598156 |
-| LinkedIn | Planning Specialist | Saveto Group / 10th of Ramadan, Sharkia, Egypt | 2026-12-19 | - not a target role | Yrs: not stated / Level: Mid-Senior level / Degree: bachelor; degree in industrial engineering, business, supply chain, or | https://eg.linkedin.com/jobs/view/planning-specialist-at-saveto-group-4504364849 |
+| Himalayas | Buyer - Product Discovery & Development | Remote (Egypt eligible) | 2026-12-19 | B no years stated in the posting | Yrs: not stated | https://himalayas.app/companies/snackathon-foods/jobs/buyer-product-discovery-development |
+| Himalayas | Product Security Engineer - Junior+ | Remote (Egypt eligible) | 2026-12-19 | A years ok (1+ yrs), role priority 1 | Yrs: 1+ yrs | https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior |
+| Himalayas | CPT-11837 Executive & Operations Virtual Assistant | Remote (Egypt eligible) | 2026-12-20 | - not a target role | Yrs: not stated / Lang: English, English (preferred) / Degree: master | https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant |
+| LinkedIn | Site Central Quality Specialist | Procter & Gamble Egypt / 6th of October, Cairo, Egypt | 2026-12-19 | - not a target role | Yrs: not stated / Lang: English / Level: Not Applicable / Degree: bsc; degree in science or pharmacy with | https://eg.linkedin.com/jobs/view/site-central-quality-specialist-at-procter-gamble-egypt-4504387135 |
+| LinkedIn | Data Analyst | SiiRA / Egypt | 2026-12-20 | B no years stated in the posting | Yrs: not stated / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/data-analyst-at-siira-4504389319 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | Financial Analyst: . Utilize ERP systems to ensure accurate financial reporting and improve accounting processes. Job Requirements Bachelor's degree in Accounting, Finance, or a related field. 4–6 years of relevant experience in finance, accounting, and financial analysis. Strong practical experience in financial accounting, closing, consolidation
-- LinkedIn | Oracle Consulting - HCM Fusion Consultant - Contractor for P: , define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer’s needs Work with offshore and/or local team to configure the solution Support business
-- LinkedIn | Oracle Consulting - Cloud SCM Consultant (Contractor for Pha: , define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer’s needs Work with offshore and/or local team to configure the solution Support business
-- LinkedIn | AI Engineer: Bachelor's degree in Computer Science, Software Engineering, or a related field. Strong programming and development skills. Experience in website development and maintenance. Good knowledge of frontend and backend development. Knowledge of AI tools, LLMs, and AI integrations. Strong problem-solving and troubleshooting skills. Ab
-- LinkedIn | Junior Technical Office Engineer: , and assist with equipment selection. Support AutoCAD drawing updates, site surveys, and testing or commissioning when needed. What we're looking for Bachelor's degree in Electrical Engineering. Fresh graduates are welcome. Ability to read basic electrical drawings and single-line diagrams, with working knowledge of AutoCAD and
-- LinkedIn | Planning Specialist: Candidates should possess strong Analytical Skills, including data interpretation, forecasting, and problem-solving. Candidates should possess solid Planning abilities, such as production planning, demand planning, and scheduling. Candidates should possess effective Communication skills for collaboration with cross-functional te
+- Himalayas | Buyer - Product Discovery & Development: We are looking for a buyer who is naturally curious about products and the people who use them. You enjoy researching products, discovering opportunities and understanding what makes a customer choose one product over another. You instinctively put yourself in the customer’s shoes and ask how the products we bring to market can 
+- Himalayas | Product Security Engineer - Junior+: , and automate Product Security processes using modern technologies, including AI. Challenges that await you Reviewing incoming requests from product teams and determining the appropriate security review path - fast track, standard review, or mandatory security sign-off. Conducting security design and architecture reviews for ne
+- Himalayas | CPT-11837 Executive & Operations Virtual Assistant: for international shipments, such as U.S. import rules Follow up on any overcharges, disputes, or lost packages as required Order Management Support Check the Trello board daily for new incoming orders, review the fraud analysis status, and perform basic checks on Shopify orders (location, address, tags, correct items, and any a
+- LinkedIn | Site Central Quality Specialist: . Balance quality standards with business performance objectives, ensuring efficient and compliant processes. Guarantee right-first-time project implementation, preventing critical or major quality issues. Execute and support both the global P&G quality strategy and local regulatory requirements. Prioritize actions based on busi
+- LinkedIn | Data Analyst: Strong proficiency in SQL, experience with visualization tools (Tableau, Power BI), and comfortable working in an asynchronous, remote environment. We keep candidates updated at every hiring stage through MySiiRA, so registering there is the easiest way to follow your application Show more Show less
 
 ## Requirements read rate
 
-Requirements were read for 6 of 6 jobs opened (100 percent).
+Requirements were read for 5 of 5 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -42,30 +40,30 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Capgemini | OK | 17 | - | 94 jobs reported (kept the junior-style ones) |
 | Orascom | OK | 7 | - | 7 jobs total |
 | Oracle (eeho) | OK | 25 | - | 29 jobs total |
-| Vodafone | OK | 34 | - | count 34 |
-| Microsoft | OK | 5 | - | count 5 |
+| Vodafone | OK | 33 | - | count 33 |
+| Microsoft | OK | 4 | - | count 4 |
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 320 | - | 320 jobs on the board |
 | Careem | OK | 0 | - | 7 jobs on the board |
-| Dell Technologies | OK | 0 | - | 696 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 687 Dell jobs worldwide, 0 in Egypt |
 | Orascom (careers-page) | OK | 11 | - | manatal feed 11 of 11 jobs |
 | Sarmad | SUSPICIOUS (fewer jobs than usual) | 0 | - | workable feed 0 jobs |
 | Octopus by RTG | UNREADABLE | 0 | - | 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true |
 | Infomineo | OK | 10 | - | workable feed 10 jobs |
 | Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
-| Himalayas: product entry | OK (has jobs now) | 11 | - | himalayas: 20 listed of 21, kept 10; himalayas: 20 listed of 20, kept 10 |
-| Himalayas: analyst entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 25, kept 10 |
-| Himalayas: ai entry | OK (has jobs now) | 2 | - | himalayas: 20 listed of 127, kept 2; himalayas: 20 listed of 123, kept 2 |
-| Himalayas: operations entry | OK (has jobs now) | 9 | - | himalayas: 20 listed of 37, kept 9; himalayas: 20 listed of 36, kept 8 |
+| Himalayas: product entry | OK (has jobs now) | 12 | - | himalayas: 20 listed of 20, kept 12 |
+| Himalayas: analyst entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 26, kept 10 |
+| Himalayas: ai entry | OK (has jobs now) | 3 | - | himalayas: 20 listed of 125, kept 3 |
+| Himalayas: operations entry | OK (has jobs now) | 9 | - | himalayas: 20 listed of 36, kept 9 |
 | We Work Remotely: product | OK (has jobs now) | 3 | - | wwr: 194 listed, kept 3 |
 | Remotive: product and business | OK | 0 | - | remotive: 13 listed, kept 0 |
-| Jobicy: anywhere and EMEA | OK (has jobs now) | 1 | - | jobicy: 26 listed, kept 1; jobicy: 100 listed, kept 0 |
+| Jobicy: anywhere and EMEA | OK | 0 | - | jobicy: 13 listed, kept 0; jobicy: 100 listed, kept 0 |
 | RemoteOK | OK | 0 | - | remoteok: 99 listed, kept 0 |
 | Working Nomads | OK | 0 | - | workingnomads: 38 listed, kept 0 |
 | e& (Etisalat Misr) | OK | 125 | - | 25 taleo rows |
 | PwC ETIC | OK | 11 | - | workday cards |
 | Valeo | OK | 17 | - | workday cards |
-| SAP | OK (has jobs now) | 2 | - | 2 rows |
+| SAP | UNREADABLE | 0 | - | TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to "https://careers.sa |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 4 | - | 21 tiles on the page |
 | Canonical (page check) | OK | 319 | - | 319 titles on the page |
@@ -85,21 +83,21 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
 | LinkedIn: product entry week | OK (has jobs now) | 46 | - | sign-up page for Alexandria, Egypt; guest list, 40 jobs |
 | LinkedIn: product owner week | OK (has jobs now) | 48 | - | guest list, 40 jobs; title: Product Owner Jobs in Alexandria / LinkedIn |
-| LinkedIn: product manager week | OK (has jobs now) | 46 | - | guest list, 40 jobs; title: Product Manager Jobs in Alexandria / LinkedIn |
+| LinkedIn: product manager week | OK (has jobs now) | 40 | - | guest list, 40 jobs; title: Product Manager Jobs in Alexandria / LinkedIn; guest list, 30 jobs |
 | LinkedIn: business analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: ba erp entry week | OK (has jobs now) | 60 | - | title: Business Analyst OR Odoo OR Erp OR Functional Cons |
+| LinkedIn: ba erp entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: associate product manager week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: product analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: junior product owner week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: odoo erp week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: graduate program week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: graduate program week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
 | LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: implementation consultant week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: implementation consultant week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
 | LinkedIn: customer success week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: business operations analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| Deloitte | OK | 38 | - | deloitte cards |
+| Deloitte | OK | 39 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 43 | - | deloitte cards |
-| Nestle | OK | 21 | - | 10 rows; 1 rows |
+| Nestle | UNREADABLE | 0 | - | TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to "https://jobdetails |
 | Orange Business | OK | 68 | - | orange cards |
 | Odoo | OK (has jobs now) | 10 | - | odoo cards (Egypt or remote or EMEA only) |
 
