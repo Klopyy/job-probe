@@ -1,9 +1,10 @@
-# Scan output 2026-12-20 10:30 UTC (normal)
+# Scan output 2026-12-20 15:22 UTC (normal)
 
-New jobs after the cheap rules: 21. Dropped by the rules (listed in dropped.txt): 0. Sources read: 64. Problems: 4.
+New jobs after the cheap rules: 16. Dropped by the rules (listed in dropped.txt): 6. Sources read: 64. Problems: 5.
 
 ## Sources with problems (say so in the report)
 
+- Capgemini: UNREADABLE 403 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code; 403 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code 
 - Sarmad: SUSPICIOUS (fewer jobs than usual)  workable feed 0 jobs
 - Octopus by RTG: UNREADABLE 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true 
 - SAP: UNREADABLE TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to "https://careers.sa on https://careers.sap.com/search/?q=&locationsearch=Egypt&sortColumn=ref 
@@ -13,49 +14,38 @@ New jobs after the cheap rules: 21. Dropped by the rules (listed in dropped.txt)
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| IBM | ConsultingPackage Consultant-SAP HANA FIN FIProfessionalGiza, EG | Egypt |  | - not a target role | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150070&source=WEB_Search_NA |
-| IBM | ConsultingPackage Consultant-SAP HANA FIN FIProfessionalGiza, EG | Egypt |  | - not a target role | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150068&source=WEB_Search_NA |
-| IBM | ConsultingPackage Consultant-SAP HANA FIN FIProfessionalGiza, EG | Egypt |  | - not a target role | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150073&source=WEB_Search_NA |
-| LinkedIn | SAP SD Consultant / DBM - Automotive | SSC HR Solutions / Cairo, Cairo, Egypt | 2026-12-17 | B no years stated in the posting | Yrs: not stated / Level: Mid-Senior level / Degree: master | https://eg.linkedin.com/jobs/view/sap-sd-consultant-dbm-automotive-at-ssc-hr-solutions-4503449889 |
-| LinkedIn | Assistant Product Manager. | Integra for Pharmaceutical Industries / Cairo, Cairo, Egypt | 2026-12-20 | B no years stated in the posting | Yrs: 1+ yrs (preferred) / Level: Entry level | https://eg.linkedin.com/jobs/view/assistant-product-manager-at-integra-for-pharmaceutical-industries-4504510151 |
-| LinkedIn | Oracle EBS Finance and Projects | CURVE / Cairo, Egypt | 2026-12-20 | - not a target role | Yrs: not stated / Level: Entry level / Degree: bachelor; degree in computer science, information systems, business, f | https://eg.linkedin.com/jobs/view/oracle-ebs-finance-and-projects-at-curve-4504503545 |
-| LinkedIn | Oracle Finance Applications Consultant | TalentMeetup / Giza, Al Jizah, Egypt | 2026-12-20 | - not a target role | Yrs: 3-4 yrs (preferred) / Lang: English / Degree: bachelor; degree in accounting is preferred required industry experien | https://eg.linkedin.com/jobs/view/oracle-finance-applications-consultant-at-talentmeetup-4504505207 |
-| LinkedIn | FMCG Brand Manager | My Way Egypt Group / Qesm El Obour, Al Qalyubiyah, Egypt | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/fmcg-brand-manager-at-my-way-egypt-group-4504500755 |
-| LinkedIn | odoo implementation | I Solutions Technology ( IST ) / Alexandria, Egypt | 2026-12-20 | B no years stated in the posting | Yrs: not stated / Level: Entry level / Degree: bachelor; degree in computer science, information systems, engineering | https://eg.linkedin.com/jobs/view/odoo-implementation-at-i-solutions-technology-ist-4504510145 |
-| LinkedIn | Oracle EBS Project Consultant. | CURVE / Qesm 1st Nasser City, Cairo, Egypt | 2026-12-20 | - not a target role | Yrs: 5 yrs / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/oracle-ebs-project-consultant-at-curve-4504396799 |
-| LinkedIn | Junior AP&GL Accountant | ofi / 6th of October, Al Jizah, Egypt | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/junior-ap-gl-accountant-at-ofi-4504386917 |
-| LinkedIn | Warehouse Specialist | ofi / 6th of October, Al Jizah, Egypt | 2026-12-20 | - not a target role | Yrs: not stated / Degree: bachelor's; degree in business, accounting or a relevant field | https://eg.linkedin.com/jobs/view/warehouse-specialist-at-ofi-4504504237 |
-| LinkedIn | Quality Engineer | DEALS Group / 10th of Ramadan, Sharkia, Egypt | 2026-12-20 | - not a target role | Yrs: entry level / Level: Entry level / Degree: bachelor; degree in science | https://eg.linkedin.com/jobs/view/quality-engineer-at-deals-group-4504397548 |
-| LinkedIn | Machine Learning Engineer | TP / Qesm El Maadi, Cairo, Egypt | 2026-12-20 | - not a target role | Yrs: 3+ yrs / Degree: bachelor; degree in computer science, engineering, data science, or a | https://eg.linkedin.com/jobs/view/machine-learning-engineer-at-tp-4504515095 |
-| LinkedIn | Package Consultant-SAP HANA FIN FI | IBM / Giza, Cairo, Egypt | 2026-12-20 | - not a target role | Yrs: not stated / Level: Mid-Senior level / Degree: bachelor's | https://eg.linkedin.com/jobs/view/package-consultant-sap-hana-fin-fi-at-ibm-4502800840 |
-| LinkedIn | Non-Telecom (wave 1) - 20K Basic Net - C1 English - Grads | TP / Cairo, Egypt | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/non-telecom-wave-1-20k-basic-net-c1-english-grads-at-tp-4504503571 |
-| LinkedIn | Key Account Manager | Cairo Medical for Pharmaceuticals and Medical Supplies / Cai | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/key-account-manager-at-cairo-medical-for-pharmaceuticals-and-medical-supplies-4502829082 |
-| LinkedIn | Account Manager | Diversey / Cairo, Egypt | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/account-manager-at-diversey-4468544481 |
-| LinkedIn | Medical Approval - exp. insurance | Beyond Insurance Brokerage S.A.E / Qesm El Maadi, Cairo, Egy | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/medical-approval-exp-insurance-at-beyond-insurance-brokerage-s-a-e-4489488079 |
-| LinkedIn | Export operation specialist freight forwarder | Quola Shipping Agency / Giza, Al Jizah, Egypt | 2026-12-20 | - not a target role | Yrs: 1-3 yrs / Degree: diploma; bachelor; degree in business, operations, management, or a related fie | https://eg.linkedin.com/jobs/view/export-operation-specialist-freight-forwarder-at-quola-shipping-agency-4504394847 |
-| LinkedIn | Supply Chain Specialist | Al-Soniatex For textile / Qesm El Obour, Al Qalyubiyah, Egyp | 2026-12-20 | - not a target role | Yrs: not stated / Level: Entry level / Degree: bachelor; degree in supply chain, industrial engineering, business, or | https://eg.linkedin.com/jobs/view/supply-chain-specialist-at-al-soniatex-for-textile-4504504619 |
+| LinkedIn | Product Owner | Your Parts / Cairo, Egypt | 2026-12-20 | B range 2-5 caps at B | Yrs: 2-5 yrs / Lang: English / Degree: bachelor's; degree in computer science, information systems, business, o | https://eg.linkedin.com/jobs/view/product-owner-at-your-parts-4504510413 |
+| LinkedIn | Odoo Functional Consultant | JOIN Solutions / Cairo, Cairo, Egypt | 2026-12-20 | B range 2-4 caps at B | Yrs: 2-4 yrs / Degree: bachelor's; degree in information systems, business administration, comp | https://eg.linkedin.com/jobs/view/odoo-functional-consultant-at-join-solutions-4503399888 |
+| LinkedIn | Odoo Functional Consultant | AlRabat Business Group / New Cairo, Cairo, Egypt | 2026-12-20 | X needs 3+ years | Yrs: 3-4 yrs / Level: Mid-Senior level / Degree: bachelor's; degree in business administration, information systems, comp | https://eg.linkedin.com/jobs/view/odoo-functional-consultant-at-alrabat-business-group-4504519076 |
+| LinkedIn | Integration Consultant (OMP) | Orion Digital Solutions / Heliopolis, Cairo, Egypt | 2026-12-20 | - not a target role | Yrs: 2-5 yrs / Lang: English / Level: Mid-Senior level / Degree: master; bachelor's; degree in engineering, computer science, information technol | https://eg.linkedin.com/jobs/view/integration-consultant-omp-at-orion-digital-solutions-4502818660 |
+| LinkedIn | Business Analysis Manager | Modupay / New Cairo, Cairo, Egypt | 2026-12-20 | B no years stated in the posting | Yrs: not stated / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/business-analysis-manager-at-modupay-4504509860 |
+| LinkedIn | Brand Manager FMCG (3 -5 Years of Experience) | My Way Egypt Group / Qesm El Obour, Al Qalyubiyah, Egypt | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/brand-manager-fmcg-3-5-years-of-experience-at-my-way-egypt-group-4504512662 |
+| LinkedIn | Financial Controller | Boutiqaat / Heliopolis, Cairo, Egypt | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/financial-controller-at-boutiqaat-4502813821 |
+| LinkedIn | Fresh Real Estate (Graduate) | Coldwell Banker Egypt / New Cairo, Cairo, Egypt | 2026-12-20 | B no years stated in the posting | Yrs: not stated / Lang: English, Arabic / Level: Mid-Senior level / Degree: master | https://eg.linkedin.com/jobs/view/fresh-real-estate-graduate-at-coldwell-banker-egypt-4504509826 |
+| LinkedIn | Business Development specialist - sales Insurance | Beyond Insurance Brokerage S.A.E / Qesm El Sheikh Zaid, Al J | 2026-12-20 | - not a target role | Yrs: 1-3 yrs / Lang: English / Degree: bachelor; degree in business, marketing, pharmacy, biotechnology, or r | https://eg.linkedin.com/jobs/view/business-development-specialist-sales-insurance-at-beyond-insurance-brokerage-s-a-e-4504506951 |
+| LinkedIn | Junior Graphic Designer | One Two Marketing / Qesm El Agoza, Al Jizah, Egypt | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/junior-graphic-designer-at-one-two-marketing-4504511620 |
+| LinkedIn | Imaging Sales Product Specialist ( Ziehm mobile C-arms ) | GESCA / Cairo, Egypt | 2026-12-20 | B range 0-3 caps at B | Yrs: 0-3 yrs / Lang: English, Arabic / Degree: bachelor; degree in biomedical or electrical engineering | https://eg.linkedin.com/jobs/view/imaging-sales-product-specialist-ziehm-mobile-c-arms-at-gesca-4504510298 |
+| LinkedIn | Educational Sales Account Manager (SAM) | ECC Knowledge Group / Qesm 1st Nasser City, Cairo, Egypt | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/educational-sales-account-manager-sam-at-ecc-knowledge-group-4504506613 |
+| LinkedIn | Market Demand Planner (Egypt) | iNova Pharmaceuticals / New Cairo, Cairo, Egypt | 2026-12-20 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/market-demand-planner-egypt-at-inova-pharmaceuticals-4487601621 |
+| Noon | Instock Associate | Giza, Egypt |  | - not a target role | Yrs: 1-2 yrs / Degree: bachelor's | https://joinnoon.com/jobs#job-158 |
+| Talabat | tMart - محضر طلبات | Cairo, Egypt |  | - not a target role | not read (title not in the target areas) | https://careers.deliveryhero.com/job/tmart-in-cairo-egypt-jid-11083 |
+| Talabat | tMart - محضر طلبات | Cairo, Egypt |  | - not a target role | not read (title not in the target areas) | https://careers.deliveryhero.com/job/tmart-in-cairo-egypt-jid-12156 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- IBM | ConsultingPackage Consultant-SAP HANA FIN FIProfessionalGiza: s. Your role and responsibilities As a Package Consultant: SAP HANA FIN FI, you will implement and configure SAP HANA FIN FI solutions for clients, serving as an expert working directly with customers to deliver high-quality results and trusted business advice. You will utilize your deep understanding of and/or hands-on experien
-- IBM | ConsultingPackage Consultant-SAP HANA FIN FIProfessionalGiza: s. Your role and responsibilities As a Package Consultant: SAP HANA FIN FI, you will implement and configure SAP HANA FIN FI solutions for clients, serving as an expert working directly with customers to deliver high-quality results and trusted business advice. You will utilize your deep understanding of and/or hands-on experien
-- IBM | ConsultingPackage Consultant-SAP HANA FIN FIProfessionalGiza: s. Your role and responsibilities As a Package Consultant: SAP HANA FIN FI, you will implement and configure SAP HANA FIN FI solutions for clients, serving as an expert working directly with customers to deliver high-quality results and trusted business advice. You will utilize your deep understanding of and/or hands-on experien
-- LinkedIn | SAP SD Consultant / DBM - Automotive: and delivering functional solutions supporting after-sales vehicle service operations within the automotive dealer environment. The role focuses on service lifecycle management, service order processing, workshop operations, parts consumption, warranty processing and customer service operations using SAP S/4HANA Sales & Distribu
-- LinkedIn | Assistant Product Manager.: Minimum of 1 year of experience Gyna experience is preferred. A demonstrated history of successful marketing campaigns and achievements in previous roles. Graduate of the Faculty of Pharmacy or Veterinary Medicine. Based in Cairo. Must own a car. Show more Show less
-- LinkedIn | Oracle EBS Finance and Projects: . Day-to-day responsibilities include gathering and analyzing business requirements, designing and configuring Oracle EBS solutions, and participating in end-to-end implementation and enhancement projects. The role involves creating functional documentation, performing system testing, supporting user acceptance testing, and prov
-- LinkedIn | Oracle Finance Applications Consultant: gathering, design, testing, training, and go-live support. accounting and NBFI's background is preferred knowledge in SQL / PLSQL nice to have Qualifications: Educational Requirements: Bachelor degree in Accounting is preferred Required Industry Experience: Minimum 3-4 Years of Experience Language Requirements :English Very Good
-- LinkedIn | odoo implementation: , configuring Odoo modules, and customizing workflows to meet client needs across various industries. Day-to-day tasks include conducting system demonstrations, supporting data migration, testing new configurations, and providing user training and documentation. The person in this role will collaborate closely with clients to re
-- LinkedIn | Oracle EBS Project Consultant.: • 5+ years of hands-on experience with the Oracle EBS Project module • Implementation and support experience, with a solid grasp of the project lifecycle • Comfortable working with users and turning requirements into solutions This is an on-site role at our office in Cairo. To apply: send your CV to our page messages. #OracleEBS
-- LinkedIn | Warehouse Specialist: Bachelor's degree in Business, Accounting or a relevant field. SAP Experience is a must. Previous experience in warehouse management or a similar role, preferably in manufacturing industry. Strong organizational and multitasking abilities. Excellent communication and interpersonal skills. Attention to detail and a high level of 
-- LinkedIn | Quality Engineer: * Bachelor’s degree in Science. * Fresh Graduate. * Must have completed military service. * Must be a resident of 10th of Ramadan City. * Good knowledge of Microsoft Office. Job Description: * Monitor raw material receiving, storage, loading, and manufacturing processes. * Conduct quality inspections of products at different pro
-- LinkedIn | Machine Learning Engineer: Education: Bachelor’s degree in Computer Science, Engineering, Data Science, or a related field, or equivalent practical experience. Experience: 3+ years of professional experience in AI/ML development, with at least 2 years of hands-on, in-depth experience building and deploying production-level chatbots with the RASA framework
-- LinkedIn | Package Consultant-SAP HANA FIN FI: s. Your Role And Responsibilities As a Package Consultant: SAP HANA FIN FI, you will implement and configure SAP HANA FIN FI solutions for clients, serving as an expert working directly with customers to deliver high-quality results and trusted business advice. You will utilize your deep understanding of and/or hands-on experien
-- LinkedIn | Export operation specialist freight forwarder: Diploma or Bachelor’s degree in Business, Operations, Management, or a related field. 1–3 years of experience in freight forwarding or logistics operations. Strong proficiency in Microsoft Excel and reporting tools. Excellent communication, coordination, and organizational skills. High attention to detail and ability to work ind
-- LinkedIn | Supply Chain Specialist: Candidates should possess strong Supply Chain Management skills, including demand planning, supplier coordination, and logistics oversight. Candidates should possess Inventory Management skills, such as stock monitoring, replenishment planning, and accuracy control in warehouse records. Candidates should possess Operations Manag
+- LinkedIn | Product Owner: with stakeholders. Analyze existing business processes and suggest improvements. Translate business needs into functional requirements, User Stories, and Acceptance Criteria. Create process flows, use cases, and wireframes. Manage, refine, and prioritize the Product Backlog. Contribute to product roadmap development and release 
+- LinkedIn | Odoo Functional Consultant: , configuring Odoo modules, supporting data migration, and ensuring successful project delivery. This role offers hands-on experience across the full implementation lifecycle, working closely with senior consultants and technical teams to deliver effective ERP solutions tailored to client needs. Key Responsibilities • Conduct cl
+- LinkedIn | Odoo Functional Consultant: and operational needs. Key Responsibilities: Analyze business processes and gather requirements from different departments to identify ERP needs and improvement opportunities. Manage and support Odoo ERP implementation projects, including system configuration, customization coordination, testing, and deployment. Configure Odoo m
+- LinkedIn | Integration Consultant (OMP): into integration workflows, interfaces and data mappings. Build and maintain integrations that support OMP planning processes: demand planning, supply planning, MRP and production planning, S&OP / integrated business planning, and detailed scheduling. Data Alignment & Quality: Align ERP master and transactional data with OMP pla
+- LinkedIn | Business Analysis Manager: gathering and solution definition activities. Review and approve BRDs, FSDs, user stories, functional specifications and process documentation. Drive solution design discussions with business, architecture, product, development and technology teams. Ensure solution designs meet business objectives while minimizing operational an
+- LinkedIn | Fresh Real Estate (Graduate): . The role involves maintaining up-to-date listings, preparing sales proposals and contracts in coordination with legal and administrative teams, and ensuring a smooth transaction process for clients. The salesperson will also build and nurture long-term client relationships, follow up on inquiries, and collaborate with colleagu
+- LinkedIn | Business Development specialist - sales Insurance: • Bachelor’s degree in Business, Marketing, Pharmacy, Biotechnology, or related fields. • 1-3 years of experience in any field; insurance experience is a plus. • Fresh Graduates are welcome to apply. (With internships or Student activities experience). • Excellent command of written and spoken English. • Strong confidence, goal-
+- LinkedIn | Imaging Sales Product Specialist ( Ziehm mobile C-arms ): Bachelor’s degree in Biomedical or Electrical Engineering 0-3 years experience selling C-arms Fluent written & spoken English and Arabic Strong presentation, negotiation and time-management skills; willing to travel nationwide Show more Show less recaptcha.anchor.Main.init("[\x22ainput\x22,[\x22bgdata\x22,null,null,null,\x22w4Jv
+- Noon | Instock Associate: Bachelor's Degree required in Engineering or Economics 1-2 years’ experience in supply chain/demand or supply planning. Strong proficiency in analysis tools including MS Excel and SQL. Good numerical background Good Communication skills Ability to understand and analyze huge data Who'll Excel? • We're looking for people with hig
 
 ## Requirements read rate
 
-Requirements were read for 15 of 15 jobs opened (100 percent).
+Requirements were read for 9 of 9 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -63,26 +53,26 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Source | Status | Jobs read | Requirements read | Note |
 |---|---|---|---|---|
 | Amazon | OK | 77 | - | 77 Egypt jobs reported |
-| Capgemini | OK | 17 | - | 94 jobs reported (kept the junior-style ones) |
+| Capgemini | UNREADABLE | 0 | - | 403 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code; 403 on https://cg-job |
 | Orascom | OK | 7 | - | 7 jobs total |
 | Oracle (eeho) | OK | 25 | - | 29 jobs total |
-| Vodafone | OK | 33 | - | count 33 |
+| Vodafone | OK | 34 | - | count 34 |
 | Microsoft | OK | 4 | - | count 4 |
 | valU | OK | 9 | - | 9 total |
-| Canonical | OK | 320 | - | 320 jobs on the board |
+| Canonical | OK | 319 | - | 319 jobs on the board |
 | Careem | OK | 0 | - | 7 jobs on the board |
-| Dell Technologies | OK | 0 | - | 683 Dell jobs worldwide, 0 in Egypt |
-| Orascom (careers-page) | OK | 11 | - | manatal feed 11 of 11 jobs |
+| Dell Technologies | OK | 0 | - | 682 Dell jobs worldwide, 0 in Egypt |
+| Orascom (careers-page) | OK | 10 | - | manatal feed 10 of 10 jobs |
 | Sarmad | SUSPICIOUS (fewer jobs than usual) | 0 | - | workable feed 0 jobs |
 | Octopus by RTG | UNREADABLE | 0 | - | 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true |
-| Infomineo | OK | 10 | - | workable feed 10 jobs |
+| Infomineo | OK | 11 | - | workable feed 11 jobs |
 | Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
 | Himalayas: product entry | OK (has jobs now) | 12 | - | himalayas: 20 listed of 20, kept 12 |
 | Himalayas: analyst entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 26, kept 10 |
 | Himalayas: ai entry | OK (has jobs now) | 3 | - | himalayas: 20 listed of 125, kept 3 |
 | Himalayas: operations entry | OK (has jobs now) | 9 | - | himalayas: 20 listed of 36, kept 9 |
 | We Work Remotely: product | OK (has jobs now) | 3 | - | wwr: 188 listed, kept 3 |
-| Remotive: product and business | OK | 0 | - | remotive: 13 listed, kept 0 |
+| Remotive: product and business | OK | 0 | - | remotive: 14 listed, kept 0 |
 | Jobicy: anywhere and EMEA | OK | 0 | - | jobicy: 15 listed, kept 0; jobicy: 100 listed, kept 0 |
 | RemoteOK | OK | 0 | - | remoteok: 99 listed, kept 0 |
 | Working Nomads | OK | 0 | - | workingnomads: 38 listed, kept 0 |
@@ -91,14 +81,14 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Valeo | OK | 17 | - | workday cards |
 | SAP | UNREADABLE | 0 | - | TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to "https://careers.sa |
 | P&G | OK | 10 | - | pg cards |
-| Talabat | OK (has jobs now) | 4 | - | 21 tiles on the page |
-| Canonical (page check) | OK | 319 | - | 319 titles on the page |
-| IBM | OK | 18 | 3 of 3 | ibm list loaded |
+| Talabat | OK (has jobs now) | 5 | - | 21 tiles on the page |
+| Canonical (page check) | OK | 318 | - | 318 titles on the page |
+| IBM | OK | 17 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 5 | - | mastercard cards |
 | Unilever Egypt | OK (has jobs now) | 2 | - | unilever cards |
 | Accenture | OK (has jobs now) | 3 | - | accenture cards (4 own links) |
 | Google | OK | 0 | - | 0 jobs matched |
-| Noon | OK | 28 | - | noon cards |
+| Noon | OK | 29 | 1 of 1 | noon cards |
 | Vezeeta | OK (has jobs now) | 4 | - | vezeeta rows |
 | MNT-Halan | OK | 16 | - | halan cards |
 | Fawry | OK (has jobs now) | 12 | - | fawry rows |
@@ -107,22 +97,22 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Luciq | OK (has jobs now) | 7 | - | luciq lines (3 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| LinkedIn: product entry week | OK (has jobs now) | 46 | - | guest list, 40 jobs; title: Product Manager OR Product Owner OR Product Analys |
-| LinkedIn: product owner week | OK (has jobs now) | 67 | - | guest list, 40 jobs; title: Product Owner Jobs in Alexandria / LinkedIn; title: Product Owner Jobs i |
-| LinkedIn: product manager week | OK (has jobs now) | 46 | - | guest list, 40 jobs; title: Product Manager Jobs in Alexandria / LinkedIn |
-| LinkedIn: business analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: product entry week | OK (has jobs now) | 47 | - | sign-up page for Alexandria, Egypt; guest list, 40 jobs |
+| LinkedIn: product owner week | OK (has jobs now) | 47 | - | guest list, 40 jobs; title: Product Owner Jobs in Alexandria / LinkedIn |
+| LinkedIn: product manager week | OK (has jobs now) | 45 | - | guest list, 40 jobs; title: Product Manager Jobs in Alexandria / LinkedIn |
+| LinkedIn: business analyst week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
 | LinkedIn: ba erp entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: associate product manager week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: product analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: junior product owner week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
-| LinkedIn: odoo erp week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
+| LinkedIn: junior product owner week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: odoo erp week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: graduate program week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
 | LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: implementation consultant week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: customer success week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: business operations analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | Deloitte | OK | 39 | - | deloitte cards |
-| Deloitte | OK (has jobs now) | 43 | - | deloitte cards |
+| Deloitte | OK (has jobs now) | 44 | - | deloitte cards |
 | Nestle | UNREADABLE | 0 | - | TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to "https://jobdetails |
 | Orange Business | OK | 68 | - | orange cards |
 | Odoo | OK (has jobs now) | 10 | - | odoo cards (Egypt or remote or EMEA only) |
