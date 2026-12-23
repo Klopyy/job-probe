@@ -1,6 +1,6 @@
-# Scan output 2026-12-23 04:15 UTC (normal)
+# Scan output 2026-12-23 11:28 UTC (normal)
 
-New jobs after the cheap rules: 16. Dropped by the rules (listed in dropped.txt): 9. Sources read: 64. Problems: 3.
+New jobs after the cheap rules: 22. Dropped by the rules (listed in dropped.txt): 6. Sources read: 64. Problems: 3.
 
 ## Sources with problems (say so in the report)
 
@@ -12,54 +12,65 @@ New jobs after the cheap rules: 16. Dropped by the rules (listed in dropped.txt)
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| Himalayas | Regional Network Management Intern Francophone Africa | Remote (Egypt eligible) | 2026-12-22 | X requires French | Yrs: not stated / Lang: French, English / Degree: bachelor; master; degree in education or social sciences and experience in wor | https://himalayas.app/companies/aflatoun-international/jobs/regional-network-management-intern-francophone-africa |
-| LinkedIn | IT BUSINESS SOLUTIONS MANAGER | JTI / New Cairo, Cairo, Egypt | 2026-12-16 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/it-business-solutions-manager-at-jti-4471901633 |
-| LinkedIn | English customer service representative (traveling Account) | TP Cairo EG / Cairo, Egypt | 2026-12-21 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/english-customer-service-representative-traveling-account-at-tp-cairo-eg-4504878501 |
-| LinkedIn | Assistant Relationship Manager | Mashreq / Egypt | 2026-12-21 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/assistant-relationship-manager-at-mashreq-4504593028 |
-| LinkedIn | Microsoft D365 F&O Support Analyst FR/EN | Concentrix / Cairo, Cairo, Egypt | 2026-12-22 | X requires French | Yrs: not stated / Lang: French, French (preferred), English (preferred) / Level: Not Applicable | https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4505492704 |
-| LinkedIn | AMECA Future Track - PMO Engineering Graduate | Alstom / Cairo, Cairo, Egypt | 2026-12-22 | B no years stated in the posting | Yrs: not stated / Lang: English, Arabic / Degree: degree in engineering, technical project management or relat | https://eg.linkedin.com/jobs/view/ameca-future-track-pmo-engineering-graduate-at-alstom-4503537735 |
-| LinkedIn | AMECA Future Track - Quality Engineering Graduate | Alstom / Cairo, Cairo, Egypt | 2026-12-22 | B no years stated in the posting | Yrs: not stated / Lang: English, Arabic / Level: Not Applicable / Degree: degree in engineering, quality management or related technic | https://eg.linkedin.com/jobs/view/ameca-future-track-quality-engineering-graduate-at-alstom-4503539655 |
-| LinkedIn | Customer Retention & Sales Representative | eClerx / Cairo, Cairo, Egypt | 2026-12-22 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/customer-retention-sales-representative-at-eclerx-4505429702 |
-| LinkedIn | Active Directory and Purview Customer Engineer | Sonata Software / Cairo, Cairo, Egypt | 2026-12-22 | - not a target role | Yrs: 8-15 yrs, 7+ yrs / Level: Not Applicable / Degree: bachelor's; degree in computer science, information technology, cybersec | https://eg.linkedin.com/jobs/view/active-directory-and-purview-customer-engineer-at-sonata-software-4503157135 |
-| Nestle | חשמלאי/ת מוסמכ/ת מפעל אסם נסטלה בשדרות | Sderot, IL, 8015000 | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Sderot-%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%D7%AA-%D7%9E%D7%95%D7%A1%D7%9E%D7%9B%D7%AA-%D7%9E%D7%A4%D7%A2%D7%9C-%D7%90%D7%A1%D7%9D-%D7%A0%D7%A1%D7%98%D7%9C%D7%94-%D7%91%D7%A9%D7%93%D7%A8%D7%95%D7%AA-8015000/1371319933/ |
-| Nestle | Pasante Comercial Confites | Guayaquil, EC, 17-03-4574 | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Guayaquil-Pasante-Comercial-Confites-17-03-4574/1460414333/ |
-| Nestle | Packaging Systems Engineer | Wahgunyah, VIC, AU, 3687 | 2026-12-23 | - not a target role | Yrs: 3+ yrs / Degree: degree in food science/engineering/other technical disciplin | https://jobdetails.nestle.com/job/Wahgunyah-Packaging-Systems-Engineer-VIC-3687/1451031933/ |
-| Nestle | Project Engineer | Franklin Park, IL, US, 60131 | 2026-12-23 | - not a target role | Yrs: 3+ yrs / Degree: bachelor; degree in engineering | https://jobdetails.nestle.com/job/Franklin-Park-Project-Engineer-IL-60131/1460324633/ |
-| Vodafone | Data Product & Strategy Manager | Giza, Egypt | 2026-12-22 | B no years stated in the posting | Yrs: not stated | https://jobs.vodafone.com/careers/job/563018698686044 |
-| Vodafone | Data Governance & Architecture Manager | Giza, Egypt | 2026-12-22 | - not a target role | Yrs: not stated | https://jobs.vodafone.com/careers/job/563018698686048 |
-| Vodafone | Accounts Payables Advisor | Giza, Egypt | 2026-12-22 | - not a target role | not read (title not in the target areas) | https://jobs.vodafone.com/careers/job/563018698686049 |
+| LinkedIn | Active Directory And Identity Services | Sonata Software / Cairo, Cairo, Egypt | 2026-12-16 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/active-directory-and-identity-services-at-sonata-software-4502124323 |
+| LinkedIn | EYP Strategy Manager - Financial Services, Pakistan/Egypt/Jordan | EY / Cairo, Cairo, Egypt | 2026-12-22 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/eyp-strategy-manager-financial-services-pakistan-egypt-jordan-at-ey-4503535067 |
+| LinkedIn | Microsoft D365 F&O Support Analyst FR/EN | Concentrix / Cairo, Cairo, Egypt | 2026-12-22 | X requires French | Yrs: not stated / Lang: French, French (preferred), English (preferred) | https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4505182599 |
+| LinkedIn | SAP FI-CA Consultant | DXC Technology / Egypt | 2026-12-22 | - not a target role | Yrs: 5-7 yrs / Level: Not Applicable | https://eg.linkedin.com/jobs/view/sap-fi-ca-consultant-at-dxc-technology-4504606910 |
+| LinkedIn | Digital Product Expert.Egypt- Products- Liabilities.Retail Banking | Mashreq / Egypt | 2026-12-23 | B no years stated in the posting | Yrs: not stated / Level: Not Applicable | https://eg.linkedin.com/jobs/view/digital-product-expert-egypt-products-liabilities-retail-banking-at-mashreq-4505900795 |
+| LinkedIn | Functional Consultant | International Turnkey Systems - ITS / Cairo, Egypt | 2026-12-23 | B no years stated in the posting | Yrs: 3-5 yrs (preferred) / Lang: English / Degree: bachelor's; degree in computer science, information systems, or a relate | https://eg.linkedin.com/jobs/view/functional-consultant-at-international-turnkey-systems-its-4503584014 |
+| LinkedIn | Business Analyst Intern (Fresh Graduates) | Fixed Solutions / Cairo, Egypt | 2026-12-23 | B no years stated in the posting | Yrs: not stated / Degree: bachelor | https://eg.linkedin.com/jobs/view/business-analyst-intern-fresh-graduates-at-fixed-solutions-4505936238 |
+| LinkedIn | Market Research Specialist | Boutiqaat / Heliopolis, Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: 2-4 yrs / Lang: Arabic, English / Level: Associate / Degree: bachelor's; degree in business administration, economics, statistics, ma; master's | https://eg.linkedin.com/jobs/view/market-research-specialist-at-boutiqaat-4503584776 |
+| LinkedIn | Data Scientist | Siemens EDA (Siemens Digital Industries Software) / Qesm 2nd | 2026-12-23 | - not a target role | Yrs: not stated / Lang: English / Degree: b.sc; m.sc; degree in computer science, statistics, data science or othe | https://eg.linkedin.com/jobs/view/data-scientist-at-siemens-eda-siemens-digital-industries-software-4504640713 |
+| LinkedIn | SAP Consultant | Bim Misr LLC. / Qesm 2nd 6 October, Al Jizah, Egypt | 2026-12-23 | B range 2-4 caps at B | Yrs: 2-4 yrs / Lang: English / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/sap-consultant-at-bim-misr-llc-4497410303 |
+| LinkedIn | Junior Brand Manager | Seoudi Supermarket / Qesm El Sheikh Zaid, Al Jizah, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/junior-brand-manager-at-seoudi-supermarket-4505920656 |
+| LinkedIn | Assistant Manager-GTB.MGN Egypt-Digital-GTB Titan.Technology-MGNEGP | Mashreq / Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/assistant-manager-gtb-mgn-egypt-digital-gtb-titan-technology%E2%80%93mgnegp-at-mashreq-4505699754 |
+| LinkedIn | Presales Engineer Data Management | EJADA Egypt / Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: 1-3 yrs / Level: Entry level / Degree: master; bachelor's | https://eg.linkedin.com/jobs/view/presales-engineer-data-management-at-ejada-egypt-4503803112 |
+| LinkedIn | General Accountant - Makadi Heights | Orascom Development Egypt / Hurghada, Al Bahr al Ahmar, Egyp | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/general-accountant-makadi-heights-at-orascom-development-egypt-4505918965 |
+| LinkedIn | Business Development Specialist - Sales Insurance | Beyond Insurance Brokerage S.A.E / Qesm El Maadi, Cairo, Egy | 2026-12-23 | - not a target role | Yrs: 1-3 yrs / Lang: English / Level: Entry level / Degree: bachelor; degree in business, marketing, pharmacy, biotechnology, or r | https://eg.linkedin.com/jobs/view/business-development-specialist-sales-insurance-at-beyond-insurance-brokerage-s-a-e-4505928004 |
+| LinkedIn | Client Relations Coordinator / منسقة علاقات عملاء | Al Qahira Developments / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/client-relations-coordinator-%D9%85%D9%86%D8%B3%D9%82%D8%A9-%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%B9%D9%85%D9%84%D8%A7%D8%A1-at-al-qahira-developments-4505907947 |
+| LinkedIn | Quality Engineer | DEALS Group / 10th of Ramadan, Sharkia, Egypt | 2026-12-23 | - not a target role | Yrs: entry level / Level: Entry level / Degree: bachelor; degree in science | https://eg.linkedin.com/jobs/view/quality-engineer-at-deals-group-4505914373 |
+| LinkedIn | Agentic AI Engineer -Mandatory LCAE | 7Bots.ai / Egypt | 2026-12-23 | - not a target role | Yrs: not stated / Level: Entry level / Degree: bachelor's; degree in computer science, software engineering, artificial | https://eg.linkedin.com/jobs/view/agentic-ai-engineer-mandatory-lcae-at-7bots-ai-4505918300 |
+| LinkedIn | Key Account Specialist (Hospital Line - Pharmaceutical Industry) | ATM Pharmaceuticals / Alexandria, Egypt | 2026-12-23 | - not a target role | Yrs: not stated / Level: Entry level / Degree: bachelor; degree in pharmacy, science, medicine, or a related field | https://eg.linkedin.com/jobs/view/key-account-specialist-hospital-line-pharmaceutical-industry-at-atm-pharmaceuticals-4505926007 |
+| LinkedIn | English customer service representative (Non- telecom Account) | TP Cairo EG / Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/english-customer-service-representative-non-telecom-account-at-tp-cairo-eg-4505929025 |
+| LinkedIn | Process Improvement Specialist | Centro / Qesm El Maadi, Cairo, Egypt | 2026-12-23 | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: bachelor | https://eg.linkedin.com/jobs/view/process-improvement-specialist-at-centro-4505920764 |
+| Talabat | Account Manager | Maadi, Egypt |  | - not a target role | not read (title not in the target areas) | https://careers.deliveryhero.com/job/account-manager-in-maadi-egypt-jid-12190 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- Himalayas | Regional Network Management Intern Francophone Africa: and Qualifications A Bachelor or Master degree in Education or social sciences and experience in working with children. Ability to work in small team with motivated, multicultural co-workers. Fluency in both French and English (oral and written) Residency in Francophone West Africa will be an advantage Strong computer skills, in
 - LinkedIn | Microsoft D365 F&O Support Analyst FR/EN: Strong customer service, communication, and problem-solving skills. Experience supporting ERP or financial systems, preferably Microsoft D365 F&O. Understanding of accounting concepts, including reconciliations, journal entries, invoicing, and financial transactions. Experience investigating system, data, and process-related iss
-- LinkedIn | AMECA Future Track - PMO Engineering Graduate: Req ID:535514 At Alstom, we understand transport networks and what moves people. From high-speed trains, metros, monorails, and trams to integrated systems, customised services, infrastructure, signalling, and digital mobility solutions, we offer our diverse customers the broadest portfolio in the industry. Every day,
-- LinkedIn | AMECA Future Track - Quality Engineering Graduate: . You will participate in audits, inspections, and quality planning activities across project phases and monitor quality KPIs, trends, and improvement actions to ensure long-term reliability What You Bring: Academic fundamentals: A degree in Engineering, Quality Management or related technical field. We expect you to have recent
-- LinkedIn | Active Directory and Purview Customer Engineer: Bachelor's degree in computer science, Information Technology, Cybersecurity, or related field. 7+ years of experience in Identity and Access Management, Active Directory, or Microsoft Identity technologies. Strong hands-on experience with: Microsoft Entra ID (Azure AD) Active Directory Domain Services (AD DS) Entra Connect (Azu
-- Nestle | Packaging Systems Engineer: full Australian working rights Applicants will be required to undergo pre-employment checks, including but not limited to health checks, prior to appointment to this role. Please note that this role may close earlier than the advertised deadline at our discretion, so we encourage early applications. Benefits You will have the ch
-- Nestle | Project Engineer: , and performance standards; completing technical studies; and preparing cost estimates. Support production and packaging facilities with technical input and participation in Root Cause Analysis, Focused Improvement and FMEA (Failure Modes Effects Analysis). Assist in developing plans for equipment FATs (Factory Acceptance Testi
-- Vodafone | Data Product & Strategy Manager: and value measures, and holding delivery accountable for execution. Own Data Product Standards & Sign-Off , approving or rejecting Data Products that fail agreed governance, architecture or quality standards. Drive Elimination of Duplicate Data Assets & Builds , consolidating redundant data assets and reporting/BI builds to redu
-- Vodafone | Data Governance & Architecture Manager: across cross-functional teams.. Own enterprise data architecture standards, Planning the Future build of Vodafone Egypt's data ecosystem. Manage the team governing and building Data Quality rules, Metadata, and Lineage, and overseeing Data Architecture and Infrastructure, setting governance controls and assigning technical accou
+- LinkedIn | SAP FI-CA Consultant: And Experience Strong hands-on SAP FI-CA configuration experience. Experience in high-volume receivables and payment processing. Knowledge of FI-CA integration with financial accounting (FI/CO) and billing systems. Experience with SAP S/4HANA or SAP industry solutions using FI-CA. At DXC Technology, we believe strong connections
+- LinkedIn | Digital Product Expert.Egypt- Products- Liabilities.Retail B: As a Digital Product Expert - Bancassurance, you will be liaising with people taking decisions about a product and the people developing it. You will gather the customer needs, define and order the Product Backlog, plan how to realize the Backlog together with the team, and decide when the product increments can be rel
+- LinkedIn | Functional Consultant: . Analyze business requirements and translate them into functional specifications. Collaborate with development teams to investigate software defects and implement solutions. Support system configuration, integration, and implementation activities. Participate in User Acceptance Testing (UAT), go-live, and post-implementation su
+- LinkedIn | Business Analyst Intern (Fresh Graduates): from stakeholders Preparing user stories and defining acceptance criteria Documenting business processes using flowcharts or diagrams Participate in Agile ceremonies, including: Sprint Planning Backlog Grooming Retrospectives Collaborate with: Development teams QA teams Product Owners Requirements Technical Knowledge & Skills Co
+- LinkedIn | Market Research Specialist: to the Table: Bachelor's degree in Business Administration, Economics, Statistics, Marketing, Data Analytics, or a related field. At least 2-4 years of relevant experience in market research, business analysis, market sizing, consumer insights, or business research. Experience in e-commerce, retail, beauty, or FMCG is a plus. Kn
+- LinkedIn | Data Scientist: B.Sc./M.Sc. degree in computer science, statistics, data science or other discipline (e.g., electrical engineering, economics, psychology) that exposes scientific methods of research and analysis. Minimum five years of work experience in a professional context, preferably in a global setup with distributed virtual teams and envi
+- LinkedIn | SAP Consultant: ✅ Experience: 2–4 years of hands-on experience in SAP implementation, configuration, or support. Strong functional knowledge of at least one of the following SAP modules: SAP FI – Financial Accounting SAP MM – Materials Management SAP SD – Sales & Distribution SAP HCM – Human Capital Management SAP Logistics / Supply Chain ✅ Ski
+- LinkedIn | Presales Engineer Data Management: gathering, solution design, and proposal preparation. Design end-to-end Data Management solutions covering: Data Governance Data Quality Master Data Management (MDM) Data Catalog & Metadata Management Data Privacy and Compliance Data Integration and Data Warehousing Prepare technical proposals, RFP/RFI responses, Statements of W
+- LinkedIn | Business Development Specialist - Sales Insurance: • Bachelor’s degree in Business, Marketing, Pharmacy, Biotechnology, or related fields. • 1-3 years of experience in any field; insurance experience is a plus. • Fresh Graduates are welcome to apply. (With internships or Student activities experience). • Excellent command of written and spoken English. • Strong confidence, goal-
+- LinkedIn | Quality Engineer: * Bachelor’s degree in Science. * Fresh Graduate. * Must have completed military service. * Must be a resident of 10th of Ramadan City. * Good knowledge of Microsoft Office. Job Description: * Monitor raw material receiving, storage, loading, and manufacturing processes. * Conduct quality inspections of products at different pro
+- LinkedIn | Agentic AI Engineer -Mandatory LCAE: Bachelor's degree in Computer Science, Software Engineering, Artificial Intelligence, or a related field, or equivalent practical experience. Strong professional experience in Python development. Demonstrated hands-on experience building and deploying LLM-powered applications and AI agents. Practical experience with LangGraph, D
+- LinkedIn | Key Account Specialist (Hospital Line - Pharmaceutical Indus: , and continuously improving its product portfolio. ATM Pharmaceuticals collaborates closely with healthcare professionals and institutions to understand clinical needs and offer reliable therapeutic solutions. The company values integrity, responsible innovation, and long-term partnerships within the healthcare sector, creating
+- LinkedIn | Process Improvement Specialist: .​ Qualifications: Education: ​​Bachelor’s Degree from a four-year college or equivalent.​ ​​Quality Management, Business, or a related field is preferred​ Experience:​​ Requires one to three years of related experience​ Quality, compliance, or process-documentation experience within a BPO or services environment is preferred.​ 
 
 ## Requirements read rate
 
-Requirements were read for 9 of 9 jobs opened (100 percent).
+Requirements were read for 14 of 14 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
 
 | Source | Status | Jobs read | Requirements read | Note |
 |---|---|---|---|---|
-| Amazon | OK | 77 | - | 77 Egypt jobs reported |
+| Amazon | OK | 75 | - | 75 Egypt jobs reported |
 | Capgemini | UNREADABLE | 0 | - | 0 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code; 0 on https://cg-jobstre |
 | Orascom | OK | 6 | - | 6 jobs total |
 | Oracle (eeho) | OK | 23 | - | 23 jobs total |
-| Vodafone | OK | 28 | 2 of 2 | count 28 |
+| Vodafone | OK | 29 | - | count 29 |
 | Microsoft | OK | 5 | - | count 5 |
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 319 | - | 319 jobs on the board |
 | Careem | OK | 0 | - | 7 jobs on the board |
-| Dell Technologies | OK | 0 | - | 655 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 657 Dell jobs worldwide, 0 in Egypt |
 | Orascom (careers-page) | OK | 10 | - | manatal feed 10 of 10 jobs |
 | Sarmad | SUSPICIOUS (fewer jobs than usual) | 0 | - | workable feed 0 jobs |
 | Octopus by RTG | UNREADABLE | 0 | - | 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true |
@@ -67,19 +78,19 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
 | Himalayas: product entry | OK (has jobs now) | 12 | - | himalayas: 20 listed of 20, kept 12 |
 | Himalayas: analyst entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 26, kept 10 |
-| Himalayas: ai entry | OK (has jobs now) | 3 | - | himalayas: 20 listed of 126, kept 3 |
+| Himalayas: ai entry | OK (has jobs now) | 3 | - | himalayas: 20 listed of 125, kept 3 |
 | Himalayas: operations entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 37, kept 10 |
-| We Work Remotely: product | OK (has jobs now) | 3 | - | wwr: 182 listed, kept 3 |
-| Remotive: product and business | OK | 0 | - | remotive: 13 listed, kept 0 |
+| We Work Remotely: product | OK (has jobs now) | 2 | - | wwr: 175 listed, kept 2 |
+| Remotive: product and business | OK | 0 | - | remotive: 12 listed, kept 0 |
 | Jobicy: anywhere and EMEA | OK (has jobs now) | 1 | - | jobicy: 17 listed, kept 1; jobicy: 100 listed, kept 1 |
 | RemoteOK | OK | 0 | - | remoteok: 100 listed, kept 0 |
-| Working Nomads | OK | 0 | - | workingnomads: 39 listed, kept 0 |
+| Working Nomads | OK | 0 | - | workingnomads: 37 listed, kept 0 |
 | e& (Etisalat Misr) | OK | 125 | - | 25 taleo rows |
 | PwC ETIC | OK | 11 | - | workday cards |
 | Valeo | OK | 17 | - | workday cards |
 | SAP | OK (has jobs now) | 2 | - | 2 rows |
 | P&G | OK | 10 | - | pg cards |
-| Talabat | OK (has jobs now) | 5 | - | 21 tiles on the page |
+| Talabat | OK (has jobs now) | 6 | - | 21 tiles on the page |
 | Canonical (page check) | OK | 318 | - | 318 titles on the page |
 | IBM | OK | 18 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 3 | - | mastercard cards |
@@ -95,15 +106,15 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Luciq | OK (has jobs now) | 7 | - | luciq lines (3 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| LinkedIn: product entry week | OK (has jobs now) | 48 | - | sign-up page for Alexandria, Egypt; guest list, 40 jobs |
-| LinkedIn: product owner week | OK (has jobs now) | 49 | - | guest list, 40 jobs; title: Product Owner Jobs in Alexandria / LinkedIn |
-| LinkedIn: product manager week | OK (has jobs now) | 49 | - | guest list, 40 jobs; title: Product Manager Jobs in Alexandria / LinkedIn |
+| LinkedIn: product entry week | OK (has jobs now) | 49 | - | guest list, 40 jobs; guest list, 1 jobs |
+| LinkedIn: product owner week | OK (has jobs now) | 50 | - | guest list, 40 jobs; guest list, 1 jobs |
+| LinkedIn: product manager week | OK (has jobs now) | 50 | - | guest list, 40 jobs; guest list, 1 jobs |
 | LinkedIn: business analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: ba erp entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: associate product manager week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: product analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: junior product owner week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
-| LinkedIn: odoo erp week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
+| LinkedIn: junior product owner week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: odoo erp week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: graduate program week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: implementation consultant week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
@@ -111,7 +122,7 @@ Sources where fewer than half were readable (requirements not verified, open the
 | LinkedIn: business operations analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | Deloitte | OK | 40 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 44 | - | deloitte cards |
-| Nestle | OK | 18 | 2 of 2 | 8 rows; 10 rows |
+| Nestle | OK | 18 | - | 8 rows; 10 rows |
 | Orange Business | OK | 68 | - | orange cards |
 | Odoo | OK (has jobs now) | 10 | - | odoo cards (Egypt or remote or EMEA only) |
 

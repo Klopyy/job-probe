@@ -1,9 +1,5 @@
 [
 {
-"fired": "2026-12-14 20:04 UTC",
-"action": "timer fired"
-},
-{
 "fired": "2026-12-15 11:44 UTC",
 "action": "timer fired"
 },
@@ -77,6 +73,10 @@
 },
 {
 "fired": "2026-12-22 20:34 UTC",
+"action": "timer fired"
+},
+{
+"fired": "2026-12-23 10:57 UTC",
 "action": "timer fired"
 }
 ]
