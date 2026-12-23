@@ -1,55 +1,52 @@
-# Scan output 2026-12-23 15:09 UTC (normal)
+# Scan output 2026-12-23 20:43 UTC (normal)
 
-New jobs after the cheap rules: 19. Dropped by the rules (listed in dropped.txt): 7. Sources read: 64. Problems: 3.
+New jobs after the cheap rules: 17. Dropped by the rules (listed in dropped.txt): 2. Sources read: 64. Problems: 5.
 
 ## Sources with problems (say so in the report)
 
 - Capgemini: UNREADABLE 0 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code; 0 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code 
+- Microsoft: UNREADABLE 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.c count 5
 - Sarmad: SUSPICIOUS (fewer jobs than usual)  workable feed 0 jobs
 - Octopus by RTG: UNREADABLE 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true 
+- SAP: UNVERIFIED (0 jobs and nothing on the page confirms the list was read)  0 rows
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Airlines Account Customer Service - B2 | TP / New Cairo, Cairo, Egypt | 2026-12-22 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/airlines-account-customer-service-b2-at-tp-4505184189 |
-| LinkedIn | CRM Specialist | HR Egypt Network - HREN / Cairo, Egypt | 2026-12-23 | X needs 3+ years | Yrs: 3 yrs / Lang: Arabic, English / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/crm-specialist-at-hr-egypt-network-hren-4505940839 |
-| LinkedIn | Microsoft Dynamics 365 F&O Functional Specialist | Interact Technology Solutions / Cairo, Cairo, Egypt | 2026-12-23 | B no years stated in the posting | Yrs: not stated | https://eg.linkedin.com/jobs/view/microsoft-dynamics-365-f-o-functional-specialist-at-interact-technology-solutions-4505937311 |
-| LinkedIn | Ecommerce Specialist | NOL Investment / Egypt | 2026-12-23 | - not a target role | Yrs: 3+ yrs / Level: Entry level | https://eg.linkedin.com/jobs/view/ecommerce-specialist-at-nol-investment-4505950573 |
-| LinkedIn | Project Manager (Based in Lebanon, Egypt or Morocco) | Believe / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: 5-7 yrs / Lang: English, Arabic, French / Level: Not Applicable | https://eg.linkedin.com/jobs/view/project-manager-based-in-lebanon-egypt-or-morocco-at-believe-4504696072 |
-| LinkedIn | Odoo Sales Account Manager | GlobalSync-Services / Cairo, Egypt | 2026-12-23 | B no years stated in the posting | Yrs: not stated / Lang: English, Arabic / Level: Mid-Senior level / Degree: bachelor; degree in business, information systems, engineering, or a r | https://eg.linkedin.com/jobs/view/odoo-sales-account-manager-at-globalsync-services-4505920754 |
-| LinkedIn | Technical Purchasing Specialist- Borg Al Arab | Evyap / Borg El Arab, Alexandria, Egypt | 2026-12-23 | - not a target role | Yrs: 2-4 yrs / Lang: English / Level: Entry level / Degree: b.sc; degree in engineering, science or any related business field | https://eg.linkedin.com/jobs/view/technical-purchasing-specialist%E2%80%93-borg-al-arab-at-evyap-4503815395 |
-| LinkedIn | Junior Network and IT Engineer (Fresh Graduates) | Premier Services and Recruitment / Cairo, Egypt | 2026-12-23 | B years ok, priority 3 role | Yrs: 0-1 yrs / Lang: English / Level: Entry level | https://eg.linkedin.com/jobs/view/junior-network-and-it-engineer-fresh-graduates-at-premier-services-and-recruitment-4505939774 |
-| LinkedIn | مسئولة موارد بشريه HR / دفعة 2025-2026 | Celeste Real Estate Developments / Qesm 2nd Nasser City, Cai | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/%D9%85%D8%B3%D8%A6%D9%88%D9%84%D8%A9-%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A8%D8%B4%D8%B1%D9%8A%D9%87-hr-%D8%AF%D9%81%D8%B9%D8%A9-2025-2026-at-celeste-real-estate-developments-4505941239 |
-| LinkedIn | Pentester Officer | EGBANK / New Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/pentester-officer-at-egbank-4504689227 |
-| LinkedIn | Direct Sales Executive ( Islamic bank ) | Trilogy / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/direct-sales-executive-islamic-bank-at-trilogy-4503801646 |
-| LinkedIn | Clinical Application Specialist - CT | Philips / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: 5+ yrs, 3+ yrs / Level: Not Applicable / Degree: diploma; bachelor's; degree in medical imaging/radiology technology, medical radi | https://eg.linkedin.com/jobs/view/clinical-application-specialist-ct-at-philips-4504691103 |
-| LinkedIn | Customer Success Specialist (On-site) | Kadorf.com / New Cairo, Cairo, Egypt | 2026-12-23 | B no years stated in the posting | Yrs: not stated / Lang: English | https://eg.linkedin.com/jobs/view/customer-success-specialist-on-site-at-kadorf-com-4503809723 |
-| LinkedIn | Account Management Engineer - Geely | Abou Ghaly Motors / 6th of October, Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: 2-4 yrs / Level: Associate / Degree: bachelor's; degree in engineering, preferably mechanical, automotive, or | https://eg.linkedin.com/jobs/view/account-management-engineer-geely-at-abou-ghaly-motors-4505945620 |
-| LinkedIn | 3PL Account Manager (Courier Partners) | Fincart / Qesm El Maadi, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/3pl-account-manager-courier-partners-at-fincart-4504678888 |
-| LinkedIn | Tenants Relations Manager | Savills Middle East / Sheikh Zayed City, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/tenants-relations-manager-at-savills-middle-east-4489937550 |
-| LinkedIn | Key Account Manager | SanoTrade / Qesm El Maadi, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/key-account-manager-at-sanotrade-4503809440 |
-| LinkedIn | Sales Operations Specialist - Costing & Pricing | Intercom Enterprises / Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: 4+ yrs / Level: Mid-Senior level / Degree: bachelor's; degree in business administration, accounting, finance, engi | https://eg.linkedin.com/jobs/view/sales-operations-specialist-%E2%80%93-costing-pricing-at-intercom-enterprises-4504674966 |
-| LinkedIn | Import & Export Operations Specialist | Evyap / Borg El Arab, Alexandria, Egypt | 2026-12-23 | - not a target role | Yrs: 2+ yrs / Lang: English / Level: Associate / Degree: bachelor; degree in foreign trade, international trade, economics, bus | https://eg.linkedin.com/jobs/view/import-export-operations-specialist-at-evyap-4503815373 |
+| LinkedIn | Information Technology Product Manager | Speedaf Egypt / Cairo, Egypt | 2026-12-23 | A years ok (2+ yrs), role priority 1 | Yrs: 2+ yrs / Lang: English / Level: Entry level / Degree: bachelor | https://eg.linkedin.com/jobs/view/information-technology-product-manager-at-speedaf-egypt-4506101381 |
+| LinkedIn | Data Product & Strategy Manager | Vodafone / Giza, Al Jizah, Egypt | 2026-12-23 | B no years stated in the posting | Yrs: not stated / Level: Not Applicable | https://eg.linkedin.com/jobs/view/data-product-strategy-manager-at-vodafone-4503823614 |
+| LinkedIn | Specialist, Omnichannel Insights & Analytics | Pfizer / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: not stated / Level: Associate / Degree: bachelor | https://eg.linkedin.com/jobs/view/specialist-omnichannel-insights-analytics-at-pfizer-4505983078 |
+| LinkedIn | Client Delivery Manager - NexusGRID | Nexus Analytica / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/client-delivery-manager-nexusgrid-at-nexus-analytica-4504902944 |
+| LinkedIn | Oracle EBS Finance Application Consultant | TalentMeetup / Giza, Al Jizah, Egypt | 2026-12-23 | - not a target role | Yrs: 3-4 yrs (preferred) / Lang: English / Level: Mid-Senior level / Degree: bachelor; degree in accounting is preferred required industry experien | https://eg.linkedin.com/jobs/view/oracle-ebs-finance-application-consultant-at-talentmeetup-4506108101 |
+| LinkedIn | Project Manager | Group-IB / New Heliopolis, Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: not stated / Lang: English, Arabic / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/project-manager-at-group-ib-4505987765 |
+| LinkedIn | Accounts Payable Supervisor | Al-Mansour Automotive / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accounts-payable-supervisor-at-al-mansour-automotive-4505989610 |
+| LinkedIn | Accounts Payables Advisor | Vodafone / Giza, Al Jizah, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accounts-payables-advisor-at-vodafone-4503823617 |
+| LinkedIn | AR Accountant | Unnamed / Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/ar-accountant-at-unnamed-4505991428 |
+| LinkedIn | . Junior Electrical & Energy Engineer | KARIA Consulting / Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: entry level / Lang: English / Level: Entry level / Degree: bachelor's; degree in electrical power engineering, energy engineering, | https://eg.linkedin.com/jobs/view/junior-electrical-energy-engineer-at-karia-consulting-4503813904 |
+| LinkedIn | Internship / Marketing | JTI / New Cairo, Cairo, Egypt | 2026-12-23 | B years ok, priority 3 role | Yrs: 2+ yrs / Lang: English / Level: Internship / Degree: bachelor's | https://eg.linkedin.com/jobs/view/internship-marketing-at-jti-4504902263 |
+| LinkedIn | QA Test Engineer (PERC) | workog / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: 0-3 yrs / Lang: English / Level: Not Applicable / Degree: b.sc; m.sc | https://eg.linkedin.com/jobs/view/qa-test-engineer-perc-at-workog-4504911705 |
+| LinkedIn | Customer Success Manager - Risk and Compliance Solutions | LSEG / Cairo, Cairo, Egypt | 2026-12-23 | B requirements not read, check the link | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/customer-success-manager-risk-and-compliance-solutions-at-lseg-4496642695 |
+| LinkedIn | Retention Specialist | 51Talk / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: 1+ yrs / Lang: English / Level: Entry level / Degree: bachelor's | https://eg.linkedin.com/jobs/view/retention-specialist-at-51talk-4484009895 |
+| LinkedIn | Client Relations Coordinator / منسقة علاقات عملاء | Al Qahira Developments / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/client-relations-coordinator-%D9%85%D9%86%D8%B3%D9%82%D8%A9-%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%B9%D9%85%D9%84%D8%A7%D8%A1-at-al-qahira-developments-4505954685 |
+| LinkedIn | Renewal Accounts Manager - SaaS | PaxeraHealth / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/renewal-accounts-manager-%E2%80%93-saas-at-paxerahealth-4505967375 |
+| LinkedIn | B2B Outbound - 20K Basic Net + Sales Incentives - C1 English - Grads | TP / Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/b2b-outbound-20k-basic-net-%2B-sales-incentives-c1-english-grads-at-tp-4505947594 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | CRM Specialist: rs. Work closely with content, design, customer service, operations, sales teams, and external partners to close open items. What You Bring 3+ years of hands-on e-commerce experience, including managing a Shopify store or similar platform. Proven CRM and marketing automation experience (e.g., Klaviyo, HubSpot, or similar): segme
-- LinkedIn | Microsoft Dynamics 365 F&O Functional Specialist: , supporting ERP implementation, and serving as the internal functional administrator after go-live. Key Responsibilities Act as the main liaison between business users and the implementation partner. Gather, analyze, and validate business requirements. Review functional designs, configurations, and business processes. Recommend
-- LinkedIn | Ecommerce Specialist: 3 years of experience in e-commerce operations or online store management. Hands-on experience managing online stores through Salla and Zid is a must. Good understanding of e-commerce operations, product management, and online merchandising. Knowledge of SEO, conversion rate optimization, and customer purchasing behavior. Abilit
-- LinkedIn | Project Manager (Based in Lebanon, Egypt or Morocco): Fluent in English, Arabic and French 5-7 years of experience in project management in the music industry Proven success in audience development and artist growth Exceptional communication and interpersonal skills, with an artist-friendly approach Solid background in the music industry, with experience working with top artists an
-- LinkedIn | Odoo Sales Account Manager: , product demonstrations, proposal development, and closing deals. Day-to-day activities include maintaining and growing a portfolio of client accounts, understanding business requirements, and aligning Odoo functionalities to client needs. The Odoo Sales Account Manager will build long-term relationships, monitor customer satis
-- LinkedIn | Technical Purchasing Specialist- Borg Al Arab: hnologies, products and services. Desired competencies and Experience : B.Sc. degree in Engineering, Science or any related Business Field. 2-4 years of experience in Procurement (“2” Years at least in Spare parts) preferably in FMCG Sector. Excellent Command of English language. Results Oriented. Very good interpersonal & Negot
-- LinkedIn | Junior Network and IT Engineer (Fresh Graduates): Basic understanding of mobile networks and IP fundamentals. Preferred: CCNA, HCIA, or 5G Fundamentals certification. Track 2: IT & Systems Build a strong foundation in enterprise systems, data validation, and application/service readiness supporting telecom operations. What you’ll build & learn: Environment checks, log and datab
-- LinkedIn | Clinical Application Specialist - CT: . How We Work Together We believe that we are better together than apart. For our office-based teams, this means working in-person at least 3 days per week. Onsite roles require full-time presence in the company’s facilities. Field roles are most effectively done outside of the company’s main facilities, generally at the custome
-- LinkedIn | Customer Success Specialist (On-site): Proficiency in English (written and spoken) is required. Good computer skills and ability to use software applications effectively. Show more Show less recaptcha.anchor.Main.init("[\x22ainput\x22,[\x22bgdata\x22,null,null,null,\x22Y8OYw6vCpBtCw68bK8KgVwliScObw50swq/DkW9jQsKVDjNWw5vDvsKuwr/Dq8KkwpbCo8Kww70SOMKiwoNIwpbCtsKHPVERw5D
-- LinkedIn | Account Management Engineer - Geely: , and identifying opportunities for business growth. Key Responsibilities: Manage and maintain strong relationships with existing clients and key accounts Act as the primary point of contact for assigned customer accounts Understand client requirements and ensure the delivery of agreed services and solutions Coordinate with inte
-- LinkedIn | Sales Operations Specialist - Costing & Pricing: to identify relevant cost components. Collect, analyze, and calculate all project-related costs, including hardware, software, licenses, manpower, subcontractors, and other associated expenses. Coordinate with Sales, Presales, Technical, and Procurement teams to gather, consolidate, and validate project costing inputs. Prepare d
-- LinkedIn | Import & Export Operations Specialist: related to import and export operations, Monitor changes in customs legislation, foreign trade regulations, incentives, and relevant practices and ensure their implementation in operational processes, Follow up on accounting processes after the closure of customs files, Prepare regular reports related to customs and foreign trad
+- LinkedIn | Information Technology Product Manager: analysis, API specifications, and integration coordination. 3. Gather and analyze Egypt-specific business requirements, and design localized and customized logistics ERP solutions to support local operational needs. 4. Design business data reports, operational dashboards, and analytical reports to support operational monitoring 
+- LinkedIn | Data Product & Strategy Manager: and value measures, and holding delivery accountable for execution Own Data Product Standards & Sign-Off, approving or rejecting Data Products that fail agreed governance, architecture or quality standards Drive Elimination of Duplicate Data Assets & Builds, consolidating redundant data assets and reporting/BI builds to reduce c
+- LinkedIn | Specialist, Omnichannel Insights & Analytics: Bachelor Degree or equivalent Technical Skills: SQL: writing and validating queries to analyze, transform, and reconcile data across sources. Dataiku DSS: building multi-step recipes for data preparation, transformation, and pipeline support. Tableau: designing and enhancing dashboards, including calculated fields for standardiz
+- LinkedIn | Oracle EBS Finance Application Consultant: gathering, design, testing, training, and go-live support. accounting and NBFI's background is preferred knowledge in SQL / PLSQL nice to have Qualifications: Educational Requirements: Bachelor degree in Accounting is preferred Required Industry Experience: Minimum 3-4 Years of Experience Language Requirements :English Very Good
+- LinkedIn | Project Manager: We are looking for a Project Manager to run our security assessment projects, including red teaming, VAPT, application security and other security engagements, and to own the deliverables they produce. The role combines two responsibilities: project management and deliverable management (technical writing). Both run f
+- LinkedIn | . Junior Electrical & Energy Engineer: Candidates should possess skills in Energy Engineering and Energy systems, including basic understanding of power systems, energy efficiency, and renewable or conventional energy technologies. Bachelor's degree in Electrical Power Engineering, Energy Engineering, or a relevant engineering discipline. Fresh graduates or candidate
+- LinkedIn | Internship / Marketing: Requirements Bachelor's degree or equivalent qualifications Recent graduate or early-career professional with up to 2 years of experience Relevant academic background or interest in the selected function Proficiency in English, both written and spoken What to expect? A 12-month paid development program designed to help you gain 
+- LinkedIn | QA Test Engineer (PERC): . Collaborate closely with global R&D, Product Engineering, and QA teams to deliver high-quality software releases. Contribute to the continuous improvement of QA processes, test coverage, automation frameworks, technical documentation, and overall team productivity. Required Skills, Knowledge, And Experience B.Sc. or M.Sc. in E
+- LinkedIn | Retention Specialist: Bachelor's Degree 1+ year of experience in sales or telesales Strong communication and interpersonal skills Passion for education and customer service English proficiency (B2) Target-driven, motivated, and approachable personality Working Schedule and Location location : Maadi, Cairo (on-site position ) Schedule : Sunday to Thur
 
 ## Requirements read rate
 
-Requirements were read for 12 of 12 jobs opened (100 percent).
+Requirements were read for 9 of 9 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -61,29 +58,29 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Orascom | OK | 7 | - | 7 jobs total |
 | Oracle (eeho) | OK | 23 | - | 23 jobs total |
 | Vodafone | OK | 30 | - | count 30 |
-| Microsoft | OK | 5 | - | count 5 |
+| Microsoft | UNREADABLE | 0 | - | count 5 |
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 319 | - | 319 jobs on the board |
 | Careem | OK | 0 | - | 7 jobs on the board |
-| Dell Technologies | OK | 0 | - | 662 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 666 Dell jobs worldwide, 0 in Egypt |
 | Orascom (careers-page) | OK | 10 | - | manatal feed 10 of 10 jobs |
 | Sarmad | SUSPICIOUS (fewer jobs than usual) | 0 | - | workable feed 0 jobs |
 | Octopus by RTG | UNREADABLE | 0 | - | 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true |
 | Infomineo | OK | 11 | - | workable feed 11 jobs |
 | Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
 | Himalayas: product entry | OK (has jobs now) | 11 | - | himalayas: 19 listed of 19, kept 11 |
-| Himalayas: analyst entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 25, kept 10 |
+| Himalayas: analyst entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 26, kept 10 |
 | Himalayas: ai entry | OK (has jobs now) | 2 | - | himalayas: 20 listed of 123, kept 2 |
 | Himalayas: operations entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 37, kept 10 |
-| We Work Remotely: product | OK (has jobs now) | 2 | - | wwr: 176 listed, kept 2 |
+| We Work Remotely: product | OK (has jobs now) | 2 | - | wwr: 174 listed, kept 2 |
 | Remotive: product and business | OK | 0 | - | remotive: 12 listed, kept 0 |
-| Jobicy: anywhere and EMEA | OK (has jobs now) | 1 | - | jobicy: 17 listed, kept 1; jobicy: 100 listed, kept 1 |
+| Jobicy: anywhere and EMEA | OK (has jobs now) | 1 | - | jobicy: 17 listed, kept 1; jobicy: 100 listed, kept 0 |
 | RemoteOK | OK | 0 | - | remoteok: 100 listed, kept 0 |
 | Working Nomads | OK | 0 | - | workingnomads: 37 listed, kept 0 |
 | e& (Etisalat Misr) | OK | 125 | - | 25 taleo rows |
 | PwC ETIC | OK | 11 | - | workday cards |
 | Valeo | OK | 17 | - | workday cards |
-| SAP | OK (has jobs now) | 2 | - | 2 rows |
+| SAP | UNVERIFIED (0 jobs and nothing on the page confirms the list was read) | 0 | - | 0 rows |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 6 | - | 21 tiles on the page |
 | Canonical (page check) | OK | 318 | - | 318 titles on the page |
@@ -104,15 +101,15 @@ Sources where fewer than half were readable (requirements not verified, open the
 | LinkedIn: product entry week | OK (has jobs now) | 48 | - | guest list, 40 jobs; guest list, 1 jobs |
 | LinkedIn: product owner week | OK (has jobs now) | 50 | - | guest list, 40 jobs; guest list, 1 jobs |
 | LinkedIn: product manager week | OK (has jobs now) | 50 | - | guest list, 40 jobs; guest list, 1 jobs |
-| LinkedIn: business analyst week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
-| LinkedIn: ba erp entry week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
+| LinkedIn: business analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: ba erp entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: associate product manager week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: product analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: junior product owner week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
-| LinkedIn: odoo erp week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
+| LinkedIn: junior product owner week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: odoo erp week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
 | LinkedIn: graduate program week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: implementation consultant week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
+| LinkedIn: implementation consultant week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: customer success week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: business operations analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | Deloitte | OK | 39 | - | deloitte cards |
