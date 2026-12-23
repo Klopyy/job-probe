@@ -1,92 +1,62 @@
 {
-"run": "2026-12-22 21:32 UTC",
+"run": "2026-12-23 04:15 UTC",
 "mode": "normal",
 "new": [
 {
-"src": "LinkedIn",
-"key": "4502030079",
-"title": "Proc Reg Category Mgmt Asst Analyst",
-"loc": "PepsiCo | New Cairo, Cairo, Egypt",
-"posted": "2026-12-17",
-"posted_text": "2026-12-17",
-"url": "https://eg.linkedin.com/jobs/view/proc-reg-category-mgmt-asst-analyst-at-pepsico-4502030079",
-"info": "",
-"req": "Yrs: 0-2 yrs | Lang: English, Spanish, Turkish, French, German (preferred) | Level: Not Applicable | Degree: bachelor's; degree in business, engineering, supply chain, or related fi",
-"yrs": "0-2 yrs",
-"yrs_min": 0,
-"yrs_hi": 2,
-"langs": "English, Spanish, Turkish, French, German (preferred)",
-"langs_req": "English, Spanish, Turkish, French",
-"excerpt": "Bachelor's degree in Business, Engineering, Supply Chain, or related field. 0-2 years of Procurement, P2P, or any relevant experience. Knowledge of SAP, Ariba, my BUY, or similar ERP/procurement systems. Strong analytical, reporting, communication, negotiation, and problem-solving skills. Advanced Microsoft Office skills (Excel,",
+"src": "Himalayas",
+"key": "https://himalayas.app/companies/aflatoun-international/jobs/regional-network-management-intern-francophone-africa",
+"title": "Regional Network Management Intern Francophone Africa",
+"loc": "Remote (Egypt eligible)",
+"posted": "2026-12-22",
+"posted_text": "1797975738",
+"url": "https://himalayas.app/companies/aflatoun-international/jobs/regional-network-management-intern-francophone-africa",
+"info": "Aflatoun International | Entry-level",
+"req": "Yrs: not stated | Lang: French, English | Degree: bachelor; master; degree in education or social sciences and experience in wor",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "French, English",
+"langs_req": "French, English",
+"excerpt": "and Qualifications A Bachelor or Master degree in Education or social sciences and experience in working with children. Ability to work in small team with motivated, multicultural co-workers. Fluency in both French and English (oral and written) Residency in Francophone West Africa will be an advantage Strong computer skills, in",
 "req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "bachelor's; degree in business, engineering, supply chain, or related fi",
+"req_via": "list feed",
+"deg": "bachelor; master; degree in education or social sciences and experience in wor",
 "grad": "",
 "entry": false,
 "prio": "3",
 "fit_draft": "X",
-"fit_why": "requires Spanish, Turkish, French"
+"fit_why": "requires French"
 },
 {
 "src": "LinkedIn",
-"key": "4504035508",
-"title": "Supply Chain Planning Specialist",
-"loc": "JTI | Egypt",
+"key": "4471901633",
+"title": "IT BUSINESS SOLUTIONS MANAGER",
+"loc": "JTI | New Cairo, Cairo, Egypt",
+"posted": "2026-12-16",
+"posted_text": "2026-12-16",
+"url": "https://eg.linkedin.com/jobs/view/it-business-solutions-manager-at-jti-4471901633",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4504878501",
+"title": "English customer service representative (traveling Account)",
+"loc": "TP Cairo EG | Cairo, Egypt",
 "posted": "2026-12-21",
 "posted_text": "2026-12-21",
-"url": "https://eg.linkedin.com/jobs/view/supply-chain-planning-specialist-at-jti-4504035508",
-"info": "",
-"req": "Yrs: 2-3 yrs | Lang: Arabic, English | Degree: bachelor's; degree in engineering, science, quality management, or a rel",
-"yrs": "2-3 yrs",
-"yrs_min": 2,
-"yrs_hi": 3,
-"langs": "Arabic, English",
-"langs_req": "Arabic, English",
-"excerpt": "planning, imported shipments, and warehouse inventory activities. The role will also support production planning, material availability, accurate stock records, and timely goods movements. Position As a Supply Chain Planning Specialist, you will Plan finished goods, semi-finished goods, and material requirements, aligning priori",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor's; degree in engineering, science, quality management, or a rel",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4505449619",
-"title": "E-commerce & CRM Specialist",
-"loc": "HR Egypt Network - HREN | New Cairo, Cairo, Egypt",
-"posted": "2026-12-22",
-"posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/e-commerce-crm-specialist-at-hr-egypt-network-hren-4505449619",
-"info": "",
-"req": "Yrs: 3 yrs | Lang: Arabic, English | Level: Mid-Senior level",
-"yrs": "3 yrs",
-"yrs_min": 3,
-"yrs_hi": 3,
-"langs": "Arabic, English",
-"langs_req": "Arabic, English",
-"excerpt": "rs. Work closely with content, design, customer service, operations, sales teams, and external partners to close open items. What You Bring 3+ years of hands-on e-commerce experience, including managing a Shopify store or similar platform. Proven CRM and marketing automation experience (e.g., Klaviyo, HubSpot, or similar): segme",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "3",
-"fit_draft": "X",
-"fit_why": "needs 3+ years"
-},
-{
-"src": "LinkedIn",
-"key": "4504492697",
-"title": "Brand Manager (( Cosmeceutical ))",
-"loc": "leading cosmoceutical company | Cairo, Egypt",
-"posted": "2026-12-22",
-"posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/brand-manager-cosmeceutical-at-leading-cosmoceutical-company-4504492697",
+"url": "https://eg.linkedin.com/jobs/view/english-customer-service-representative-traveling-account-at-tp-cairo-eg-4504878501",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -103,37 +73,12 @@
 },
 {
 "src": "LinkedIn",
-"key": "4503519554",
-"title": "Oracle Financials Application Consultant",
-"loc": "TalentMeetup | Giza, Al Jizah, Egypt",
-"posted": "2026-12-22",
-"posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/oracle-financials-application-consultant-at-talentmeetup-4503519554",
-"info": "",
-"req": "Yrs: 3-4 yrs (preferred) | Lang: English | Degree: bachelor; degree in accounting is preferred required industry experien",
-"yrs": "3-4 yrs (preferred)",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "gathering, design, testing, training, and go-live support. accounting and NBFI's background is preferred knowledge in SQL / PLSQL nice to have Qualifications: Educational Requirements: Bachelor degree in Accounting is preferred Required Industry Experience: Minimum 3-4 Years of Experience Language Requirements :English Very Good",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor; degree in accounting is preferred required industry experien",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4504473683",
-"title": "R2R & P2P - Manager",
-"loc": "Raya CX | Cairo, Cairo, Egypt",
-"posted": "2026-12-22",
-"posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/r2r-p2p-manager-at-raya-cx-4504473683",
+"key": "4504593028",
+"title": "Assistant Relationship Manager",
+"loc": "Mashreq | Egypt",
+"posted": "2026-12-21",
+"posted_text": "2026-12-21",
+"url": "https://eg.linkedin.com/jobs/view/assistant-relationship-manager-at-mashreq-4504593028",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -150,141 +95,89 @@
 },
 {
 "src": "LinkedIn",
-"key": "4504486664",
-"title": "Software Development Engineer",
-"loc": "workog | Qesm 2nd New Cairo, Cairo, Egypt",
+"key": "4505492704",
+"title": "Microsoft D365 F&O Support Analyst FR/EN",
+"loc": "Concentrix | Cairo, Cairo, Egypt",
 "posted": "2026-12-22",
 "posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/software-development-engineer-at-workog-4504486664",
+"url": "https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4505492704",
 "info": "",
-"req": "Yrs: not stated | Level: Not Applicable | Degree: b.sc",
+"req": "Yrs: not stated | Lang: French, French (preferred), English (preferred) | Level: Not Applicable",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "B.Sc. in Computer Engineering or Electronics Engineering. (Must have) Strong proficiency in C++ programming. (Must have) Solid understanding of algorithms and data structures. (Must have) Familiarity with Unix/Linux environments. (Must have) Knowledge of IC design flow, semiconductor fabrication, or physical verification is a pl",
+"langs": "French, French (preferred), English (preferred)",
+"langs_req": "French",
+"excerpt": "Strong customer service, communication, and problem-solving skills. Experience supporting ERP or financial systems, preferably Microsoft D365 F&O. Understanding of accounting concepts, including reconciliations, journal entries, invoicing, and financial transactions. Experience investigating system, data, and process-related iss",
 "req_status": "ok",
 "req_via": "linkedin guest page",
 "level": "Not Applicable",
-"deg": "b.sc",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4505455565",
-"title": "Purchasing Specialist",
-"loc": "ATEB | Smouha, Alexandria, Egypt",
-"posted": "2026-12-22",
-"posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/purchasing-specialist-at-ateb-4505455565",
-"info": "",
-"req": "Yrs: 2-3 yrs | Degree: bachelor; degree in any related field",
-"yrs": "2-3 yrs",
-"yrs_min": 2,
-"yrs_hi": 3,
-"langs": "",
-"langs_req": "",
-"excerpt": "* Bachelor\u2019s degree in any related field. * 2\u20133 years of experience in Purchasing or Procurement. * Odoo experience is preferred. * Good negotiation and communication skills. * Good command of Microsoft Office. * Strong attention to detail and organizational skills. Show more Show less recaptcha.anchor.Main.init(\"[\\x22ainput\\x22",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor; degree in any related field",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4503518299",
-"title": "SAP FI-CA Consultant",
-"loc": "DXC Technology | Cairo, Egypt",
-"posted": "2026-12-22",
-"posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/sap-fi-ca-consultant-at-dxc-technology-4503518299",
-"info": "",
-"req": "Yrs: not stated | Level: Mid-Senior level",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "and Experience Strong hands-on SAP FI-CA configuration experience. Experience in high-volume receivables and payment processing. Knowledge of FI-CA integration with financial accounting (FI/CO) and billing systems. Experience with SAP S/4HANA or SAP industry solutions using FI-CA. Show more Show less",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Mid-Senior level",
 "deg": "",
 "grad": "",
 "entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
+"prio": "2",
+"fit_draft": "X",
+"fit_why": "requires French"
 },
 {
 "src": "LinkedIn",
-"key": "4504495124",
-"title": "Commercial Internship - Finance/Procurement Support | Great opportunity for freshgraduates",
-"loc": "Siemens | Cairo, Cairo, Egypt",
+"key": "4503537735",
+"title": "AMECA Future Track - PMO Engineering Graduate",
+"loc": "Alstom | Cairo, Cairo, Egypt",
 "posted": "2026-12-22",
 "posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/commercial-internship-finance-procurement-support-great-opportunity-for-freshgraduates-at-siemens-4504495124",
+"url": "https://eg.linkedin.com/jobs/view/ameca-future-track-pmo-engineering-graduate-at-alstom-4503537735",
 "info": "",
-"req": "Yrs: 1+ yrs | Level: Entry level | Degree: master; bachelor; degree in business administration, finance, accounting, supp",
-"yrs": "1+ yrs",
-"yrs_min": 1,
-"yrs_hi": 1,
-"langs": "",
-"langs_req": "",
-"excerpt": "so in total vendor management. Creating tracking sheets for following up orders with factories and third parties. Your success is grounded in Bachelor\u2019s degree in business administration, Finance, Accounting, Supply Chain Management, or a related field. Fresh graduate or candidate with up to 1 year of relevant experience. Good u",
+"req": "Yrs: not stated | Lang: English, Arabic | Degree: degree in engineering, technical project management or relat",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "English, Arabic",
+"langs_req": "English, Arabic",
+"excerpt": "Req ID:535514 At Alstom, we understand transport networks and what moves people. From high-speed trains, metros, monorails, and trams to integrated systems, customised services, infrastructure, signalling, and digital mobility solutions, we offer our diverse customers the broadest portfolio in the industry. Every day,",
 "req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Entry level",
-"deg": "master; bachelor; degree in business administration, finance, accounting, supp",
+"req_via": "page",
+"deg": "degree in engineering, technical project management or relat",
 "grad": "",
-"entry": true,
+"entry": false,
 "prio": "3",
 "fit_draft": "B",
-"fit_why": "years ok, priority 3 role"
+"fit_why": "no years stated in the posting"
 },
 {
 "src": "LinkedIn",
-"key": "4505461585",
-"title": "Junior Process Engineer - Continuous Improvement",
-"loc": "Geyushi Automotive Industry | Nasr City, Cairo, Egypt",
+"key": "4503539655",
+"title": "AMECA Future Track - Quality Engineering Graduate",
+"loc": "Alstom | Cairo, Cairo, Egypt",
 "posted": "2026-12-22",
 "posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/junior-process-engineer-%E2%80%93-continuous-improvement-at-geyushi-automotive-industry-4505461585",
+"url": "https://eg.linkedin.com/jobs/view/ameca-future-track-quality-engineering-graduate-at-alstom-4503539655",
 "info": "",
-"req": "Yrs: 0-1 yrs | Lang: English | Level: Entry level | Degree: bachelor's; degree in mechanical, production, industrial, manufacturing,",
-"yrs": "0-1 yrs",
-"yrs_min": 0,
-"yrs_hi": 1,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "Required Qualifications: Bachelor's degree in Mechanical, Production, Industrial, Manufacturing, Mechatronics Engineering, or a related engineering discipline. Fresh graduates are encouraged to apply; 0\u20131 year of experience. Basic understanding of manufacturing processes and production systems. Fundamental knowledge of Lean Manu",
+"req": "Yrs: not stated | Lang: English, Arabic | Level: Not Applicable | Degree: degree in engineering, quality management or related technic",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "English, Arabic",
+"langs_req": "English, Arabic",
+"excerpt": ". You will participate in audits, inspections, and quality planning activities across project phases and monitor quality KPIs, trends, and improvement actions to ensure long-term reliability What You Bring: Academic fundamentals: A degree in Engineering, Quality Management or related technical field. We expect you to have recent",
 "req_status": "ok",
 "req_via": "linkedin guest page",
-"level": "Entry level",
-"deg": "bachelor's; degree in mechanical, production, industrial, manufacturing,",
+"level": "Not Applicable",
+"deg": "degree in engineering, quality management or related technic",
 "grad": "",
-"entry": true,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
+"entry": false,
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
 },
 {
 "src": "LinkedIn",
-"key": "4503194997",
-"title": "Direct Sales Executive (Islamic bank )",
-"loc": "Trilogy | Cairo, Cairo, Egypt",
+"key": "4505429702",
+"title": "Customer Retention & Sales Representative",
+"loc": "eClerx | Cairo, Cairo, Egypt",
 "posted": "2026-12-22",
 "posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/direct-sales-executive-islamic-bank-at-trilogy-4503194997",
+"url": "https://eg.linkedin.com/jobs/view/customer-retention-sales-representative-at-eclerx-4505429702",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -301,48 +194,167 @@
 },
 {
 "src": "LinkedIn",
-"key": "4504496080",
-"title": "QA Test Engineer (PERC)",
-"loc": "Siemens EDA (Siemens Digital Industries Software) | Cairo, Cairo, Egypt",
+"key": "4503157135",
+"title": "Active Directory and Purview Customer Engineer",
+"loc": "Sonata Software | Cairo, Cairo, Egypt",
 "posted": "2026-12-22",
 "posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/qa-test-engineer-perc-at-siemens-eda-siemens-digital-industries-software-4504496080",
+"url": "https://eg.linkedin.com/jobs/view/active-directory-and-purview-customer-engineer-at-sonata-software-4503157135",
 "info": "",
-"req": "Yrs: 0-3 yrs | Lang: English | Degree: b.sc; m.sc",
-"yrs": "0-3 yrs",
-"yrs_min": 0,
-"yrs_hi": 3,
-"langs": "English",
-"langs_req": "English",
-"excerpt": ". Collaborate closely with global R&D, Product Engineering, and QA teams to deliver high-quality software releases. Contribute to the continuous improvement of QA processes, test coverage, automation frameworks, technical documentation, and overall team productivity. Required Skills, Knowledge, And Experience B.Sc. or M.Sc. in E",
+"req": "Yrs: 8-15 yrs, 7+ yrs | Level: Not Applicable | Degree: bachelor's; degree in computer science, information technology, cybersec",
+"yrs": "8-15 yrs, 7+ yrs",
+"yrs_min": 7,
+"yrs_hi": 7,
+"langs": "",
+"langs_req": "",
+"excerpt": "Bachelor's degree in computer science, Information Technology, Cybersecurity, or related field. 7+ years of experience in Identity and Access Management, Active Directory, or Microsoft Identity technologies. Strong hands-on experience with: Microsoft Entra ID (Azure AD) Active Directory Domain Services (AD DS) Entra Connect (Azu",
 "req_status": "ok",
-"req_via": "page",
-"deg": "b.sc; m.sc",
+"req_via": "linkedin guest page",
+"level": "Not Applicable",
+"deg": "bachelor's; degree in computer science, information technology, cybersec",
 "grad": "",
-"entry": true,
+"entry": false,
 "prio": "-",
 "fit_draft": "-",
 "fit_why": "not a target role"
 },
 {
-"src": "LinkedIn",
-"key": "4504494859",
-"title": "Solutions Engineer - Egypt (Remote)",
-"loc": "Talkpush | Cairo, Cairo, Egypt",
-"posted": "2026-12-22",
-"posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/solutions-engineer-%E2%80%94-egypt-remote-at-talkpush-4504494859",
+"src": "Nestle",
+"key": "1371319933",
+"title": "\u05d7\u05e9\u05de\u05dc\u05d0\u05d9/\u05ea \u05de\u05d5\u05e1\u05de\u05db/\u05ea \u05de\u05e4\u05e2\u05dc \u05d0\u05e1\u05dd \u05e0\u05e1\u05d8\u05dc\u05d4 \u05d1\u05e9\u05d3\u05e8\u05d5\u05ea",
+"loc": "Sderot, IL, 8015000",
+"posted": "2026-12-23",
+"posted_text": "Dec 23, 2026",
+"url": "https://jobdetails.nestle.com/job/Sderot-%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%D7%AA-%D7%9E%D7%95%D7%A1%D7%9E%D7%9B%D7%AA-%D7%9E%D7%A4%D7%A2%D7%9C-%D7%90%D7%A1%D7%9D-%D7%A0%D7%A1%D7%98%D7%9C%D7%94-%D7%91%D7%A9%D7%93%D7%A8%D7%95%D7%AA-8015000/1371319933/",
 "info": "",
-"req": "Yrs: not stated | Lang: Arabic, English | Level: Not Applicable",
+"req": "not read (title not in the target areas)",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
-"langs": "Arabic, English",
-"langs_req": "Arabic, English",
-"excerpt": "each week Configure Autoflows, integrations, and bot interactions to match customer needs Audit existing setups and optimise for performance, response quality, and adoption Troubleshoot issues end-to-end and resolve them with minimal escalation Customer Engagement Run weekly technical check-ins with recruitment managers and team",
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1460414333",
+"title": "Pasante Comercial Confites",
+"loc": "Guayaquil, EC, 17-03-4574",
+"posted": "2026-12-23",
+"posted_text": "Dec 23, 2026",
+"url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-Comercial-Confites-17-03-4574/1460414333/",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1451031933",
+"title": "Packaging Systems Engineer",
+"loc": "Wahgunyah, VIC, AU, 3687",
+"posted": "2026-12-23",
+"posted_text": "Dec 23, 2026",
+"url": "https://jobdetails.nestle.com/job/Wahgunyah-Packaging-Systems-Engineer-VIC-3687/1451031933/",
+"info": "",
+"req": "Yrs: 3+ yrs | Degree: degree in food science/engineering/other technical disciplin",
+"yrs": "3+ yrs",
+"yrs_min": 3,
+"yrs_hi": 3,
+"langs": "",
+"langs_req": "",
+"excerpt": "full Australian working rights Applicants will be required to undergo pre-employment checks, including but not limited to health checks, prior to appointment to this role. Please note that this role may close earlier than the advertised deadline at our discretion, so we encourage early applications. Benefits You will have the ch",
 "req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
+"req_via": "page",
+"deg": "degree in food science/engineering/other technical disciplin",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Nestle",
+"key": "1460324633",
+"title": "Project Engineer",
+"loc": "Franklin Park, IL, US, 60131",
+"posted": "2026-12-23",
+"posted_text": "Dec 23, 2026",
+"url": "https://jobdetails.nestle.com/job/Franklin-Park-Project-Engineer-IL-60131/1460324633/",
+"info": "",
+"req": "Yrs: 3+ yrs | Degree: bachelor; degree in engineering",
+"yrs": "3+ yrs",
+"yrs_min": 3,
+"yrs_hi": 3,
+"langs": "",
+"langs_req": "",
+"excerpt": ", and performance standards; completing technical studies; and preparing cost estimates. Support production and packaging facilities with technical input and participation in Root Cause Analysis, Focused Improvement and FMEA (Failure Modes Effects Analysis). Assist in developing plans for equipment FATs (Factory Acceptance Testi",
+"req_status": "ok",
+"req_via": "page",
+"deg": "bachelor; degree in engineering",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Vodafone",
+"key": "563018698686044",
+"title": "Data Product & Strategy Manager",
+"loc": "Giza, Egypt",
+"posted": "2026-12-22",
+"posted_text": "1797976052",
+"url": "https://jobs.vodafone.com/careers/job/563018698686044",
+"info": "onsite",
+"req": "Yrs: not stated",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "and value measures, and holding delivery accountable for execution. Own Data Product Standards & Sign-Off , approving or rejecting Data Products that fail agreed governance, architecture or quality standards. Drive Elimination of Duplicate Data Assets & Builds , consolidating redundant data assets and reporting/BI builds to redu",
+"req_status": "ok",
+"req_via": "page",
+"deg": "",
+"grad": "",
+"entry": false,
+"prio": "1A",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
+},
+{
+"src": "Vodafone",
+"key": "563018698686048",
+"title": "Data Governance & Architecture Manager",
+"loc": "Giza, Egypt",
+"posted": "2026-12-22",
+"posted_text": "1797976138",
+"url": "https://jobs.vodafone.com/careers/job/563018698686048",
+"info": "onsite",
+"req": "Yrs: not stated",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "across cross-functional teams.. Own enterprise data architecture standards, Planning the Future build of Vodafone Egypt's data ecosystem. Manage the team governing and building Data Quality rules, Metadata, and Lineage, and overseeing Data Architecture and Infrastructure, setting governance controls and assigning technical accou",
+"req_status": "ok",
+"req_via": "page",
 "deg": "",
 "grad": "",
 "entry": false,
@@ -351,14 +363,14 @@
 "fit_why": "not a target role"
 },
 {
-"src": "LinkedIn",
-"key": "4503532179",
-"title": "B2B Outbound (Wave 1) - 20K Basic Net + KPIs + Sales Incentives - C1 English - Grads",
-"loc": "TP | Cairo, Egypt",
+"src": "Vodafone",
+"key": "563018698686049",
+"title": "Accounts Payables Advisor",
+"loc": "Giza, Egypt",
 "posted": "2026-12-22",
-"posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/b2b-outbound-wave-1-20k-basic-net-%2B-kpis-%2B-sales-incentives-c1-english-grads-at-tp-4503532179",
-"info": "",
+"posted_text": "1797976562",
+"url": "https://jobs.vodafone.com/careers/job/563018698686049",
+"info": "onsite",
 "req": "not read (title not in the target areas)",
 "yrs": "",
 "yrs_min": null,
@@ -381,7 +393,7 @@
 "note": "77 Egypt jobs reported",
 "proof": "77 jobs read",
 "status": "OK",
-"seconds": 1.6
+"seconds": 1.9
 },
 {
 "source": "Capgemini",
@@ -393,7 +405,7 @@
 "note": "",
 "proof": "",
 "status": "UNREADABLE",
-"seconds": 80.1
+"seconds": 80.2
 },
 {
 "source": "Orascom",
@@ -402,7 +414,7 @@
 "note": "6 jobs total",
 "proof": "6 jobs read",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.7
 },
 {
 "source": "Oracle (eeho)",
@@ -411,16 +423,18 @@
 "note": "23 jobs total",
 "proof": "23 jobs read",
 "status": "OK",
-"seconds": 2.0
+"seconds": 1.9
 },
 {
 "source": "Vodafone",
-"jobs_read": 31,
+"jobs_read": 28,
 "errors": [],
-"note": "count 31",
-"proof": "31 jobs read",
+"note": "count 28",
+"proof": "28 jobs read",
 "status": "OK",
-"seconds": 6.3
+"seconds": 7.1,
+"req_read": 2,
+"req_tried": 2
 },
 {
 "source": "Microsoft",
@@ -429,7 +443,7 @@
 "note": "count 5",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 125.4
+"seconds": 4.0
 },
 {
 "source": "valU",
@@ -447,7 +461,7 @@
 "note": "319 jobs on the board",
 "proof": "319 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Careem",
@@ -456,16 +470,16 @@
 "note": "7 jobs on the board",
 "proof": "site reports 7 in its list",
 "status": "OK",
-"seconds": 1.0
+"seconds": 1.2
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "664 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 664 in its list",
+"note": "655 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 655 in its list",
 "status": "OK",
-"seconds": 1.8
+"seconds": 1.5
 },
 {
 "source": "Orascom (careers-page)",
@@ -474,7 +488,7 @@
 "note": "manatal feed 10 of 10 jobs",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Sarmad",
@@ -483,7 +497,7 @@
 "note": "workable feed 0 jobs",
 "proof": "",
 "status": "SUSPICIOUS (fewer jobs than usual)",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Octopus by RTG",
@@ -494,7 +508,7 @@
 "note": "",
 "proof": "",
 "status": "UNREADABLE",
-"seconds": 0.0
+"seconds": 0.1
 },
 {
 "source": "Infomineo",
@@ -512,7 +526,7 @@
 "note": "applytojob list 5 jobs",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.4
 },
 {
 "source": "Himalayas: product entry",
@@ -521,7 +535,7 @@
 "note": "himalayas: 20 listed of 20, kept 12",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.4
 },
 {
 "source": "Himalayas: analyst entry",
@@ -530,7 +544,7 @@
 "note": "himalayas: 20 listed of 26, kept 10",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.1
+"seconds": 2.3
 },
 {
 "source": "Himalayas: ai entry",
@@ -539,22 +553,22 @@
 "note": "himalayas: 20 listed of 126, kept 3",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.1
+"seconds": 2.2
 },
 {
 "source": "Himalayas: operations entry",
-"jobs_read": 9,
+"jobs_read": 10,
 "errors": [],
-"note": "himalayas: 20 listed of 36, kept 9",
-"proof": "9 jobs read",
+"note": "himalayas: 20 listed of 37, kept 10",
+"proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.1
+"seconds": 2.3
 },
 {
 "source": "We Work Remotely: product",
 "jobs_read": 3,
 "errors": [],
-"note": "wwr: 180 listed, kept 3",
+"note": "wwr: 182 listed, kept 3",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 1.2
@@ -566,13 +580,13 @@
 "note": "remotive: 13 listed, kept 0",
 "proof": "site reports 13 in its list",
 "status": "OK",
-"seconds": 2.1
+"seconds": 2.2
 },
 {
 "source": "Jobicy: anywhere and EMEA",
 "jobs_read": 1,
 "errors": [],
-"note": "jobicy: 20 listed, kept 1; jobicy: 100 listed, kept 1",
+"note": "jobicy: 17 listed, kept 1; jobicy: 100 listed, kept 1",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 2.5
@@ -581,10 +595,10 @@
 "source": "RemoteOK",
 "jobs_read": 0,
 "errors": [],
-"note": "remoteok: 99 listed, kept 0",
-"proof": "site reports 99 in its list",
+"note": "remoteok: 100 listed, kept 0",
+"proof": "site reports 100 in its list",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.6
 },
 {
 "source": "Working Nomads",
@@ -593,7 +607,7 @@
 "note": "workingnomads: 39 listed, kept 0",
 "proof": "site reports 39 in its list",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.3
 },
 {
 "source": "e& (Etisalat Misr)",
@@ -602,7 +616,7 @@
 "note": "25 taleo rows",
 "proof": "125 jobs read",
 "status": "OK",
-"seconds": 25.0
+"seconds": 24.8
 },
 {
 "source": "PwC ETIC",
@@ -611,7 +625,7 @@
 "note": "workday cards",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 20.1
+"seconds": 20.0
 },
 {
 "source": "Valeo",
@@ -620,7 +634,7 @@
 "note": "workday cards",
 "proof": "17 jobs read",
 "status": "OK",
-"seconds": 9.8
+"seconds": 9.7
 },
 {
 "source": "SAP",
@@ -629,7 +643,7 @@
 "note": "2 rows",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.3
+"seconds": 11.6
 },
 {
 "source": "P&G",
@@ -638,7 +652,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.8
+"seconds": 11.9
 },
 {
 "source": "Talabat",
@@ -647,7 +661,7 @@
 "note": "21 tiles on the page",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 9.9
 },
 {
 "source": "Canonical (page check)",
@@ -656,7 +670,7 @@
 "note": "318 titles on the page",
 "proof": "318 jobs read",
 "status": "OK",
-"seconds": 10.4
+"seconds": 12.8
 },
 {
 "source": "IBM",
@@ -665,7 +679,7 @@
 "note": "ibm list loaded",
 "proof": "18 jobs read",
 "status": "OK",
-"seconds": 10.6
+"seconds": 10.1
 },
 {
 "source": "Mastercard",
@@ -674,16 +688,16 @@
 "note": "mastercard cards",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.3
+"seconds": 10.1
 },
 {
 "source": "Unilever Egypt",
-"jobs_read": 4,
+"jobs_read": 3,
 "errors": [],
 "note": "unilever cards",
-"proof": "4 jobs read",
+"proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 10.0
 },
 {
 "source": "Accenture",
@@ -692,7 +706,7 @@
 "note": "accenture cards (5 own links)",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4
+"seconds": 10.5
 },
 {
 "source": "Google",
@@ -710,7 +724,7 @@
 "note": "noon cards",
 "proof": "30 jobs read",
 "status": "OK",
-"seconds": 29.2
+"seconds": 29.7
 },
 {
 "source": "Vezeeta",
@@ -719,7 +733,7 @@
 "note": "vezeeta rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.0
+"seconds": 10.7
 },
 {
 "source": "MNT-Halan",
@@ -728,7 +742,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 9.8
+"seconds": 10.1
 },
 {
 "source": "Fawry",
@@ -737,7 +751,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.4
+"seconds": 12.4
 },
 {
 "source": "Vertextech",
@@ -746,7 +760,7 @@
 "note": "vertextech cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 9.5
+"seconds": 9.6
 },
 {
 "source": "Rabbit",
@@ -755,7 +769,7 @@
 "note": "rabbit rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.3
+"seconds": 10.5
 },
 {
 "source": "Luciq",
@@ -773,7 +787,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.0
+"seconds": 13.3
 },
 {
 "source": "Buckhill",
@@ -782,7 +796,7 @@
 "note": "12 departments say No open positions (expected 12)",
 "proof": "site reports 12 in its list",
 "status": "OK (no open positions)",
-"seconds": 9.9
+"seconds": 10.1
 },
 {
 "source": "LinkedIn: product entry week",
@@ -791,25 +805,25 @@
 "note": "sign-up page for Alexandria, Egypt; guest list, 40 jobs",
 "proof": "48 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 334.0
+"seconds": 63.6
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 48,
+"jobs_read": 49,
 "errors": [],
 "note": "guest list, 40 jobs; title: Product Owner Jobs in Alexandria | LinkedIn",
-"proof": "48 jobs read",
+"proof": "49 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 289.1
+"seconds": 78.8
 },
 {
 "source": "LinkedIn: product manager week",
-"jobs_read": 48,
+"jobs_read": 49,
 "errors": [],
 "note": "guest list, 40 jobs; title: Product Manager Jobs in Alexandria | LinkedIn",
-"proof": "48 jobs read",
+"proof": "49 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 349.5
+"seconds": 184.4
 },
 {
 "source": "LinkedIn: business analyst week",
@@ -818,7 +832,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 28.3
+"seconds": 13.4
 },
 {
 "source": "LinkedIn: ba erp entry week",
@@ -827,43 +841,43 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 164.0
+"seconds": 13.5
 },
 {
 "source": "LinkedIn: associate product manager week",
-"jobs_read": 30,
+"jobs_read": 40,
 "errors": [],
-"note": "guest list, 30 jobs",
-"proof": "30 jobs read",
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 222.2
+"seconds": 88.8
 },
 {
 "source": "LinkedIn: product analyst week",
-"jobs_read": 30,
+"jobs_read": 40,
 "errors": [],
-"note": "guest list, 30 jobs",
-"proof": "30 jobs read",
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 162.1
+"seconds": 13.4
 },
 {
 "source": "LinkedIn: junior product owner week",
-"jobs_read": 40,
+"jobs_read": 39,
 "errors": [],
 "note": "guest list, 40 jobs",
-"proof": "40 jobs read",
+"proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 118.8
+"seconds": 13.3
 },
 {
 "source": "LinkedIn: odoo erp week",
-"jobs_read": 40,
+"jobs_read": 39,
 "errors": [],
-"note": "guest list, 40 jobs",
-"proof": "40 jobs read",
+"note": "guest list, 39 jobs",
+"proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 148.5
+"seconds": 13.3
 },
 {
 "source": "LinkedIn: graduate program week",
@@ -872,7 +886,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 103.6
+"seconds": 163.9
 },
 {
 "source": "LinkedIn: ai entry week",
@@ -881,7 +895,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 209.0
+"seconds": 104.0
 },
 {
 "source": "LinkedIn: implementation consultant week",
@@ -890,16 +904,16 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 118.9
+"seconds": 73.8
 },
 {
 "source": "LinkedIn: customer success week",
-"jobs_read": 30,
+"jobs_read": 40,
 "errors": [],
-"note": "guest list, 30 jobs",
-"proof": "30 jobs read",
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 177.2
+"seconds": 13.4
 },
 {
 "source": "LinkedIn: business operations analyst week",
@@ -908,7 +922,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 118.9
+"seconds": 73.9
 },
 {
 "source": "Deloitte",
@@ -917,7 +931,7 @@
 "note": "deloitte cards",
 "proof": "40 jobs read",
 "status": "OK",
-"seconds": 88.0
+"seconds": 87.7
 },
 {
 "source": "Deloitte",
@@ -926,16 +940,18 @@
 "note": "deloitte cards",
 "proof": "44 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 99.5
+"seconds": 98.0
 },
 {
 "source": "Nestle",
-"jobs_read": 19,
+"jobs_read": 18,
 "errors": [],
-"note": "9 rows; 10 rows",
-"proof": "19 jobs read",
+"note": "8 rows; 10 rows",
+"proof": "18 jobs read",
 "status": "OK",
-"seconds": 40.5
+"seconds": 40.7,
+"req_read": 2,
+"req_tried": 2
 },
 {
 "source": "Orange Business",
@@ -944,7 +960,7 @@
 "note": "orange cards",
 "proof": "68 jobs read",
 "status": "OK",
-"seconds": 80.1
+"seconds": 79.4
 },
 {
 "source": "Odoo",
@@ -953,7 +969,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.0
+"seconds": 59.5
 }
 ]
 }
