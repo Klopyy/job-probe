@@ -1,6 +1,6 @@
-# Scan output 2026-12-24 15:13 UTC (normal)
+# Scan output 2026-12-24 20:45 UTC (normal)
 
-New jobs after the cheap rules: 28. Dropped by the rules (listed in dropped.txt): 7. Sources read: 64. Problems: 3.
+New jobs after the cheap rules: 13. Dropped by the rules (listed in dropped.txt): 6. Sources read: 64. Problems: 3.
 
 ## Sources with problems (say so in the report)
 
@@ -12,63 +12,34 @@ New jobs after the cheap rules: 28. Dropped by the rules (listed in dropped.txt)
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| Himalayas | General Operation Intern | Remote (Egypt eligible) | 2026-12-24 | X requires Hindi | Yrs: not stated / Lang: English, Hindi, English (preferred) | https://himalayas.app/companies/web-redefine/jobs/general-operation-intern |
-| IBM | Data & AnalyticsData Engineer-Data WarehouseInternshipGiza, EG | Egypt |  | B no years stated in the posting | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150496&source=WEB_Search_NA |
-| IBM | Software EngineeringQuality Engineer-AutomationInternshipGiza, EG | Egypt |  | B no years stated in the posting | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150499&source=WEB_Search_NA |
-| IBM | Software EngineeringApplication Developer-SAP ABAPInternshipGiza, EG | Egypt |  | B no years stated in the posting | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150503&source=WEB_Search_NA |
-| IBM | Software EngineeringApplication Developer-MulesoftInternshipGiza, EG | Egypt |  | B no years stated in the posting | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150491&source=WEB_Search_NA |
-| IBM | Software EngineeringApplication Developer-SAP ABAPInternshipGiza, EG | Egypt |  | B no years stated in the posting | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150500&source=WEB_Search_NA |
-| IBM | Software EngineeringApplication Developer-SAP ABAPInternshipGiza, EG | Egypt |  | B no years stated in the posting | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150501&source=WEB_Search_NA |
-| IBM | Software EngineeringApplication Developer-SAP UXInternshipGiza, EG | Egypt |  | B no years stated in the posting | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150495&source=WEB_Search_NA |
-| IBM | Software EngineeringApplication Developer-SAP ABAPInternshipGiza, EG | Egypt |  | B no years stated in the posting | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150502&source=WEB_Search_NA |
-| IBM | Software EngineeringQuality Engineer-AutomationInternshipGiza, EG | Egypt |  | B no years stated in the posting | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150497&source=WEB_Search_NA |
-| IBM | Software EngineeringQuality Engineer-AutomationInternshipGiza, EG | Egypt |  | B no years stated in the posting | Yrs: not stated / Degree: bachelor's | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150498&source=WEB_Search_NA |
-| LinkedIn | Threat Intelligence Analyst | Alignerr / Cairo, Cairo, Egypt | 2026-12-22 | B years ok, priority 3 role | Yrs: 2+ yrs / Level: Not Applicable | https://eg.linkedin.com/jobs/view/threat-intelligence-analyst-at-alignerr-4505140350 |
-| LinkedIn | Governance, Risk & Compliance (GRC) Analyst | Alignerr / Cairo, Cairo, Egypt | 2026-12-22 | B years ok, priority 3 role | Yrs: 2 yrs / Level: Not Applicable | https://eg.linkedin.com/jobs/view/governance-risk-compliance-grc-analyst-at-alignerr-4505141331 |
-| LinkedIn | Product Marketing Specialist | Quickstor / Cairo, Egypt | 2026-12-24 | B no years stated in the posting | Yrs: not stated / Lang: Arabic, English / Level: Entry level | https://eg.linkedin.com/jobs/view/product-marketing-specialist-at-quickstor-4506175732 |
-| LinkedIn | Category Development Manager | Breadfast / Cairo, Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/category-development-manager-at-breadfast-4506171230 |
-| LinkedIn | Finance Business Operations & Product Set-Up Officer | Abu Dhabi Islamic Bank - Egypt / Cairo, Egypt | 2026-12-24 | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: university degree; bsc | https://eg.linkedin.com/jobs/view/finance-business-operations-product-set-up-officer-at-abu-dhabi-islamic-bank-egypt-4504223120 |
-| LinkedIn | Business & Consulting Analyst | Gulf Stream HR Services / Markaz Tanta, Al Gharbiyah, Egypt | 2026-12-24 | B no years stated in the posting | Yrs: not stated / Lang: English | https://eg.linkedin.com/jobs/view/business-consulting-analyst-at-gulf-stream-hr-services-4506184329 |
-| LinkedIn | Information Technology Product Manager. | Speedaf Egypt / Cairo, Egypt | 2026-12-24 | A years ok (2+ yrs), role priority 1 | Yrs: 2+ yrs / Lang: English / Level: Entry level / Degree: bachelor | https://eg.linkedin.com/jobs/view/information-technology-product-manager-at-speedaf-egypt-4506175718 |
-| LinkedIn | E-commerce Specialist | Femex For Import / Sheraton El Matar, Cairo, Egypt | 2026-12-24 | - not a target role | Yrs: 2+ yrs / Level: Entry level | https://eg.linkedin.com/jobs/view/e-commerce-specialist-at-femex-for-import-4506184359 |
-| LinkedIn | Cost Control Team Leader | Orascom Construction PLC / El Dabaa, Matruh, Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/cost-control-team-leader-at-orascom-construction-plc-4504205567 |
-| LinkedIn | Nawy / Sales Associate Certification Program | Nawy / Cairo, Egypt | 2026-12-24 | B years ok, priority 3 role | Yrs: 0-2 yrs / Level: Entry level | https://eg.linkedin.com/jobs/view/nawy-sales-associate-certification-program-at-nawy-4506180204 |
-| LinkedIn | Direct Sales Agent ( Islamic bank ) | Trilogy / Cairo, Cairo, Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/direct-sales-agent-islamic-bank-at-trilogy-4504223209 |
-| LinkedIn | Application Developer-SAP ABAP | IBM / Giza, Cairo, Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503885303 |
-| LinkedIn | Sales Account Manager - Beltone Academy | Beltone / Cairo, Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/sales-account-manager-beltone-academy-at-beltone-4506183371 |
-| LinkedIn | English CustomerService(Sales/Technical/CS) B2+ English Graduate | TP / New Cairo, Cairo, Egypt | 2026-12-24 | B no years stated in the posting | Yrs: not stated / Lang: English / Level: Entry level / Degree: bachelor | https://eg.linkedin.com/jobs/view/english-customerservice-sales-technical-cs-b2%2B-english-graduate-at-tp-4503885803 |
-| LinkedIn | Operational Specialist | Cropsa-كروبسا / Cairo, Egypt | 2026-12-24 | - not a target role | Yrs: not stated / Level: Entry level / Degree: bachelor; degree in business, operations, agriculture, or a related fi | https://eg.linkedin.com/jobs/view/operational-specialist-at-cropsa-%D9%83%D8%B1%D9%88%D8%A8%D8%B3%D8%A7-4506180155 |
-| LinkedIn | Customer Relationship Management Specialist | Premier Services and Recruitment / Cairo, Egypt | 2026-12-24 | - not a target role | Yrs: 2-5 yrs / Level: Not Applicable | https://eg.linkedin.com/jobs/view/customer-relationship-management-specialist-at-premier-services-and-recruitment-4506164974 |
-| Orascom | Cost Control Team Leader | Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://fa-esco-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9986 |
+| LinkedIn | Software Development Engineer | Siemens EDA (Siemens Digital Industries Software) / Qesm 2nd | 2026-12-22 | - not a target role | Yrs: not stated / Level: Mid-Senior level / Degree: b.sc | https://eg.linkedin.com/jobs/view/software-development-engineer-at-siemens-eda-siemens-digital-industries-software-4504478638 |
+| LinkedIn | IDS Technical Support Consultant. Band level A | World Health Organization / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: not stated / Lang: English, Arabic (preferred) / Level: Not Applicable / Degree: university degree; diploma | https://eg.linkedin.com/jobs/view/ids-technical-support-consultant-band-level-a-at-world-health-organization-4505942216 |
+| LinkedIn | Client Onboarding Manager | Network International / Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/client-onboarding-manager-at-network-international-4506187734 |
+| LinkedIn | Junior Feasibility Studies Analyst | OSS أسس / El Mansoura, Ad Daqahliyah, Egypt | 2026-12-24 | B no years stated in the posting | Yrs: not stated / Degree: bachelor; degree in business, economics, finance, or a related field, | https://eg.linkedin.com/jobs/view/junior-feasibility-studies-analyst-at-oss-%D8%A3%D8%B3%D8%B3-4506193867 |
+| LinkedIn | Application Developer-SAP ABAP | IBM / Giza, Cairo, Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503891025 |
+| LinkedIn | Application Developer-Mulesoft | Hakkōda, an IBM Company / Giza, Al Jizah, Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/application-developer-mulesoft-at-hakk%C5%8Dda-an-ibm-company-4506152250 |
+| LinkedIn | Merchant Acquisition Specialist (Outdoor) | Paymob / Alexandria, Egypt | 2026-12-24 | - not a target role | Yrs: 0-2 yrs (preferred) / Level: Mid-Senior level | https://eg.linkedin.com/jobs/view/merchant-acquisition-specialist-outdoor-at-paymob-4504221191 |
+| LinkedIn | Developer Experience & Engineering Enablement | Henkel / Cairo, Cairo, Egypt | 2026-12-24 | - not a target role | Yrs: 5+ yrs / Level: Mid-Senior level / Degree: bachelor's; degree in computer science, business informatics, engineerin | https://eg.linkedin.com/jobs/view/developer-experience-engineering-enablement-at-henkel-4506187720 |
+| LinkedIn | Customer Success Specialist | Bevatel / Cairo, Cairo, Egypt | 2026-12-24 | B range 2-4 caps at B | Yrs: 2-4 yrs / Degree: bachelor's; degree in business administration or a related field | https://eg.linkedin.com/jobs/view/customer-success-specialist-at-bevatel-4506191240 |
+| LinkedIn | Account Manager | Address Circle / New Cairo, Cairo, Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/account-manager-at-address-circle-4506196567 |
+| LinkedIn | Customer Support Specialist | 3C Online Coding School / Cairo, Cairo, Egypt | 2026-12-24 | - not a target role | Yrs: not stated / Level: Entry level | https://eg.linkedin.com/jobs/view/customer-support-specialist-at-3c-online-coding-school-4506187658 |
+| LinkedIn | CRM Operations Specialist | Al-Mansour Automotive / Cairo, Cairo, Egypt | 2026-12-24 | - not a target role | Yrs: not stated / Degree: bachelor's; degree in business administration, commerce or a related fie; masters | https://eg.linkedin.com/jobs/view/crm-operations-specialist-at-al-mansour-automotive-4506194793 |
+| LinkedIn | Financial Planning & Analysis Officer | Crédit Agricole Egypt / Cairo, Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/financial-planning-analysis-officer-at-cr%C3%A9dit-agricole-egypt-4506174992 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- Himalayas | General Operation Intern: Tell us in a few lines why you want this internship We review every application and shortlist candidates Shortlisted candidates get an email for a short conversation with the team Selected candidates receive onboarding details and a start date Originally posted on Himalayas
-- IBM | Data & AnalyticsData Engineer-Data WarehouseInternshipGiza, : s. Your role and responsibilities As a Data Engineer specializing in Data Warehouse, you will design, develop, and integrate data management systems, focusing on data warehouses and analytics solutions. You will utilize your analytical and problem-solving skills to manage large-scale data systems efficiently. Your primary respon
-- IBM | Software EngineeringQuality Engineer-AutomationInternshipGiz: s. Your role and responsibilities As a Quality Engineer: Automation, you will specialize in creating and maintaining automated testing solutions for IT systems and applications. You will possess in-depth knowledge of various test automation tools and technologies to optimize testing processes. Your primary responsibilities will 
-- IBM | Software EngineeringApplication Developer-SAP ABAPInternship: s. Your role and responsibilities As an Application Developer specializing in SAP ABAP, you will design, develop, and support application solutions focusing on SAP Netweaver - Advanced Business Application Programming (ABAP). You will have the opportunity to work on various ABAP variants, including ABAP WebDynpro, ABAP Workflow,
-- IBM | Software EngineeringApplication Developer-MulesoftInternship: s. Your role and responsibilities As an Application Developer specializing in MuleSoft, you will create, test, and deploy APIs and integrations using MuleSoft's Anypoint platform. You will utilize your knowledge of API design principles, Java, and ESB-based applications to deliver high-quality solutions. Your primary responsibil
-- IBM | Software EngineeringApplication Developer-SAP ABAPInternship: s. Your role and responsibilities As an Application Developer specializing in SAP ABAP, you will design, develop, and support application solutions focusing on SAP Netweaver - Advanced Business Application Programming (ABAP). You will have the opportunity to work on various ABAP variants, including ABAP WebDynpro, ABAP Workflow,
-- IBM | Software EngineeringApplication Developer-SAP ABAPInternship: s. Your role and responsibilities As an Application Developer specializing in SAP ABAP, you will design, develop, and support application solutions focusing on SAP Netweaver - Advanced Business Application Programming (ABAP). You will have the opportunity to work on various ABAP variants, including ABAP WebDynpro, ABAP Workflow,
-- IBM | Software EngineeringApplication Developer-SAP UXInternshipGi: s. Your role and responsibilities As an Application Developer: SAP UX, you will design, develop, and support applications across various SAP platforms. You will contribute to the development of innovative solutions in areas such as SAP Portal, SAP Fiori, SAP UI5, SAP Mobile Platform (SMP), and SAP Cloud Platform Mobile Services 
-- IBM | Software EngineeringApplication Developer-SAP ABAPInternship: s. Your role and responsibilities As an Application Developer specializing in SAP ABAP, you will design, develop, and support application solutions focusing on SAP Netweaver - Advanced Business Application Programming (ABAP). You will have the opportunity to work on various ABAP variants, including ABAP WebDynpro, ABAP Workflow,
-- IBM | Software EngineeringQuality Engineer-AutomationInternshipGiz: s. Your role and responsibilities As a Quality Engineer: Automation, you will specialize in creating and maintaining automated testing solutions for IT systems and applications. You will possess in-depth knowledge of various test automation tools and technologies to optimize testing processes. Your primary responsibilities will 
-- IBM | Software EngineeringQuality Engineer-AutomationInternshipGiz: s. Your role and responsibilities As a Quality Engineer: Automation, you will specialize in creating and maintaining automated testing solutions for IT systems and applications. You will possess in-depth knowledge of various test automation tools and technologies to optimize testing processes. Your primary responsibilities will 
-- LinkedIn | Threat Intelligence Analyst: 2+ years of experience in threat intelligence, SOC analysis, or security research Familiar with MITRE ATT&CK, OSINT collection methodologies, or CTI workflows Able to critically evaluate threat reports and attack narratives with a trained eye Strong analytical and written communication skills — you can explain complex threats cl
-- LinkedIn | Governance, Risk & Compliance (GRC) Analyst: 2+ years of hands-on experience in GRC, compliance, risk management, or information security Familiar with one or more major frameworks — SOC 2, ISO 27001, NIST CSF, PCI-DSS, or similar Comfortable reading, interpreting, and critiquing policy and audit-style documentation Detail-oriented with strong written reasoning and communi
-- LinkedIn | Product Marketing Specialist: Experience in Product Marketing, Presales, or B2B Technology Sales. Ability to understand technical products and communicate their value in simple, convincing language. Strong communication, writing, and presentation skills in both Arabic and English. Good organizational and coordination skills. Knowledge of ERP systems, manufac
-- LinkedIn | Finance Business Operations & Product Set-Up Officer: University Degree/ BSc in Finance, Business Administration, & Accounting. Job specific Skills : Proficiency in Microsoft excel. Problem solving skills Good Communication & Organizational skills. Fluent command of English Minimum Experience 3+ Relevant years of experience Show more Show less recaptcha.anchor.Main.init("[\x22ainpu
-- LinkedIn | Business & Consulting Analyst: - Conduct business, market and industry research; evaluate source quality and document assumptions. - Analyze business performance, workflows and organizational challenges. - Support feasibility studies, strategic planning, investment and operational consulting projects. - Prepare Excel analyses, structured reports, d
-- LinkedIn | Information Technology Product Manager.: analysis, API specifications, and integration coordination.3. Gather and analyze Egypt-specific business requirements, and design localized and customized logistics ERP solutions to support local operational needs.4. Design business data reports, operational dashboards, and analytical reports to support operational monitoring an
-- LinkedIn | E-commerce Specialist: - Minimum 2 years of experience in E-Commerce Coordination. - Strong project management and coordination skills. - Experience working with different departments and external service providers. - Excellent communication, organizational, and follow-up skills. - Ability to manage multiple tasks and meet deadlines. - Retail or fashi
-- LinkedIn | Nawy / Sales Associate Certification Program: . Have you ever imagined a personally and financially rewarding real estate career? If yes, keep reading, we have an exciting opportunity for you! Nawy’s Sales Associate Certification / Program Overview This fast-track program equips ambitious, motivated individuals with real estate knowledge, essential skills, and a strong care
-- LinkedIn | English CustomerService(Sales/Technical/CS) B2+ English Grad: Strong English communication skills, including active listening and clear verbal and written expression. Customer service abilities, with a focus on empathy, problem-solving, and maintaining professionalism in all interactions. Experience or interest in English teaching, training, or coaching to support continuous improvement in
-- LinkedIn | Operational Specialist: Strong analytical skills for monitoring operations, interpreting data, and identifying process improvements. Excellent communication abilities for coordinating with internal teams, suppliers, and producers. Experience in operations management and project management to support day-to-day workflows and small-scale initiatives. Bas
-- LinkedIn | Customer Relationship Management Specialist: 2-5 years of experience in a commercial role within the pharmaceutical industry. Proficiency in Microsoft Excel and Power BI. Strong analytical and reporting skills. Excellent attention to detail. Good communication and coordination skills. Preferred Qualifications Experience in Commercial Excellence, Sales Operations, or Sales 
+- LinkedIn | Software Development Engineer: B.Sc. in Computer Engineering or Electronics Engineering. (Must have) Strong proficiency in C++ programming. (Must have) Solid understanding of algorithms and data structures. (Must have) Familiarity with Unix/Linux environments. (Must have) Knowledge of IC design flow, semiconductor fabrication, or physical verification is a pl
+- LinkedIn | IDS Technical Support Consultant. Band level A: Essential: Minimum first university degree in medical sciences or related field. Desirable: Advanced university degree in public health, epidemiology, health information systems, health systems or a related field. Experience: Essential: Up to five years of relevant professional experience in disease surveillance, health informat
+- LinkedIn | Junior Feasibility Studies Analyst: Ability to conduct structured research and analyze market, industry, and competitor data. Basic proficiency in financial analysis, including interpreting financial statements and supporting financial modeling. Strong written and verbal communication skills for preparing reports, summaries, and presentations. Attention to detail,
+- LinkedIn | Merchant Acquisition Specialist (Outdoor): 0–2 years of experience in sales, preferably in fintech, banking, telecom, FMCG, or a related industry. Fresh graduates with strong communication and sales skills are welcome to apply. Excellent communication, negotiation, and presentation skills. Strong customer-oriented and relationship-building skills. Highly motivated and ta
+- LinkedIn | Developer Experience & Engineering Enablement: and productivity. What makes you a good fit Bachelor's degree in computer science, Business Informatics, Engineering or any relevant field. Minimum of 5 years of relevant professional experience. Strong communication, active listening, technical curiosity and constructive feedback skills. Ability to coach developers, engage stak
+- LinkedIn | Customer Success Specialist: Experience: 2-4 years in Customer Success or Account Management. Communication: Strong communication, negotiation, and de-escalation skills. Analytical Thinking: Good ability to read customer data (CSAT, churn, and sales) and act on it. Organization: Ability to manage multiple accounts and priorities independently. Education: Ba
+- LinkedIn | Customer Support Specialist: - Previous customer service experience (required). - Strong communication skills. - Problem-solving abilities. - Good organization and follow-up skills. - Customer-oriented mindset. -Experience in the education sector is preferred. Working Conditions: - 6 days per week. - 8 hours per day. - One day off (excluding Friday & Saturd
+- LinkedIn | CRM Operations Specialist: Summary Manages customer experience for the assigned aftersales area (service or body & paint), owning complaint resolution, customer follow-up, CRM data quality and retention programs. Leads a team of CX or contact agents, analyzes CSI/NPS feedback, and works with branch managers to fix the root causes of dissatisfact
 
 ## Requirements read rate
 
-Requirements were read for 22 of 22 jobs opened (100 percent).
+Requirements were read for 8 of 8 jobs opened (100 percent).
 Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
@@ -84,7 +55,7 @@ Sources where fewer than half were readable (requirements not verified, open the
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 319 | - | 319 jobs on the board |
 | Careem | OK | 0 | - | 7 jobs on the board |
-| Dell Technologies | OK | 0 | - | 663 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 659 Dell jobs worldwide, 0 in Egypt |
 | Orascom (careers-page) | OK | 10 | - | manatal feed 10 of 10 jobs |
 | Sarmad | SUSPICIOUS (fewer jobs than usual) | 0 | - | workable feed 0 jobs |
 | Octopus by RTG | UNREADABLE | 0 | - | 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true |
@@ -92,9 +63,9 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
 | Himalayas: product entry | OK (has jobs now) | 11 | - | himalayas: 19 listed of 19, kept 11 |
 | Himalayas: analyst entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 26, kept 10 |
-| Himalayas: ai entry | OK (has jobs now) | 6 | - | himalayas: 20 listed of 126, kept 6 |
+| Himalayas: ai entry | OK (has jobs now) | 6 | - | himalayas: 20 listed of 127, kept 6 |
 | Himalayas: operations entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 38, kept 10 |
-| We Work Remotely: product | OK | 0 | - | wwr: 175 listed, kept 0 |
+| We Work Remotely: product | OK | 0 | - | wwr: 169 listed, kept 0 |
 | Remotive: product and business | OK | 0 | - | remotive: 12 listed, kept 0 |
 | Jobicy: anywhere and EMEA | OK (has jobs now) | 2 | - | jobicy: 18 listed, kept 1; jobicy: 100 listed, kept 1 |
 | RemoteOK | OK | 0 | - | remoteok: 100 listed, kept 0 |
@@ -106,8 +77,8 @@ Sources where fewer than half were readable (requirements not verified, open the
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 6 | - | 21 tiles on the page |
 | Canonical (page check) | OK | 318 | - | 318 titles on the page |
-| IBM | OK | 28 | 10 of 10 | ibm list loaded |
-| Mastercard | OK (has jobs now) | 3 | - | mastercard cards |
+| IBM | OK | 28 | - | ibm list loaded |
+| Mastercard | OK (has jobs now) | 4 | - | mastercard cards |
 | Unilever Egypt | OK (has jobs now) | 3 | - | unilever cards |
 | Accenture | OK (has jobs now) | 4 | - | accenture cards (5 own links) |
 | Google | OK | 0 | - | 0 jobs matched |
@@ -120,17 +91,17 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Luciq | OK (has jobs now) | 7 | - | luciq lines (3 with their own link) |
 | PayTabs | OK (has jobs now) | 2 | - | paytabs vacancies |
 | Buckhill | OK (no open positions) | 0 | - | 12 departments say No open positions (expected 12) |
-| LinkedIn: product entry week | OK (has jobs now) | 48 | - | guest list, 40 jobs; guest list, 1 jobs |
+| LinkedIn: product entry week | OK (has jobs now) | 50 | - | guest list, 40 jobs; guest list, 1 jobs |
 | LinkedIn: product owner week | OK (has jobs now) | 49 | - | guest list, 40 jobs; guest list, 1 jobs |
 | LinkedIn: product manager week | OK (has jobs now) | 50 | - | guest list, 40 jobs; guest list, 1 jobs |
-| LinkedIn: business analyst week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
+| LinkedIn: business analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: ba erp entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: associate product manager week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: product analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: junior product owner week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: junior product owner week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
 | LinkedIn: odoo erp week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: graduate program week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: ai entry week | OK (has jobs now) | 39 | - | guest list, 40 jobs |
 | LinkedIn: implementation consultant week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: customer success week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: business operations analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |

@@ -1,10 +1,6 @@
 [
 {
 "fired": "2026-12-16 07:12 UTC",
-"action": "timer fired"
-},
-{
-"fired": "2026-12-16 07:12 UTC",
 "action": "skipped, last run 2026-12-16 04:15 UTC is under 3 hours old"
 },
 {
@@ -77,6 +73,10 @@
 },
 {
 "fired": "2026-12-24 10:57 UTC",
+"action": "timer fired"
+},
+{
+"fired": "2026-12-24 20:17 UTC",
 "action": "timer fired"
 }
 ]
