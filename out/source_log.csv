@@ -1,68 +1,4 @@
 run,source,status,jobs_read,proof,why
-2026-12-08 04:04 UTC,LinkedIn: odoo erp week,OK,29,29 jobs read,guest list; 29 jobs
-2026-12-08 04:04 UTC,LinkedIn: graduate program week,OK,30,30 jobs read,guest list; 30 jobs
-2026-12-08 04:04 UTC,LinkedIn: product entry week,OK,30,30 jobs read,guest list; 30 jobs
-2026-12-08 04:04 UTC,LinkedIn: ai entry week,OK,30,30 jobs read,guest list; 30 jobs
-2026-12-08 04:04 UTC,LinkedIn: ba erp entry week,OK,60,60 jobs read,title: Business Analyst OR Odoo OR Erp OR Functional Cons
-2026-12-08 15:05 UTC,Amazon,OK,85,85 jobs read,85 Egypt jobs reported
-2026-12-08 15:05 UTC,Capgemini,OK,22,22 jobs read,101 jobs reported (kept the junior-style ones)
-2026-12-08 15:05 UTC,Orascom,OK,10,10 jobs read,10 jobs total
-2026-12-08 15:05 UTC,Oracle (eeho),OK,18,18 jobs read,18 jobs total
-2026-12-08 15:05 UTC,Vodafone,OK,44,44 jobs read,count 44
-2026-12-08 15:05 UTC,Microsoft,OK,4,4 jobs read,count 4
-2026-12-08 15:05 UTC,valU,OK,9,9 jobs read,9 total
-2026-12-08 15:05 UTC,Canonical,OK,319,319 jobs read,319 jobs on the board
-2026-12-08 15:05 UTC,Careem,OK,0,site reports 8 in its list,8 jobs on the board
-2026-12-08 15:05 UTC,e& (Etisalat Misr),OK,125,125 jobs read,25 taleo rows
-2026-12-08 15:05 UTC,PwC ETIC,OK,11,11 jobs read,workday cards
-2026-12-08 15:05 UTC,Valeo,OK,20,20 jobs read,workday cards
-2026-12-08 15:05 UTC,Deloitte,OK,40,40 jobs read,deloitte cards
-2026-12-08 15:05 UTC,Deloitte,OK,44,44 jobs read,deloitte cards
-2026-12-08 15:05 UTC,Nestle,OK,20,20 jobs read,10 rows
-2026-12-08 15:05 UTC,SAP,OK,2,2 jobs read,2 rows
-2026-12-08 15:05 UTC,Orange Business,OK,49,49 jobs read,orange cards
-2026-12-08 15:05 UTC,P&G,OK,10,10 jobs read,pg cards
-2026-12-08 15:05 UTC,Talabat,OK,6,6 jobs read,21 tiles on the page
-2026-12-08 15:05 UTC,Odoo,OK,9,9 jobs read,odoo cards (Egypt or remote or EMEA only)
-2026-12-08 15:05 UTC,Canonical (page check),OK,318,318 jobs read,318 titles on the page
-2026-12-08 15:05 UTC,Dell Technologies,OK,0,site reports 628 in its list,628 Dell jobs worldwide; 0 in Egypt
-2026-12-08 15:05 UTC,IBM,OK,17,17 jobs read,ibm list loaded
-2026-12-08 15:05 UTC,Mastercard,OK,2,2 jobs read,mastercard cards
-2026-12-08 15:05 UTC,Unilever Egypt,OK,0,page says no jobs,unilever cards
-2026-12-08 15:05 UTC,Accenture,OK,3,3 jobs read,accenture cards (4 own links)
-2026-12-08 15:05 UTC,Google,OK,0,page says 0 jobs,0 jobs matched
-2026-12-08 15:05 UTC,Noon,OK,25,25 jobs read,noon cards
-2026-12-08 15:05 UTC,Vezeeta,OK,3,3 jobs read,vezeeta rows
-2026-12-08 15:05 UTC,MNT-Halan,OK,16,16 jobs read,halan cards
-2026-12-08 15:05 UTC,Fawry,OK,12,12 jobs read,fawry rows
-2026-12-08 15:05 UTC,Vertextech,OK,10,10 jobs read,vertextech cards
-2026-12-08 15:05 UTC,Rabbit,OK,3,3 jobs read,rabbit rows
-2026-12-08 15:05 UTC,Luciq,OK,7,7 jobs read,luciq lines (3 with their own link)
-2026-12-08 15:05 UTC,PayTabs,OK,2,2 jobs read,paytabs vacancies
-2026-12-08 15:05 UTC,Buckhill,OK,0,site reports 12 in its list,12 departments say No open positions (expected 12)
-2026-12-08 15:05 UTC,Orascom (careers-page),OK,9,9 jobs read,manatal feed 9 of 9 jobs
-2026-12-08 15:05 UTC,Sarmad,OK,12,12 jobs read,workable feed 12 jobs
-2026-12-08 15:05 UTC,Octopus by RTG,OK,61,61 jobs read,workable feed 87 jobs
-2026-12-08 15:05 UTC,Infomineo,OK,11,11 jobs read,workable feed 11 jobs
-2026-12-08 15:05 UTC,Misr Technology Services,OK,5,5 jobs read,applytojob list 5 jobs
-2026-12-08 15:05 UTC,LinkedIn: product owner week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-08 15:05 UTC,LinkedIn: product manager week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-08 15:05 UTC,LinkedIn: business analyst week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-08 15:05 UTC,LinkedIn: odoo erp week,OK,38,38 jobs read,guest list; 38 jobs
-2026-12-08 15:05 UTC,LinkedIn: graduate program week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-08 15:05 UTC,LinkedIn: product entry week,OK,30,30 jobs read,guest list; 30 jobs
-2026-12-08 15:05 UTC,LinkedIn: ai entry week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-08 15:05 UTC,LinkedIn: ba erp entry week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-09 01:20 UTC,Amazon,OK,84,84 jobs read,84 Egypt jobs reported
-2026-12-09 01:20 UTC,Capgemini,OK,19,19 jobs read,98 jobs reported (kept the junior-style ones)
-2026-12-09 01:20 UTC,Orascom,OK,10,10 jobs read,10 jobs total
-2026-12-09 01:20 UTC,Oracle (eeho),OK,18,18 jobs read,18 jobs total
-2026-12-09 01:20 UTC,Vodafone,OK,37,37 jobs read,count 37
-2026-12-09 01:20 UTC,Microsoft,UNREADABLE,0,site reports 4 in its list,429 on
-2026-12-09 01:20 UTC,valU,OK,9,9 jobs read,9 total
-2026-12-09 01:20 UTC,Canonical,OK,319,319 jobs read,319 jobs on the board
-2026-12-09 01:20 UTC,Careem,OK,0,site reports 8 in its list,8 jobs on the board
-2026-12-09 01:20 UTC,e& (Etisalat Misr),OK,125,125 jobs read,25 taleo rows
 2026-12-09 01:20 UTC,PwC ETIC,SUSPICIOUS,0,page says no jobs,workday cards
 2026-12-09 01:20 UTC,Valeo,SUSPICIOUS,0,none,workday cards
 2026-12-09 01:20 UTC,Deloitte,OK,40,40 jobs read,deloitte cards
@@ -3499,3 +3435,67 @@ run,source,status,jobs_read,proof,why
 2026-12-23 20:43 UTC,Nestle,OK,18,18 jobs read,8 rows; 10 rows
 2026-12-23 20:43 UTC,Orange Business,OK,68,68 jobs read,orange cards
 2026-12-23 20:43 UTC,Odoo,OK,10,10 jobs read,odoo cards (Egypt or remote or EMEA only)
+2026-12-24 04:14 UTC,Amazon,OK,75,75 jobs read,75 Egypt jobs reported
+2026-12-24 04:14 UTC,Capgemini,UNREADABLE,0,none,0 on
+2026-12-24 04:14 UTC,Orascom,OK,7,7 jobs read,7 jobs total
+2026-12-24 04:14 UTC,Oracle (eeho),OK,23,23 jobs read,23 jobs total
+2026-12-24 04:14 UTC,Vodafone,OK,28,28 jobs read,count 28
+2026-12-24 04:14 UTC,Microsoft,OK,5,5 jobs read,count 5
+2026-12-24 04:14 UTC,valU,OK,9,9 jobs read,9 total
+2026-12-24 04:14 UTC,Canonical,OK,319,319 jobs read,319 jobs on the board
+2026-12-24 04:14 UTC,Careem,OK,0,site reports 7 in its list,7 jobs on the board
+2026-12-24 04:14 UTC,Dell Technologies,OK,0,site reports 663 in its list,663 Dell jobs worldwide; 0 in Egypt
+2026-12-24 04:14 UTC,Orascom (careers-page),OK,10,10 jobs read,manatal feed 10 of 10 jobs
+2026-12-24 04:14 UTC,Sarmad,SUSPICIOUS,0,none,workable feed 0 jobs
+2026-12-24 04:14 UTC,Octopus by RTG,UNREADABLE,0,none,404 on
+2026-12-24 04:14 UTC,Infomineo,OK,11,11 jobs read,workable feed 11 jobs
+2026-12-24 04:14 UTC,Misr Technology Services,OK,5,5 jobs read,applytojob list 5 jobs
+2026-12-24 04:14 UTC,Himalayas: product entry,OK,11,11 jobs read,himalayas: 19 listed of 19; kept 11
+2026-12-24 04:14 UTC,Himalayas: analyst entry,OK,10,10 jobs read,himalayas: 20 listed of 26; kept 10
+2026-12-24 04:14 UTC,Himalayas: ai entry,OK,6,6 jobs read,himalayas: 20 listed of 122; kept 6
+2026-12-24 04:14 UTC,Himalayas: operations entry,OK,9,9 jobs read,himalayas: 20 listed of 37; kept 9
+2026-12-24 04:14 UTC,We Work Remotely: product,OK,2,2 jobs read,wwr: 179 listed; kept 2
+2026-12-24 04:14 UTC,Remotive: product and business,OK,0,site reports 12 in its list,remotive: 12 listed; kept 0
+2026-12-24 04:14 UTC,Jobicy: anywhere and EMEA,OK,2,2 jobs read,jobicy: 18 listed; kept 1; jobicy: 100 listed; kept 1
+2026-12-24 04:14 UTC,RemoteOK,OK,0,site reports 100 in its list,remoteok: 100 listed; kept 0
+2026-12-24 04:14 UTC,Working Nomads,OK,0,site reports 37 in its list,workingnomads: 37 listed; kept 0
+2026-12-24 04:14 UTC,e& (Etisalat Misr),OK,125,125 jobs read,25 taleo rows
+2026-12-24 04:14 UTC,PwC ETIC,OK,11,11 jobs read,workday cards
+2026-12-24 04:14 UTC,Valeo,OK,17,17 jobs read,workday cards
+2026-12-24 04:14 UTC,SAP,OK,2,2 jobs read,2 rows
+2026-12-24 04:14 UTC,P&G,OK,10,10 jobs read,pg cards
+2026-12-24 04:14 UTC,Talabat,OK,6,6 jobs read,21 tiles on the page
+2026-12-24 04:14 UTC,Canonical (page check),OK,318,318 jobs read,318 titles on the page
+2026-12-24 04:14 UTC,IBM,SUSPICIOUS,0,none,IBM job list did not load; needs another method
+2026-12-24 04:14 UTC,Mastercard,OK,3,3 jobs read,mastercard cards
+2026-12-24 04:14 UTC,Unilever Egypt,OK,3,3 jobs read,unilever cards
+2026-12-24 04:14 UTC,Accenture,OK,4,4 jobs read,accenture cards (5 own links)
+2026-12-24 04:14 UTC,Google,OK,0,page says 0 jobs,0 jobs matched
+2026-12-24 04:14 UTC,Noon,OK,30,30 jobs read,noon cards
+2026-12-24 04:14 UTC,Vezeeta,OK,5,5 jobs read,vezeeta rows
+2026-12-24 04:14 UTC,MNT-Halan,OK,16,16 jobs read,halan cards
+2026-12-24 04:14 UTC,Fawry,OK,12,12 jobs read,fawry rows
+2026-12-24 04:14 UTC,Vertextech,OK,10,10 jobs read,vertextech cards
+2026-12-24 04:14 UTC,Rabbit,OK,5,5 jobs read,rabbit rows
+2026-12-24 04:14 UTC,Luciq,OK,7,7 jobs read,luciq lines (3 with their own link)
+2026-12-24 04:14 UTC,PayTabs,OK,2,2 jobs read,paytabs vacancies
+2026-12-24 04:14 UTC,Buckhill,OK,0,site reports 12 in its list,12 departments say No open positions (expected 12)
+2026-12-24 04:14 UTC,LinkedIn: product entry week,OK,48,48 jobs read,guest list; 40 jobs; guest list; 1 jobs
+2026-12-24 04:14 UTC,LinkedIn: product owner week,OK,50,50 jobs read,guest list; 40 jobs; guest list; 1 jobs
+2026-12-24 04:14 UTC,LinkedIn: product manager week,OK,50,50 jobs read,guest list; 40 jobs; guest list; 1 jobs
+2026-12-24 04:14 UTC,LinkedIn: business analyst week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,LinkedIn: ba erp entry week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,LinkedIn: associate product manager week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,LinkedIn: product analyst week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,LinkedIn: junior product owner week,OK,39,39 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,LinkedIn: odoo erp week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,LinkedIn: graduate program week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,LinkedIn: ai entry week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,LinkedIn: implementation consultant week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,LinkedIn: customer success week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,LinkedIn: business operations analyst week,OK,40,40 jobs read,guest list; 40 jobs
+2026-12-24 04:14 UTC,Deloitte,OK,39,39 jobs read,deloitte cards
+2026-12-24 04:14 UTC,Deloitte,OK,43,43 jobs read,deloitte cards
+2026-12-24 04:14 UTC,Nestle,OK,18,18 jobs read,8 rows; 10 rows
+2026-12-24 04:14 UTC,Orange Business,OK,68,68 jobs read,orange cards
+2026-12-24 04:14 UTC,Odoo,OK,10,10 jobs read,odoo cards (Egypt or remote or EMEA only)
