@@ -1,26 +1,27 @@
 {
-"run": "2026-12-25 04:16 UTC",
+"run": "2026-12-25 11:35 UTC",
 "mode": "normal",
 "new": [
 {
-"src": "Himalayas",
-"key": "https://himalayas.app/companies/yestonite-ltd/jobs/ai-content-creator",
-"title": "AI Content Creator",
-"loc": "Remote (Egypt eligible)",
-"posted": "2026-12-24",
-"posted_text": "1798148290",
-"url": "https://himalayas.app/companies/yestonite-ltd/jobs/ai-content-creator",
-"info": "Yestonite LTD | Entry-level/Mid-level",
-"req": "Yrs: not stated | Lang: English (preferred)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English (preferred)",
+"src": "LinkedIn",
+"key": "4502576375",
+"title": "Oracle Consulting - Cloud SCM Consultant (Contractor for Pharos team)",
+"loc": "Oracle | Cairo, Cairo, Egypt",
+"posted": "2026-12-19",
+"posted_text": "2026-12-19",
+"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-scm-consultant-contractor-for-pharos-team-at-oracle-4502576375",
+"info": "",
+"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Level: Mid-Senior level | Degree: university degree",
+"yrs": "4-5 yrs (preferred), 2+ yrs",
+"yrs_min": 2,
+"yrs_hi": 2,
+"langs": "",
 "langs_req": "",
-"excerpt": "You make short vertical videos with AI tools: relatable stories about dating, friends and nights out, with characters people come back for. You take an idea from script to finished video. What you do Write short scripts with a strong first two seconds Make vertical videos for TikTok, Instagram Reels and YouTube Shorts",
+"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
 "req_status": "ok",
-"req_via": "list feed",
-"deg": "",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "university degree",
 "grad": "",
 "entry": false,
 "prio": "-",
@@ -29,244 +30,134 @@
 },
 {
 "src": "LinkedIn",
-"key": "4504484440",
-"title": "Marketing Winter Internship",
-"loc": "L'Or\u00e9al | Cairo, Cairo, Egypt",
-"posted": "2026-12-22",
-"posted_text": "2026-12-22",
-"url": "https://eg.linkedin.com/jobs/view/marketing-winter-internship-at-l-or%C3%A9al-4504484440",
+"key": "4506105049",
+"title": "Accounts Receivable Supervisor",
+"loc": "Al-Mansour Automotive | Cairo, Cairo, Egypt",
+"posted": "2026-12-23",
+"posted_text": "2026-12-23",
+"url": "https://eg.linkedin.com/jobs/view/accounts-receivable-supervisor-at-al-mansour-automotive-4506105049",
 "info": "",
-"req": "Yrs: not stated",
+"req": "not read (title not in the target areas)",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
 "langs": "",
 "langs_req": "",
-"excerpt": "Marketing Winter Intern Hello, we're L'Or\u00e9al. We're not just building brands, we're shaping how the world experiences beauty (and it takes a lot of cool jobs to do it). Intrigued? Keep reading, this might be the opportunity you've been searching for. A Day in the Life You will join our marketing community in Cairo for",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4496634972",
+"title": "Account Manager",
+"loc": "LSEG | Cairo, Cairo, Egypt",
+"posted": "2026-12-23",
+"posted_text": "2026-12-23",
+"url": "https://eg.linkedin.com/jobs/view/account-manager-at-lseg-4496634972",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4495460734",
+"title": "CRM Specialist",
+"loc": "Al-Mansour Automotive | New Cairo, Cairo, Egypt",
+"posted": "2026-12-24",
+"posted_text": "2026-12-24",
+"url": "https://eg.linkedin.com/jobs/view/crm-specialist-at-al-mansour-automotive-4495460734",
+"info": "",
+"req": "Yrs: 1-3 yrs | Lang: English | Level: Entry level | Degree: bachelor; degree in business administration or equivalent is preferabl",
+"yrs": "1-3 yrs",
+"yrs_min": 1,
+"yrs_hi": 3,
+"langs": "English",
+"langs_req": "English",
+"excerpt": ". Position is also responsible for taking the lead on building reports, managing back-end administration, and helping to maintain the quality of the data found within the system. Location: New Cairo Education Bachelor\u2019s degree in business administration or Equivalent is preferable Required Qualifications & Skills Minimum Qualifi",
 "req_status": "ok",
-"req_via": "page",
-"deg": "",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "bachelor; degree in business administration or equivalent is preferabl",
 "grad": "",
 "entry": false,
 "prio": "3",
 "fit_draft": "B",
-"fit_why": "no years stated in the posting"
+"fit_why": "range 1-3 caps at B"
 },
 {
 "src": "LinkedIn",
-"key": "4504216769",
-"title": "Cost Control Team Leader",
-"loc": "Orascom Construction PLC | Egypt",
-"posted": "2026-12-24",
-"posted_text": "2026-12-24",
-"url": "https://eg.linkedin.com/jobs/view/cost-control-team-leader-at-orascom-construction-plc-4504216769",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4505211743",
-"title": "Account Manager (Non-Life)",
-"loc": "Wisely Insure | Nasr City, Cairo, Egypt",
-"posted": "2026-12-24",
-"posted_text": "2026-12-24",
-"url": "https://eg.linkedin.com/jobs/view/account-manager-non-life-at-wisely-insure-4505211743",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1461012033",
-"title": "Boutique Specialist_Parma",
-"loc": "Parma, IT",
+"key": "4504253400",
+"title": "Product Team Member",
+"loc": "DeFacto | Cairo, Egypt",
 "posted": "2026-12-25",
-"posted_text": "Dec 25, 2026",
-"url": "https://jobdetails.nestle.com/job/Parma-Boutique-Specialist_Parma/1461012033/",
+"posted_text": "2026-12-25",
+"url": "https://eg.linkedin.com/jobs/view/product-team-member-at-defacto-4504253400",
 "info": "",
-"req": "Yrs: not stated",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "Skip to main content View Profile Employee Login View Profile Employee Login View Profile Employee Login Search by Keyword Search by Location Show More Options Loading... Function All Company All City All Country/Region All Select how often (in days) to receive an alert: Create Alert \u00d7 Select how often (in days) to rec",
-"req_status": "ok",
-"req_via": "page",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1291793101",
-"title": "\u05de\u05dc\u05d2\u05d6\u05df/\u05d9\u05ea \u05de\u05d7\u05e1\u05e0\u05d0\u05d9/\u05ea \u05e6\u05d1\u05e8",
-"loc": "Qiryat Gat, IL, 8200000",
-"posted": "2026-12-25",
-"posted_text": "Dec 25, 2026",
-"url": "https://jobdetails.nestle.com/job/Qiryat-Gat-%D7%9E%D7%9C%D7%92%D7%96%D7%9F%D7%99%D7%AA-%D7%9E%D7%97%D7%A1%D7%A0%D7%90%D7%99%D7%AA-%D7%A6%D7%91%D7%A8-8200000/1291793101/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1451956733",
-"title": "\u3010\u7b2c\u4e8c\u65b0\u5352\u9650\u5b9a\u3011\u5bb6\u5ead\u7528\u88fd\u54c1\u55b6\u696d",
-"loc": "TOKYO, JP, 140-0002 +2 more\u2026",
-"posted": "2026-12-25",
-"posted_text": "Dec 25, 2026",
-"url": "https://jobdetails.nestle.com/job/TOKYO-%E3%80%90%E7%AC%AC%E4%BA%8C%E6%96%B0%E5%8D%92%E9%99%90%E5%AE%9A%E3%80%91%E5%AE%B6%E5%BA%AD%E7%94%A8%E8%A3%BD%E5%93%81%E5%96%B6%E6%A5%AD-140-0002/1451956733/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1451952233",
-"title": "\u5bb6\u5ead\u7528\u88fd\u54c1\u55b6\u696d",
-"loc": "TOKYO, JP, 140-0002 +3 more\u2026",
-"posted": "2026-12-25",
-"posted_text": "Dec 25, 2026",
-"url": "https://jobdetails.nestle.com/job/TOKYO-%E5%AE%B6%E5%BA%AD%E7%94%A8%E8%A3%BD%E5%93%81%E5%96%B6%E6%A5%AD-140-0002/1451952233/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1442315333",
-"title": "Key Account Manager OOH",
-"loc": "La Tour-de-Peilz, CH",
-"posted": "2026-12-25",
-"posted_text": "Dec 25, 2026",
-"url": "https://jobdetails.nestle.com/job/La-Tour-de-Peilz-Key-Account-Manager-OOH/1442315333/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1460910033",
-"title": "Business Operations & Resource Planning Specialist",
-"loc": "Esplugues Llobregat, B, ES, 08950",
-"posted": "2026-12-25",
-"posted_text": "Dec 25, 2026",
-"url": "https://jobdetails.nestle.com/job/Esplugues-Llobregat-Business-Operations-&-Resource-Planning-Specialist-B-08950/1460910033/",
-"info": "",
-"req": "Yrs: not stated | Lang: English, Spanish",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English, Spanish",
-"langs_req": "English, Spanish",
-"excerpt": "Around four years of relevant experience in Business Operations, PMO, operational finance, procurement operations or a comparable coordination role. Hands-on experience managing budgets, forecasts, purchase orders, invoices and financial reporting. Practical experience of procurement, vendor governance and contractor or agency m",
-"req_status": "ok",
-"req_via": "page",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "3",
-"fit_draft": "X",
-"fit_why": "location is Esplugues Llobregat, B, ES, 08 (not Egypt or remote)"
-},
-{
-"src": "Nestle",
-"key": "1442562533",
-"title": "Procurement Digital Innovation Project Manager",
-"loc": "Panama, PA",
-"posted": "2026-12-25",
-"posted_text": "Dec 25, 2026",
-"url": "https://jobdetails.nestle.com/job/Panama-Procurement-Digital-Innovation-Project-Manager/1442562533/",
-"info": "",
-"req": "Yrs: not stated | Lang: English",
+"req": "Yrs: not stated | Lang: English | Level: Associate | Degree: bachelor; degree in business administration, economics, industrial eng",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
 "langs": "English",
 "langs_req": "English",
-"excerpt": ", set priorities, and deliver projects on time with the support and collaboration of IT, NBS and Procurement Digital & Transformation teams. Shape global procurement processes and tools alongside category leaders. Generate insights that drive cost efficiency, secure supply and meet sustainability goals. Challenge assumptions thr",
+"excerpt": "This position is based in T\u00fcrkiye, with responsibility for Egypt or Kazakhstan, and requires close collaboration with cross-functional teams (Buying, Planning, and Field Operations) Bachelor\u2019s degree in Business Administration, Economics, Industrial Engineering, Fashion Design, or a related field, Experience in product managemen",
 "req_status": "ok",
-"req_via": "page",
-"deg": "",
+"req_via": "linkedin guest page",
+"level": "Associate",
+"deg": "bachelor; degree in business administration, economics, industrial eng",
 "grad": "",
 "entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
+"prio": "1",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
 },
 {
-"src": "Nestle",
-"key": "1421523233",
-"title": "\u05de\u05db\u05d5\u05e0\u05d0\u05d9/\u05ea \u05d0\u05d7\u05d6\u05e7\u05d4 \u05dc\u05de\u05d7\u05dc\u05e7\u05ea \u05d7\u05d8\u05d9\u05e4\u05d9\u05dd \u05d1\u05de\u05e4\u05e2\u05dc \u05d0\u05e1\u05dd \u05e0\u05e1\u05d8\u05dc\u05d4 \u05d1\u05e9\u05d3\u05e8\u05d5\u05ea",
-"loc": "Sderot, IL, 8015000",
+"src": "LinkedIn",
+"key": "4482084842",
+"title": "Marketing Operations Analyst, B2B Marketing",
+"loc": "Visa | Cairo, Egypt",
 "posted": "2026-12-25",
-"posted_text": "Dec 25, 2026",
-"url": "https://jobdetails.nestle.com/job/Sderot-%D7%9E%D7%9B%D7%95%D7%A0%D7%90%D7%99%D7%AA-%D7%90%D7%97%D7%96%D7%A7%D7%94-%D7%9C%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%97%D7%98%D7%99%D7%A4%D7%99%D7%9D-%D7%91%D7%9E%D7%A4%D7%A2%D7%9C-%D7%90%D7%A1%D7%9D-%D7%A0%D7%A1%D7%98%D7%9C%D7%94-%D7%91%D7%A9%D7%93%D7%A8%D7%95%D7%AA-8015000/1421523233/",
+"posted_text": "2026-12-25",
+"url": "https://eg.linkedin.com/jobs/view/marketing-operations-analyst-b2b-marketing-at-visa-4482084842",
+"info": "",
+"req": "Yrs: 2+ yrs | Level: Associate | Degree: bachelor's; masters; mba",
+"yrs": "2+ yrs",
+"yrs_min": 2,
+"yrs_hi": 2,
+"langs": "",
+"langs_req": "",
+"excerpt": "Basic Qualifications 2 or more years of work experience with a Bachelor's Degree or an Advanced Degree (e.g. Masters, MBA, JD, MD, or PhD). Experience in marketing operations, campaign execution or marketing analytics. Experience in data analysis, reporting and performance measurement. Experience supporting the execution and mea",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Associate",
+"deg": "bachelor's; masters; mba",
+"grad": "",
+"entry": false,
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "years ok, priority 3 role"
+},
+{
+"src": "LinkedIn",
+"key": "4506353201",
+"title": "Direct sales Agent (Islamic Bank In Cairo)",
+"loc": "Trilogy | Cairo, Egypt",
+"posted": "2026-12-25",
+"posted_text": "2026-12-25",
+"url": "https://eg.linkedin.com/jobs/view/direct-sales-agent-islamic-bank-in-cairo-at-trilogy-4506353201",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -282,45 +173,26 @@
 "fit_why": "not a target role"
 },
 {
-"src": "Nestle",
-"key": "1442118233",
-"title": "Language Resource - JP",
-"loc": "Meycauayan, PH, 3020",
+"src": "LinkedIn",
+"key": "4483541929",
+"title": "Premium Partner Support Advisor",
+"loc": "Property Finder | Cairo, Cairo, Egypt",
 "posted": "2026-12-25",
-"posted_text": "Dec 25, 2026",
-"url": "https://jobdetails.nestle.com/job/Meycauayan-Language-Resource-JP-3020/1442118233/",
+"posted_text": "2026-12-25",
+"url": "https://eg.linkedin.com/jobs/view/premium-partner-support-advisor-at-property-finder-4483541929",
 "info": "",
-"req": "not read (title not in the target areas)",
+"req": "Yrs: not stated | Lang: English, Arabic, Polish | Degree: bachelor; degree in business administration or a relevant field",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1460981933",
-"title": "Junior T&E Accountant",
-"loc": "Lviv, UA, 79048",
-"posted": "2026-12-25",
-"posted_text": "Dec 25, 2026",
-"url": "https://jobdetails.nestle.com/job/Lviv-Junior-T&E-Accountant-79048/1460981933/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
+"langs": "English, Arabic, Polish",
+"langs_req": "English, Arabic, Polish",
+"excerpt": "Bachelor\u2019s degree in Business Administration or a relevant field. Fluency in English & Arabic and able to communicate with polish, clarity, and professionalism at all levels. Advanced CRM proficiency with a data-driven approach to case management and reporting. Demonstrated success engaging senior client stakeholders (e.g., Dire",
+"req_status": "ok",
+"req_via": "page",
+"deg": "bachelor; degree in business administration or a relevant field",
+"grad": "",
+"entry": false,
 "prio": "-",
 "fit_draft": "-",
 "fit_why": "not a target role"
@@ -329,12 +201,12 @@
 "health": [
 {
 "source": "Amazon",
-"jobs_read": 73,
+"jobs_read": 72,
 "errors": [],
-"note": "73 Egypt jobs reported",
-"proof": "73 jobs read",
+"note": "72 Egypt jobs reported",
+"proof": "72 jobs read",
 "status": "OK",
-"seconds": 1.7
+"seconds": 2.6
 },
 {
 "source": "Capgemini",
@@ -346,7 +218,7 @@
 "note": "",
 "proof": "",
 "status": "UNREADABLE",
-"seconds": 80.4
+"seconds": 80.2
 },
 {
 "source": "Orascom",
@@ -355,7 +227,7 @@
 "note": "7 jobs total",
 "proof": "7 jobs read",
 "status": "OK",
-"seconds": 1.8
+"seconds": 2.1
 },
 {
 "source": "Oracle (eeho)",
@@ -364,7 +236,7 @@
 "note": "21 jobs total",
 "proof": "21 jobs read",
 "status": "OK",
-"seconds": 2.1
+"seconds": 2.5
 },
 {
 "source": "Vodafone",
@@ -373,7 +245,7 @@
 "note": "count 26",
 "proof": "26 jobs read",
 "status": "OK",
-"seconds": 6.4
+"seconds": 6.5
 },
 {
 "source": "Microsoft",
@@ -382,7 +254,7 @@
 "note": "count 5",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 24.0
+"seconds": 4.0
 },
 {
 "source": "valU",
@@ -400,7 +272,7 @@
 "note": "319 jobs on the board",
 "proof": "319 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.3
 },
 {
 "source": "Careem",
@@ -415,8 +287,8 @@
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "655 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 655 in its list",
+"note": "652 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 652 in its list",
 "status": "OK",
 "seconds": 1.4
 },
@@ -427,7 +299,7 @@
 "note": "manatal feed 10 of 10 jobs",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.3
 },
 {
 "source": "Sarmad",
@@ -456,7 +328,7 @@
 "note": "workable feed 11 jobs",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Misr Technology Services",
@@ -465,34 +337,34 @@
 "note": "applytojob list 5 jobs",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 1.6
+"seconds": 1.4
 },
 {
 "source": "Himalayas: product entry",
 "jobs_read": 12,
 "errors": [],
-"note": "himalayas: 20 listed of 20, kept 12",
+"note": "himalayas: 19 listed of 19, kept 11; himalayas: 20 listed of 20, kept 12",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.5
+"seconds": 2.2
 },
 {
 "source": "Himalayas: analyst entry",
-"jobs_read": 11,
+"jobs_read": 12,
 "errors": [],
-"note": "himalayas: 20 listed of 28, kept 11",
-"proof": "11 jobs read",
+"note": "himalayas: 20 listed of 26, kept 10; himalayas: 20 listed of 28, kept 11",
+"proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.1
 },
 {
 "source": "Himalayas: ai entry",
-"jobs_read": 6,
+"jobs_read": 9,
 "errors": [],
-"note": "himalayas: 20 listed of 132, kept 6",
-"proof": "6 jobs read",
+"note": "himalayas: 20 listed of 127, kept 6; himalayas: 20 listed of 132, kept 6",
+"proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.1
 },
 {
 "source": "Himalayas: operations entry",
@@ -501,14 +373,14 @@
 "note": "himalayas: 20 listed of 38, kept 10",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.3
+"seconds": 2.1
 },
 {
 "source": "We Work Remotely: product",
 "jobs_read": 0,
 "errors": [],
-"note": "wwr: 169 listed, kept 0",
-"proof": "site reports 169 in its list",
+"note": "wwr: 168 listed, kept 0",
+"proof": "site reports 168 in its list",
 "status": "OK",
 "seconds": 1.2
 },
@@ -528,7 +400,7 @@
 "note": "jobicy: 17 listed, kept 1; jobicy: 100 listed, kept 1",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.4
+"seconds": 2.5
 },
 {
 "source": "RemoteOK",
@@ -537,7 +409,7 @@
 "note": "remoteok: 100 listed, kept 0",
 "proof": "site reports 100 in its list",
 "status": "OK",
-"seconds": 1.9
+"seconds": 1.6
 },
 {
 "source": "Working Nomads",
@@ -546,7 +418,7 @@
 "note": "workingnomads: 37 listed, kept 0",
 "proof": "site reports 37 in its list",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.3
 },
 {
 "source": "e& (Etisalat Misr)",
@@ -555,7 +427,7 @@
 "note": "25 taleo rows",
 "proof": "125 jobs read",
 "status": "OK",
-"seconds": 25.4
+"seconds": 25.0
 },
 {
 "source": "PwC ETIC",
@@ -564,7 +436,7 @@
 "note": "workday cards",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 20.0
+"seconds": 19.9
 },
 {
 "source": "Valeo",
@@ -573,7 +445,7 @@
 "note": "workday cards",
 "proof": "17 jobs read",
 "status": "OK",
-"seconds": 10.0
+"seconds": 9.9
 },
 {
 "source": "SAP",
@@ -582,7 +454,7 @@
 "note": "2 rows",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.0
+"seconds": 11.7
 },
 {
 "source": "P&G",
@@ -591,7 +463,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.9
+"seconds": 10.5
 },
 {
 "source": "Talabat",
@@ -600,7 +472,7 @@
 "note": "21 tiles on the page",
 "proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.1
+"seconds": 9.9
 },
 {
 "source": "Canonical (page check)",
@@ -609,16 +481,16 @@
 "note": "318 titles on the page",
 "proof": "318 jobs read",
 "status": "OK",
-"seconds": 10.9
+"seconds": 10.8
 },
 {
 "source": "IBM",
-"jobs_read": 28,
+"jobs_read": 26,
 "errors": [],
 "note": "ibm list loaded",
-"proof": "28 jobs read",
+"proof": "26 jobs read",
 "status": "OK",
-"seconds": 10.5
+"seconds": 10.1
 },
 {
 "source": "Mastercard",
@@ -627,7 +499,7 @@
 "note": "mastercard cards",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.3
+"seconds": 10.1
 },
 {
 "source": "Unilever Egypt",
@@ -636,7 +508,7 @@
 "note": "unilever cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.1
+"seconds": 9.9
 },
 {
 "source": "Accenture",
@@ -645,7 +517,7 @@
 "note": "accenture cards (5 own links)",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4
+"seconds": 10.6
 },
 {
 "source": "Google",
@@ -654,7 +526,7 @@
 "note": "0 jobs matched",
 "proof": "page says 0 jobs",
 "status": "OK",
-"seconds": 9.9
+"seconds": 9.7
 },
 {
 "source": "Noon",
@@ -663,7 +535,7 @@
 "note": "noon cards",
 "proof": "30 jobs read",
 "status": "OK",
-"seconds": 29.5
+"seconds": 30.1
 },
 {
 "source": "Vezeeta",
@@ -672,7 +544,7 @@
 "note": "vezeeta rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.0
+"seconds": 10.9
 },
 {
 "source": "MNT-Halan",
@@ -681,7 +553,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 12.0
+"seconds": 10.1
 },
 {
 "source": "Fawry",
@@ -699,7 +571,7 @@
 "note": "vertextech cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 9.5
+"seconds": 9.7
 },
 {
 "source": "Rabbit",
@@ -708,7 +580,7 @@
 "note": "rabbit rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 10.5
 },
 {
 "source": "Luciq",
@@ -717,7 +589,7 @@
 "note": "luciq lines (3 with their own link)",
 "proof": "7 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.8
+"seconds": 9.7
 },
 {
 "source": "PayTabs",
@@ -726,7 +598,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.5
+"seconds": 11.0
 },
 {
 "source": "Buckhill",
@@ -735,7 +607,7 @@
 "note": "12 departments say No open positions (expected 12)",
 "proof": "site reports 12 in its list",
 "status": "OK (no open positions)",
-"seconds": 10.2
+"seconds": 10.1
 },
 {
 "source": "LinkedIn: product entry week",
@@ -744,16 +616,16 @@
 "note": "guest list, 40 jobs; guest list, 1 jobs",
 "proof": "50 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 50.3
+"seconds": 95.3
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 49,
+"jobs_read": 51,
 "errors": [],
 "note": "guest list, 40 jobs; guest list, 1 jobs",
-"proof": "49 jobs read",
+"proof": "51 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 50.3
+"seconds": 125.2
 },
 {
 "source": "LinkedIn: product manager week",
@@ -762,7 +634,7 @@
 "note": "guest list, 40 jobs; guest list, 1 jobs",
 "proof": "50 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 95.3
+"seconds": 124.9
 },
 {
 "source": "LinkedIn: business analyst week",
@@ -771,7 +643,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.8
+"seconds": 13.5
 },
 {
 "source": "LinkedIn: ba erp entry week",
@@ -780,7 +652,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 28.8
+"seconds": 104.2
 },
 {
 "source": "LinkedIn: associate product manager week",
@@ -789,7 +661,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 88.8
+"seconds": 58.5
 },
 {
 "source": "LinkedIn: product analyst week",
@@ -798,7 +670,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 59.1
+"seconds": 74.1
 },
 {
 "source": "LinkedIn: junior product owner week",
@@ -807,7 +679,7 @@
 "note": "guest list, 40 jobs",
 "proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 119.2
+"seconds": 58.8
 },
 {
 "source": "LinkedIn: odoo erp week",
@@ -816,7 +688,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 43.7
+"seconds": 13.3
 },
 {
 "source": "LinkedIn: graduate program week",
@@ -825,7 +697,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 89.2
+"seconds": 28.4
 },
 {
 "source": "LinkedIn: ai entry week",
@@ -834,7 +706,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 134.0
+"seconds": 13.6
 },
 {
 "source": "LinkedIn: implementation consultant week",
@@ -843,7 +715,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 43.9
+"seconds": 28.7
 },
 {
 "source": "LinkedIn: customer success week",
@@ -852,7 +724,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 59.1
+"seconds": 13.3
 },
 {
 "source": "LinkedIn: business operations analyst week",
@@ -861,7 +733,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 74.0
+"seconds": 134.0
 },
 {
 "source": "Deloitte",
@@ -870,7 +742,7 @@
 "note": "deloitte cards",
 "proof": "36 jobs read",
 "status": "OK",
-"seconds": 78.3
+"seconds": 77.1
 },
 {
 "source": "Deloitte",
@@ -879,7 +751,7 @@
 "note": "deloitte cards",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 88.4
+"seconds": 88.5
 },
 {
 "source": "Nestle",
@@ -888,9 +760,7 @@
 "note": "7 rows; 10 rows",
 "proof": "17 jobs read",
 "status": "OK",
-"seconds": 41.9,
-"req_read": 3,
-"req_tried": 3
+"seconds": 40.7
 },
 {
 "source": "Orange Business",
@@ -899,7 +769,7 @@
 "note": "orange cards",
 "proof": "68 jobs read",
 "status": "OK",
-"seconds": 80.6
+"seconds": 79.6
 },
 {
 "source": "Odoo",
@@ -908,7 +778,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.8
+"seconds": 59.8
 }
 ]
 }
