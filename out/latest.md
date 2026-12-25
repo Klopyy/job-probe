@@ -1,33 +1,33 @@
-# Scan output 2026-12-25 11:35 UTC (normal)
+# Scan output 2026-12-25 15:15 UTC (normal)
 
-New jobs after the cheap rules: 8. Dropped by the rules (listed in dropped.txt): 1. Sources read: 64. Problems: 3.
+New jobs after the cheap rules: 7. Dropped by the rules (listed in dropped.txt): 4. Sources read: 64. Problems: 4.
 
 ## Sources with problems (say so in the report)
 
 - Capgemini: UNREADABLE 0 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code; 0 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code 
 - Sarmad: SUSPICIOUS (fewer jobs than usual)  workable feed 0 jobs
 - Octopus by RTG: UNREADABLE 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true 
+- PwC ETIC: SUSPICIOUS (fewer jobs than usual)  workday cards
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Oracle Consulting - Cloud SCM Consultant (Contractor for Pharos team) | Oracle / Cairo, Cairo, Egypt | 2026-12-19 | - not a target role | Yrs: 4-5 yrs (preferred), 2+ yrs / Level: Mid-Senior level / Degree: university degree | https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-scm-consultant-contractor-for-pharos-team-at-oracle-4502576375 |
-| LinkedIn | Accounts Receivable Supervisor | Al-Mansour Automotive / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/accounts-receivable-supervisor-at-al-mansour-automotive-4506105049 |
-| LinkedIn | Account Manager | LSEG / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/account-manager-at-lseg-4496634972 |
-| LinkedIn | CRM Specialist | Al-Mansour Automotive / New Cairo, Cairo, Egypt | 2026-12-24 | B range 1-3 caps at B | Yrs: 1-3 yrs / Lang: English / Level: Entry level / Degree: bachelor; degree in business administration or equivalent is preferabl | https://eg.linkedin.com/jobs/view/crm-specialist-at-al-mansour-automotive-4495460734 |
-| LinkedIn | Product Team Member | DeFacto / Cairo, Egypt | 2026-12-25 | B no years stated in the posting | Yrs: not stated / Lang: English / Level: Associate / Degree: bachelor; degree in business administration, economics, industrial eng | https://eg.linkedin.com/jobs/view/product-team-member-at-defacto-4504253400 |
-| LinkedIn | Marketing Operations Analyst, B2B Marketing | Visa / Cairo, Egypt | 2026-12-25 | B years ok, priority 3 role | Yrs: 2+ yrs / Level: Associate / Degree: bachelor's; masters; mba | https://eg.linkedin.com/jobs/view/marketing-operations-analyst-b2b-marketing-at-visa-4482084842 |
-| LinkedIn | Direct sales Agent (Islamic Bank In Cairo) | Trilogy / Cairo, Egypt | 2026-12-25 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/direct-sales-agent-islamic-bank-in-cairo-at-trilogy-4506353201 |
-| LinkedIn | Premium Partner Support Advisor | Property Finder / Cairo, Cairo, Egypt | 2026-12-25 | - not a target role | Yrs: not stated / Lang: English, Arabic, Polish / Degree: bachelor; degree in business administration or a relevant field | https://eg.linkedin.com/jobs/view/premium-partner-support-advisor-at-property-finder-4483541929 |
+| LinkedIn | SAP PP & QM Consultant | DXC Technology / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role | Yrs: not stated / Level: Not Applicable / Degree: master | https://eg.linkedin.com/jobs/view/sap-pp-qm-consultant-at-dxc-technology-4488603072 |
+| LinkedIn | Application Developer-SAP ABAP | IBM / Giza, Cairo, Egypt | 2026-12-24 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503885304 |
+| LinkedIn | SAP Analytics Cloud (SAC) Planning Consultant | DXC Technology / Cairo, Cairo, Egypt | 2026-12-24 | - not a target role | Yrs: 5-8 yrs / Level: Not Applicable / Degree: bachelor's; degree in computer science, engineering, finance, accounting | https://eg.linkedin.com/jobs/view/sap-analytics-cloud-sac-planning-consultant-at-dxc-technology-4488601280 |
+| LinkedIn | New Product Development Specialist | BLESS / Egypt | 2026-12-25 | B no years stated in the posting | Yrs: not stated / Level: Entry level / Degree: bachelor; degree in pharmacy, chemistry, business, or a related field | https://eg.linkedin.com/jobs/view/new-product-development-specialist-at-bless-4504268244 |
+| LinkedIn | Product Development Specialist (Cosmetics) | NUT Botanicals / Giza, Al Jizah, Egypt | 2026-12-25 | B no years stated in the posting | Yrs: not stated / Degree: bachelor; degree in chemistry, pharmacy, chemical engineering, cosmeti | https://eg.linkedin.com/jobs/view/product-development-specialist-cosmetics-at-nut-botanicals-4506338983 |
+| LinkedIn | Finance Business Partner "Fluent English Speaker" | FlairsTech / Qesm El Maadi, Cairo, Egypt | 2026-12-25 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/finance-business-partner-fluent-english-speaker-at-flairstech-4504264469 |
+| LinkedIn | Customer Support & operation specialist | 3C Online Coding School / Cairo, Cairo, Egypt | 2026-12-25 | - not a target role | Yrs: not stated / Level: Entry level | https://eg.linkedin.com/jobs/view/customer-support-operation-specialist-at-3c-online-coding-school-4506363119 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
-- LinkedIn | Oracle Consulting - Cloud SCM Consultant (Contractor for Pha: , define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer’s needs Work with offshore and/or local team to configure the solution Support business
-- LinkedIn | CRM Specialist: . Position is also responsible for taking the lead on building reports, managing back-end administration, and helping to maintain the quality of the data found within the system. Location: New Cairo Education Bachelor’s degree in business administration or Equivalent is preferable Required Qualifications & Skills Minimum Qualifi
-- LinkedIn | Product Team Member: This position is based in Türkiye, with responsibility for Egypt or Kazakhstan, and requires close collaboration with cross-functional teams (Buying, Planning, and Field Operations) Bachelor’s degree in Business Administration, Economics, Industrial Engineering, Fashion Design, or a related field, Experience in product managemen
-- LinkedIn | Marketing Operations Analyst, B2B Marketing: Basic Qualifications 2 or more years of work experience with a Bachelor's Degree or an Advanced Degree (e.g. Masters, MBA, JD, MD, or PhD). Experience in marketing operations, campaign execution or marketing analytics. Experience in data analysis, reporting and performance measurement. Experience supporting the execution and mea
-- LinkedIn | Premium Partner Support Advisor: Bachelor’s degree in Business Administration or a relevant field. Fluency in English & Arabic and able to communicate with polish, clarity, and professionalism at all levels. Advanced CRM proficiency with a data-driven approach to case management and reporting. Demonstrated success engaging senior client stakeholders (e.g., Dire
+- LinkedIn | SAP PP & QM Consultant: into effective SAP solutions, supporting end-to-end implementation activities, and ensuring seamless integration across relevant SAP modules. Key Responsibilities Configure and support SAP PP and QM processes based on business requirements. Design and maintain production master data, including Bills of Materials (BOMs), recipes,
+- LinkedIn | SAP Analytics Cloud (SAC) Planning Consultant: , models, drivers, and workflows. Design, develop, and configure planning models, including dimensions, hierarchies, versions, and currency conversion. Implement live and import data connectivity between SAP Analytics Cloud and SAP S/4HANA. Configure data acquisition, actuals integration, model refresh, and reconciliation proces
+- LinkedIn | New Product Development Specialist: - Proficient in Market Research and identifying consumer trends. - Strong Analytical Skills to assess market data, product performance, and improvement areas. - Outstanding Communication skills for collaboration across teams and reporting findings. - Expertise in Research and Development with a focus on product formulation and i
+- LinkedIn | Product Development Specialist (Cosmetics): Bachelor’s degree in Chemistry, Pharmacy, Chemical Engineering, Cosmetic Science, or a related field. Prior experience in the cosmetics industry is highly beneficial. Knowledge of cosmetic ingredients, safety standards, and relevant regulatory guidelines (e.g., INCI naming, labeling requirements, local and international cosmetic
+- LinkedIn | Customer Support & operation specialist: - Strong communication skills. - Problem-solving abilities. - Good organization and follow-up skills. - Customer-oriented mindset. -Experience in the education sector is preferred. Working Conditions: - 6 days per week. - 8 hours per day. - One day off (excluding Friday & Saturday). Show more Show less
 
 ## Requirements read rate
 
@@ -38,7 +38,7 @@ Sources where fewer than half were readable (requirements not verified, open the
 
 | Source | Status | Jobs read | Requirements read | Note |
 |---|---|---|---|---|
-| Amazon | OK | 72 | - | 72 Egypt jobs reported |
+| Amazon | OK | 73 | - | 73 Egypt jobs reported |
 | Capgemini | UNREADABLE | 0 | - | 0 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code; 0 on https://cg-jobstre |
 | Orascom | OK | 7 | - | 7 jobs total |
 | Oracle (eeho) | OK | 21 | - | 21 jobs total |
@@ -53,17 +53,17 @@ Sources where fewer than half were readable (requirements not verified, open the
 | Octopus by RTG | UNREADABLE | 0 | - | 404 on https://apply.workable.com/api/v1/widget/accounts/robusta?details=true |
 | Infomineo | OK | 11 | - | workable feed 11 jobs |
 | Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
-| Himalayas: product entry | OK (has jobs now) | 12 | - | himalayas: 19 listed of 19, kept 11; himalayas: 20 listed of 20, kept 12 |
-| Himalayas: analyst entry | OK (has jobs now) | 12 | - | himalayas: 20 listed of 26, kept 10; himalayas: 20 listed of 28, kept 11 |
-| Himalayas: ai entry | OK (has jobs now) | 9 | - | himalayas: 20 listed of 127, kept 6; himalayas: 20 listed of 132, kept 6 |
+| Himalayas: product entry | OK (has jobs now) | 12 | - | himalayas: 20 listed of 20, kept 12 |
+| Himalayas: analyst entry | OK (has jobs now) | 11 | - | himalayas: 20 listed of 28, kept 11 |
+| Himalayas: ai entry | OK (has jobs now) | 6 | - | himalayas: 20 listed of 132, kept 6 |
 | Himalayas: operations entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 38, kept 10 |
 | We Work Remotely: product | OK | 0 | - | wwr: 168 listed, kept 0 |
 | Remotive: product and business | OK | 0 | - | remotive: 12 listed, kept 0 |
-| Jobicy: anywhere and EMEA | OK (has jobs now) | 2 | - | jobicy: 17 listed, kept 1; jobicy: 100 listed, kept 1 |
+| Jobicy: anywhere and EMEA | OK (has jobs now) | 1 | - | jobicy: 17 listed, kept 1; jobicy: 100 listed, kept 0 |
 | RemoteOK | OK | 0 | - | remoteok: 100 listed, kept 0 |
 | Working Nomads | OK | 0 | - | workingnomads: 37 listed, kept 0 |
 | e& (Etisalat Misr) | OK | 125 | - | 25 taleo rows |
-| PwC ETIC | OK | 11 | - | workday cards |
+| PwC ETIC | SUSPICIOUS (fewer jobs than usual) | 0 | - | workday cards |
 | Valeo | OK | 17 | - | workday cards |
 | SAP | OK (has jobs now) | 2 | - | 2 rows |
 | P&G | OK | 10 | - | pg cards |
