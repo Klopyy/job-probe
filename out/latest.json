@@ -1,26 +1,52 @@
 {
-"run": "2026-12-26 15:13 UTC",
+"run": "2026-12-26 19:40 UTC",
 "mode": "normal",
 "new": [
 {
 "src": "LinkedIn",
-"key": "4502885214",
-"title": "Acquiring Project Manager",
-"loc": "Arab Financial Services | New Cairo, Cairo, Egypt",
-"posted": "2026-12-21",
-"posted_text": "2026-12-21",
-"url": "https://eg.linkedin.com/jobs/view/acquiring-project-manager-at-arab-financial-services-4502885214",
+"key": "4504293995",
+"title": "General accountant ERP",
+"loc": "TakeLook App | Alexandria, Egypt",
+"posted": "2026-12-26",
+"posted_text": "2026-12-26",
+"url": "https://eg.linkedin.com/jobs/view/general-accountant-erp-at-takelook-app-4504293995",
 "info": "",
-"req": "Yrs: 7+ yrs | Lang: English | Level: Director",
-"yrs": "7+ yrs",
-"yrs_min": 7,
-"yrs_hi": 7,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "and solution design through execution, testing, and transition to BAU. Duties & Responsibilities: Lead the design and delivery of solutions aligned with client business objectives Manage client service delivery, including risks, issues, and dependencies Work closely with clients, vendors, Product, Technology, and internal teams ",
+"req": "Yrs: not stated | Level: Entry level | Degree: bachelor; degree in accounting, finance, or a related field",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "Strong knowledge of general accounting principles, including journal entries, account reconciliation, and financial statement preparation. Hands-on experience with ERP systems and accounting software, with the ability to manage and optimize financial processes within these platforms. Proficiency in financial analysis, budgeting,",
 "req_status": "ok",
 "req_via": "linkedin guest page",
-"level": "Director",
+"level": "Entry level",
+"deg": "bachelor; degree in accounting, finance, or a related field",
+"grad": "",
+"entry": false,
+"prio": "2",
+"fit_draft": "B",
+"fit_why": "no years stated in the posting"
+},
+{
+"src": "LinkedIn",
+"key": "4506613156",
+"title": "Sales Manager Account (Technical)",
+"loc": "nonamesauce | Qesm 1st 6 October, Al Jizah, Egypt",
+"posted": "2026-12-26",
+"posted_text": "2026-12-26",
+"url": "https://eg.linkedin.com/jobs/view/sales-manager-account-technical-at-nonamesauce-4506613156",
+"info": "",
+"req": "Yrs: 1-3 yrs | Lang: English | Level: Entry level",
+"yrs": "1-3 yrs",
+"yrs_min": 1,
+"yrs_hi": 3,
+"langs": "English",
+"langs_req": "English",
+"excerpt": "1\u20133 years of experience in Sales Account Management or Client Relationship Management. Previous experience in the Tech Industry (Software / IT / SaaS / FinTech) is a MUST. Fluency in English is a MUST (Written & Spoken). Ability to read and analyse financial reports and profitability metrics. Ability to manage multiple accounts ",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Entry level",
 "deg": "",
 "grad": "",
 "entry": false,
@@ -30,95 +56,26 @@
 },
 {
 "src": "LinkedIn",
-"key": "4504583327",
-"title": "PMO",
-"loc": "Huawei | Cairo, Egypt",
-"posted": "2026-12-21",
-"posted_text": "2026-12-21",
-"url": "https://eg.linkedin.com/jobs/view/pmo-at-huawei-4504583327",
+"key": "4506605894",
+"title": "Customer Support operations",
+"loc": "3C Online Coding School | Cairo, Cairo, Egypt",
+"posted": "2026-12-26",
+"posted_text": "2026-12-26",
+"url": "https://eg.linkedin.com/jobs/view/customer-support-operations-at-3c-online-coding-school-4506605894",
 "info": "",
-"req": "not read (title not in the target areas)",
+"req": "Yrs: not stated | Level: Entry level",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
 "langs": "",
 "langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4504061114",
-"title": "LTSA Project & Offer Manager",
-"loc": "Omterra | Cairo, Cairo, Egypt",
-"posted": "2026-12-21",
-"posted_text": "2026-12-21",
-"url": "https://eg.linkedin.com/jobs/view/ltsa-project-offer-manager-at-omterra-4504061114",
-"info": "",
-"req": "Yrs: not stated | Level: Not Applicable | Degree: bachelor's; master; degree in engineering, business administration, economics, p",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "through offer development and successful handover to execution. Acting as the commercial and operational backbone of the European LTSA business, you will ensure that opportunities are transformed into competitive, executable, and profitable long-term service contracts. Working closely with regional sales teams, customers, techni",
+"excerpt": "- Strong communication skills. - Problem-solving abilities. - Good organization and follow-up skills. - Customer-oriented mindset. -Experience in the education sector is preferred. Working Conditions: - 6 days per week. - 8 hours per day. - One day off (excluding Friday & Saturday). Show more Show less",
 "req_status": "ok",
 "req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "bachelor's; master; degree in engineering, business administration, economics, p",
+"level": "Entry level",
+"deg": "",
 "grad": "",
 "entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4506392965",
-"title": "Product Manager (Orthopedics)",
-"loc": "MultiCare Egypt for Pharmaceutical Industries | Cairo, Egypt",
-"posted": "2026-12-26",
-"posted_text": "2026-12-26",
-"url": "https://eg.linkedin.com/jobs/view/product-manager-orthopedics-at-multicare-egypt-for-pharmaceutical-industries-4506392965",
-"info": "",
-"req": "Yrs: not stated | Degree: bachelor; degree in pharmacy, medicine, science, or a related healthca",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "Strong product management capabilities, including portfolio planning, lifecycle management, and data-driven decision-making for orthopedic or related therapeutic areas. Experience in pharmaceutical marketing, including market analysis, positioning, campaign development, and sales support for healthcare products. Ability to colla",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor; degree in pharmacy, medicine, science, or a related healthca",
-"grad": "",
-"entry": false,
-"prio": "1",
-"fit_draft": "B",
-"fit_why": "no years stated in the posting"
-},
-{
-"src": "LinkedIn",
-"key": "4506393934",
-"title": "Zoho Developer",
-"loc": "GAAB Parts | New Cairo, Cairo, Egypt",
-"posted": "2026-12-26",
-"posted_text": "2026-12-26",
-"url": "https://eg.linkedin.com/jobs/view/zoho-developer-at-gaab-parts-4506393934",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
 "prio": "-",
 "fit_draft": "-",
 "fit_why": "not a target role"
@@ -132,7 +89,7 @@
 "note": "73 Egypt jobs reported",
 "proof": "73 jobs read",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.7
 },
 {
 "source": "Capgemini",
@@ -153,7 +110,7 @@
 "note": "7 jobs total",
 "proof": "7 jobs read",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.7
 },
 {
 "source": "Oracle (eeho)",
@@ -162,7 +119,7 @@
 "note": "21 jobs total",
 "proof": "21 jobs read",
 "status": "OK",
-"seconds": 2.2
+"seconds": 1.9
 },
 {
 "source": "Vodafone",
@@ -171,7 +128,7 @@
 "note": "count 24",
 "proof": "24 jobs read",
 "status": "OK",
-"seconds": 6.5
+"seconds": 6.2
 },
 {
 "source": "Microsoft",
@@ -180,7 +137,7 @@
 "note": "count 4",
 "proof": "4 jobs read",
 "status": "OK",
-"seconds": 24.7
+"seconds": 4.3
 },
 {
 "source": "valU",
@@ -198,7 +155,7 @@
 "note": "319 jobs on the board",
 "proof": "319 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Careem",
@@ -207,16 +164,16 @@
 "note": "7 jobs on the board",
 "proof": "site reports 7 in its list",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.0
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "645 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 645 in its list",
+"note": "644 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 644 in its list",
 "status": "OK",
-"seconds": 1.4
+"seconds": 1.5
 },
 {
 "source": "Orascom (careers-page)",
@@ -225,7 +182,7 @@
 "note": "manatal feed 10 of 10 jobs",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Sarmad",
@@ -254,7 +211,7 @@
 "note": "workable feed 11 jobs",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Misr Technology Services",
@@ -272,7 +229,7 @@
 "note": "himalayas: 20 listed of 21, kept 11",
 "proof": "11 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.1
 },
 {
 "source": "Himalayas: analyst entry",
@@ -281,7 +238,7 @@
 "note": "himalayas: 20 listed of 27, kept 10",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.1
 },
 {
 "source": "Himalayas: ai entry",
@@ -290,7 +247,7 @@
 "note": "himalayas: 20 listed of 112, kept 6",
 "proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.1
 },
 {
 "source": "Himalayas: operations entry",
@@ -299,14 +256,14 @@
 "note": "himalayas: 20 listed of 37, kept 10",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.3
 },
 {
 "source": "We Work Remotely: product",
 "jobs_read": 0,
 "errors": [],
-"note": "wwr: 166 listed, kept 0",
-"proof": "site reports 166 in its list",
+"note": "wwr: 159 listed, kept 0",
+"proof": "site reports 159 in its list",
 "status": "OK",
 "seconds": 1.2
 },
@@ -323,10 +280,10 @@
 "source": "Jobicy: anywhere and EMEA",
 "jobs_read": 1,
 "errors": [],
-"note": "jobicy: 13 listed, kept 1; jobicy: 100 listed, kept 0",
+"note": "jobicy: 15 listed, kept 1; jobicy: 100 listed, kept 0",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.4
+"seconds": 2.3
 },
 {
 "source": "RemoteOK",
@@ -353,7 +310,7 @@
 "note": "25 taleo rows",
 "proof": "125 jobs read",
 "status": "OK",
-"seconds": 24.7
+"seconds": 24.8
 },
 {
 "source": "PwC ETIC",
@@ -366,12 +323,12 @@
 },
 {
 "source": "Valeo",
-"jobs_read": 16,
+"jobs_read": 0,
 "errors": [],
 "note": "workday cards",
-"proof": "16 jobs read",
-"status": "OK",
-"seconds": 9.7
+"proof": "",
+"status": "SUSPICIOUS (fewer jobs than usual)",
+"seconds": 9.6
 },
 {
 "source": "SAP",
@@ -380,7 +337,7 @@
 "note": "2 rows",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.2
+"seconds": 11.3
 },
 {
 "source": "P&G",
@@ -389,7 +346,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.5
+"seconds": 10.4
 },
 {
 "source": "Talabat",
@@ -398,7 +355,7 @@
 "note": "21 tiles on the page",
 "proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.1
+"seconds": 10.0
 },
 {
 "source": "Canonical (page check)",
@@ -407,7 +364,7 @@
 "note": "318 titles on the page",
 "proof": "318 jobs read",
 "status": "OK",
-"seconds": 10.6
+"seconds": 10.7
 },
 {
 "source": "IBM",
@@ -416,7 +373,7 @@
 "note": "ibm list loaded",
 "proof": "26 jobs read",
 "status": "OK",
-"seconds": 10.4
+"seconds": 10.5
 },
 {
 "source": "Mastercard",
@@ -425,7 +382,7 @@
 "note": "mastercard cards",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.0
+"seconds": 10.1
 },
 {
 "source": "Unilever Egypt",
@@ -434,7 +391,7 @@
 "note": "unilever cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.0
+"seconds": 10.3
 },
 {
 "source": "Accenture",
@@ -443,7 +400,7 @@
 "note": "accenture cards (5 own links)",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 10.5
 },
 {
 "source": "Google",
@@ -461,7 +418,7 @@
 "note": "noon cards",
 "proof": "30 jobs read",
 "status": "OK",
-"seconds": 29.9
+"seconds": 29.6
 },
 {
 "source": "Vezeeta",
@@ -470,7 +427,7 @@
 "note": "vezeeta rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.8
+"seconds": 10.9
 },
 {
 "source": "MNT-Halan",
@@ -479,7 +436,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 9.6
+"seconds": 10.1
 },
 {
 "source": "Fawry",
@@ -488,7 +445,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.5
+"seconds": 12.9
 },
 {
 "source": "Vertextech",
@@ -497,7 +454,7 @@
 "note": "vertextech cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 9.5
+"seconds": 9.6
 },
 {
 "source": "Rabbit",
@@ -506,7 +463,7 @@
 "note": "rabbit rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.0
+"seconds": 10.2
 },
 {
 "source": "Luciq",
@@ -519,12 +476,12 @@
 },
 {
 "source": "PayTabs",
-"jobs_read": 0,
+"jobs_read": 2,
 "errors": [],
 "note": "paytabs vacancies",
-"proof": "",
-"status": "UNVERIFIED (0 jobs and nothing on the page confirms the list was read)",
-"seconds": 10.8
+"proof": "2 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 12.4
 },
 {
 "source": "Buckhill",
@@ -533,25 +490,25 @@
 "note": "12 departments say No open positions (expected 12)",
 "proof": "site reports 12 in its list",
 "status": "OK (no open positions)",
-"seconds": 10.0
+"seconds": 9.9
 },
 {
 "source": "LinkedIn: product entry week",
-"jobs_read": 50,
+"jobs_read": 51,
 "errors": [],
 "note": "guest list, 40 jobs; guest list, 1 jobs",
-"proof": "50 jobs read",
+"proof": "51 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 94.9
+"seconds": 169.6
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 56,
+"jobs_read": 55,
 "errors": [],
-"note": "guest list, 40 jobs; guest list, 1 jobs",
-"proof": "56 jobs read",
+"note": "guest list, 40 jobs; guest list, 1 jobs; guest list, 39 jobs",
+"proof": "55 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 124.7
+"seconds": 320.1
 },
 {
 "source": "LinkedIn: product manager week",
@@ -560,7 +517,7 @@
 "note": "guest list, 40 jobs; guest list, 1 jobs",
 "proof": "51 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 49.3
+"seconds": 140.2
 },
 {
 "source": "LinkedIn: business analyst week",
@@ -569,16 +526,16 @@
 "note": "guest list, 39 jobs",
 "proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.3
+"seconds": 13.4
 },
 {
 "source": "LinkedIn: ba erp entry week",
-"jobs_read": 39,
+"jobs_read": 40,
 "errors": [],
-"note": "guest list, 39 jobs",
-"proof": "39 jobs read",
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 58.6
+"seconds": 13.4
 },
 {
 "source": "LinkedIn: associate product manager week",
@@ -587,7 +544,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.3
+"seconds": 13.2
 },
 {
 "source": "LinkedIn: product analyst week",
@@ -596,25 +553,25 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 179.0
+"seconds": 103.8
 },
 {
 "source": "LinkedIn: junior product owner week",
+"jobs_read": 38,
+"errors": [],
+"note": "guest list, 38 jobs",
+"proof": "38 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 13.3
+},
+{
+"source": "LinkedIn: odoo erp week",
 "jobs_read": 40,
 "errors": [],
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 103.5
-},
-{
-"source": "LinkedIn: odoo erp week",
-"jobs_read": 39,
-"errors": [],
-"note": "guest list, 39 jobs",
-"proof": "39 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 13.1
+"seconds": 88.6
 },
 {
 "source": "LinkedIn: graduate program week",
@@ -623,7 +580,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.9
+"seconds": 13.6
 },
 {
 "source": "LinkedIn: ai entry week",
@@ -632,16 +589,16 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 58.4
+"seconds": 73.8
 },
 {
 "source": "LinkedIn: implementation consultant week",
-"jobs_read": 39,
+"jobs_read": 40,
 "errors": [],
-"note": "guest list, 39 jobs",
-"proof": "39 jobs read",
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 28.6
+"seconds": 73.8
 },
 {
 "source": "LinkedIn: customer success week",
@@ -650,7 +607,7 @@
 "note": "guest list, 39 jobs",
 "proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 28.6
+"seconds": 119.0
 },
 {
 "source": "LinkedIn: business operations analyst week",
@@ -659,7 +616,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 28.8
+"seconds": 103.8
 },
 {
 "source": "Deloitte",
@@ -668,7 +625,7 @@
 "note": "deloitte cards",
 "proof": "36 jobs read",
 "status": "OK",
-"seconds": 77.2
+"seconds": 76.4
 },
 {
 "source": "Deloitte",
@@ -677,7 +634,7 @@
 "note": "deloitte cards",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 87.1
+"seconds": 87.4
 },
 {
 "source": "Nestle",
@@ -686,7 +643,7 @@
 "note": "7 rows; 10 rows",
 "proof": "17 jobs read",
 "status": "OK",
-"seconds": 40.8
+"seconds": 40.6
 },
 {
 "source": "Orange Business",
@@ -695,7 +652,7 @@
 "note": "orange cards",
 "proof": "65 jobs read",
 "status": "OK",
-"seconds": 79.3
+"seconds": 79.5
 },
 {
 "source": "Odoo",
@@ -704,7 +661,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 59.7
+"seconds": 59.8
 }
 ]
 }
