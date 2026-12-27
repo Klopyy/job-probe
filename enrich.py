@@ -14,8 +14,8 @@ LI_MAX = 60             # most LinkedIn jobs per run
 GENERIC_URL = re.compile(r"^https?://[^/]+/?(careers|jobs|careers/all|en/careers)?/?$", re.I)
 
 RELEVANT = re.compile(r"product|owner|business analy|\berp\b|odoo|implementation|functional|analyst|graduate|trainee|intern|"
-                      r"associate|\bai\b|data|consult|specialist|program|project|operations|system|technical|support|engineer", re.I)
-TOP = re.compile(r"product|owner|business analy|\berp\b|odoo|graduate|trainee|\bai\b", re.I)
+                      r"\u0645\u0646\u062a\u062c|\bapm\b|associate|\bai\b|data|consult|specialist|program|project|operations|system|technical|support|engineer", re.I)
+TOP = re.compile(r"\u0645\u0646\u062a\u062c|\bapm\b|product|owner|business analy|\berp\b|odoo|graduate|trainee|\bai\b", re.I)
 
 LANGS = ["English", "Arabic", "German", "French", "Italian", "Spanish", "Turkish", "Dutch", "Portuguese", "Russian",
          "Chinese", "Mandarin", "Japanese", "Korean", "Polish", "Swedish", "Hindi", "Urdu", "Greek", "Hebrew"]

@@ -8,16 +8,32 @@ import re
 
 OK_LANGS = {"english", "arabic"}
 P_PRODUCT = re.compile(r"\bproduct\b", re.I)
-P_AI = re.compile(r"\bai\b|artificial intelligence|machine learning|\bml\b|\bllm\b|generative|genai|automation|data product", re.I)
+P_AI = re.compile(r"\bai\b|artificial intelligence|machine learning|\bml\b|\bllm\b|generative|genai|automation|data product|\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a", re.I)
 P_ONE = re.compile(r"product (owner|manager|analyst|operations|specialist|associate|management|graduate|intern)|technical product|(associate|junior|jr\.?|assistant) product|product (owner|manager)", re.I)
 P_TWO = re.compile(r"\berp\b|odoo|business analy|systems? analy|implementation (specialist|consultant|engineer|analyst)|functional (consultant|specialist|analyst|support)|\bbusiness systems\b|dynamics 365|\bd365\b|netsuite|techno[- ]functional|sap (functional|consultant|analyst|fico|fi/co|mm|sd|hcm)|oracle (fusion|cloud|erp) (functional|analyst|consultant)", re.I)
 P_THREE = re.compile(r"(junior|jr\.?|assistant|associate).*(project|program)|data analy|\bbi\b|business intelligence|graduate|trainee|intern\b|internship|analyst|solutions? (analyst|consultant)|customer success|business operations|\bbiz ?ops\b|strategy (and|&) operations|product support|technical account|digital transformation|process (analyst|improvement)|crm (analyst|specialist)|salesforce (admin|analyst|business)|power platform|low[- ]code|\brpa\b", re.I)
 
+# Product family: product manager / owner / analyst / operations and the like, APM, and the Arabic titles. Always priority 1.
+_ROLE = r"(manager|management|owner|ownership|analyst|operations|ops|specialist|associate|intern|internship|trainee|coordinator|executive|officer|lead|strategist|graduate)"
+P_FAMILY = re.compile(
+    r"\bproducts?[\s\-]+" + _ROLE + r"\b"
+    r"|\b(head|director|vp|chief) of products?\b"
+    r"|\b(manager|owner|analyst|associate|intern|trainee|specialist)\s*[,\-:(\u2013|]\s*(\w+\s+)?products?\b(?!\s+(engineer|design|market))"
+    r"|\b(technical|digital|ai|associate|junior|jr\.?|assistant) products?\b(?!\s+(engineer|design|market|develop|support|sales))"
+    r"|(?-i:\bAPM\b)(?!\s*(engineer|consultant|monitoring|developer|terminals|specialist))"
+    "|(\u0645\u062f\u064a\u0631[\u0629]?|\u0645\u0633[\u0624\u0626\u0648]+\u0648?\u0644|\u0645\u0627\u0644\u0643|\u0645\u062d\u0644\u0644|[\u0623\u0627]\u062e\u0635\u0627\u0626\u064a|\u0645\u0646\u0633\u0642|[\u0625\u0627]\u062f\u0627\u0631\u0629|\u0645\u062a\u062f\u0631\u0628)\\s+(\u0627\u0644)?\u0645\u0646\u062a\u062c",
+    re.I)
+
+
+def is_product_family(title):
+    return bool(P_FAMILY.search(title or ""))
+
 
 def prio(title):
-    if P_PRODUCT.search(title) and (P_AI.search(title)):
+    product = P_PRODUCT.search(title) or is_product_family(title)
+    if product and P_AI.search(title):
         return "1A"
-    if P_ONE.search(title) or P_PRODUCT.search(title):
+    if product or P_ONE.search(title):
         return "1"
     if P_TWO.search(title):
         return "2"

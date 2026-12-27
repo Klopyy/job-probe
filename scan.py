@@ -21,6 +21,8 @@ from datetime import date, datetime, timedelta, timezone
 
 from bs4 import BeautifulSoup
 
+import grade
+
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 TODAY = datetime.now(timezone.utc).date()
 MAX_AGE_DAYS = 14
@@ -146,8 +148,70 @@ def load_json(path, default):
     return data
 
 
+def bucket_name(name):
+    """Sources that search one board share one list of seen jobs."""
+    for prefix, bucket in (("LinkedIn", "LinkedIn"), ("Himalayas", "Himalayas"), ("RemoteOK", "RemoteOK"), ("Working Nomads", "Working Nomads"), ("Remotive", "Remotive: product and business")):
+        if name.startswith(prefix):
+            return bucket
+    return name
+
+
 def skipped_health(name, why):
     return dict(source=name, jobs_read=0, errors=[], note="not read: " + why, proof="", status="SKIPPED (time budget)", seconds=0)
+
+
+def read_today(name):
+    """True when an earlier run today already read this source (from the source log)."""
+    day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    try:
+        with open("out/source_log.csv", encoding="utf-8") as f:
+            return any(p[0].startswith(day) and p[1] == name and p[2].startswith("OK") for p in (l.split(",") for l in f) if len(p) > 2)
+    except OSError:
+        return False
+
+
+# ---------------------------------------------------------------- product radar
+
+# Any "product" title: never dropped by a junior-level filter alone (seniority is still judged by drop_reason).
+PRODUCT_TITLE = re.compile(r"\bproducts?\b|(?-i:\bAPM\b)|\u0645\u0646\u062a\u062c", re.I)
+LEFT_OUT = []  # product-family jobs a source filter did not keep, for out/product_radar.md
+
+
+def leave_out(src, title, loc, url, posted, why):
+    title = T(title)
+    if grade.is_product_family(title):
+        LEFT_OUT.append(dict(src=src, title=title, loc=T(loc)[:100], url=url or "", posted=to_date(str(posted or "")), state="left out: " + why))
+
+
+def radar_rows(read, listed, dropped_why):
+    """Every product-family job read this run: listed as new, seen before, or left out (with the reason)."""
+    rows, got = [], set()
+    for j in read:
+        if not grade.is_product_family(j["title"]):
+            continue
+        k = (j["src"], j["key"])
+        state = "new" if k in listed else ("left out: " + dropped_why[k]) if k in dropped_why else (
+            "left out: " + drop_reason(j)) if drop_reason(j) else "seen before"
+        rows.append(dict(src=j["src"], title=j["title"], loc=j["loc"][:100], url=j["url"], posted=j["posted"], state=state))
+    out = []
+    for r in rows + LEFT_OUT:
+        k = r["url"] or (r["title"].lower(), r["loc"].lower())
+        if k in got:
+            continue
+        got.add(k)
+        r["prio"] = grade.prio(r["title"])
+        out.append(r)
+    out.sort(key=lambda r: (not r["state"] == "new", r["state"].startswith("left out"), r["posted"] == "", r["title"].lower()))
+    return out
+
+
+def radar_md(rows, stamp):
+    cell = lambda v: str(v).replace("|", "/").replace("\n", " ")
+    L = ["# Product radar %s" % stamp, "", "%d product-family jobs read this run: %d new, %d seen before, %d left out." % (
+        len(rows), sum(r["state"] == "new" for r in rows), sum(r["state"] == "seen before" for r in rows), sum(r["state"].startswith("left out") for r in rows)),
+        "", "| State | Title | Company / location | Posted | Source | Link |", "|---|---|---|---|---|---|"]
+    L += ["| %s | %s | %s | %s | %s | %s |" % (cell(r["state"]), cell(r["title"]), cell(r["loc"]), r["posted"], cell(r["src"]), r["url"]) for r in rows]
+    return "\n".join(L) + "\n"
 
 
 # ---------------------------------------------------------------- parsers: data feeds (JSON)
@@ -175,7 +239,7 @@ def p_capgemini(body, **k):
     out = []
     for j in data.get("data", []):
         title, level = j.get("title", ""), j.get("experience_level", "")
-        if not (level.lower().startswith("student") or (JUNIOR.search(title) and not SENIOR.search(title))):
+        if not (level.lower().startswith("student") or PRODUCT_TITLE.search(title) or (JUNIOR.search(title) and not SENIOR.search(title))):
             continue
         x = job("Capgemini", j.get("id"), title, j.get("location"), (j.get("updated_at") or "")[:10],
                 j.get("apply_job_url"), "%s / %s" % (level, j.get("professional_communities", "")))
@@ -298,7 +362,7 @@ def p_nestle(h, name="Nestle", **k):
         dt = re.search(r'class="jobDate"[^>]*>(.*?)</span>', tr, re.S)
         href = htmllib.unescape(a.group(1))
         jid = re.search(r"/(\d{6,})/?", href)
-        base = {"Nestle": "https://jobdetails.nestle.com", "SAP": "https://careers.sap.com"}.get(name, "")
+        base = {"Nestle": "https://jobdetails.nestle.com", "SAP": "https://careers.sap.com", "Geidea": "https://careers.geidea.net"}.get(name, "")
         out.append(job(name, jid.group(1) if jid else href, T(re.sub(r"<[^>]+>", " ", a.group(2))), T(re.sub(r"<[^>]+>", " ", loc.group(1))) if loc else "",
                        T(re.sub(r"<[^>]+>", " ", dt.group(1))) if dt else "", href if href.startswith("http") else base + href))
     return out, "%d rows" % len(out)
@@ -338,6 +402,7 @@ def p_talabat(h, **k):
         txt = T(tile.get_text(" | ", strip=True))
         loc = re.search(r"Location\s*\|\s*([^|]+)", txt)
         if not REMOTE_OK.search(loc.group(1) if loc else txt):
+            leave_out("Talabat", a.get_text(), loc.group(1) if loc else "", a["href"], "", "location not Egypt or remote")
             continue
         m = re.search(r"jid-(\d+)", a["href"])
         out.append(job("Talabat", m.group(1) if m else a["href"], T(a.get_text()), loc.group(1) if loc else "", "",
@@ -358,6 +423,7 @@ def p_odoo(h, **k):
         ctxt = T(card.get_text(" | ", strip=True))
         ctxt = re.sub(r"(fixed )?days? (on site/)?\d* ?(fixed )?days? of remote work|\d+ days on site/\d+ fixed days of remote work", "", ctxt)
         if not REMOTE_OK.search(ctxt):
+            leave_out("Odoo", txt.split(" | ")[0], ctxt[:80], "https://www.odoo.com" + a["href"] if a["href"].startswith("/") else a["href"], "", "location not Egypt or remote")
             continue
         out.append(job("Odoo", m.group(1), txt.split(" | ")[0], ctxt[:200], "", "https://www.odoo.com" + a["href"] if a["href"].startswith("/") else a["href"]))
     return out, "odoo cards (Egypt or remote or EMEA only)"
@@ -643,6 +709,70 @@ def p_manatal(body, name="", slug="", **k):
     return out, "manatal feed %d of %s jobs" % (len(out), d.get("count"))
 
 
+def p_ashby(body, name="", **k):
+    """Ashby public job-board feed."""
+    out = []
+    for x in json.loads(body).get("jobs", []):
+        if x.get("isListed") is False:
+            continue
+        loc = ", ".join(v for v in [x.get("location")] + [s.get("location") for s in x.get("secondaryLocations") or []] if v)
+        country = ((x.get("address") or {}).get("postalAddress") or {}).get("addressCountry") or ""
+        loc = ", ".join(v for v in (loc, country, "(remote)" if x.get("isRemote") else "") if v)
+        j = job(name, x.get("id"), x.get("title"), loc, x.get("publishedAt"), x.get("jobUrl"), x.get("department") or "")
+        j["desc"] = str(x.get("descriptionPlain") or "")
+        out.append(j)
+    return out, "ashby feed %d jobs" % len(out)
+
+
+def p_teamtailor(body, name="", **k):
+    """Teamtailor jobs.json feed."""
+    out = []
+    for x in json.loads(body).get("items", []):
+        post = x.get("_jobposting") or {}
+        places = post.get("jobLocation") or []
+        places = places if isinstance(places, list) else [places]
+        loc = "; ".join(", ".join(v for v in ((p.get("address") or {}).get("addressLocality"), {"EG": "Egypt"}.get((p.get("address") or {}).get("addressCountry"), (p.get("address") or {}).get("addressCountry"))) if v) for p in places)
+        if post.get("jobLocationType") == "TELECOMMUTE":
+            loc = (loc + " (remote)").strip()
+        j = job(name, x.get("id"), x.get("title"), loc, x.get("date_published"), x.get("url"), "")
+        j["desc"] = T(BeautifulSoup(x.get("content_html") or "", "lxml").get_text(" "))
+        out.append(j)
+    return out, "teamtailor feed %d jobs" % len(out)
+
+
+def p_pinpoint(body, name="", **k):
+    """Pinpoint jobs.json feed."""
+    out = []
+    for x in json.loads(body).get("data", []):
+        loc = (x.get("location") or {}).get("name") or ""
+        if x.get("workplace_type") == "remote":
+            loc += " (remote)"
+        j = job(name, x.get("id"), x.get("title"), loc, "", x.get("url"), x.get("employment_type_text") or "")
+        j["desc"] = T(BeautifulSoup(" ".join(str(x.get(f) or "") for f in ("description", "key_responsibilities", "skills_knowledge_expertise")), "lxml").get_text(" "))
+        out.append(j)
+    return out, "pinpoint feed %d jobs" % len(out)
+
+
+def p_whitecarrot(h, name="", **k):
+    """Whitecarrot careers page: one card per job."""
+    out = []
+    for a in soup(h).select('a[data-testid^="career-job-item"]'):
+        title = a.find("h3")
+        parts = [T(x) for x in a.get_text("|", strip=True).split("|") if T(x)]
+        loc = next((p for p in parts if "," in p and len(p) < 80), "")
+        href = a.get("href", "")
+        out.append(job(name, href.rstrip("/").split("/")[-1], title.get_text() if title else (parts[0] if parts else ""), loc, "", href, ""))
+    return out, "whitecarrot cards %d" % len(out)
+
+
+def p_wnsearch(body, name="", **k):
+    """Working Nomads site search (the same one their own job page uses)."""
+    d = [h.get("_source") or {} for h in json.loads(body)["hits"]["hits"]]
+    out = keep_remote(name, [(x.get("slug"), x.get("title"), x.get("company"), ", ".join(x.get("locations") or []), x.get("pub_date"),
+                              "https://www.workingnomads.com/jobs/%s" % x.get("slug"), "", x.get("description")) for x in d])
+    return out, "workingnomads search: %d listed, kept %d" % (len(d), len(out))
+
+
 def p_applytojob(h, name="", **k):
     """JazzHR applytojob.com list page (no posting dates)."""
     out = []
@@ -665,6 +795,8 @@ WWR_JUNIOR = re.compile(r"intern\b|internship|junior|\bjr\b|associate|graduate|t
 
 def remote_title_ok(title):
     """Title screen for the big remote boards: keep target-style titles, skip obvious noise (annotators, sales, developers)."""
+    if grade.is_product_family(title):
+        return True
     if not REMOTE_KEEP.search(title):
         return False
     return not REMOTE_SKIP.search(title) or bool(REMOTE_RESCUE.search(title))
@@ -678,6 +810,7 @@ def p_himalayas(body, name="", **k):
         n += 1
         title = x.get("title") or ""
         if not remote_title_ok(title):
+            leave_out(name, title, "Remote", x.get("applicationLink"), x.get("pubDate"), "title screen")
             continue
         link = (x.get("applicationLink") or "").split("?")[0]
         j = job(name, x.get("guid") or link, title, "Remote (Egypt eligible)", str(x.get("pubDate") or ""), link,
@@ -698,15 +831,16 @@ def p_wwr(body, name="", **k):
             e = it.find(tag)
             return T(e.get_text()) if e else ""
         region = tx("region")
-        if region and not re.search(r"anywhere|worldwide|emea|africa|middle east", region, re.I):
-            continue
         raw = tx("title")
         company, _, title = raw.partition(": ")
         if not title:
             company, title = "", raw
+        if region and not re.search(r"anywhere|worldwide|emea|africa|middle east", region, re.I):
+            leave_out(name, title, "%s | %s" % (company, region), tx("link"), "", "region not open to Egypt")
+            continue
         if not remote_title_ok(title):
             continue
-        if not WWR_JUNIOR.search(title):
+        if not (WWR_JUNIOR.search(title) or PRODUCT_TITLE.search(title)):
             continue
         try:
             posted = parsedate_to_datetime(tx("pubDate")).date().isoformat()
@@ -738,7 +872,10 @@ def keep_remote(src, rows):
     out = []
     for key, title, company, place, posted, url, extra, desc in rows:
         title = T(title)
-        if not (open_to_egypt(place) and remote_title_ok(title) and WWR_JUNIOR.search(title)):
+        if not open_to_egypt(place):
+            leave_out(src, title, "%s | %s" % (company or "", place or ""), url, posted, "location not open to Egypt")
+            continue
+        if not (remote_title_ok(title) and (WWR_JUNIOR.search(title) or PRODUCT_TITLE.search(title))):
             continue
         j = job(src, key or url, title, "Remote (%s)" % (T(place)[:80] or "worldwide"), str(posted or ""), url or "",
                 "%s | %s" % (company or "", extra or ""))
@@ -787,6 +924,14 @@ ORASCOM = "https://fa-esco-saasfaprod1.fa.ocs.oraclecloud.com"
 EEHO = "https://eeho.fa.us2.oraclecloud.com"
 LI = "https://www.linkedin.com/jobs/search?"
 LI_PRODUCT_PLACES = ("Egypt", "Alexandria%2C%20Egypt", "Giza%2C%20Egypt")
+LI_PLACES = ("Egypt", "Cairo%2C%20Egypt", "Giza%2C%20Egypt", "Alexandria%2C%20Egypt", "Egypt&f_WT=2")  # the last one: remote only
+LI_PRODUCT_SEARCHES = ("product manager", "product owner", "associate product manager", "junior product manager", "technical product owner",
+                       "junior product owner", "product analyst", "product operations", "ai product", "product intern", "product trainee", "digital product")
+
+
+def li_product(label, query, extra=""):
+    return dict(name="LinkedIn: %s week" % label, kind="page", urls=[LI + "keywords=%s&location=%s&f_TPR=r604800%s" % (query, loc, extra) for loc in LI_PLACES],
+                parser="linkedin", args=dict(name="LinkedIn"), li=True, product=True, li_limit=100, min=0, zero_ok=True)
 
 # kind: http (plain request) or page (real browser). urls may hold {n} for page numbers (pages: list of n).
 SOURCES = [
@@ -828,7 +973,7 @@ SOURCES = [
     dict(name="Buckhill", kind="page", urls=["https://www.buckhill.co.uk/about/careers/departments-and-positions#open-positions"], parser="buckhill", min=0, zero_ok=True, buckhill=True),
     dict(name="Orascom (careers-page)", kind="http", urls=["https://api.manatal.com/open/v3/career-page/orascom-investment-holding/jobs/?page_size=100"], parser="manatal", args=dict(name="Orascom (careers-page)", slug="orascom-investment-holding"), min=1),
     dict(name="Sarmad", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/sarmad?details=true"], parser="workable", args=dict(name="Sarmad"), min=1),
-    dict(name="Octopus by RTG", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/robusta?details=true"], parser="workable", args=dict(name="Octopus by RTG"), min=5),
+    dict(name="Octopus by RTG", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/robustagroup?details=true"], parser="workable", args=dict(name="Octopus by RTG"), min=5),
     dict(name="Infomineo", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/infomineo?details=true"], parser="workable", args=dict(name="Infomineo"), min=1),
     dict(name="Misr Technology Services", kind="http", urls=["https://misrtechnologyservices.applytojob.com/apply"], parser="applytojob", args=dict(name="Misr Technology Services"), min=1),
     dict(name="Himalayas: product entry", kind="http", urls=["https://himalayas.app/jobs/api/search?q=product&country=EG&seniority=Entry-level&sort=recent&limit=20&offset=%d" % n for n in (0, 20)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True),
@@ -840,34 +985,58 @@ SOURCES = [
     dict(name="Jobicy: anywhere and EMEA", kind="http", urls=["https://jobicy.com/api/v2/remote-jobs?count=100&geo=%s" % g for g in ("anywhere", "emea")], parser="jobicy", args=dict(name="Jobicy"), min=0, zero_ok=True),
     dict(name="RemoteOK", kind="http", urls=["https://remoteok.com/api"], parser="remoteok", args=dict(name="RemoteOK"), min=0, zero_ok=True),
     dict(name="Working Nomads", kind="http", urls=["https://www.workingnomads.com/api/exposed_jobs/"], parser="workingnomads", args=dict(name="Working Nomads"), min=0, zero_ok=True),
-    dict(name="LinkedIn: product owner week", kind="page", urls=[LI + "keywords=product%%20owner&location=%s&f_TPR=r604800&sortBy=DD" % loc for loc in LI_PRODUCT_PLACES], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
-    dict(name="LinkedIn: product manager week", kind="page", urls=[LI + "keywords=product%%20manager&location=%s&f_TPR=r604800&sortBy=DD" % loc for loc in LI_PRODUCT_PLACES], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: business analyst week", kind="page", urls=[LI + "keywords=business%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: odoo erp week", kind="page", urls=[LI + "keywords=odoo%20erp&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: graduate program week", kind="page", urls=[LI + "keywords=graduate%20program&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
-    dict(name="LinkedIn: product entry week", kind="page", urls=[LI + "keywords=product%%20manager%%20OR%%20product%%20owner%%20OR%%20product%%20analyst&location=%s&f_TPR=r604800&f_E=2%%2C3&sortBy=DD" % loc for loc in LI_PRODUCT_PLACES], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: ai entry week", kind="page", urls=[LI + "keywords=ai%20product%20OR%20ai%20analyst%20OR%20generative%20ai&location=Egypt&f_TPR=r604800&f_E=2%2C3&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: ba erp entry week", kind="page", urls=[LI + "keywords=business%20analyst%20OR%20odoo%20OR%20erp%20OR%20functional%20consultant&location=Egypt&f_TPR=r604800&f_E=2%2C3&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
-    dict(name="LinkedIn: associate product manager week", kind="page", urls=[LI + "keywords=associate%20product%20manager&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
-    dict(name="LinkedIn: product analyst week", kind="page", urls=[LI + "keywords=product%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
-    dict(name="LinkedIn: junior product owner week", kind="page", urls=[LI + "keywords=junior%20product%20owner&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: implementation consultant week", kind="page", urls=[LI + "keywords=implementation%20consultant&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: customer success week", kind="page", urls=[LI + "keywords=customer%20success&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
     dict(name="LinkedIn: business operations analyst week", kind="page", urls=[LI + "keywords=business%20operations%20analyst&location=Egypt&f_TPR=r604800&sortBy=DD"], parser="linkedin", args=dict(name="LinkedIn"), li=True, min=0, zero_ok=True),
+    dict(name="Thndr", kind="http", urls=["https://api.ashbyhq.com/posting-api/job-board/thndr"], parser="ashby", args=dict(name="Thndr"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="Foodics", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/foodics?details=true"], parser="workable", args=dict(name="Foodics"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="Tamara", kind="http", urls=["https://boards-api.greenhouse.io/v1/boards/tamara/jobs"], parser="greenhouse", args=dict(name="Tamara"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="Jumia", kind="http", urls=["https://boards-api.greenhouse.io/v1/boards/jumia/jobs"], parser="greenhouse", args=dict(name="Jumia"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="Property Finder", kind="http", urls=["https://propertyfinder.teamtailor.com/jobs.json"], parser="teamtailor", args=dict(name="Property Finder"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="Dubizzle", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/bayutdubizzle?details=true"], parser="workable", args=dict(name="Dubizzle"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="Nawy", kind="http", urls=["https://apply.workable.com/api/v1/widget/accounts/nawy-real-estate?details=true"], parser="workable", args=dict(name="Nawy"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="Tabby", kind="http", urls=["https://tabby.pinpointhq.com/jobs.json"], parser="pinpoint", args=dict(name="Tabby"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="Brimore", kind="http", urls=["https://api.smartrecruiters.com/v1/companies/brimore/postings?limit=100"], parser="smart", args=dict(name="Brimore", company="brimore"), min=0, zero_ok=True),
+    dict(name="Geidea", kind="http", urls=["https://careers.geidea.net/search/?q=&sortColumn=referencedate&sortDirection=desc"], parser="nestle", args=dict(name="Geidea"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="Bayzat", kind="page", urls=["https://bayzat.whitecarrot.ai/#open-jobs", "https://bayzat.whitecarrot.ai/?page=2#open-jobs"], parser="whitecarrot", args=dict(name="Bayzat"), min=0, zero_ok=True, remote_filter=True),
+    dict(name="Himalayas: product manager", kind="http", urls=["https://himalayas.app/jobs/api/search?q=product%%20manager&country=EG&sort=recent&limit=20&offset=%d" % n for n in (0, 20, 40)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True, product=True),
+    dict(name="Himalayas: product owner", kind="http", urls=["https://himalayas.app/jobs/api/search?q=product%%20owner&country=EG&sort=recent&limit=20&offset=%d" % n for n in (0, 20, 40)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True, product=True),
+    dict(name="Himalayas: product analyst", kind="http", urls=["https://himalayas.app/jobs/api/search?q=product%%20analyst&country=EG&sort=recent&limit=20&offset=%d" % n for n in (0, 20, 40)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True, product=True),
+    dict(name="Himalayas: associate product manager", kind="http", urls=["https://himalayas.app/jobs/api/search?q=associate%%20product%%20manager&country=EG&sort=recent&limit=20&offset=%d" % n for n in (0, 20, 40)], parser="himalayas", args=dict(name="Himalayas"), min=0, zero_ok=True, product=True),
+    dict(name="Remotive: product search", kind="http", urls=["https://remotive.com/api/remote-jobs?search=product"], parser="remotive", args=dict(name="Remotive"), min=0, zero_ok=True, product=True),
+    dict(name="RemoteOK: product", kind="http", urls=["https://remoteok.com/api?tags=%s" % t for t in ("product", "product%20manager")], parser="remoteok", args=dict(name="RemoteOK"), min=0, zero_ok=True, product=True),
+    dict(name="Working Nomads: product search", kind="http", urls=["https://www.workingnomads.com/jobsapi/_search?q=title:product&size=100&_source=title,locations,slug,company,pub_date,description"], parser="wnsearch", args=dict(name="Working Nomads"), min=0, zero_ok=True, product=True),
 ]
 
-# Read order: cheap and important first, so a cut-short run still covers them. (sorted() keeps the table order within a group.)
-LI_CORE = ("product entry", "product owner", "product manager", "business analyst", "ba erp entry", "associate product manager", "product analyst", "junior product owner")
-SLOW_PAGES = ("Deloitte", "Orange Business", "Odoo", "Nestle")
+SOURCES += [li_product(q, q.replace(" ", "%20")) for q in LI_PRODUCT_SEARCHES]
+SOURCES.append(li_product("product entry", "product%20manager%20OR%20product%20owner%20OR%20product%20analyst", "&f_E=2%2C3"))
+for src in SOURCES:
+    if src["name"] == "LinkedIn: ai entry week":
+        src["product"] = True
+    if src["name"] in ("LinkedIn: customer success week", "LinkedIn: business operations analyst week", "LinkedIn: graduate program week"):
+        src["daily"] = True  # read in the first scan of the day only, to leave room for the product searches
+
+# Read order: product searches first (the time budget never skips them), then cheap and important, so a cut-short run still covers them.
+LI_CORE = ("business analyst", "ba erp entry")
+SLOW_PAGES = ("Capgemini", "Deloitte", "Orange Business", "Odoo", "Nestle")
 
 
 def read_order(src):
+    if src.get("product"):
+        return (0, 0 if src.get("li") else 1)
+    if src["name"] in SLOW_PAGES:
+        return (5, 0)
     if src["kind"] == "http":
-        return (0, 0)  # plain requests, seconds each: employer feeds and remote boards
+        return (1, 0)  # plain requests, seconds each: employer feeds and remote boards
     if src.get("li"):
         label = src["name"].split(": ", 1)[1].rsplit(" week", 1)[0]
-        return (2, LI_CORE.index(label)) if label in LI_CORE else (3, 0)
-    return (4, 0) if src["name"] in SLOW_PAGES else (1, 0)
+        return (3, LI_CORE.index(label)) if label in LI_CORE else (4, 0)
+    return (2, 0)
 
 
 SOURCES.sort(key=read_order)
@@ -900,28 +1069,46 @@ def http_get(url):
         return 0, repr(e)[:200]
 
 
-def li_guest(url, args):
-    """LinkedIn public guest list first (plain request, no login wall, same cards). None means: use the browser instead."""
+LI_SEEN = set()  # job ids already read by product searches in this run
+
+
+def li_guest(url, args, limit=40):
+    """LinkedIn public guest list first (plain request, no login wall, same cards). None means: use the browser instead.
+    Reads pages of about 10 until the limit or the end of the list."""
     base = url.replace("https://www.linkedin.com/jobs/search?", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?")
     if base == url:
         return None
-    got = []
-    time.sleep(6)  # be gentle: LinkedIn answers 429 (too many requests) when searches come back to back
-    for start in (0, 10, 20, 30):
+    product = limit > 40
+    city = product and not re.search(r"location=Egypt&", url)  # city lists mostly repeat the Egypt list
+    got, ids, start, stale, short = [], set(), 0, 0, ""
+    time.sleep(3 if product else 6)  # be gentle: LinkedIn answers 429 (too many requests) when searches come back to back
+    while start < limit:
         status, body = http_get(base + "&start=%d" % start)
         for wait in (15, 30, 45):
             if status != 429:
                 break
             time.sleep(wait)
             status, body = http_get(base + "&start=%d" % start)
-        if status != 200 or "base-search-card" not in body:
+        if status != 200:
+            short = ", stopped at %d by HTTP %s" % (start, status)
             break
-        g, _note = p_linkedin(body, **args)
-        if not g:
+        g = p_linkedin(body, **args)[0] if "base-search-card" in body else []
+        fresh = [j for j in g if j["key"] not in ids]
+        if not fresh:
+            if not got and product:
+                return [], "guest list, no results"
             break
-        got += g
+        ids.update(j["key"] for j in fresh)
+        got += fresh
+        start += len(g)
+        if city:
+            stale = stale + 1 if all(j["key"] in LI_SEEN for j in fresh) else 0
+            if stale >= 1:
+                break
         time.sleep(1.5)
-    return (got, "guest list, %d jobs" % len(got)) if got else None
+    if product:
+        LI_SEEN.update(ids)
+    return (got, "guest list, %d jobs%s" % (len(got), short)) if got else None
 
 
 MORE_RE = re.compile(r"^\s*(load more|show more|see more|view more|more jobs|show all|load more jobs|see more jobs)\s*$", re.I)
@@ -1027,7 +1214,7 @@ def read_source(src, ctx):
                 got, note = parser(body, **args)
             else:
                 got, note = [], ""
-                guest_try = li_guest(url, args) if src.get("li") else None
+                guest_try = li_guest(url, args, src.get("li_limit", 40)) if src.get("li") else None
                 if guest_try:
                     got, note = guest_try
                 for h in ([] if guest_try else render(ctx, url, src)):
@@ -1059,6 +1246,9 @@ def read_source(src, ctx):
     if walled:  # the source is unreadable only if no location gave jobs
         notes = ["sign-up page for " + " and ".join(w for w, _ in walled)] + notes if jobs else notes + [n for _, n in walled]
     if src.get("remote_filter"):
+        for j in uniq:
+            if not REMOTE_OK.search(j["loc"] + " " + j["title"]):
+                leave_out(j["src"], j["title"], j["loc"], j["url"], j["posted"], "location not Egypt or remote")
         uniq = [j for j in uniq if REMOTE_OK.search(j["loc"] + " " + j["title"])]
     health = dict(source=name, jobs_read=len(uniq), errors=errors[:3], note="; ".join(dict.fromkeys(n for n in notes if n))[:160])
     health["proof"] = proof_of(src["kind"], health["note"], len(uniq), empty_seen)
@@ -1114,6 +1304,7 @@ def main(mode):
             print("backup check failed, running anyway", repr(e)[:80], flush=True)
     from playwright.sync_api import sync_playwright
     all_new, dropped, health, kept_total = [], [], [], 0
+    read_jobs, dropped_why = [], {}
     cutoff = (TODAY - timedelta(days=MAX_AGE_DAYS)).isoformat()
     p = sync_playwright().start()  # not "with": after a cancel the files are written without waiting for the browser
     browser = p.chromium.launch(headless=False, args=["--disable-blink-features=AutomationControlled"])
@@ -1144,7 +1335,12 @@ def main(mode):
         browser.close()
         return
     for src in SOURCES:
+        if src.get("daily") and mode == "normal" and read_today(src["name"]):
+            health.append(dict(source=src["name"], jobs_read=0, errors=[], note="already read in an earlier run today", proof="", status="NOT DUE (first scan of the day only)", seconds=0))
+            continue
         why_stop = stop_reason()
+        if src.get("product") and not STOP_SIGNAL:
+            why_stop = ""  # the time budget never skips product searches
         if why_stop:  # not read, so nothing goes into seen: the next run catches these jobs
             health.append(skipped_health(src["name"], why_stop))
             continue
@@ -1163,7 +1359,8 @@ def main(mode):
             print(h, flush=True)
             continue
         health.append(h)
-        bucket = seen.setdefault("LinkedIn" if src["name"].startswith("LinkedIn") else "Himalayas" if src["name"].startswith("Himalayas") else src["name"], {})
+        bucket = seen.setdefault(bucket_name(src["name"]), {})
+        read_jobs += jobs
         readable = h["status"] != "UNREADABLE"
         for j in jobs:
             if j["posted"] and j["posted"] < cutoff and mode == "baseline" and False:
@@ -1178,6 +1375,7 @@ def main(mode):
                 why = why or "older than %d days" % MAX_AGE_DAYS
             if why:
                 dropped.append("%s | %s | %s | %s | %s" % (j["src"], j["title"], j["loc"], j["posted"], why))
+                dropped_why[(j["src"], j["key"])] = why
             else:
                 all_new.append(j)
         print(h, flush=True)
@@ -1218,7 +1416,9 @@ def main(mode):
         print("read stats failed", repr(e)[:100], flush=True)
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     all_new.sort(key=lambda j: (j["src"], j["posted"] or "0"), reverse=False)
-    write_atomic("out/latest.json", json.dumps(dict(run=stamp, mode=mode, new=all_new, health=health), indent=0))
+    radar = radar_rows(read_jobs, {(j["src"], j["key"]) for j in all_new}, dropped_why)
+    write_atomic("out/product_radar.md", radar_md(radar, stamp))
+    write_atomic("out/latest.json", json.dumps(dict(run=stamp, mode=mode, new=all_new, radar=radar, health=health), indent=0))
     write_atomic("out/health.json", json.dumps(health, indent=1))
     try:  # one line per source per normal run, kept for about a month, so problems can be seen over time
         if mode == "normal":
@@ -1251,10 +1451,12 @@ def main(mode):
     write_atomic("out/dropped.txt", "\n".join(dropped) + "\n")
     bad = [h for h in health if h["status"].startswith(("UNREADABLE", "SUSPICIOUS", "ALERT", "UNVERIFIED"))]
     skipped = [h["source"] for h in health if h["status"].startswith("SKIPPED")]
+    not_due = sum(h["status"].startswith("NOT DUE") for h in health)
     L = ["# Scan output %s (%s)" % (stamp, mode), ""]
     if len(skipped) > 0.2 * len(health):
         L += ["**INCOMPLETE RUN: %d of %d sources were not read (%s). The next run catches their jobs.**" % (len(skipped), len(health), stop_reason() or "stopped early"), ""]
-    L += ["New jobs after the cheap rules: %d. Dropped by the rules (listed in dropped.txt): %d. Sources read: %d. Problems: %d." % (len(all_new), len(dropped), len(health) - len(skipped), len(bad)), ""]
+    L += ["New jobs after the cheap rules: %d. Dropped by the rules (listed in dropped.txt): %d. Sources read: %d. Problems: %d." % (len(all_new), len(dropped), len(health) - len(skipped) - not_due, len(bad)), "",
+          "Product radar: %d product-family jobs read (out/product_radar.md)." % len(radar), ""]
     if bad:
         L += ["## Sources with problems (say so in the report)", ""] + ["- %s: %s %s %s" % (h["source"], h["status"], "; ".join(h["errors"]), h["note"]) for h in bad] + [""]
     L += ["## New jobs", "", "| Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |", "|---|---|---|---|---|---|---|"]
