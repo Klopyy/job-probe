@@ -66,6 +66,37 @@ class Filters(unittest.TestCase):
                          {"Product Manager": "new", "Product Owner": "seen before", "Senior Product Manager": "left out"})
 
 
+class Paging(unittest.TestCase):
+    def pages_read(self, location, known):
+        calls = []
+
+        def fake_get(url):
+            calls.append(url)
+            return 200, "base-search-card %d" % int(url.rsplit("=", 1)[1])
+
+        def fake_parse(body, **k):
+            start = int(body.split()[1])
+            return [dict(key=str(n)) for n in range(start, start + 10)], ""
+
+        old = scan.http_get, scan.p_linkedin, scan.time.sleep
+        scan.http_get, scan.p_linkedin, scan.time.sleep = fake_get, fake_parse, lambda s: None
+        scan.LI_SEEN.clear()
+        scan.LI_SEEN.update(str(n) for n in known)
+        try:
+            scan.li_guest("https://www.linkedin.com/jobs/search?keywords=x&location=%s&f_TPR=r604800" % location, {}, 100)
+        finally:
+            scan.http_get, scan.p_linkedin, scan.time.sleep = old
+            scan.LI_SEEN.clear()
+        return len(calls)
+
+    def test_new_jobs_are_read_to_the_limit(self):
+        self.assertEqual(self.pages_read("Egypt", []), 10)
+
+    def test_known_jobs_end_a_list_early(self):
+        self.assertEqual(self.pages_read("Egypt", range(100)), 2)
+        self.assertEqual(self.pages_read("Cairo%2C%20Egypt", range(100)), 1)
+
+
 class Order(unittest.TestCase):
     def test_product_searches_come_first(self):
         flags = [bool(s.get("product")) for s in scan.SOURCES]

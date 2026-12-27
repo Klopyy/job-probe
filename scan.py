@@ -1079,7 +1079,8 @@ def li_guest(url, args, limit=40):
     if base == url:
         return None
     product = limit > 40
-    city = product and not re.search(r"location=Egypt&", url)  # city lists mostly repeat the Egypt list
+    # The city and remote lists mostly repeat the Egypt list, and the searches repeat each other: leave a list once it adds nothing.
+    patience = 2 if re.search(r"location=Egypt&f_TPR", url) else 1  # pages in a row with only known jobs
     got, ids, start, stale, short = [], set(), 0, 0, ""
     time.sleep(3 if product else 6)  # be gentle: LinkedIn answers 429 (too many requests) when searches come back to back
     while start < limit:
@@ -1101,9 +1102,9 @@ def li_guest(url, args, limit=40):
         ids.update(j["key"] for j in fresh)
         got += fresh
         start += len(g)
-        if city:
+        if product:
             stale = stale + 1 if all(j["key"] in LI_SEEN for j in fresh) else 0
-            if stale >= 1:
+            if stale >= patience:
                 break
         time.sleep(1.5)
     if product:
