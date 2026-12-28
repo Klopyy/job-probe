@@ -1,157 +1,78 @@
-# Scan output 2026-12-27 17:38 UTC (normal)
+# Scan output 2026-12-28 04:23 UTC (normal)
 
-New jobs after the cheap rules: 111. Dropped by the rules (listed in dropped.txt): 185. Sources read: 83. Problems: 3.
+New jobs after the cheap rules: 22. Dropped by the rules (listed in dropped.txt): 2. Sources read: 89. Problems: 2.
 
-Product radar: 219 product-family jobs read (out/product_radar.md).
+Product radar: 222 product-family jobs read (out/product_radar.md).
 
 ## Sources with problems (say so in the report)
 
 - Sarmad: SUSPICIOUS (fewer jobs than usual)  workable feed 0 jobs
-- PwC ETIC: SUSPICIOUS (fewer jobs than usual)  workday cards
 - Capgemini: UNREADABLE 0 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code; 0 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code 
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| Bayzat | Risk Manager | Cairo, Cairo Governorate, Egypt |  | - not a target role |  | https://bayzat.whitecarrot.ai/jobs/2ec23a4b-8c69-42e9-97ed-3686c8ce3b18 |
-| Bayzat | Internal Audit Manager | Cairo, Cairo Governorate, Egypt |  | - not a target role |  | https://bayzat.whitecarrot.ai/jobs/bf2bffdc-457e-41e2-bb91-a230120d59d6 |
-| Bayzat | Customer Success Executive | Cairo, Cairo Governorate, Egypt |  | B requirements not read, check the link |  | https://bayzat.whitecarrot.ai/jobs/7489b87c-d60d-4faa-be3a-c762b55acf1e |
-| Bayzat | Security Engineer (Cloud & AI Focus) | Cairo, Cairo Governorate, Egypt |  | - not a target role |  | https://bayzat.whitecarrot.ai/jobs/8e4b0244-fb06-4758-a87f-fd2a7cccc3a8 |
-| Bayzat | Software Engineer (DevOps/SRE) | Cairo Governorate, Egypt |  | - not a target role |  | https://bayzat.whitecarrot.ai/jobs/6805a4f3-e3ab-47e6-a4a0-d50344a47e33 |
-| Bayzat | Data Engineer | Cairo, Cairo Governorate, Egypt |  | - not a target role |  | https://bayzat.whitecarrot.ai/jobs/2e35d52e-f2ff-4354-8408-6f19247ce1ba |
-| Foodics | Customer Onboarding Specialist | Cairo, Egypt | 2026-12-14 | - not a target role | Full-time | https://apply.workable.com/j/6B1612DAAA |
-| Foodics | Retention Specialist | Cairo, Egypt | 2026-12-14 | - not a target role |  | https://apply.workable.com/j/2D5E087B0C |
-| Foodics | AI Evaluation Engineer | Cairo, Egypt (remote) | 2026-12-24 | - not a target role |  | https://apply.workable.com/j/BA7E741EF6 |
-| Himalayas | Product Manager - Data & AI | Remote (Egypt eligible) | 2026-12-14 | B requirements not read, check the link | Soum / Senior | https://himalayas.app/companies/soum/jobs/product-manager-data-ai |
-| Himalayas | Associate Publisher Support Manager (EMEA or LATAM only) | Remote (Egypt eligible) | 2026-12-17 | - not a target role | Freestar / Mid-level | https://himalayas.app/companies/freestar/jobs/associate-publisher-support-manager-emea-or-latam-only-1592214742 |
-| Himalayas | Technical Program Manager, Emergency Cash | Remote (Egypt eligible) | 2026-12-18 | - not a target role | GiveDirectly / Senior | https://himalayas.app/companies/givedirectly/jobs/technical-program-manager-emergency-cash |
-| Himalayas | Product Manager, Data Platform | Remote (Egypt eligible) | 2026-12-20 | B requirements not read, check the link | Enveritas / Mid-level | https://himalayas.app/companies/enveritas/jobs/product-manager-data-platform |
-| Himalayas | Customer Success Manager | Remote (Egypt eligible) | 2026-12-22 | B requirements not read, check the link | MetalBear / Mid-level | https://himalayas.app/companies/metalbear/jobs/customer-success-manager-9949800098 |
-| Himalayas | Part-Time E-Commerce Website Manager (Print / Photo Products) | Remote (Egypt eligible) | 2026-12-24 | - not a target role | LIEL ALBUMS INC. / Mid-level | https://himalayas.app/companies/liel-albums-inc/jobs/part-time-e-commerce-website-manager-print-photo-products |
-| Himalayas | Launch your own AI product: monthly allowance from day one + profit share | Remote (Egypt eligible) | 2026-12-24 | B requirements not read, check the link | Arkscale Ventures / Mid-level | https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share |
-| Himalayas | Tech Product Owner - Remote - 3 Months - Octopus by RTG | Remote (Egypt eligible) | 2026-12-24 | B requirements not read, check the link | Robusta Technology Group / Mid-level | https://himalayas.app/companies/robusta-technology-group/jobs/tech-product-owner-remote-3-months-octopus-by-rtg |
-| Himalayas | System Analyist -Product Owner | Remote (Egypt eligible) | 2026-12-24 | B requirements not read, check the link | MedSoft / Mid-level | https://himalayas.app/companies/medsoft/jobs/system-analyist-product-owner |
-| Himalayas | Data analyst | Remote (Egypt eligible) | 2026-12-26 | B requirements not read, check the link | SEARADAR / Mid-level | https://himalayas.app/companies/searadar/jobs/data-analyst |
-| IBM | ConsultingPackage Consultant-SAP HANA SCM SD InternshipInternshipGiza, EG | Egypt |  | B requirements not read, check the link |  | https://careers.ibm.com/en_US/careers/JobDetail?jobId=151080&source=WEB_Search_NA |
-| IBM | ConsultingPackage Consultant-SAP HANA SCM SD InternshipInternshipGiza, EG | Egypt |  | B requirements not read, check the link |  | https://careers.ibm.com/en_US/careers/JobDetail?jobId=151079&source=WEB_Search_NA |
-| IBM | ConsultingPackage Consultant-SAP HANA SCM SD InternshipInternshipGiza, EG | Egypt |  | B requirements not read, check the link |  | https://careers.ibm.com/en_US/careers/JobDetail?jobId=151084&source=WEB_Search_NA |
-| Jumia | Regional Brand Manager - Commercial - Jumia - Full Time | Egypt | 2026-12-16 | - not a target role |  | https://job-boards.eu.greenhouse.io/jumia/jobs/5073184101 |
-| Jumia | Social Media Manager - Jumia (Full Time) | Egypt | 2026-12-16 | - not a target role |  | https://job-boards.eu.greenhouse.io/jumia/jobs/5077838101 |
-| LinkedIn | L1 Application Support Technical Analyst | FyerX Global Private Limited / Cairo, Cairo, Egypt | 2026-12-20 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/l1-application-support-technical-analyst-at-fyerx-global-private-limited-4503657917 |
-| LinkedIn | ETIC, Full Stack Developer, Manager | PwC Egypt Technology and Innovation Centre (ETIC) / Cairo, C | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/etic-full-stack-developer-manager-at-pwc-egypt-technology-and-innovation-centre-etic-4487160217 |
-| LinkedIn | Operations Manager - Nigeria | Wadi Degla Trading & Engineering Projects - Egypro / Qesm El | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/operations-manager-nigeria-at-wadi-degla-trading-engineering-projects-egypro-4502890334 |
-| LinkedIn | Systems Engineer I | Honeywell Technologies / Cairo, Cairo, Egypt | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/systems-engineer-i-at-honeywell-technologies-4504804988 |
-| LinkedIn | E-commerce Content & Catalog Officer | Confidential / New Cairo, Cairo, Egypt | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/e-commerce-content-catalog-officer-at-confidential-4504811330 |
-| LinkedIn | Production Merchandiser | Kontoor Brands, Inc. / Cairo, Egypt | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/production-merchandiser-at-kontoor-brands-inc-4502860086 |
-| LinkedIn | OPEX and Continuous Improvement Team Leader | LEONI EGYPT / Cairo, Cairo, Egypt | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/opex-and-continuous-improvement-team-leader-at-leoni-egypt-4495611477 |
-| LinkedIn | QA & Test Automation Engineer, Valeo Service | Valeo / Cairo, Cairo, Egypt | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/qa-test-automation-engineer-valeo-service-at-valeo-4480906112 |
-| LinkedIn | Digital Ambassador Agent (outsource) | Abu Dhabi Islamic Bank - Egypt / Cairo, Egypt | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/digital-ambassador-agent-outsource-at-abu-dhabi-islamic-bank-egypt-4502855823 |
-| LinkedIn | TikTok Creator (Internship) | Minvo / Cairo, Egypt | 2026-12-21 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/tiktok-creator-internship-at-minvo-4504060131 |
-| LinkedIn | Student Marketeer - Cairo University El-Sheikh Zayed | Red Bull / Qesm El Sheikh Zaid, Al Jizah, Egypt | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/student-marketeer-cairo-university-el-sheikh-zayed-at-red-bull-4426798973 |
-| LinkedIn | Student Marketeer - Galala University | Red Bull / Ain Sokhna, As Suways, Egypt | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/student-marketeer-galala-university-at-red-bull-4472452465 |
-| LinkedIn | MS Power Platform Technical Consultant | DXC Technology / Cairo, Cairo, Egypt | 2026-12-21 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/ms-power-platform-technical-consultant-at-dxc-technology-4487647797 |
-| LinkedIn | Content Creator | inDrive / Cairo, Egypt | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/content-creator-at-indrive-4504582496 |
-| LinkedIn | AI Evaluator - Musicians, Singers & Music Students (0-3 Yrs) / Middle East | Volga Partners / Egypt | 2026-12-21 | - not a target role |  | https://eg.linkedin.com/jobs/view/ai-evaluator-musicians-singers-music-students-0-3-yrs-middle-east-at-volga-partners-4504891077 |
-| LinkedIn | Presales Engineer - Applications | pulse by solutions / Cairo, Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/presales-engineer-applications-at-pulse-by-solutions-4503501009 |
-| LinkedIn | ERP Integration Engineer | Spinneys Egypt / Cairo, Cairo, Egypt | 2026-12-22 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/erp-integration-engineer-at-spinneys-egypt-4504453593 |
-| LinkedIn | Low Voltage Systems Engineering Manager | ABB / Sharkia, Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/low-voltage-systems-engineering-manager-at-abb-4503742008 |
-| LinkedIn | Project RAMS Manager - ICS | Hitachi Rail / Cairo, Cairo, Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/project-rams-manager-ics-at-hitachi-rail-4487144925 |
-| LinkedIn | E- Commerce Supervisor | pladis Global / Cairo, Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/e-commerce-supervisor-at-pladis-global-4504449187 |
-| LinkedIn | Medical Communications Winter Internship | L'Oréal / Cairo, Cairo, Egypt | 2026-12-22 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/medical-communications-winter-internship-at-l-or%C3%A9al-4504486269 |
-| LinkedIn | Vulnerability Management Analyst | Alignerr / Cairo, Cairo, Egypt | 2026-12-22 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/vulnerability-management-analyst-at-alignerr-4505139386 |
-| LinkedIn | Service Delivery Manager - Emerging Africa | GE HealthCare / Cairo, Cairo, Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/service-delivery-manager-emerging-africa-at-ge-healthcare-4505424187 |
-| LinkedIn | Merchant Enablement Officer (UAE) | geidea / Cairo, Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/merchant-enablement-officer-uae-at-geidea-4496715887 |
-| LinkedIn | Manager Retail Media & Campaigns | talabat / Qesm El Maadi, Cairo, Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/manager-retail-media-campaigns-at-talabat-4487998984 |
-| LinkedIn | Service Delivery Leader | Palo Alto Networks / Cairo, Cairo, Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/service-delivery-leader-at-palo-alto-networks-4503136127 |
-| LinkedIn | Service Delivery Leader | Palo Alto Networks / Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/service-delivery-leader-at-palo-alto-networks-4503127463 |
-| LinkedIn | Trade Marketing Winter Internship | L'Oréal / Cairo, Cairo, Egypt | 2026-12-22 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/trade-marketing-winter-internship-at-l-or%C3%A9al-4504490173 |
-| LinkedIn | AMECA Future Track - Full Stack Software Engineering Graduate | Alstom / Cairo, Cairo, Egypt | 2026-12-22 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/ameca-future-track-full-stack-software-engineering-graduate-at-alstom-4503551267 |
-| LinkedIn | Quality Engineer II - RMS | geidea / New Cairo, Cairo, Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/quality-engineer-ii-rms-at-geidea-4504514586 |
-| LinkedIn | Student Marketeer - Minya | Red Bull / El Minya, Al Minya, Egypt | 2026-12-22 | - not a target role |  | https://eg.linkedin.com/jobs/view/student-marketeer-minya-at-red-bull-4360655225 |
-| LinkedIn | AMECA Future Track - Software Verification & Validation Engineering Graduate | Alstom / Cairo, Cairo, Egypt | 2026-12-22 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/ameca-future-track-software-verification-validation-engineering-graduate-at-alstom-4503552230 |
-| LinkedIn | ETIC, Service Delivery Manager - Manager | PwC Egypt Technology and Innovation Centre (ETIC) / Cairo, C | 2026-12-23 | - not a target role |  | https://eg.linkedin.com/jobs/view/etic-service-delivery-manager-manager-at-pwc-egypt-technology-and-innovation-centre-etic-4503836091 |
-| LinkedIn | ETIC, Technology and Resilience - Manager | PwC Egypt Technology and Innovation Centre (ETIC) / Cairo, C | 2026-12-23 | - not a target role |  | https://eg.linkedin.com/jobs/view/etic-technology-and-resilience-manager-at-pwc-egypt-technology-and-innovation-centre-etic-4487149671 |
-| LinkedIn | ETIC, .Net Developer - Manager | PwC Egypt Technology and Innovation Centre (ETIC) / Cairo, C | 2026-12-23 | - not a target role |  | https://eg.linkedin.com/jobs/view/etic-net-developer-manager-at-pwc-egypt-technology-and-innovation-centre-etic-4487162236 |
-| LinkedIn | Data Governance & Standards Manager | Vodafone / Giza, Al Jizah, Egypt | 2026-12-23 | - not a target role |  | https://eg.linkedin.com/jobs/view/data-governance-standards-manager-at-vodafone-4503832129 |
-| LinkedIn | ETIC, SAP - SAC Consultant - Associate | PwC Egypt Technology and Innovation Centre (ETIC) / Cairo, C | 2026-12-23 | - not a target role |  | https://eg.linkedin.com/jobs/view/etic-sap-sac-consultant-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4487149679 |
-| LinkedIn | Change and Deployment Manager | Ericsson / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role |  | https://eg.linkedin.com/jobs/view/change-and-deployment-manager-at-ericsson-4504674608 |
-| LinkedIn | Programme Associate | UNOPS / Cairo, Cairo, Egypt | 2026-12-23 | - not a target role |  | https://eg.linkedin.com/jobs/view/programme-associate-at-unops-4503175597 |
-| LinkedIn | GTM Engineer | EDRAK Software / Cairo, Egypt | 2026-12-23 | - not a target role |  | https://eg.linkedin.com/jobs/view/gtm-engineer-at-edrak-software-4505954392 |
-| LinkedIn | Growth Marketing Manager - Remote | YO HR Consultancy / Egypt | 2026-12-23 | - not a target role |  | https://eg.linkedin.com/jobs/view/growth-marketing-manager-remote-at-yo-hr-consultancy-4496425716 |
-| LinkedIn | 运营经理（埃及网约车司机供应增长） | DiDi / New Cairo, Cairo, Egypt | 2026-12-24 | - not a target role |  | https://eg.linkedin.com/jobs/view/%E8%BF%90%E8%90%A5%E7%BB%8F%E7%90%86%EF%BC%88%E5%9F%83%E5%8F%8A%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E4%BE%9B%E5%BA%94%E5%A2%9E%E9%95%BF%EF%BC%89-at-didi-4504203193 |
-| LinkedIn | Events Manager & Business Unit coordinator (Contractor) | AbbVie / Cairo, Egypt | 2026-12-24 | - not a target role |  | https://eg.linkedin.com/jobs/view/events-manager-business-unit-coordinator-contractor-at-abbvie-4504995026 |
-| LinkedIn | Sales Finance Manager | Silvaco Inc / Cairo, Cairo, Egypt | 2026-12-24 | - not a target role |  | https://eg.linkedin.com/jobs/view/sales-finance-manager-at-silvaco-inc-4463025647 |
-| LinkedIn | Performance Marketing Manager | mylo / Cairo, Cairo, Egypt | 2026-12-24 | - not a target role |  | https://eg.linkedin.com/jobs/view/performance-marketing-manager-at-mylo-4506152865 |
-| LinkedIn | Analyst Trade Operations & Contracts | Bunge / Egypt | 2026-12-24 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/analyst-trade-operations-contracts-at-bunge-4489918843 |
-| LinkedIn | TIBCO Support Engineer | Confidential / Egypt | 2026-12-24 | - not a target role |  | https://eg.linkedin.com/jobs/view/tibco-support-engineer-at-confidential-4506176072 |
-| LinkedIn | Technical Author (multiple roles and seniority levels) | Canonical / Cairo, Cairo, Egypt | 2026-12-24 | - not a target role |  | https://eg.linkedin.com/jobs/view/technical-author-multiple-roles-and-seniority-levels-at-canonical-4487865552 |
-| LinkedIn | Student Marketeer - Zagazig university | Red Bull / Zagazig, Sharkia, Egypt | 2026-12-24 | - not a target role |  | https://eg.linkedin.com/jobs/view/student-marketeer-zagazig-university-at-red-bull-4455155055 |
-| LinkedIn | Application Developer-SAP UX | IBM / Giza, Cairo, Egypt | 2026-12-24 | - not a target role |  | https://eg.linkedin.com/jobs/view/application-developer-sap-ux-at-ibm-4503884349 |
-| LinkedIn | Engineering Manager (.NET and Angular) | GS1 Egypt / Egypt | 2026-12-25 | - not a target role |  | https://eg.linkedin.com/jobs/view/engineering-manager-net-and-angular-at-gs1-egypt-4505261682 |
-| LinkedIn | Digital Engineering and BIM Manager (M2) | Mace / Cairo, Cairo, Egypt | 2026-12-25 | - not a target role |  | https://eg.linkedin.com/jobs/view/digital-engineering-and-bim-manager-m2-at-mace-4489988169 |
-| LinkedIn | Specialist Inventory Controller - Local Shops | talabat / Qesm El Maadi, Cairo, Egypt | 2026-12-25 | - not a target role |  | https://eg.linkedin.com/jobs/view/specialist-inventory-controller-local-shops-at-talabat-4417593725 |
-| LinkedIn | Continuous Improvement Specialist | ABB / Sharkia, Egypt | 2026-12-25 | - not a target role |  | https://eg.linkedin.com/jobs/view/continuous-improvement-specialist-at-abb-4506322927 |
-| LinkedIn | Student Marketeer - Al Azhar University | Red Bull / Cairo, Cairo, Egypt | 2026-12-25 | - not a target role |  | https://eg.linkedin.com/jobs/view/student-marketeer-al-azhar-university-at-red-bull-4455370456 |
-| LinkedIn | Marketing Coordinator | Hilton / Alexandria, Alexandria, Egypt | 2026-12-25 | - not a target role |  | https://eg.linkedin.com/jobs/view/marketing-coordinator-at-hilton-4506353911 |
-| LinkedIn | Product Specialist (Dokki & Manial) | iNova Pharmaceuticals / Cairo, Cairo, Egypt | 2026-12-25 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/product-specialist-dokki-manial-at-inova-pharmaceuticals-4481155682 |
-| LinkedIn | Marketing Manager | Savills Middle East / Giza, Cairo, Egypt | 2026-12-25 | - not a target role |  | https://eg.linkedin.com/jobs/view/marketing-manager-at-savills-middle-east-4498289690 |
-| LinkedIn | Final Product Release Specialist | Grifols Egypt for Plasma Derivatives (GEPD) / 6th of October | 2026-12-26 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/final-product-release-specialist-at-grifols-egypt-for-plasma-derivatives-gepd-4505510141 |
-| LinkedIn | Student Marketeer - Mansoura | Red Bull / El Mansoura, Ad Daqahliyah, Egypt | 2026-12-26 | - not a target role |  | https://eg.linkedin.com/jobs/view/student-marketeer-mansoura-at-red-bull-4437108874 |
-| LinkedIn | Date TeamLead | Global Brands Group (GBG) / New Cairo, Cairo, Egypt | 2026-12-27 | - not a target role |  | https://eg.linkedin.com/jobs/view/date-teamlead-at-global-brands-group-gbg-4506635753 |
-| LinkedIn | ERPNext Implementer (Business Background Preferred) | DataSoft / Qesm 1st 6 October, Al Jizah, Egypt | 2026-12-27 | - not a target role |  | https://eg.linkedin.com/jobs/view/erpnext-implementer-business-background-preferred-at-datasoft-4506647675 |
-| LinkedIn | Manager - Technology. MGN Egypt - TECH-Digital Shared Services - MGNEGP | Mashreq / Egypt | 2026-12-27 | - not a target role |  | https://eg.linkedin.com/jobs/view/manager-technology-mgn-egypt-tech-digital-shared-services-mgnegp-at-mashreq-4482484700 |
-| LinkedIn | Product Marketing Manager | Minds For Integrated Solutions / Cairo, Egypt | 2026-12-27 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/product-marketing-manager-at-minds-for-integrated-solutions-4504740611 |
-| LinkedIn | Application Security Engineer (AMS) | EgyBell / Qesm El Maadi, Cairo, Egypt | 2026-12-27 | - not a target role |  | https://eg.linkedin.com/jobs/view/application-security-engineer-ams-at-egybell-4506645398 |
-| LinkedIn | Technical Solutions Engineer | Tawzef for Recruitment & HR Consultancy / Cairo, Egypt | 2026-12-27 | - not a target role |  | https://eg.linkedin.com/jobs/view/technical-solutions-engineer-at-tawzef-for-recruitment-hr-consultancy-4506652427 |
-| LinkedIn | Software Engineer (Full Stack) | DigiTAAM / Cairo, Egypt | 2026-12-27 | - not a target role |  | https://eg.linkedin.com/jobs/view/software-engineer-full-stack-at-digitaam-4506634097 |
-| LinkedIn | Performance Marketing & Growth | M3aarf منصة معارف / Cairo, Egypt | 2026-12-27 | - not a target role |  | https://eg.linkedin.com/jobs/view/performance-marketing-growth-at-m3aarf-%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B9%D8%A7%D8%B1%D9%81-4504730628 |
-| LinkedIn | Pricing Manager | etisalat Egypt / Cairo, Egypt | 2026-12-27 | - not a target role |  | https://eg.linkedin.com/jobs/view/pricing-manager-at-etisalat-egypt-4506649107 |
-| LinkedIn | Internship for Operations Engineer-Smart Home | STIPS / Damietta, Dumyat, Egypt | 2026-12-27 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/internship-for-operations-engineer-smart-home-at-stips-4506645651 |
-| LinkedIn | Trainer Intern (1 Year) | Mercedes-Benz Egypt / 6th of October, Al Jizah, Egypt | 2026-12-27 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/trainer-intern-1-year-at-mercedes-benz-egypt-4504729728 |
-| LinkedIn | Early-Stage Team Members | Quamaric / Egypt | 2026-12-27 | - not a target role |  | https://eg.linkedin.com/jobs/view/early-stage-team-members-at-quamaric-4506650373 |
-| LinkedIn | Dialysis Sales Product Specialist | GESCA / Cairo, Egypt | 2026-12-27 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/dialysis-sales-product-specialist-at-gesca-4506635901 |
-| LinkedIn | Package Consultant-SAP HANA SCM SD Internship | IBM / Giza, Cairo, Egypt | 2026-12-27 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/package-consultant-sap-hana-scm-sd-internship-at-ibm-4504729657 |
-| LinkedIn | Package Consultant-SAP HANA SCM SD Internship | IBM / Giza, Cairo, Egypt | 2026-12-27 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/package-consultant-sap-hana-scm-sd-internship-at-ibm-4504744101 |
-| LinkedIn | Package Consultant-SAP HANA SCM SD Internship | IBM / Giza, Cairo, Egypt | 2026-12-27 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/package-consultant-sap-hana-scm-sd-internship-at-ibm-4504731563 |
-| LinkedIn | Information Technology Audit Supervisor | Tawzef for Recruitment & HR Consultancy / Alexandria, Egypt | 2026-12-27 | - not a target role |  | https://eg.linkedin.com/jobs/view/information-technology-audit-supervisor-at-tawzef-for-recruitment-hr-consultancy-4506640897 |
-| Nawy | GUC / CDP 2026 | Cairo, Egypt | 2026-12-14 | - not a target role |  | https://apply.workable.com/j/DD733CB649 |
-| Nawy | Fund Operations Advisor | Maadi, Egypt | 2026-12-20 | - not a target role |  | https://apply.workable.com/j/73F64F5941 |
-| Nawy | Tenant Acquisition Specialist | maadi, Egypt | 2026-12-21 | - not a target role |  | https://apply.workable.com/j/E2ED709544 |
-| Octopus by RTG | People Transformation Manager - RTG | Cairo, Egypt | 2026-12-20 | - not a target role |  | https://apply.workable.com/j/D00DE55A6F |
-| Property Finder | Inside Sales Representative | Cairo, Egypt | 2026-12-16 | - not a target role |  | https://propertyfinder.teamtailor.com/jobs/8895408-inside-sales-representative |
-| Tabby | Customer Service Ambassador | Egypt |  | - not a target role | Full Time | https://tabby.pinpointhq.com/en/jobs/215121 |
-| Tabby | Risk Data Analyst | Remote (remote) |  | B requirements not read, check the link | Full Time | https://tabby.pinpointhq.com/en/jobs/605475 |
-| Tabby | Engineering Manager | Remote (remote) |  | - not a target role | Full Time | https://tabby.pinpointhq.com/en/jobs/608083 |
-| Thndr | Phone Support Agent | Cairo Office, Egypt, (remote) | 2026-12-24 | - not a target role | Customer Experience | https://jobs.ashbyhq.com/thndr/98bb3706-a6c5-42ce-98a7-e2d6caa5bc4c |
-| Working Nomads | Product Security Engineer | Remote (Anywhere) | 2026-12-26 | B requirements not read, check the link | Supabase / | https://www.workingnomads.com/jobs/product-security-engineer-supabase |
+| LinkedIn | Instagram Creator (Internship) | Minvo / Cairo, Egypt | 2026-12-21 | B years ok, priority 3 role | Yrs: entry level | https://eg.linkedin.com/jobs/view/instagram-creator-internship-at-minvo-4504046739 |
+| LinkedIn | Inventory Control Specialist | Go Native / Cairo, Egypt | 2026-12-24 | - not a target role | Yrs: 2-3 yrs / Level: Associate / Degree: bachelor; degree in business, supply chain, accounting or a related fi | https://eg.linkedin.com/jobs/view/inventory-control-specialist-at-go-native-4504215203 |
+| LinkedIn | Ai-Enabled Project Manager, Demand And Portfolio Management | Aworkado / Egypt | 2026-12-27 | - not a target role | Yrs: 3 yrs / Lang: English, Arabic (preferred) / Level: Not Applicable / Degree: bachelor's; degree in it, engineering, business or a related field | https://eg.linkedin.com/jobs/view/ai-enabled-project-manager-demand-and-portfolio-management-at-aworkado-4506641941 |
+| LinkedIn | EDA Engineer | Ericsson / Smart Village, Egypt | 2026-12-27 | - not a target role | Yrs: 3-5 yrs / Degree: bachelor; degree in telecommunications, information technology, or a r | https://eg.linkedin.com/jobs/view/eda-engineer-at-ericsson-4505521747 |
+| LinkedIn | Demand Planning & Procurement Supervisor (Cosmetics) | NUT Botanicals / Giza, Al Jizah, Egypt | 2026-12-27 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/demand-planning-procurement-supervisor-cosmetics-at-nut-botanicals-4506369106 |
+| LinkedIn | Sales Specialist | Extreme Medical L.L.C. / Cairo, Cairo, Egypt | 2026-12-27 | - not a target role | Yrs: entry level / Level: Entry level / Degree: bachelor's; degree in pharmacy, science, biomedical sciences, or a relat | https://eg.linkedin.com/jobs/view/sales-specialist-at-extreme-medical-l-l-c-4506659135 |
+| LinkedIn | English CustomerService(Sales/Technical/CS) B2+/C1 English Graduate | TP / Qesm 1st New Cairo, Cairo, Egypt | 2026-12-27 | B no years stated in the posting | Yrs: not stated / Lang: English / Degree: diploma; bachelor | https://eg.linkedin.com/jobs/view/english-customerservice-sales-technical-cs-b2%2B-c1-english-graduate-at-tp-4504743410 |
+| LinkedIn | Supply Chain Specialist | NutriMed / Alexandria, Egypt | 2026-12-27 | - not a target role | Yrs: 1-2 yrs / Level: Entry level | https://eg.linkedin.com/jobs/view/supply-chain-specialist-at-nutrimed-4506663321 |
+| LinkedIn | Assistant Manager, Sales Data Intelligence | Nestlé / Cairo, Cairo, Egypt | 2026-12-28 | - not a target role | Yrs: 1-3 yrs / Level: Associate / Degree: bachelor; degree in business, economics, statistics, data analytics, c | https://eg.linkedin.com/jobs/view/assistant-manager-sales-data-intelligence-at-nestl%C3%A9-4506664622 |
+| LinkedIn | Stock Controller | Podium / Cairo, Egypt | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/stock-controller-at-podium-4506650359 |
+| LinkedIn | Operations & Admin Officer (Procurement, Logistics & Inventory) | EPM Academy / Giza, Al Jizah, Egypt | 2026-12-28 | - not a target role | Yrs: 2-5 yrs / Lang: Arabic, English / Level: Mid-Senior level / Degree: bachelor; degree in commerce, accounting, business administration, or | https://eg.linkedin.com/jobs/view/operations-admin-officer-procurement-logistics-inventory-at-epm-academy-4505532651 |
+| LinkedIn | محامي حديث التخرج | El Kherbawy Law corporation / Cairo, Cairo, Egypt | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://eg.linkedin.com/jobs/view/%D9%85%D8%AD%D8%A7%D9%85%D9%8A-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%AA%D8%AE%D8%B1%D8%AC-at-el-kherbawy-law-corporation-4505549100 |
+| Nestle | Area Sales Manager - Hyderabad | Hyderabad, PK, 71000 | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Hyderabad-Area-Sales-Manager-Hyderabad-71000/1443882633/ |
+| Nestle | מנהל/ת מכירות חטיבה עסקית נספרסו | Petah Tikva, IL, 4951729 | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Petah-Tikva-%D7%9E%D7%A0%D7%94%D7%9C%D7%AA-%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%97%D7%98%D7%99%D7%91%D7%94-%D7%A2%D7%A1%D7%A7%D7%99%D7%AA-%D7%A0%D7%A1%D7%A4%D7%A8%D7%A1%D7%95-4951729/1461574333/ |
+| Nestle | Stażysta / Stażystka w Dziale eCommerce (KAM eCommerce) | Warszawa, PL | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Warszawa-Sta%C5%BCysta-Sta%C5%BCystka-w-Dziale-eCommerce-%28KAM-eCommerce%29/1443791933/ |
+| Nestle | Fachkraft für Lebensmitteltechnik (m/w/d) | Hamburg, DE | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Hamburg-Fachkraft-f%C3%BCr-Lebensmitteltechnik-%28mwd%29/1365049033/ |
+| Nestle | DevOps and QA Automation Expert | Esplugues Llobregat, B, ES, 08950 | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Esplugues-Llobregat-DevOps-and-QA-Automation-Expert-B-08950/1378148533/ |
+| Nestle | IT SAPシニアリード | KOBE, JP, 651-0087 | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/KOBE-IT-SAP%E3%82%B7%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%89-651-0087/1372512233/ |
+| Nestle | Technik Automatycznych Systemów Logistycznych | Nowa Wies Wroclawska, PL | 2026-12-28 | - not a target role | Yrs: not stated | https://jobdetails.nestle.com/job/Nowa-Wies-Wroclawska-Technik-Automatycznych-System%C3%B3w-Logistycznych/1423428633/ |
+| Nestle | חשמלאי/ת בונז'ור | Qiryat Gat, IL, 8200000 | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Qiryat-Gat-%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%D7%AA-%D7%91%D7%95%D7%A0%D7%96&apos;%D7%95%D7%A8-8200000/1432928633/ |
+| Nestle | Technicien-ne de maintenance en horaire 4x8 | Avenches, CH | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Avenches-Technicien-ne-de-maintenance-en-horaire-4x8/1443671233/ |
+| Nestle | Mechatroniker (m/w/d) | Hamburg, DE | 2026-12-28 | - not a target role | not read (title not in the target areas) | https://jobdetails.nestle.com/job/Hamburg-Mechatroniker-%28mwd%29/1398098133/ |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
+- LinkedIn | Instagram Creator (Internship): You're a student, or you graduated within the last 2 years. You have an active Instagram or other social media page with your own content. You're comfortable creating in English, Arabic or French. One is enough. You're creative, curious and you follow through every week. You can come to our Cairo office 1 day a week. Nice to hav
+- LinkedIn | Inventory Control Specialist: Education: Bachelor’s degree in business, supply chain, accounting or a related field. Experience: 2-3 years of experience in inventory control, warehouse or stockroom work, preferably in fashion or retail. Soft Skills High attention to detail and accuracy in counting and recording. Honest and firm in applying procedures. Well o
+- LinkedIn | Ai-Enabled Project Manager, Demand And Portfolio Management: with scope, expected benefits and priority. Maintain a single demand pipeline and qualify each request for value, feasibility, effort and risk. Prepare business cases and present demand to the governance committee for approval. 2-Change requests and innovation Manage the change request process end to end: intake, impact assessme
+- LinkedIn | EDA Engineer: set by the hiring team. The resulting match score supports the hiring team’s screening process but does not determine the outcome of your application. Selection and hiring decisions are made by Ericsson’s talent acquisition teams and hiring managers, and the insights generated by the AI tool do not replace those human decisions.
+- LinkedIn | Sales Specialist: Bachelor's degree in Pharmacy, Science, Biomedical Sciences, or a related field (preferred). Previous experience in pharmaceutical or medical device sales is an advantage. Excellent communication, negotiation, and presentation skills. Strong sales drive, commitment, and ability to achieve targets. Energetic, proactive, and relat
+- LinkedIn | English CustomerService(Sales/Technical/CS) B2+/C1 English G: Strong English communication skills, including clear spoken and written communication and active listening. Customer service experience or aptitude, with the ability to manage inquiries, resolve issues, and support diverse customer needs. Background or interest in English teaching and training, with the capacity to explain infor
+- LinkedIn | Supply Chain Specialist: and determine required order quantities based on demand forecasts and stock levels. Create and follow up on purchase orders and production orders to ensure timely product availability. Coordinate with suppliers and manufacturers regarding orders, production schedules, and delivery timelines. Track supply performance and proactiv
+- LinkedIn | Assistant Manager, Sales Data Intelligence: ess ARE YOU A FIT? Bachelor’s degree in business, Economics, Statistics, Data Analytics, Computer Science, or related discipline Typically, 1–3 years of relevant experience in FMCG, retail, market research or commercial analytics; strong internships / graduate experience considered. Exposure to NielsenIQ / IRI, Kantar, dunnhumby
+- LinkedIn | Operations & Admin Officer (Procurement, Logistics & Invento: Education: Bachelor’s degree in Commerce, Accounting, Business Administration, or Industrial Engineering. Experience: 2–5 years of hands-on experience in procurement, logistics, inventory management, or administration—preferably within an industrial or manufacturing setting. Technical Knowledge: Basic accounting fundamentals and
+- Nestle | Technik Automatycznych Systemów Logistycznych: Skip to main content View Profile Employee Login View Profile Employee Login View Profile Employee Login Search by Keyword Search by Location Show More Options Loading... Function All Company All City All Country/Region All Select how often (in days) to receive an alert: Create Alert × Select how often (in days) to rec
 
 ## Requirements read rate
 
-No jobs needed reading this run.
+Requirements were read for 10 of 10 jobs opened (100 percent).
+Sources where fewer than half were readable (requirements not verified, open the links): none
 
 ## Health of every source
 
 | Source | Status | Jobs read | Requirements read | Note |
 |---|---|---|---|---|
-| LinkedIn: ai entry week | OK (has jobs now) | 39 | - | guest list, 39 jobs |
-| LinkedIn: product manager week | OK (has jobs now) | 69 | - | guest list, 59 jobs, stopped at 60 by HTTP 429; guest list, 10 jobs; guest list, 1 jobs; guest list, |
-| LinkedIn: product owner week | OK (has jobs now) | 101 | - | guest list, 101 jobs; guest list, 10 jobs; guest list, 1 jobs; guest list, 77 jobs, stopped at 79 by |
-| LinkedIn: associate product manager week | OK (has jobs now) | 41 | - | guest list, 40 jobs; guest list, 10 jobs; guest list, no results |
-| LinkedIn: junior product manager week | OK (has jobs now) | 29 | - | guest list, 28 jobs; guest list, 10 jobs; guest list, no results |
-| LinkedIn: technical product owner week | OK (has jobs now) | 110 | - | guest list, 107 jobs; guest list, 10 jobs; guest list, 2 jobs |
-| LinkedIn: junior product owner week | OK (has jobs now) | 40 | - | guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs; guest list, no results; guest l |
-| LinkedIn: product analyst week | OK (has jobs now) | 107 | - | guest list, 107 jobs; guest list, 10 jobs; guest list, 2 jobs |
-| LinkedIn: product operations week | OK (has jobs now) | 100 | - | guest list, 100 jobs; guest list, 10 jobs; guest list, 1 jobs |
-| LinkedIn: ai product week | OK (has jobs now) | 50 | - | guest list, 50 jobs; guest list, 10 jobs; guest list, 2 jobs; guest list, 49 jobs |
+| LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: product manager week | OK (has jobs now) | 70 | - | guest list, 70 jobs; guest list, 10 jobs; guest list, 1 jobs |
+| LinkedIn: product owner week | OK (has jobs now) | 21 | - | guest list, 20 jobs; guest list, 10 jobs; guest list, 1 jobs |
+| LinkedIn: associate product manager week | OK (has jobs now) | 43 | - | guest list, 43 jobs; guest list, 10 jobs; guest list, no results |
+| LinkedIn: junior product manager week | OK (has jobs now) | 30 | - | guest list, 30 jobs; guest list, 10 jobs; guest list, no results |
+| LinkedIn: technical product owner week | OK (has jobs now) | 108 | - | guest list, 107 jobs; guest list, 10 jobs; guest list, 2 jobs |
+| LinkedIn: junior product owner week | OK (has jobs now) | 40 | - | guest list, 40 jobs; guest list, 10 jobs; guest list, no results |
+| LinkedIn: product analyst week | OK (has jobs now) | 100 | - | guest list, 100 jobs; guest list, 10 jobs; guest list, 2 jobs |
+| LinkedIn: product operations week | OK (has jobs now) | 97 | - | guest list, 97 jobs; guest list, 10 jobs; guest list, 1 jobs |
+| LinkedIn: ai product week | OK (has jobs now) | 46 | - | guest list, 46 jobs; guest list, 10 jobs; guest list, 2 jobs |
 | LinkedIn: product intern week | OK (has jobs now) | 7 | - | guest list, 7 jobs; guest list, no results |
-| LinkedIn: product trainee week | OK (has jobs now) | 60 | - | guest list, 60 jobs; guest list, 10 jobs; guest list, 1 jobs |
-| LinkedIn: digital product week | OK (has jobs now) | 108 | - | guest list, 107 jobs; guest list, 10 jobs; guest list, 1 jobs; guest list, 108 jobs |
-| LinkedIn: product entry week | OK (has jobs now) | 75 | - | guest list, 75 jobs; guest list, 10 jobs; guest list, 1 jobs |
-| Himalayas: product manager | OK (has jobs now) | 8 | - | himalayas: 20 listed of 129, kept 8 |
+| LinkedIn: product trainee week | OK (has jobs now) | 61 | - | guest list, 61 jobs; guest list, 10 jobs; guest list, 1 jobs |
+| LinkedIn: digital product week | OK (has jobs now) | 20 | - | guest list, 20 jobs; guest list, 10 jobs; guest list, 1 jobs |
+| LinkedIn: product entry week | OK (has jobs now) | 20 | - | guest list, 20 jobs; guest list, 10 jobs; guest list, 1 jobs |
+| Himalayas: product manager | OK (has jobs now) | 8 | - | himalayas: 20 listed of 129, kept 8; himalayas: 20 listed of 130, kept 8 |
 | Himalayas: product owner | OK (has jobs now) | 17 | - | himalayas: 19 listed of 19, kept 17 |
 | Himalayas: product analyst | OK (has jobs now) | 17 | - | himalayas: 20 listed of 23, kept 17 |
 | Himalayas: associate product manager | OK (has jobs now) | 2 | - | himalayas: 2 listed of 2, kept 2 |
@@ -166,7 +87,7 @@ No jobs needed reading this run.
 | valU | OK | 9 | - | 9 total |
 | Canonical | OK | 319 | - | 319 jobs on the board |
 | Careem | OK | 0 | - | 7 jobs on the board |
-| Dell Technologies | OK | 0 | - | 644 Dell jobs worldwide, 0 in Egypt |
+| Dell Technologies | OK | 0 | - | 641 Dell jobs worldwide, 0 in Egypt |
 | Orascom (careers-page) | OK | 10 | - | manatal feed 10 of 10 jobs |
 | Sarmad | SUSPICIOUS (fewer jobs than usual) | 0 | - | workable feed 0 jobs |
 | Octopus by RTG | OK | 62 | - | workable feed 86 jobs |
@@ -176,9 +97,9 @@ No jobs needed reading this run.
 | Himalayas: analyst entry | OK (has jobs now) | 12 | - | himalayas: 20 listed of 28, kept 12 |
 | Himalayas: ai entry | OK (has jobs now) | 8 | - | himalayas: 20 listed of 117, kept 8 |
 | Himalayas: operations entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 38, kept 10 |
-| We Work Remotely: product | OK (has jobs now) | 57 | - | wwr: 156 listed, kept 60 |
+| We Work Remotely: product | OK (has jobs now) | 57 | - | wwr: 152 listed, kept 60 |
 | Remotive: product and business | OK | 0 | - | remotive: 11 listed, kept 0 |
-| Jobicy: anywhere and EMEA | OK (has jobs now) | 1 | - | jobicy: 12 listed, kept 1; jobicy: 100 listed, kept 0 |
+| Jobicy: anywhere and EMEA | OK (has jobs now) | 1 | - | jobicy: 10 listed, kept 1; jobicy: 100 listed, kept 0 |
 | RemoteOK | OK (has jobs now) | 1 | - | remoteok: 100 listed, kept 1 |
 | Working Nomads | OK | 0 | - | workingnomads: 34 listed, kept 0 |
 | Thndr | OK (has jobs now) | 10 | - | ashby feed 16 jobs |
@@ -192,16 +113,16 @@ No jobs needed reading this run.
 | Brimore | OK (has jobs now) | 5 | - | 5 total |
 | Geidea | OK | 0 | - | 1 rows |
 | e& (Etisalat Misr) | OK | 125 | - | 25 taleo rows |
-| PwC ETIC | SUSPICIOUS (fewer jobs than usual) | 0 | - | workday cards |
+| PwC ETIC | OK | 11 | - | workday cards |
 | Valeo | OK | 16 | - | workday cards |
 | SAP | OK (has jobs now) | 2 | - | 2 rows |
 | P&G | OK | 10 | - | pg cards |
 | Talabat | OK (has jobs now) | 6 | - | 21 tiles on the page |
 | Canonical (page check) | OK | 318 | - | 318 titles on the page |
-| IBM | OK | 29 | - | ibm list loaded |
+| IBM | OK | 28 | - | ibm list loaded |
 | Mastercard | OK (has jobs now) | 2 | - | mastercard cards |
 | Unilever Egypt | OK (has jobs now) | 2 | - | unilever cards |
-| Accenture | OK (has jobs now) | 4 | - | accenture cards (5 own links) |
+| Accenture | OK (has jobs now) | 3 | - | accenture cards (4 own links) |
 | Google | OK | 0 | - | 0 jobs matched |
 | Noon | OK | 30 | - | noon cards |
 | Vezeeta | OK (has jobs now) | 5 | - | vezeeta rows |
@@ -216,16 +137,16 @@ No jobs needed reading this run.
 | LinkedIn: business analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: ba erp entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: odoo erp week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: graduate program week | NOT DUE (first scan of the day only) | 0 | - | already read in an earlier run today |
+| LinkedIn: graduate program week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | LinkedIn: implementation consultant week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: customer success week | NOT DUE (first scan of the day only) | 0 | - | already read in an earlier run today |
-| LinkedIn: business operations analyst week | NOT DUE (first scan of the day only) | 0 | - | already read in an earlier run today |
+| LinkedIn: customer success week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: business operations analyst week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
 | Capgemini | UNREADABLE | 0 | - | 0 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code; 0 on https://cg-jobstre |
 | Deloitte | OK | 36 | - | deloitte cards |
 | Deloitte | OK (has jobs now) | 40 | - | deloitte cards |
-| Nestle | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Orange Business | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Odoo | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
+| Nestle | OK | 16 | 1 of 1 | 6 rows; 10 rows |
+| Orange Business | OK | 65 | - | orange cards |
+| Odoo | OK (has jobs now) | 10 | - | odoo cards (Egypt or remote or EMEA only) |
 
 ## Known gaps (not readable directly, covered by other tools)
 
