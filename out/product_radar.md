@@ -1,11 +1,11 @@
-# Product radar 2026-12-28 04:23 UTC
+# Product radar 2026-12-28 13:07 UTC
 
-222 product-family jobs read this run: 0 new, 73 seen before, 149 left out.
+215 product-family jobs read this run: 1 new, 71 seen before, 143 left out.
 
 | State | Title | Company / location | Posted | Source | Link |
 |---|---|---|---|---|---|
+| new | Product Specialist | MT IKAR / Cairo, Egypt | 2026-12-28 | LinkedIn | https://eg.linkedin.com/jobs/view/product-specialist-at-mt-ikar-4506679764 |
 | seen before | Associate Product Management Consultant (f/m/x) | Remote (Egypt eligible) | 2026-12-06 | Himalayas | https://himalayas.app/companies/product-people/jobs/associate-product-management-consultant-f-m-x-8425116562 |
-| seen before | Dialysis Sales Product Specialist | GESCA / Cairo, Egypt | 2026-12-27 | LinkedIn | https://eg.linkedin.com/jobs/view/dialysis-sales-product-specialist-at-gesca-4506635901 |
 | seen before | Digital Product Expert.Egypt- Products- Liabilities.Retail Banking | Mashreq / Egypt | 2026-12-23 | LinkedIn | https://eg.linkedin.com/jobs/view/digital-product-expert-egypt-products-liabilities-retail-banking-at-mashreq-4505900795 |
 | seen before | Digital Product Owner, Valeo Service | Cairo | 2026-11-28 | Valeo | https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Cairo/Digital-Product-Owner--Valeo-Service_REQ2026083249?locationCountry=d865e83093ad42319653b08e61f7db49 |
 | seen before | E-commerce Product Manager | Remote (Egypt eligible) | 2026-11-20 | Himalayas | https://himalayas.app/companies/hire-hangar/jobs/e-commerce-product-manager-1276459446 |
@@ -17,7 +17,6 @@
 | seen before | Forward Deployed Product Manager, Life Sciences | Remote (Anywhere in the World) | 2026-12-05 | We Work Remotely | https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | seen before | Forward Deployed Product Manager, Manufacturing | Remote (Anywhere in the World) | 2026-12-05 | We Work Remotely | https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | seen before | Founder-Type Product Manager - DeepLaw | Remote (Egypt eligible) | 2026-11-20 | Himalayas | https://himalayas.app/companies/jouster/jobs/founder-type-product-manager-deeplaw-952661351 |
-| seen before | Group Product Manager, AI Foundations | Remote (Anywhere in the World) | 2026-11-28 | We Work Remotely | https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | seen before | Group Product Manager, Customer Engagement & Experience | Remote (Anywhere in the World) | 2026-11-28 | We Work Remotely | https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-customer-engagement-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | seen before | Group Product Manager, Money Movement | Remote (Anywhere in the World) | 2026-11-28 | We Work Remotely | https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-money-movement?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | seen before | IT Product Manager | Remote (Anywhere in the World) | 2026-12-03 | We Work Remotely | https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
@@ -77,7 +76,7 @@
 | seen before | Technical Product Manager | Remote (EMEA) | 2026-12-04 | Working Nomads | https://www.workingnomads.com/jobs/technical-product-manager-canonical-2071064 |
 | seen before | Technical Product Manager | Home based - EMEA | 2026-08-05 | Canonical | https://job-boards.greenhouse.io/canonical/jobs/6980703 |
 | seen before | Associate Product Manager | Cairo, Egypt |  | Noon | https://joinnoon.com/jobs#job-197 |
-| left out: location not open to Egypt | AI Product Manager | QuinStreet / USA | 2026-11-28 | Working Nomads | https://www.workingnomads.com/jobs/ai-product-manager-quinstreet-2055259 |
+| left out: location not open to Egypt | Associate Product Manager | CrackaJack Digital Solutions LLC / USA | 2026-12-27 | Working Nomads | https://www.workingnomads.com/jobs/associate-product-manager-crackajack-digital-solutions-llc-2127347 |
 | left out: location not Egypt or remote | Associate, Product Analytics | Dubai, AE | 2026-03-01 | Property Finder | https://propertyfinder.teamtailor.com/jobs/7308904-associate-product-analytics |
 | left out: location not open to Egypt | CMC Product Lead (Regulatory Consultant in Argentina) | Syneos Health / Latin America | 2026-12-20 | RemoteOK | https://remoteOK.com/remote-jobs/remote-cmc-product-lead-regulatory-consultant-in-argentina-syneos-health-1139339 |
 | left out: location not open to Egypt | CUDA Python Technical Product Manager | NVIDIA / US Only | 2026-12-24 | RemoteOK | https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507 |
@@ -88,7 +87,6 @@
 | left out: senior or 2027 or coordinator title | Director, Product Management (Consumer) | Remote (Anywhere in the World) | 2026-11-30 | We Work Remotely | https://weworkremotely.com/remote-jobs/affirm-director-product-management-consumer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | left out: location not open to Egypt | Early Years Product Specialist | NECSWS / UK Only | 2026-12-07 | RemoteOK | https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718 |
 | left out: location not open to Egypt | Group Product Manager | Lodgify / Europe | 2026-12-16 | Working Nomads | https://www.workingnomads.com/jobs/group-product-manager-lodgify-2103066 |
-| left out: location not open to Egypt | Head of Product | Finite State / USA | 2026-11-28 | Working Nomads | https://www.workingnomads.com/jobs/head-of-product-finite-state-2055471 |
 | left out: location not open to Egypt | Head of Product | Jeeves / USA | 2026-12-26 | Working Nomads | https://www.workingnomads.com/jobs/head-of-product-jeeves |
 | left out: location not open to Egypt | Head of Product and Technology Finance | Zoom / US Only | 2026-12-23 | RemoteOK | https://remoteOK.com/remote-jobs/remote-head-of-product-and-technology-finance-zoom-1139480 |
 | left out: senior or 2027 or coordinator title | Head of Product Marketing | Remote (Worldwide) | 2026-12-24 | RemoteOK | https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492 |
@@ -135,15 +133,14 @@
 | left out: location not open to Egypt | Product Operations Manager | Stripe / USA | 2026-12-02 | Working Nomads | https://www.workingnomads.com/jobs/product-operations-manager-stripe-2066216 |
 | left out: location not open to Egypt | Product Operations Manager | Stripe / USA | 2026-12-11 | Working Nomads | https://www.workingnomads.com/jobs/product-operations-manager-stripe-2090238 |
 | left out: location not open to Egypt | Product Owner, Integrations | agiloft / US Only | 2026-12-15 | RemoteOK | https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963 |
-| left out: location not open to Egypt | Product Owner, Technical - AI Stockbroking | BJAK / Ireland | 2026-12-26 | Jobicy | https://jobicy.com/jobs/171894-product-owner-technical-ai-stockbroking-2 |
 | left out: location not open to Egypt | Product Specialist | Thomson Reuters / US Only | 2026-12-21 | RemoteOK | https://remoteOK.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351 |
 | left out: location not open to Egypt | Product Specialist | Fortive / Philippines | 2026-12-21 | Working Nomads | https://www.workingnomads.com/jobs/product-specialist-fortive |
 | left out: location not open to Egypt | Sales Product Specialist | Thomson Reuters / US Only | 2026-12-21 | RemoteOK | https://remoteOK.com/remote-jobs/remote-sales-product-specialist-thomson-reuters-1139355 |
+| left out: location not open to Egypt | Senior Clinical Product Lead / 100% Remote within Europe | Docplanner / Poland, Spain, UK | 2026-12-28 | Jobicy | https://jobicy.com/jobs/172338-senior-clinical-product-lead-100-remote-within-europe-3 |
 | left out: location not open to Egypt | Senior Growth Product Manager AI Native | Magic Eden / Melbourne | 2026-09-22 | RemoteOK | https://remoteOK.com/remote-jobs/remote-senior-growth-product-manager-ai-native-magic-eden-1137414 |
 | left out: location not open to Egypt | Senior Insurance Product Manager, UK Market | Lemonade / UK | 2026-12-27 | Jobicy | https://jobicy.com/jobs/172165-senior-insurance-product-manager-uk-market-4 |
 | left out: location not open to Egypt | Senior Product Analyst | Monarch Money / USA, Canada | 2026-11-29 | Working Nomads | https://www.workingnomads.com/jobs/senior-product-analyst-monarch-money-2056972 |
 | left out: senior or 2027 or coordinator title | Senior Product Analyst - Analytics & Insights | Remote (Egypt eligible) | 2026-12-14 | Himalayas | https://himalayas.app/companies/lucidya/jobs/senior-product-analyst-analytics-insights |
-| left out: location not open to Egypt | Senior Product Analyst / Data Scientist | Nebius / Europe | 2026-12-26 | Jobicy | https://jobicy.com/jobs/171821-senior-product-analyst-data-scientist-2 |
 | left out: senior or 2027 or coordinator title | Senior Product Manager | Remote (EMEA) | 2026-11-08 | RemoteOK | https://remoteOK.com/remote-jobs/remote-senior-product-manager-pencil-1137705 |
 | left out: senior or 2027 or coordinator title | Senior Product Manager | Remote (Anywhere in the World) | 2026-12-07 | We Work Remotely | https://weworkremotely.com/remote-jobs/upstart-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | left out: senior or 2027 or coordinator title | Senior Product Manager | Remote (Anywhere in the World) | 2026-12-06 | We Work Remotely | https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
@@ -180,7 +177,6 @@
 | left out: location not open to Egypt | Senior Product Manager, Offers & Loyalty Partnerships | Hopper / Canada Only | 2026-11-28 | RemoteOK | https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234 |
 | left out: senior or 2027 or coordinator title | Senior Product Manager, Web Experience | Remote (Anywhere in the World) | 2026-12-09 | We Work Remotely | https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | left out: location not open to Egypt | Senior Product Manager, Workforce Management & Staff Competency | Hi Rasmus / US Only | 2026-12-21 | RemoteOK | https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361 |
-| left out: senior or 2027 or coordinator title | Senior Product Owner | KnowledgeNet / Cairo, Cairo, Egypt | 2026-12-21 | LinkedIn | https://eg.linkedin.com/jobs/view/senior-product-owner-at-knowledgenet-4503642759 |
 | left out: location not open to Egypt | Senior Product Strategist (Freelance / Mat Leave) | Current / US Only | 2026-12-25 | RemoteOK | https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523 |
 | left out: senior or 2027 or coordinator title | Sr Product Manager | Remote (Anywhere in the World) | 2026-11-29 | We Work Remotely | https://weworkremotely.com/remote-jobs/beyondtrust-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | left out: location not open to Egypt | Sr. Product Manager - AI Builder | Intermedia / Europe | 2026-12-07 | RemoteOK | https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703 |
@@ -204,8 +200,6 @@
 | left out: location not open to Egypt | VP of Product | The Zebra / USA | 2026-12-02 | Working Nomads | https://www.workingnomads.com/jobs/vp-of-product-the-zebra |
 | left out: region not open to Egypt | Business Manager, Product Pricing & Forecasting | ŌURA / USA Only |  | We Work Remotely | https://weworkremotely.com/remote-jobs/oura-business-manager-product-pricing-forecasting?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | left out: region not open to Egypt | HCP Access - Product Manager | Veeva Systems / Canada Only |  | We Work Remotely | https://weworkremotely.com/remote-jobs/veeva-systems-hcp-access-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
-| left out: region not open to Egypt | Principal Product Manager, Sandboxes | Docker / Canada Only |  | We Work Remotely | https://weworkremotely.com/remote-jobs/docker-principal-product-manager-sandboxes?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
-| left out: location not Egypt or remote | Product Manager | Dubai, UAE |  | Talabat | /job/product-manager-in-dubai-uae-jid-12130 |
 | left out: location not Egypt or remote | Product Manager - talabat pro (Acquisition) | Dubai, UAE |  | Talabat | /job/product-manager-talabat-pro-acquisition-in-dubai-uae-jid-12146 |
 | left out: region not open to Egypt | Product Manager, Financial Operations | Warner Music Group / Canada Only |  | We Work Remotely | https://weworkremotely.com/remote-jobs/warner-music-group-product-manager-financial-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | left out: region not open to Egypt | Product Manager, Growth | ClickHouse / USA Only |  | We Work Remotely | https://weworkremotely.com/remote-jobs/clickhouse-product-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
@@ -218,7 +212,6 @@
 | left out: region not open to Egypt | Senior Product Manager, Integrations | Hi Rasmus / USA Only |  | We Work Remotely | https://weworkremotely.com/remote-jobs/hi-rasmus-senior-product-manager-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | left out: region not open to Egypt | Senior Product Manager- Clinical Intelligence | Reveleer / USA Only |  | We Work Remotely | https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | left out: region not open to Egypt | Sr. Product Manager | Model N / USA Only |  | We Work Remotely | https://weworkremotely.com/remote-jobs/model-n-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
-| left out: location not Egypt or remote | Sr. Product Manager - Payments | Dubai, UAE |  | Talabat | /job/sr-product-manager-payments-in-dubai-uae-jid-10488 |
 | left out: location not Egypt or remote | Sr. Product Manager - Personalization | Dubai, UAE |  | Talabat | /job/sr-product-manager-personalization-in-dubai-uae-jid-8421 |
 | left out: region not open to Egypt | Staff Product Manager, Authentication | GitLab / UK Only |  | We Work Remotely | https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | left out: region not open to Egypt | Staff Product Manager, Compliance | ClickHouse / USA Only |  | We Work Remotely | https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
