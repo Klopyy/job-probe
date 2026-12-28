@@ -1,10 +1,10 @@
-# Product radar 2026-12-28 13:07 UTC
+# Product radar 2026-12-28 15:26 UTC
 
-215 product-family jobs read this run: 1 new, 71 seen before, 143 left out.
+212 product-family jobs read this run: 1 new, 69 seen before, 142 left out.
 
 | State | Title | Company / location | Posted | Source | Link |
 |---|---|---|---|---|---|
-| new | Product Specialist | MT IKAR / Cairo, Egypt | 2026-12-28 | LinkedIn | https://eg.linkedin.com/jobs/view/product-specialist-at-mt-ikar-4506679764 |
+| new | Endoscopy Sales Product Specialist (Richard Wolf Endoscopy products) | GESCA / Cairo, Egypt | 2026-12-28 | LinkedIn | https://eg.linkedin.com/jobs/view/endoscopy-sales-product-specialist-richard-wolf-endoscopy-products-at-gesca-4506804518 |
 | seen before | Associate Product Management Consultant (f/m/x) | Remote (Egypt eligible) | 2026-12-06 | Himalayas | https://himalayas.app/companies/product-people/jobs/associate-product-management-consultant-f-m-x-8425116562 |
 | seen before | Digital Product Expert.Egypt- Products- Liabilities.Retail Banking | Mashreq / Egypt | 2026-12-23 | LinkedIn | https://eg.linkedin.com/jobs/view/digital-product-expert-egypt-products-liabilities-retail-banking-at-mashreq-4505900795 |
 | seen before | Digital Product Owner, Valeo Service | Cairo | 2026-11-28 | Valeo | https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Cairo/Digital-Product-Owner--Valeo-Service_REQ2026083249?locationCountry=d865e83093ad42319653b08e61f7db49 |
@@ -33,7 +33,6 @@
 | seen before | Product Manager | Remote (Worldwide) | 2026-12-05 | RemoteOK | https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626 |
 | seen before | Product Manager | Home based - EMEA | 2026-08-05 | Canonical | https://job-boards.greenhouse.io/canonical/jobs/5029257 |
 | seen before | Product Manager | Maadi, Egypt | 2026-11-18 | Nawy | https://apply.workable.com/j/5415DCFE04 |
-| seen before | Product Manager | Anywhere | 2025-11-02 | Fawry | https://www.fawry.com/?post_type=job_listing&p=37318 |
 | seen before | Product Manager - AI | Home based - EMEA | 2026-08-05 | Canonical | https://job-boards.greenhouse.io/canonical/jobs/6643476 |
 | seen before | Product Manager - Cloud | Remote (EMEA) | 2026-12-01 | Working Nomads | https://www.workingnomads.com/jobs/product-manager-cloud-canonical-2064008 |
 | seen before | Product Manager - Cloud | Home based - EMEA | 2026-08-05 | Canonical | https://job-boards.greenhouse.io/canonical/jobs/6643965 |
@@ -61,7 +60,6 @@
 | seen before | Product Manager, Networking Features | Remote (Anywhere in the World) | 2026-12-07 | We Work Remotely | https://weworkremotely.com/remote-jobs/tailscale-product-manager-networking-features?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | seen before | Product Manager, Workload Connectivity | Remote (Anywhere in the World) | 2026-12-07 | We Work Remotely | https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs |
 | seen before | Product Owner | Remote (Egypt eligible) | 2026-11-19 | Himalayas | https://himalayas.app/companies/knawat/jobs/product-owner |
-| seen before | Product Owner | Anywhere | 2025-11-02 | Fawry | https://www.fawry.com/?post_type=job_listing&p=37321 |
 | seen before | Product Owner (Middle-East) | Remote (Egypt eligible) | 2026-11-27 | Himalayas | https://himalayas.app/companies/asite/jobs/product-owner-middle-east |
 | seen before | Product Owner - Higher Education | Classera / Cairo, Cairo, Egypt | 2026-12-21 | LinkedIn | https://eg.linkedin.com/jobs/view/product-owner-%E2%80%93-higher-education-at-classera-4503128097 |
 | seen before | Product Owner - Remote - 3 Months - Octopus by RTG | Remote (Egypt eligible) | 2026-11-19 | Himalayas | https://himalayas.app/companies/robusta/jobs/product-owner-remote-3-months-octopus-by-rtg |
@@ -120,7 +118,6 @@
 | left out: location not open to Egypt | Product Manager | Oddball / USA | 2026-12-25 | Working Nomads | https://www.workingnomads.com/jobs/product-manager-oddball-2123927 |
 | left out: language the candidate lacks | Product Manager (Fluent English + Russian) | Remote (Egypt eligible) | 2026-12-17 | Himalayas | https://himalayas.app/companies/keepgo/jobs/product-manager-fluent-english-russian |
 | left out: location not open to Egypt | Product Manager - Accounting | Jeeves / Argentina | 2026-12-24 | Working Nomads | https://www.workingnomads.com/jobs/product-manager-accounting-jeeves-2122338 |
-| left out: location not open to Egypt | Product Manager - AI Finance | BJAK / Germany | 2026-12-26 | Jobicy | https://jobicy.com/jobs/171895-product-manager-ai-finance-2 |
 | left out: location not open to Egypt | Product Manager AI | YipitData / US Remote | 2026-07-13 | RemoteOK | https://remoteOK.com/remote-jobs/remote-product-manager-ai-yipitdata-1134770 |
 | left out: location not open to Egypt | Product Manager III | Bankjoy / Canada | 2026-12-26 | Working Nomads | https://www.workingnomads.com/jobs/product-manager-iii-bankjoy-2125483 |
 | left out: location not open to Egypt | Product Manager, Credit | Gauntlet / USA, Canada | 2026-12-16 | Working Nomads | https://www.workingnomads.com/jobs/product-manager-credit-gauntlet |
