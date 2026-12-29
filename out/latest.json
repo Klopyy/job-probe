@@ -1,84 +1,116 @@
 {
-"run": "2026-12-29 04:25 UTC",
+"run": "2026-12-29 12:13 UTC",
 "mode": "normal",
 "new": [
 {
-"src": "Nestle",
-"key": "1461761133",
-"title": "Occupational Health Advisor",
-"loc": "York, YN, GB, YO31 8TA",
+"src": "Amazon",
+"key": "10638396",
+"title": "Seller Support Associate - English & Arabic, Seller Partner Support",
+"loc": "EGY",
 "posted": "2026-12-29",
-"posted_text": "Dec 29, 2026",
-"url": "https://jobdetails.nestle.com/job/York-Occupational-Health-Advisor-YN-YO31-8TA/1461761133/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1461627633",
-"title": "Vet Ambassador",
-"loc": "Zagreb, HR",
-"posted": "2026-12-29",
-"posted_text": "Dec 29, 2026",
-"url": "https://jobdetails.nestle.com/job/Zagreb-Vet-Ambassador/1461627633/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1450692733",
-"title": "Intern CDT",
-"loc": "Kyiv, M_K, UA, 03150",
-"posted": "2026-12-29",
-"posted_text": "Dec 29, 2026",
-"url": "https://jobdetails.nestle.com/job/Kyiv-Intern-CDT-M_K-03150/1450692733/",
-"info": "",
-"req": "Yrs: entry level | Lang: English",
+"posted_text": "December 29, 2026",
+"url": "https://www.amazon.jobs/en/jobs/10638396/seller-support-associate-english-arabic-seller-partner-support",
+"info": "Administrative Support",
+"req": "Yrs: not stated | Lang: English | Degree: bachelor's",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
 "langs": "English",
 "langs_req": "English",
-"excerpt": ". If you do not hear from us right away, please know that your profile will remain in our talent pool, and we will reach out when a suitable opportunity becomes available. Do you like unique challenges and experiences with well-known sweet star LION, local classics like TORCHYN and SVITOCH, or Ukrainian pride MIVINA? Try your sk",
+"excerpt": ". A Seller Support Associate is expected to address chronic system issues, provide process improvements, develop internal documentation, and contribute to a team environment, all while adhering to service level agreements for phone and/or email cases. Summary of Responsibilities - Demonstrates effective, clear and prof",
 "req_status": "ok",
-"req_via": "page",
-"deg": "",
+"req_via": "list feed",
+"deg": "bachelor's",
 "grad": "",
-"entry": true,
-"prio": "3",
-"fit_draft": "X",
-"fit_why": "location is Kyiv, M_K, UA, 03150 (not Egypt or remote)"
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
 },
 {
-"src": "Nestle",
-"key": "1461918433",
-"title": "Visiteur M\u00e9dical Nutrition Martinique/Guyane",
-"loc": "Le Lamentin, FR",
+"src": "IBM",
+"key": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=150036&source=WEB_Search_NA",
+"title": "Data & AnalyticsSAP HANA Master Data GovernanceProfessionalGiza, EG",
+"loc": "Egypt",
+"posted": "",
+"posted_text": "",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=150036&source=WEB_Search_NA",
+"info": "",
+"req": "Yrs: not stated | Degree: master",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "Job Title SAP HANA Master Data Governance Job ID 150036 City / Township / Village Giza State / Province Cairo Country Egypt Work arrangement Hybrid Area of work Data & Analytics Employment type Regular Position type Professional Travel required No Travel Company (0040) IBM World Trade Corp - Egypt Branch Shift General",
+"req_status": "ok",
+"req_via": "page",
+"deg": "master",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Jobicy",
+"key": "173048",
+"title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+"loc": "Remote (EMEA, USA)",
 "posted": "2026-12-29",
-"posted_text": "Dec 29, 2026",
-"url": "https://jobdetails.nestle.com/job/Le-Lamentin-Visiteur-M%C3%A9dical-Nutrition-MartiniqueGuyane/1461918433/",
+"posted_text": "2026-12-29T07:55:28+00:00",
+"url": "https://jobicy.com/jobs/173048-threat-intelligence-analyst-crypto-transnational-crime-organizations-2",
+"info": "TRM Labs | Director",
+"req": "Yrs: 5 yrs | Degree: master",
+"yrs": "5 yrs",
+"yrs_min": 5,
+"yrs_hi": 5,
+"langs": "",
+"langs_req": "",
+"excerpt": "Professional experience: 5+ years in blockchain intelligence, crypto investigations, financial-crime or narcotics investigations, threat intelligence, or a comparable senior analytical role. Blockchain tracing expertise: deep hands-on experience tracing funds across multiple blockchains and through laundering or obfuscation tech",
+"req_status": "ok",
+"req_via": "list feed",
+"deg": "master",
+"grad": "",
+"entry": false,
+"prio": "3",
+"fit_draft": "X",
+"fit_why": "needs 5+ years"
+},
+{
+"src": "LinkedIn",
+"key": "4505909903",
+"title": "IT Product Manager",
+"loc": "Speedaf Egypt | Giza, Al Jizah, Egypt",
+"posted": "2026-12-23",
+"posted_text": "2026-12-23",
+"url": "https://eg.linkedin.com/jobs/view/it-product-manager-at-speedaf-egypt-4505909903",
+"info": "",
+"req": "Yrs: 3-6 yrs | Lang: English | Level: Entry level | Degree: bachelor",
+"yrs": "3-6 yrs",
+"yrs_min": 3,
+"yrs_hi": 6,
+"langs": "English",
+"langs_req": "English",
+"excerpt": "and operational characteristics to deliver feasible product solutions. 2. Conduct business requirement research, product planning and functional design for logistics systems, covering core workflows including pickup, transportation, sorting, delivery, tracking inquiry, exception handling and customer service. Control product def",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "bachelor",
+"grad": "",
+"entry": false,
+"prio": "1",
+"fit_draft": "X",
+"fit_why": "needs 3+ years"
+},
+{
+"src": "LinkedIn",
+"key": "4503845812",
+"title": "Group Accounting Manager (Manufacturing)",
+"loc": "Future Group Language Solutions | 10th of Ramadan, Sharkia, Egypt",
+"posted": "2026-12-23",
+"posted_text": "2026-12-23",
+"url": "https://eg.linkedin.com/jobs/view/group-accounting-manager-manufacturing-at-future-group-language-solutions-4503845812",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -94,23 +126,24 @@
 "fit_why": "not a target role"
 },
 {
-"src": "Nestle",
-"key": "1449954433",
-"title": "Especialista de Transportes",
-"loc": "Ara\u00e7ariguama, SP, BR, 18147-000",
-"posted": "2026-12-29",
-"posted_text": "Dec 29, 2026",
-"url": "https://jobdetails.nestle.com/job/Ara%C3%A7ariguama-Especialista-de-Transportes-SP-18147-000/1449954433/",
+"src": "LinkedIn",
+"key": "4472120976",
+"title": "Manager Operations - tMart",
+"loc": "talabat | Qesm El Maadi, Cairo, Egypt",
+"posted": "2026-12-24",
+"posted_text": "2026-12-24",
+"url": "https://eg.linkedin.com/jobs/view/manager-operations-tmart-at-talabat-4472120976",
 "info": "",
-"req": "Yrs: not stated",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "Pular para conte\u00fado principal Ver perfil Logon do colaborador Ver perfil Logon do colaborador Ver perfil Logon do colaborador Procurar por palavra-chave Pesquisar por localiza\u00e7\u00e3o Mostrar mais op\u00e7\u00f5es Carregando... Campo personalizado 3 Tudo Campo personalizado 1 Tudo Cidade Tudo Pa\u00eds/Regi\u00e3o Tudo Selecione a frequ\u00eancia (",
+"req": "Yrs: 7+ yrs | Lang: English, Arabic (preferred) | Level: Mid-Senior level",
+"yrs": "7+ yrs",
+"yrs_min": 7,
+"yrs_hi": 7,
+"langs": "English, Arabic (preferred)",
+"langs_req": "English",
+"excerpt": "You have at least 7+ years of experience in progressive development and management of multiple product categories, matured by working for large retailers, in an international setting. If you have worked for a fulfilment, e-commerce, FMCG retail business it is a plus. You have built teams and led cross-functional projects at scal",
 "req_status": "ok",
-"req_via": "page",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
 "deg": "",
 "grad": "",
 "entry": false,
@@ -119,13 +152,13 @@
 "fit_why": "not a target role"
 },
 {
-"src": "Nestle",
-"key": "1461590733",
-"title": "Manufacturing Excellence Manager",
-"loc": "Gympie, QLD, AU, 4570",
-"posted": "2026-12-29",
-"posted_text": "Dec 29, 2026",
-"url": "https://jobdetails.nestle.com/job/Gympie-Manufacturing-Excellence-Manager-QLD-4570/1461590733/",
+"src": "LinkedIn",
+"key": "4506186854",
+"title": "Business Enablement Manager",
+"loc": "Network International | Egypt",
+"posted": "2026-12-24",
+"posted_text": "2026-12-24",
+"url": "https://eg.linkedin.com/jobs/view/business-enablement-manager-at-network-international-4506186854",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -141,13 +174,13 @@
 "fit_why": "not a target role"
 },
 {
-"src": "Nestle",
-"key": "1461941733",
-"title": "Chef-fe d'\u00e9quipe (Troisi\u00e9me Cl\u00e9) - Anjou",
-"loc": "Montreal, CA",
-"posted": "2026-12-29",
-"posted_text": "Dec 29, 2026",
-"url": "https://jobdetails.nestle.com/job/Montreal-Chef-fe-d&apos;%C3%A9quipe-%28Troisi%C3%A9me-Cl%C3%A9%29-Anjou-QC/1461941733/",
+"src": "LinkedIn",
+"key": "4490715240",
+"title": "Growth Marketing Manager",
+"loc": "Property Finder | Cairo, Cairo, Egypt",
+"posted": "2026-12-25",
+"posted_text": "2026-12-25",
+"url": "https://eg.linkedin.com/jobs/view/growth-marketing-manager-at-property-finder-4490715240",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -163,13 +196,39 @@
 "fit_why": "not a target role"
 },
 {
-"src": "Nestle",
-"key": "1461583833",
-"title": "Customer Business Manager",
-"loc": "Parnell, NZ, 1010",
-"posted": "2026-12-29",
-"posted_text": "Dec 29, 2026",
-"url": "https://jobdetails.nestle.com/job/Parnell-Customer-Business-Manager-1010/1461583833/",
+"src": "LinkedIn",
+"key": "4505272145",
+"title": "Mid-Level Full Stack Software Engineer (.NET and Angular)",
+"loc": "GS1 Egypt | Egypt",
+"posted": "2026-12-25",
+"posted_text": "2026-12-25",
+"url": "https://eg.linkedin.com/jobs/view/mid-level-full-stack-software-engineer-net-and-angular-at-gs1-egypt-4505272145",
+"info": "",
+"req": "Yrs: not stated | Lang: English | Level: Not Applicable | Degree: bachelor's; degree in computer science, software engineering or a relate",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "English",
+"langs_req": "English",
+"excerpt": "to production independently, and applies strong data structures and problem-solving skills to write correct, efficient and readable code. It works closely with senior engineers, the Engineering Manager, Product Managers, Quality, DevOps and Design. This is an individual-contributor role with no direct reports. Responsibilities D",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Not Applicable",
+"deg": "bachelor's; degree in computer science, software engineering or a relate",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4505805396",
+"title": "Brand Growth Manager",
+"loc": "COA Holding Company | Cairo, Cairo, Egypt",
+"posted": "2026-12-28",
+"posted_text": "2026-12-28",
+"url": "https://eg.linkedin.com/jobs/view/brand-growth-manager-at-coa-holding-company-4505805396",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -185,13 +244,13 @@
 "fit_why": "not a target role"
 },
 {
-"src": "Nestle",
-"key": "1461942833",
-"title": "Security Patrol (Part-Time)",
-"loc": "Gray Summit, MO, US, 63039",
-"posted": "2026-12-29",
-"posted_text": "Dec 29, 2026",
-"url": "https://jobdetails.nestle.com/job/Gray-Summit-Security-Patrol-%28Part-Time%29-MO-63039/1461942833/",
+"src": "LinkedIn",
+"key": "4494247316",
+"title": "Brand & Social Media Expert - Remote",
+"loc": "YO HR Consultancy | Egypt",
+"posted": "2026-12-28",
+"posted_text": "2026-12-28",
+"url": "https://eg.linkedin.com/jobs/view/brand-social-media-expert-remote-at-yo-hr-consultancy-4494247316",
 "info": "",
 "req": "not read (title not in the target areas)",
 "yrs": "",
@@ -207,14 +266,574 @@
 "fit_why": "not a target role"
 },
 {
-"src": "Nestle",
-"key": "1461620733",
-"title": "Medical Delegate",
-"loc": "Bangkok, TH",
-"posted": "2026-12-29",
-"posted_text": "Dec 29, 2026",
-"url": "https://jobdetails.nestle.com/job/Bangkok-Medical-Delegate/1461620733/",
+"src": "LinkedIn",
+"key": "4494238580",
+"title": "Frontend Developer- Remote",
+"loc": "YO HR Consultancy | Egypt",
+"posted": "2026-12-28",
+"posted_text": "2026-12-28",
+"url": "https://eg.linkedin.com/jobs/view/frontend-developer-remote-at-yo-hr-consultancy-4494238580",
 "info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4494238464",
+"title": "Frontend / UI Engineer - Remote",
+"loc": "YO HR Consultancy | Egypt",
+"posted": "2026-12-28",
+"posted_text": "2026-12-28",
+"url": "https://eg.linkedin.com/jobs/view/frontend-ui-engineer-remote-at-yo-hr-consultancy-4494238464",
+"info": "",
+"req": "Yrs: not stated | Lang: English | Level: Mid-Senior level",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "English",
+"langs_req": "English",
+"excerpt": ", measurable success criteria, and working reference implementations. Key Responsibilities Design multi-step coding tasks based on screenshots, UI mockups, diagrams, and screen recordings of real workflows. Define the code, files, and artifacts involved in each task, along with the expected functionality and behavior. Establish ",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4504798145",
+"title": "Accounts Receivable Accountant",
+"loc": "Beyti - an Almarai Subsidiary | Cairo, Cairo, Egypt",
+"posted": "2026-12-28",
+"posted_text": "2026-12-28",
+"url": "https://eg.linkedin.com/jobs/view/accounts-receivable-accountant-at-beyti-an-almarai-subsidiary-4504798145",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4505577225",
+"title": "SailPoint Engineer",
+"loc": "exequt | Cairo, Cairo, Egypt",
+"posted": "2026-12-28",
+"posted_text": "2026-12-28",
+"url": "https://eg.linkedin.com/jobs/view/sailpoint-engineer-at-exequt-4505577225",
+"info": "",
+"req": "Yrs: 3+ yrs | Level: Not Applicable | Degree: bachelor's; degree in it, computer science, or a related field sailpoint",
+"yrs": "3+ yrs",
+"yrs_min": 3,
+"yrs_hi": 3,
+"langs": "",
+"langs_req": "",
+"excerpt": "Required Qualifications At least 3 years of experience in IAM implementation and support Hands-on experience with SailPoint IdentityIQ or IdentityNow Strong understanding of IAM concepts and access governance Knowledge of Java, BeanShell, XML, JSON, and REST APIs Experience with Active Directory and LDAP Understanding of SSO, RB",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Not Applicable",
+"deg": "bachelor's; degree in it, computer science, or a related field sailpoint",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4505057709",
+"title": "Management Consultant - Remote",
+"loc": "YO HR Consultancy | Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/management-consultant-remote-at-yo-hr-consultancy-4505057709",
+"info": "",
+"req": "Yrs: 1+ yrs (preferred) | Lang: English | Level: Mid-Senior level",
+"yrs": "1+ yrs (preferred)",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "English",
+"langs_req": "English",
+"excerpt": "evolve. Preferred Qualifications At least 1 year of experience at a top consulting firm, such as McKinsey, Bain, BCG, Strategy&, LEK, Oliver Wyman, or a similar firm. At least some consulting experience within the past 7 years. Undergraduate degree from a top-ranked university. Based in an English-speaking country. Excellent wri",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4481053353",
+"title": "Oracle Consulting - SaaS Consultant (Contractor for Pharos team) - Alexandria location",
+"loc": "Oracle | Cairo, Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-saas-consultant-contractor-for-pharos-team-alexandria-location-at-oracle-4481053353",
+"info": "",
+"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Level: Mid-Senior level | Degree: university degree",
+"yrs": "4-5 yrs (preferred), 2+ yrs",
+"yrs_min": 2,
+"yrs_hi": 2,
+"langs": "",
+"langs_req": "",
+"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "university degree",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507023195",
+"title": "Growth Manager",
+"loc": "Superchat AI | Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/growth-manager-at-superchat-ai-4507023195",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4481049581",
+"title": "Oracle Consulting - SaaS Consultant (Contractor for Pharos team) - Alexandria location",
+"loc": "Oracle | Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-saas-consultant-contractor-for-pharos-team-alexandria-location-at-oracle-4481049581",
+"info": "",
+"req": "Yrs: 4-5 yrs (preferred), 2+ yrs | Level: Mid-Senior level | Degree: university degree",
+"yrs": "4-5 yrs (preferred), 2+ yrs",
+"yrs_min": 2,
+"yrs_hi": 2,
+"langs": "",
+"langs_req": "",
+"excerpt": ", define solution parameters and specifications. Map requirement with Oracle Fusion capabilities. Conduct formal workshops with the client to agree the solution design, displaying knowledge of the business environment in defining the customer\u2019s needs Work with offshore and/or local team to configure the solution Support business",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "university degree",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4496817380",
+"title": "PwC, ETIC - SAP PS/EPPM - Manager",
+"loc": "PwC Egypt Technology and Innovation Centre (ETIC) | Cairo, Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/pwc-etic-sap-ps-eppm-manager-at-pwc-egypt-technology-and-innovation-centre-etic-4496817380",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507012854",
+"title": "Performance Marketing Manager",
+"loc": "Superchat AI | Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/performance-marketing-manager-at-superchat-ai-4507012854",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507038210",
+"title": "Operations Supervisor Fintech",
+"loc": "Uptown October Developments | Giza, Al Jizah, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/operations-supervisor-fintech-at-uptown-october-developments-4507038210",
+"info": "",
+"req": "Yrs: not stated | Level: Mid-Senior level | Degree: bachelor; degree in business, finance, operations management, or a rel",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": ", and service-level agreements. The role includes supervising operations staff, allocating tasks, resolving escalated issues, and coordinating with cross-functional teams such as finance, technology, and customer service to optimize efficiency. The Operations Supervisor will analyze operational data, identify process improvement",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "bachelor; degree in business, finance, operations management, or a rel",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507021462",
+"title": "Odoo Support Specialist",
+"loc": "Thought Craft | Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/odoo-support-specialist-at-thought-craft-4507021462",
+"info": "",
+"req": "Yrs: 1-3 yrs | Lang: English | Level: Entry level",
+"yrs": "1-3 yrs",
+"yrs_min": 1,
+"yrs_hi": 3,
+"langs": "English",
+"langs_req": "English",
+"excerpt": "and assist users with system-related inquiries. Handle support tickets and ensure timely resolution. Coordinate with the implementation and technical teams to resolve complex issues. Prepare user documentation and provide training when needed. Requirements: 1\u20133 years of experience working with Odoo. Good understanding of core Od",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "",
+"grad": "",
+"entry": false,
+"prio": "2",
+"fit_draft": "B",
+"fit_why": "range 1-3 caps at B"
+},
+{
+"src": "LinkedIn",
+"key": "4507025187",
+"title": "Artificial Intelligence Engineer",
+"loc": "TP | Qesm El Maadi, Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/artificial-intelligence-engineer-at-tp-4507025187",
+"info": "",
+"req": "Yrs: 3+ yrs | Degree: bachelor; degree in computer science, engineering, data science, or a",
+"yrs": "3+ yrs",
+"yrs_min": 3,
+"yrs_hi": 3,
+"langs": "",
+"langs_req": "",
+"excerpt": "Education: Bachelor\u2019s degree in Computer Science, Engineering, Data Science, or a related field, or equivalent practical experience. Experience: 3+ years of professional experience in AI/ML development, with at least 2 years of hands-on, in-depth experience building and deploying production-level chatbots with the RASA framework",
+"req_status": "ok",
+"req_via": "page",
+"deg": "bachelor; degree in computer science, engineering, data science, or a",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507023215",
+"title": "Machine Learning Engineer",
+"loc": "TP | Qesm El Maadi, Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/machine-learning-engineer-at-tp-4507023215",
+"info": "",
+"req": "Yrs: 3+ yrs | Degree: bachelor; degree in computer science, engineering, data science, or a",
+"yrs": "3+ yrs",
+"yrs_min": 3,
+"yrs_hi": 3,
+"langs": "",
+"langs_req": "",
+"excerpt": "Education: Bachelor\u2019s degree in Computer Science, Engineering, Data Science, or a related field, or equivalent practical experience. Experience: 3+ years of professional experience in AI/ML development, with at least 2 years of hands-on, in-depth experience building and deploying production-level chatbots with the RASA framework",
+"req_status": "ok",
+"req_via": "page",
+"deg": "bachelor; degree in computer science, engineering, data science, or a",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4505075272",
+"title": "Product Expert",
+"loc": "BYD Egypt - ManDream | Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/product-expert-at-byd-egypt-mandream-4505075272",
+"info": "",
+"req": "Yrs: entry level | Lang: English | Level: Entry level | Degree: bachelor's; degree in business administration, engineering, or a relevan",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "English",
+"langs_req": "English",
+"excerpt": "& Skills Fresh graduates are welcome to apply. Previous experience in automotive sales, customer service, or product demonstrations is an advantage. Strong passion for the automotive industry and vehicle technologies. Valid driving license is required. Good command of English. Good knowledge of Microsoft Office applications. Sho",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "bachelor's; degree in business administration, engineering, or a relevan",
+"grad": "",
+"entry": true,
+"prio": "1",
+"fit_draft": "A",
+"fit_why": "years ok (entry level), role priority 1"
+},
+{
+"src": "LinkedIn",
+"key": "4505090069",
+"title": "Junior Technical Office & Pre-sales Engineer",
+"loc": "Capital Guard | Cairo, Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/junior-technical-office-pre-sales-engineer-at-capital-guard-4505090069",
+"info": "",
+"req": "Yrs: 0-1 yrs | Level: Entry level | Degree: bachelor's; degree in electrical, electronics, communications, or mechat",
+"yrs": "0-1 yrs",
+"yrs_min": 0,
+"yrs_hi": 1,
+"langs": "",
+"langs_req": "",
+"excerpt": "Bachelor's degree in Electrical, Electronics, Communications, or Mechatronics Engineering . Fresh graduates are welcome to apply (0\u20131 year of experience). Basic understanding of engineering drawings and technical concepts. Basic knowledge of AutoCAD and Microsoft Office, particularly Excel. Interest in systems, including Fire Al",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "bachelor's; degree in electrical, electronics, communications, or mechat",
+"grad": "",
+"entry": true,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507022628",
+"title": "Strategic Marketing Manager",
+"loc": "INSUTECH | New Cairo, Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/strategic-marketing-manager-at-insutech-4507022628",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4505070832",
+"title": "SAP HANA Master Data Governance",
+"loc": "IBM | Giza, Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/sap-hana-master-data-governance-at-ibm-4505070832",
+"info": "",
+"req": "Yrs: not stated | Level: Mid-Senior level | Degree: master",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "s. Your Role And Responsibilities As a Package Specialist for SAP HANA Master Data Governance, you will support enterprise-level master data solutions using SAP Master Data Governance and other SAP Master Data Management solutions. You will play a key role in controlling master data flow between SAP and non-SAP applications with",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Mid-Senior level",
+"deg": "master",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507028305",
+"title": "SAP Master Data Specialist",
+"loc": "ElSalam for Contracting | Qesm El Maadi, Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/sap-master-data-specialist-at-elsalam-for-contracting-4507028305",
+"info": "",
+"req": "Yrs: 1-3 yrs | Level: Entry level | Degree: master",
+"yrs": "1-3 yrs",
+"yrs_min": 1,
+"yrs_hi": 3,
+"langs": "",
+"langs_req": "",
+"excerpt": ". -Key Responsibilities: 1.Receive and process Master Data creation, modification, extension, and other related requests for Materials, Services, Equipment, Assets, Suppliers, Subcontractors, and Customers. 2.Create, maintain, and update Master Data records according to approved coding structures, classification standards, and g",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "master",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507039033",
+"title": "Accountant",
+"loc": "Hadaf Solutions | Qesm 2nd Hurghada, Al Bahr al Ahmar, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/accountant-at-hadaf-solutions-4507039033",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4505089174",
+"title": "Junior Cost Control",
+"loc": "Brown Nose Coffee Roasters | Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/junior-cost-control-at-brown-nose-coffee-roasters-4505089174",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507021962",
+"title": "\u0645\u0633\u0624\u0648\u0644 \u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0645\u0628\u064a\u0639\u0627\u062a - SDR (Software)",
+"loc": "Crevisoft Corporate/\u0643\u0631\u064a\u0641\u064a \u0633\u0648\u0641\u062a | Cairo, Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%E2%80%93-sdr-software-at-crevisoft-corporate-%D9%83%D8%B1%D9%8A%D9%81%D9%8A-%D8%B3%D9%88%D9%81%D8%AA-4507021962",
+"info": "",
+"req": "not read (title not in the target areas)",
+"yrs": "",
+"yrs_min": null,
+"yrs_hi": null,
+"langs": "",
+"langs_req": "",
+"excerpt": "",
+"req_status": "skipped (title not relevant)",
+"req_via": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4506804623",
+"title": "Digital Construction Engineer",
+"loc": "KHEBRAT MISR | New Cairo, Cairo, Egypt",
+"posted": "2026-12-29",
+"posted_text": "2026-12-29",
+"url": "https://eg.linkedin.com/jobs/view/digital-construction-engineer-at-khebrat-misr-4506804623",
+"info": "",
+"req": "Yrs: 1-4 yrs | Level: Entry level | Degree: bachelor's; degree in civil engineering, architecture or construction ma",
+"yrs": "1-4 yrs",
+"yrs_min": 1,
+"yrs_hi": 4,
+"langs": "",
+"langs_req": "",
+"excerpt": "Bachelor's degree in Civil Engineering, Architecture or Construction Management. 1 - 4 years in construction field or technical presales. Experience with AEC software solutions such as Autodesk Construction Cloud, Revit, AutoCAD, PROKON or similar tools will be an addition. Strong interest in software and construction technology",
+"req_status": "ok",
+"req_via": "linkedin guest page",
+"level": "Entry level",
+"deg": "bachelor's; degree in civil engineering, architecture or construction ma",
+"grad": "",
+"entry": false,
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "Vodafone",
+"key": "563018698705687",
+"title": "DAM Sales Executive",
+"loc": "Giza, Egypt",
+"posted": "2026-12-29",
+"posted_text": "1798537676",
+"url": "https://jobs.vodafone.com/careers/job/563018698705687",
+"info": "onsite",
 "req": "not read (title not in the target areas)",
 "yrs": "",
 "yrs_min": null,
@@ -232,11 +851,11 @@
 "radar": [
 {
 "src": "LinkedIn",
-"title": "Assistant Product Manager",
-"loc": "Integra for Pharmaceutical Industries | Cairo, Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/assistant-product-manager-at-integra-for-pharmaceutical-industries-4504391994",
-"posted": "2026-12-28",
-"state": "seen before",
+"title": "IT Product Manager",
+"loc": "Speedaf Egypt | Giza, Al Jizah, Egypt",
+"url": "https://eg.linkedin.com/jobs/view/it-product-manager-at-speedaf-egypt-4505909903",
+"posted": "2026-12-23",
+"state": "new",
 "prio": "1"
 },
 {
@@ -416,15 +1035,6 @@
 "loc": "Home based - EMEA",
 "url": "https://job-boards.greenhouse.io/canonical/jobs/6458166",
 "posted": "2026-07-16",
-"state": "seen before",
-"prio": "1"
-},
-{
-"src": "LinkedIn",
-"title": "Part-Time Business Analysis / Product Manager with UI/UX - Mobile App",
-"loc": "SRVME APP | Egypt",
-"url": "https://eg.linkedin.com/jobs/view/part-time-business-analysis-product-manager-with-ui-ux-%E2%80%93-mobile-app-at-srvme-app-4503898467",
-"posted": "2026-12-24",
 "state": "seen before",
 "prio": "1"
 },
@@ -754,15 +1364,6 @@
 },
 {
 "src": "LinkedIn",
-"title": "Product Specialist",
-"loc": "BYD | Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/product-specialist-at-byd-4505151872",
-"posted": "2026-12-22",
-"state": "seen before",
-"prio": "1"
-},
-{
-"src": "LinkedIn",
 "title": "Product Specialist (Dokki & Manial)",
 "loc": "iNova Pharmaceuticals | Cairo, Cairo, Egypt",
 "url": "https://eg.linkedin.com/jobs/view/product-specialist-dokki-manial-at-inova-pharmaceuticals-4481155682",
@@ -897,6 +1498,15 @@
 "prio": "1"
 },
 {
+"src": "Working Nomads",
+"title": "Director of Product",
+"loc": "SureCost | USA",
+"url": "https://www.workingnomads.com/jobs/director-of-product-surecost",
+"posted": "2026-12-29",
+"state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
 "src": "Himalayas",
 "title": "Director of Product - RPG",
 "loc": "Remote (Egypt eligible)",
@@ -1003,15 +1613,6 @@
 "posted": "2026-11-12",
 "state": "left out: location not Egypt or remote",
 "prio": "1"
-},
-{
-"src": "LinkedIn",
-"title": "Principal AI Technical Product Manager - Synopsys ICV",
-"loc": "Synopsys Inc | Cairo, Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/principal-ai-technical-product-manager-synopsys-icv-at-synopsys-inc-4436302722",
-"posted": "2026-12-22",
-"state": "left out: senior or 2027 or coordinator title",
-"prio": "1A"
 },
 {
 "src": "Working Nomads",
@@ -1127,24 +1728,6 @@
 "loc": "Synopsys Inc | Cairo, Cairo, Egypt",
 "url": "https://eg.linkedin.com/jobs/view/product-management-director-synopsys-icv-perc-established-nodes-product-strategies-at-synopsys-inc-4436317269",
 "posted": "2026-12-23",
-"state": "left out: senior or 2027 or coordinator title",
-"prio": "1"
-},
-{
-"src": "LinkedIn",
-"title": "Product Management, Senior Director- Synopsys ICV Custom Rules Consultant",
-"loc": "Synopsys Inc | Cairo, Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/product-management-senior-director-synopsys-icv-custom-rules-consultant-at-synopsys-inc-4436314419",
-"posted": "2026-12-22",
-"state": "left out: senior or 2027 or coordinator title",
-"prio": "1"
-},
-{
-"src": "LinkedIn",
-"title": "Product Management, Sr Director - ICV DRC Established Nodes Product Strategies",
-"loc": "Synopsys Inc | Cairo, Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/product-management-sr-director-icv-drc-established-nodes-product-strategies-at-synopsys-inc-4426785002",
-"posted": "2026-12-22",
 "state": "left out: senior or 2027 or coordinator title",
 "prio": "1"
 },
@@ -1365,15 +1948,6 @@
 "prio": "1"
 },
 {
-"src": "Jobicy",
-"title": "Senior Clinical Product Lead | 100% Remote within Europe",
-"loc": "Docplanner | Poland, Spain, UK",
-"url": "https://jobicy.com/jobs/172338-senior-clinical-product-lead-100-remote-within-europe-3",
-"posted": "2026-12-28",
-"state": "left out: location not open to Egypt",
-"prio": "1"
-},
-{
 "src": "RemoteOK",
 "title": "Senior Growth Product Manager AI Native",
 "loc": "Magic Eden | Melbourne",
@@ -1383,21 +1957,12 @@
 "prio": "1A"
 },
 {
-"src": "Jobicy",
-"title": "Senior Insurance Product Manager, UK Market",
-"loc": "Lemonade | UK",
-"url": "https://jobicy.com/jobs/172165-senior-insurance-product-manager-uk-market-4",
-"posted": "2026-12-27",
-"state": "left out: location not open to Egypt",
-"prio": "1"
-},
-{
-"src": "Working Nomads",
-"title": "Senior Product Analyst",
-"loc": "Monarch Money | USA, Canada",
-"url": "https://www.workingnomads.com/jobs/senior-product-analyst-monarch-money-2056972",
-"posted": "2026-11-29",
-"state": "left out: location not open to Egypt",
+"src": "LinkedIn",
+"title": "Senior Manager - Product Management",
+"loc": "Visa | Cairo, Egypt",
+"url": "https://eg.linkedin.com/jobs/view/senior-manager-product-management-at-visa-4499409341",
+"posted": "2026-12-29",
+"state": "left out: senior or 2027 or coordinator title",
 "prio": "1"
 },
 {
@@ -1469,15 +2034,6 @@
 "loc": "Welltech | Cyprus, Ukraine",
 "url": "https://www.workingnomads.com/jobs/senior-product-manager-welltech-2060906",
 "posted": "2026-11-30",
-"state": "left out: location not open to Egypt",
-"prio": "1"
-},
-{
-"src": "Working Nomads",
-"title": "Senior Product Manager",
-"loc": "Incode Technologies | USA",
-"url": "https://www.workingnomads.com/jobs/senior-product-manager-incode-technologies-2057162",
-"posted": "2026-11-29",
 "state": "left out: location not open to Egypt",
 "prio": "1"
 },
@@ -1559,6 +2115,51 @@
 "loc": "Cyberhaven | Croatia, Czechia, Italy, Poland, Portugal, Romania, UK",
 "url": "https://www.workingnomads.com/jobs/senior-product-manager-cyberhaven-2123738",
 "posted": "2026-12-25",
+"state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "Jobicy",
+"title": "Senior Product Manager",
+"loc": "Affirm | UK",
+"url": "https://jobicy.com/jobs/172926-senior-product-manager",
+"posted": "2026-12-29",
+"state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "Working Nomads",
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"loc": "Elastic | Poland",
+"url": "https://www.workingnomads.com/jobs/senior-product-manager-product-operations-and-analytics-security-solutions-elastic-2116526",
+"posted": "2026-12-21",
+"state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "Working Nomads",
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"loc": "Elastic | Spain",
+"url": "https://www.workingnomads.com/jobs/senior-product-manager-product-operations-and-analytics-security-solutions-elastic-2116530",
+"posted": "2026-12-21",
+"state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "Working Nomads",
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"loc": "Elastic | Ireland",
+"url": "https://www.workingnomads.com/jobs/senior-product-manager-product-operations-and-analytics-security-solutions-elastic-2116528",
+"posted": "2026-12-21",
+"state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "Working Nomads",
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"loc": "Elastic | Switzerland",
+"url": "https://www.workingnomads.com/jobs/senior-product-manager-product-operations-and-analytics-security-solutions-elastic",
+"posted": "2026-12-21",
 "state": "left out: location not open to Egypt",
 "prio": "1"
 },
@@ -1671,15 +2272,6 @@
 "prio": "1"
 },
 {
-"src": "Jobicy",
-"title": "Senior Product Manager, Fulfilment",
-"loc": "Nivoda | Netherlands, UK, USA",
-"url": "https://jobicy.com/jobs/172064-senior-product-manager-fulfilment-2",
-"posted": "2026-12-27",
-"state": "left out: location not open to Egypt",
-"prio": "1"
-},
-{
 "src": "We Work Remotely",
 "title": "Senior Product Manager, Growth",
 "loc": "Remote (Anywhere in the World)",
@@ -1722,15 +2314,6 @@
 "url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
 "posted": "2026-12-25",
 "state": "left out: location not open to Egypt",
-"prio": "1"
-},
-{
-"src": "We Work Remotely",
-"title": "Sr Product Manager",
-"loc": "Remote (Anywhere in the World)",
-"url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-"posted": "2026-11-29",
-"state": "left out: senior or 2027 or coordinator title",
 "prio": "1"
 },
 {
@@ -1788,24 +2371,6 @@
 "prio": "1A"
 },
 {
-"src": "We Work Remotely",
-"title": "Staff Platform Product Manager, Platform & Cloud Security",
-"loc": "Remote (Anywhere in the World)",
-"url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-staff-platform-product-manager-platform-cloud-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-"posted": "2026-11-29",
-"state": "left out: senior or 2027 or coordinator title",
-"prio": "1"
-},
-{
-"src": "Working Nomads",
-"title": "Staff Product Manager",
-"loc": "Phaidra | USA - East, USA - Central, Canada",
-"url": "https://www.workingnomads.com/jobs/staff-product-manager-phaidra-2057101",
-"posted": "2026-11-29",
-"state": "left out: location not open to Egypt",
-"prio": "1"
-},
-{
 "src": "Working Nomads",
 "title": "Staff Product Manager",
 "loc": "Finite State | Canada, USA",
@@ -1829,6 +2394,15 @@
 "loc": "Remote (Anywhere in the World)",
 "url": "https://weworkremotely.com/remote-jobs/6sense-staff-product-manager-agentic-activation?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
 "posted": "2026-12-08",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "Jobicy",
+"title": "Staff Product Manager, Core UX",
+"loc": "Remote (EMEA, USA)",
+"url": "https://jobicy.com/jobs/173029-staff-product-manager-core-ux-2",
+"posted": "2026-12-29",
 "state": "left out: senior or 2027 or coordinator title",
 "prio": "1"
 },
@@ -1865,6 +2439,15 @@
 "loc": "Reflex Media, Inc. | USA",
 "url": "https://www.workingnomads.com/jobs/technical-product-manager-reflex-media-inc-2086773",
 "posted": "2026-12-10",
+"state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "Working Nomads",
+"title": "Technical Product Manager, Developer Experience & Product-Led Growth",
+"loc": "Telnyx | Ireland, UK, USA",
+"url": "https://www.workingnomads.com/jobs/technical-product-manager-developer-experience-product-led-growth-telnyx-2124066",
+"posted": "2026-12-25",
 "state": "left out: location not open to Egypt",
 "prio": "1"
 },
@@ -2124,120 +2707,120 @@
 "health": [
 {
 "source": "LinkedIn: ai entry week",
-"jobs_read": 40,
+"jobs_read": 39,
 "errors": [],
-"note": "guest list, 40 jobs",
-"proof": "40 jobs read",
+"note": "guest list, 39 jobs",
+"proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 43.8
+"seconds": 14.3
 },
 {
 "source": "LinkedIn: product manager week",
-"jobs_read": 62,
+"jobs_read": 54,
 "errors": [],
-"note": "guest list, 62 jobs; guest list, 10 jobs; guest list, 1 jobs",
-"proof": "62 jobs read",
+"note": "guest list, 54 jobs; guest list, 10 jobs; guest list, 1 jobs",
+"proof": "54 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 134.7
+"seconds": 61.0
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 21,
+"jobs_read": 73,
 "errors": [],
-"note": "guest list, 20 jobs; guest list, 10 jobs; guest list, 1 jobs",
-"proof": "21 jobs read",
+"note": "guest list, 73 jobs; guest list, 10 jobs; guest list, 1 jobs",
+"proof": "73 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 33.8
+"seconds": 138.8
 },
 {
 "source": "LinkedIn: associate product manager week",
-"jobs_read": 40,
+"jobs_read": 32,
 "errors": [],
-"note": "guest list, 40 jobs; guest list, 10 jobs; guest list, no results",
-"proof": "40 jobs read",
+"note": "guest list, 32 jobs; guest list, 10 jobs; guest list, no results",
+"proof": "32 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 69.0
+"seconds": 24.3
 },
 {
 "source": "LinkedIn: junior product manager week",
-"jobs_read": 27,
+"jobs_read": 20,
 "errors": [],
-"note": "guest list, 27 jobs; guest list, 10 jobs; guest list, no results",
-"proof": "27 jobs read",
+"note": "guest list, 20 jobs; guest list, 10 jobs; guest list, no results",
+"proof": "20 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 67.0
+"seconds": 36.0
 },
 {
 "source": "LinkedIn: technical product owner week",
-"jobs_read": 109,
+"jobs_read": 22,
 "errors": [],
-"note": "guest list, 108 jobs; guest list, 10 jobs; guest list, 2 jobs",
-"proof": "109 jobs read",
+"note": "guest list, 20 jobs; guest list, 10 jobs; guest list, 2 jobs",
+"proof": "22 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 98.6
+"seconds": 36.9
 },
 {
 "source": "LinkedIn: junior product owner week",
-"jobs_read": 37,
+"jobs_read": 25,
 "errors": [],
-"note": "guest list, 37 jobs; guest list, 10 jobs; guest list, no results",
-"proof": "37 jobs read",
+"note": "guest list, 25 jobs; guest list, 10 jobs; guest list, no results",
+"proof": "25 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 68.9
+"seconds": 82.9
 },
 {
 "source": "LinkedIn: product analyst week",
-"jobs_read": 88,
+"jobs_read": 99,
 "errors": [],
-"note": "guest list, 10 jobs, stopped at 10 by HTTP 429; guest list, 85 jobs; guest list, 10 jobs; guest list, 2 jobs",
-"proof": "88 jobs read",
+"note": "guest list, 99 jobs; guest list, 10 jobs; guest list, 2 jobs",
+"proof": "99 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 188.0
+"seconds": 96.9
 },
 {
 "source": "LinkedIn: product operations week",
-"jobs_read": 100,
+"jobs_read": 98,
 "errors": [],
-"note": "guest list, 100 jobs; guest list, 10 jobs; guest list, 1 jobs",
-"proof": "100 jobs read",
+"note": "guest list, 98 jobs; guest list, 10 jobs; guest list, 1 jobs",
+"proof": "98 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 126.9
+"seconds": 96.9
 },
 {
 "source": "LinkedIn: ai product week",
-"jobs_read": 46,
+"jobs_read": 45,
 "errors": [],
-"note": "guest list, 46 jobs; guest list, 10 jobs; guest list, 2 jobs",
-"proof": "46 jobs read",
+"note": "guest list, 45 jobs; guest list, 10 jobs; guest list, 2 jobs",
+"proof": "45 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 59.2
+"seconds": 42.4
 },
 {
 "source": "LinkedIn: product intern week",
-"jobs_read": 9,
+"jobs_read": 8,
 "errors": [],
-"note": "guest list, 9 jobs; guest list, 8 jobs; guest list, no results",
-"proof": "9 jobs read",
+"note": "guest list, 8 jobs; guest list, 7 jobs; guest list, no results",
+"proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 33.6
+"seconds": 33.9
 },
 {
 "source": "LinkedIn: product trainee week",
-"jobs_read": 58,
+"jobs_read": 50,
 "errors": [],
-"note": "guest list, 58 jobs; guest list, 10 jobs; guest list, 2 jobs",
-"proof": "58 jobs read",
+"note": "guest list, 50 jobs; guest list, 10 jobs; guest list, 2 jobs",
+"proof": "50 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 166.1
+"seconds": 74.0
 },
 {
 "source": "LinkedIn: digital product week",
-"jobs_read": 39,
+"jobs_read": 108,
 "errors": [],
-"note": "guest list, 39 jobs; guest list, 10 jobs; guest list, 1 jobs",
-"proof": "39 jobs read",
+"note": "guest list, 108 jobs; guest list, 10 jobs; guest list, 1 jobs",
+"proof": "108 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 22.3
+"seconds": 53.0
 },
 {
 "source": "LinkedIn: product entry week",
@@ -2246,16 +2829,16 @@
 "note": "guest list, 20 jobs; guest list, 10 jobs; guest list, 1 jobs",
 "proof": "20 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 244.4
+"seconds": 34.4
 },
 {
 "source": "Himalayas: product manager",
 "jobs_read": 8,
 "errors": [],
-"note": "himalayas: 20 listed of 127, kept 8",
+"note": "himalayas: 20 listed of 124, kept 8",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.3
+"seconds": 4.0
 },
 {
 "source": "Himalayas: product owner",
@@ -2264,7 +2847,7 @@
 "note": "himalayas: 18 listed of 18, kept 16",
 "proof": "16 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.4
+"seconds": 4.0
 },
 {
 "source": "Himalayas: product analyst",
@@ -2273,7 +2856,7 @@
 "note": "himalayas: 20 listed of 23, kept 17",
 "proof": "17 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.2
+"seconds": 4.0
 },
 {
 "source": "Himalayas: associate product manager",
@@ -2282,7 +2865,7 @@
 "note": "himalayas: 2 listed of 2, kept 2",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.2
+"seconds": 3.7
 },
 {
 "source": "Remotive: product search",
@@ -2291,7 +2874,7 @@
 "note": "remotive: 10 listed, kept 0",
 "proof": "site reports 10 in its list",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.4
 },
 {
 "source": "RemoteOK: product",
@@ -2300,7 +2883,7 @@
 "note": "remoteok: 60 listed, kept 4; remoteok: 8 listed, kept 3",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.0
+"seconds": 4.2
 },
 {
 "source": "Working Nomads: product search",
@@ -2309,16 +2892,18 @@
 "note": "workingnomads search: 100 listed, kept 6",
 "proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.4
+"seconds": 2.4
 },
 {
 "source": "Amazon",
-"jobs_read": 72,
+"jobs_read": 73,
 "errors": [],
-"note": "72 Egypt jobs reported",
-"proof": "72 jobs read",
+"note": "73 Egypt jobs reported",
+"proof": "73 jobs read",
 "status": "OK",
-"seconds": 1.6
+"seconds": 3.1,
+"req_read": 1,
+"req_tried": 1
 },
 {
 "source": "Orascom",
@@ -2327,7 +2912,7 @@
 "note": "6 jobs total",
 "proof": "6 jobs read",
 "status": "OK",
-"seconds": 1.9
+"seconds": 2.4
 },
 {
 "source": "Oracle (eeho)",
@@ -2336,16 +2921,16 @@
 "note": "21 jobs total",
 "proof": "21 jobs read",
 "status": "OK",
-"seconds": 2.0
+"seconds": 3.7
 },
 {
 "source": "Vodafone",
-"jobs_read": 25,
+"jobs_read": 27,
 "errors": [],
-"note": "count 25",
-"proof": "25 jobs read",
+"note": "count 27",
+"proof": "27 jobs read",
 "status": "OK",
-"seconds": 6.4
+"seconds": 7.6
 },
 {
 "source": "Microsoft",
@@ -2354,7 +2939,7 @@
 "note": "count 3",
 "proof": "3 jobs read",
 "status": "OK",
-"seconds": 4.1
+"seconds": 6.0
 },
 {
 "source": "valU",
@@ -2363,7 +2948,7 @@
 "note": "9 total",
 "proof": "9 jobs read",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.5
 },
 {
 "source": "Canonical",
@@ -2372,7 +2957,7 @@
 "note": "319 jobs on the board",
 "proof": "319 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 2.0
 },
 {
 "source": "Careem",
@@ -2381,16 +2966,16 @@
 "note": "7 jobs on the board",
 "proof": "site reports 7 in its list",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.6
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "642 Dell jobs worldwide, 0 in Egypt",
-"proof": "site reports 642 in its list",
+"note": "641 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 641 in its list",
 "status": "OK",
-"seconds": 1.4
+"seconds": 1.5
 },
 {
 "source": "Orascom (careers-page)",
@@ -2399,7 +2984,7 @@
 "note": "manatal feed 10 of 10 jobs",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 2.1
 },
 {
 "source": "Sarmad",
@@ -2408,16 +2993,16 @@
 "note": "workable feed 0 jobs",
 "proof": "",
 "status": "SUSPICIOUS (fewer jobs than usual)",
-"seconds": 1.1
+"seconds": 1.3
 },
 {
 "source": "Octopus by RTG",
-"jobs_read": 50,
+"jobs_read": 51,
 "errors": [],
-"note": "workable feed 70 jobs",
-"proof": "50 jobs read",
+"note": "workable feed 72 jobs",
+"proof": "51 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.4
 },
 {
 "source": "Infomineo",
@@ -2426,7 +3011,7 @@
 "note": "workable feed 11 jobs",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.3
 },
 {
 "source": "Misr Technology Services",
@@ -2435,16 +3020,16 @@
 "note": "applytojob list 5 jobs",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.8
 },
 {
 "source": "Himalayas: product entry",
-"jobs_read": 11,
+"jobs_read": 10,
 "errors": [],
-"note": "himalayas: 20 listed of 22, kept 11",
-"proof": "11 jobs read",
+"note": "himalayas: 20 listed of 21, kept 10",
+"proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.5
+"seconds": 2.8
 },
 {
 "source": "Himalayas: analyst entry",
@@ -2453,16 +3038,16 @@
 "note": "himalayas: 20 listed of 30, kept 14",
 "proof": "14 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.6
 },
 {
 "source": "Himalayas: ai entry",
 "jobs_read": 11,
 "errors": [],
-"note": "himalayas: 20 listed of 120, kept 11",
+"note": "himalayas: 20 listed of 118, kept 11",
 "proof": "11 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.6
 },
 {
 "source": "Himalayas: operations entry",
@@ -2471,16 +3056,16 @@
 "note": "himalayas: 20 listed of 37, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.7
 },
 {
 "source": "We Work Remotely: product",
-"jobs_read": 52,
+"jobs_read": 50,
 "errors": [],
-"note": "wwr: 143 listed, kept 55",
-"proof": "52 jobs read",
+"note": "wwr: 137 listed, kept 53",
+"proof": "50 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.0
+"seconds": 1.4
 },
 {
 "source": "Remotive: product and business",
@@ -2489,16 +3074,16 @@
 "note": "remotive: 10 listed, kept 0",
 "proof": "site reports 10 in its list",
 "status": "OK",
-"seconds": 2.1
+"seconds": 2.5
 },
 {
 "source": "Jobicy: anywhere and EMEA",
-"jobs_read": 0,
+"jobs_read": 2,
 "errors": [],
-"note": "jobicy: 4 listed, kept 0; jobicy: 100 listed, kept 0",
-"proof": "site reports 100 in its list",
-"status": "OK",
-"seconds": 2.5
+"note": "jobicy: 4 listed, kept 0; jobicy: 100 listed, kept 2",
+"proof": "2 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 3.1
 },
 {
 "source": "RemoteOK",
@@ -2507,7 +3092,7 @@
 "note": "remoteok: 100 listed, kept 1",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.4
+"seconds": 2.3
 },
 {
 "source": "Working Nomads",
@@ -2516,7 +3101,7 @@
 "note": "workingnomads: 34 listed, kept 0",
 "proof": "site reports 34 in its list",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.9
 },
 {
 "source": "Thndr",
@@ -2525,7 +3110,7 @@
 "note": "ashby feed 15 jobs",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.1
+"seconds": 1.3
 },
 {
 "source": "Foodics",
@@ -2534,7 +3119,7 @@
 "note": "workable feed 30 jobs",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.2
+"seconds": 1.3
 },
 {
 "source": "Tamara",
@@ -2543,7 +3128,7 @@
 "note": "46 jobs on the board",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.1
+"seconds": 1.4
 },
 {
 "source": "Jumia",
@@ -2552,7 +3137,7 @@
 "note": "25 jobs on the board",
 "proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.1
+"seconds": 1.4
 },
 {
 "source": "Property Finder",
@@ -2561,7 +3146,7 @@
 "note": "teamtailor feed 40 jobs",
 "proof": "21 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.0
+"seconds": 3.1
 },
 {
 "source": "Dubizzle",
@@ -2570,7 +3155,7 @@
 "note": "workable feed 45 jobs",
 "proof": "site reports 45 in its list",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.3
 },
 {
 "source": "Nawy",
@@ -2579,7 +3164,7 @@
 "note": "workable feed 61 jobs",
 "proof": "60 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.2
+"seconds": 1.4
 },
 {
 "source": "Tabby",
@@ -2588,7 +3173,7 @@
 "note": "pinpoint feed 20 jobs",
 "proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.0
+"seconds": 2.6
 },
 {
 "source": "Brimore",
@@ -2597,7 +3182,7 @@
 "note": "5 total",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.2
+"seconds": 1.3
 },
 {
 "source": "Geidea",
@@ -2606,7 +3191,7 @@
 "note": "1 rows",
 "proof": "site reports 1 in its list",
 "status": "OK",
-"seconds": 2.1
+"seconds": 3.0
 },
 {
 "source": "e& (Etisalat Misr)",
@@ -2615,7 +3200,7 @@
 "note": "25 taleo rows",
 "proof": "125 jobs read",
 "status": "OK",
-"seconds": 24.9
+"seconds": 26.2
 },
 {
 "source": "PwC ETIC",
@@ -2624,7 +3209,7 @@
 "note": "workday cards",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 19.9
+"seconds": 20.6
 },
 {
 "source": "Valeo",
@@ -2633,7 +3218,7 @@
 "note": "workday cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 9.8
+"seconds": 10.0
 },
 {
 "source": "SAP",
@@ -2642,7 +3227,7 @@
 "note": "2 rows",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.7
+"seconds": 13.6
 },
 {
 "source": "P&G",
@@ -2651,7 +3236,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.7
+"seconds": 12.7
 },
 {
 "source": "Talabat",
@@ -2660,7 +3245,7 @@
 "note": "21 tiles on the page",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.0
+"seconds": 10.7
 },
 {
 "source": "Canonical (page check)",
@@ -2669,16 +3254,18 @@
 "note": "318 titles on the page",
 "proof": "318 jobs read",
 "status": "OK",
-"seconds": 16.5
+"seconds": 12.7
 },
 {
 "source": "IBM",
-"jobs_read": 21,
+"jobs_read": 17,
 "errors": [],
 "note": "ibm list loaded",
-"proof": "21 jobs read",
+"proof": "17 jobs read",
 "status": "OK",
-"seconds": 10.4
+"seconds": 10.8,
+"req_read": 1,
+"req_tried": 1
 },
 {
 "source": "Mastercard",
@@ -2687,7 +3274,7 @@
 "note": "mastercard cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.3
+"seconds": 11.3
 },
 {
 "source": "Unilever Egypt",
@@ -2696,7 +3283,7 @@
 "note": "unilever cards",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.3
+"seconds": 12.2
 },
 {
 "source": "Accenture",
@@ -2705,7 +3292,7 @@
 "note": "accenture cards (4 own links)",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.7
+"seconds": 11.4
 },
 {
 "source": "Google",
@@ -2714,7 +3301,7 @@
 "note": "0 jobs matched",
 "proof": "page says 0 jobs",
 "status": "OK",
-"seconds": 9.8
+"seconds": 10.5
 },
 {
 "source": "Noon",
@@ -2723,7 +3310,7 @@
 "note": "noon cards",
 "proof": "32 jobs read",
 "status": "OK",
-"seconds": 29.0
+"seconds": 31.1
 },
 {
 "source": "Vezeeta",
@@ -2732,7 +3319,7 @@
 "note": "vezeeta rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.9
+"seconds": 12.7
 },
 {
 "source": "MNT-Halan",
@@ -2741,7 +3328,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 10.2
+"seconds": 11.4
 },
 {
 "source": "Fawry",
@@ -2750,7 +3337,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 14.4
+"seconds": 12.7
 },
 {
 "source": "Vertextech",
@@ -2759,7 +3346,7 @@
 "note": "vertextech cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 9.8
+"seconds": 9.9
 },
 {
 "source": "Rabbit",
@@ -2768,7 +3355,7 @@
 "note": "rabbit rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 11.0
 },
 {
 "source": "Luciq",
@@ -2777,7 +3364,7 @@
 "note": "luciq lines (3 with their own link)",
 "proof": "7 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.8
+"seconds": 10.1
 },
 {
 "source": "PayTabs",
@@ -2786,7 +3373,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.5
+"seconds": 12.9
 },
 {
 "source": "Buckhill",
@@ -2804,25 +3391,25 @@
 "note": "whitecarrot cards 13; whitecarrot cards 11",
 "proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 19.7
+"seconds": 20.2
 },
 {
 "source": "LinkedIn: business analyst week",
-"jobs_read": 40,
-"errors": [],
-"note": "guest list, 40 jobs",
-"proof": "40 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 13.2
-},
-{
-"source": "LinkedIn: ba erp entry week",
 "jobs_read": 39,
 "errors": [],
 "note": "guest list, 39 jobs",
 "proof": "39 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 28.7
+"seconds": 14.0
+},
+{
+"source": "LinkedIn: ba erp entry week",
+"jobs_read": 40,
+"errors": [],
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 13.7
 },
 {
 "source": "LinkedIn: odoo erp week",
@@ -2831,7 +3418,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 58.6
+"seconds": 28.8
 },
 {
 "source": "LinkedIn: graduate program week",
@@ -2849,7 +3436,7 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.7
+"seconds": 29.1
 },
 {
 "source": "LinkedIn: customer success week",
@@ -2879,7 +3466,7 @@
 "note": "",
 "proof": "",
 "status": "UNREADABLE",
-"seconds": 80.3
+"seconds": 80.7
 },
 {
 "source": "Deloitte",
@@ -2888,7 +3475,7 @@
 "note": "deloitte cards",
 "proof": "36 jobs read",
 "status": "OK",
-"seconds": 77.0
+"seconds": 80.7
 },
 {
 "source": "Deloitte",
@@ -2897,7 +3484,7 @@
 "note": "deloitte cards",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 87.4
+"seconds": 89.5
 },
 {
 "source": "Nestle",
@@ -2906,9 +3493,7 @@
 "note": "4 rows; 10 rows",
 "proof": "14 jobs read",
 "status": "OK",
-"seconds": 40.9,
-"req_read": 2,
-"req_tried": 2
+"seconds": 43.4
 },
 {
 "source": "Orange Business",
@@ -2917,7 +3502,7 @@
 "note": "orange cards",
 "proof": "65 jobs read",
 "status": "OK",
-"seconds": 80.0
+"seconds": 82.6
 },
 {
 "source": "Odoo",
@@ -2926,7 +3511,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 60.1
+"seconds": 60.9
 }
 ]
 }
