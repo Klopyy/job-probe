@@ -1,249 +1,28 @@
 {
-"run": "2026-12-30 12:27 UTC",
+"run": "2026-12-30 15:53 UTC",
 "mode": "normal",
 "new": [
 {
-"src": "LinkedIn",
-"key": "4506682909",
-"title": "IBM Maximo Consultant",
-"loc": "Trivers | Egypt",
-"posted": "2026-12-28",
-"posted_text": "2026-12-28",
-"url": "https://eg.linkedin.com/jobs/view/ibm-maximo-consultant-at-trivers-4506682909",
-"info": "",
+"src": "Amazon",
+"key": "10624126",
+"title": "Sort Center SV, ATS",
+"loc": "Cairo, EGY",
+"posted": "2026-12-30",
+"posted_text": "December 30, 2026",
+"url": "https://www.amazon.jobs/en/jobs/10624126/sort-center-sv-ats",
+"info": "Fulfillment / Warehouse Associate",
 "prio": "-",
 "fit_draft": "-",
 "fit_why": "not a target role"
 },
 {
 "src": "LinkedIn",
-"key": "4506503959",
-"title": "Data Scientist",
+"key": "4506520660",
+"title": "Product Manager",
 "loc": "Al Ahly Momkn | Cairo, Cairo, Egypt",
 "posted": "2026-12-30",
 "posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/data-scientist-at-al-ahly-momkn-4506503959",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4461878197",
-"title": "Oracle Consulting - Cloud / Fusion Financial (PPM or EPM) Consultant (Contractor for Pharos team)",
-"loc": "Oracle | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-fusion-financial-ppm-or-epm-consultant-contractor-for-pharos-team-at-oracle-4461878197",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507350839",
-"title": "E-commerce & CRM Specialist",
-"loc": "HR Egypt Network - HREN | Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/e-commerce-crm-specialist-at-hr-egypt-network-hren-4507350839",
-"info": "",
-"prio": "3",
-"fit_draft": "B",
-"fit_why": "requirements not read, check the link"
-},
-{
-"src": "LinkedIn",
-"key": "4500042033",
-"title": "Software Engineer II - QuantumBlack",
-"loc": "QuantumBlack, AI by McKinsey | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/software-engineer-ii-quantumblack-at-quantumblack-ai-by-mckinsey-4500042033",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4506504817",
-"title": "Associate Commercial",
-"loc": "talabat | Qesm El Maadi, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/associate-commercial-at-talabat-4506504817",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507364368",
-"title": "Co-Founder / CTO",
-"loc": "EMA.AI | Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/co-founder-cto-at-ema-ai-4507364368",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4500041138",
-"title": "Software Engineer I - QuantumBlack",
-"loc": "QuantumBlack, AI by McKinsey | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/software-engineer-i-quantumblack-at-quantumblack-ai-by-mckinsey-4500041138",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507345835",
-"title": "Oracle E-Business Suite Technical / Techno-Functional Consultant",
-"loc": "M\u00fcller's Solutions | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/oracle-e-business-suite-technical-techno-functional-consultant-at-m%C3%BCller-s-solutions-4507345835",
-"info": "",
-"prio": "2",
-"fit_draft": "B",
-"fit_why": "requirements not read, check the link"
-},
-{
-"src": "LinkedIn",
-"key": "4507356442",
-"title": "Oracle E-Business Suite SCM Consultant",
-"loc": "M\u00fcller's Solutions | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/oracle-e-business-suite-scm-consultant-at-m%C3%BCller-s-solutions-4507356442",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4506515614",
-"title": "Pre-Sales Consultant | Software Solutions | Egypt",
-"loc": "Rawaj-HCM | Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/pre-sales-consultant-software-solutions-egypt-at-rawaj-hcm-4506515614",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507368292",
-"title": "E-commerce Operations Specialist..",
-"loc": "SuLinda | Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/e-commerce-operations-specialist-at-sulinda-4507368292",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507362373",
-"title": "Trade Investment Optimization Expert",
-"loc": "Coca-Cola HBC | Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/trade-investment-optimization-expert-at-coca-cola-hbc-4507362373",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507361044",
-"title": "Research Specialist",
-"loc": "Zilla Capital | Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/research-specialist-at-zilla-capital-4507361044",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4483560692",
-"title": "Automotive Content Specialist",
-"loc": "dubizzle Egypt | New Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/automotive-content-specialist-at-dubizzle-egypt-4483560692",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507354710",
-"title": "UN Women International Consultant: Programme Analyst, WPSHA - Cairo, Egypt",
-"loc": "UN Women | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/un-women-international-consultant-programme-analyst-wpsha-cairo-egypt-at-un-women-4507354710",
-"info": "",
-"prio": "3",
-"fit_draft": "B",
-"fit_why": "requirements not read, check the link"
-},
-{
-"src": "LinkedIn",
-"key": "4499014772",
-"title": "Associate Engineer - Factory Innovation, MEA",
-"loc": "Mars | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/associate-engineer-factory-innovation-mea-at-mars-4499014772",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507307140",
-"title": "AI Product Builder (Startup mentor)",
-"loc": "Expats with Roots | Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/ai-product-builder-startup-mentor-at-expats-with-roots-4507307140",
-"info": "",
-"prio": "1A",
-"fit_draft": "B",
-"fit_why": "requirements not read, check the link"
-},
-{
-"src": "LinkedIn",
-"key": "4490424987",
-"title": "Product Specialist (Haram & Giza Centers)",
-"loc": "iNova Pharmaceuticals | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/product-specialist-haram-giza-centers-at-inova-pharmaceuticals-4490424987",
+"url": "https://eg.linkedin.com/jobs/view/product-manager-at-al-ahly-momkn-4506520660",
 "info": "",
 "prio": "1",
 "fit_draft": "B",
@@ -251,13 +30,182 @@
 },
 {
 "src": "LinkedIn",
-"key": "4483224608",
-"title": "SW QA Engineer - Simcenter X (AltairOne Apps)",
-"loc": "Siemens | Qesm 2nd New Cairo, Cairo, Egypt",
+"key": "4507365618",
+"title": "Capacity Planning PM,1P UltraFast, Quick Commerce, Amazon Now",
+"loc": "Amazon | Cairo, Cairo, Egypt",
 "posted": "2026-12-30",
 "posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/sw-qa-engineer-%E2%80%93-simcenter-x-altairone-apps-at-siemens-4483224608",
+"url": "https://eg.linkedin.com/jobs/view/capacity-planning-pm-1p-ultrafast-quick-commerce-amazon-now-at-amazon-4507365618",
 "info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507364678",
+"title": "Software Project Management Section Head",
+"loc": "GB Corp | 6th of October, Al Jizah, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/software-project-management-section-head-at-gb-corp-4507364678",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4482963121",
+"title": "Marketing Manager - NAB",
+"loc": "The HEINEKEN Company | Cairo, Cairo, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/marketing-manager-nab-at-the-heineken-company-4482963121",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507382592",
+"title": "Oracle Financials Application Consultant",
+"loc": "TalentMeetup | Giza, Al Jizah, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/oracle-financials-application-consultant-at-talentmeetup-4507382592",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507367766",
+"title": "Data Analyst I",
+"loc": "Breadfast | Cairo, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/data-analyst-i-at-breadfast-4507367766",
+"info": "",
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "requirements not read, check the link"
+},
+{
+"src": "LinkedIn",
+"key": "4507385277",
+"title": "Data & Analytics Quality Engineer",
+"loc": "etisalat cx solutions | Cairo, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/data-analytics-quality-engineer-at-etisalat-cx-solutions-4507385277",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4505369811",
+"title": "PMO Manager (ELV - Network)",
+"loc": "Integrated Technics | Cairo, Cairo, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/pmo-manager-elv-network-at-integrated-technics-4505369811",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4505373799",
+"title": "Swift Manager (Ops. Department)",
+"loc": "Abu Dhabi Islamic Bank - Egypt | Cairo, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/swift-manager-ops-department-at-abu-dhabi-islamic-bank-egypt-4505373799",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507376497",
+"title": "Outbound Operations Specialist",
+"loc": "Comfy | Giza, Al Jizah, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/outbound-operations-specialist-at-comfy-4507376497",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4057708140",
+"title": "Student Marketeer - Ain Shams Univeristy",
+"loc": "Red Bull | Cairo, Cairo, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/student-marketeer-ain-shams-univeristy-at-red-bull-4057708140",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507374572",
+"title": "Product Specialist - Neuroscience line",
+"loc": "Globe International | Cairo, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/product-specialist-%E2%80%93-neuroscience-line-at-globe-international-4507374572",
+"info": "",
+"prio": "1",
+"fit_draft": "B",
+"fit_why": "requirements not read, check the link"
+},
+{
+"src": "LinkedIn",
+"key": "4507370749",
+"title": "Customer Success Specialist (On-site)",
+"loc": "Fornikil Technology | New Cairo, Cairo, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/customer-success-specialist-on-site-at-fornikil-technology-4507370749",
+"info": "",
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "requirements not read, check the link"
+},
+{
+"src": "LinkedIn",
+"key": "3637808639",
+"title": "Fashion Designer & Product Developer",
+"loc": "EGY GOMLA | Giza, Al Jizah, Egypt",
+"posted": "2026-12-30",
+"posted_text": "2026-12-30",
+"url": "https://eg.linkedin.com/jobs/view/fashion-designer-product-developer-at-egy-gomla-3637808639",
+"info": "",
+"prio": "1",
+"fit_draft": "B",
+"fit_why": "requirements not read, check the link"
+},
+{
+"src": "Vodafone",
+"key": "563018698708868",
+"title": "FS Collection Ops Associate Manager",
+"loc": "Cairo, Egypt",
+"posted": "2026-12-30",
+"posted_text": "1798644581",
+"url": "https://jobs.vodafone.com/careers/job/563018698708868",
+"info": "onsite",
 "prio": "-",
 "fit_draft": "-",
 "fit_why": "not a target role"
@@ -266,21 +214,30 @@
 "radar": [
 {
 "src": "LinkedIn",
+"title": "Product Manager",
+"loc": "Al Ahly Momkn | Cairo, Cairo, Egypt",
+"url": "https://eg.linkedin.com/jobs/view/product-manager-at-al-ahly-momkn-4506520660",
+"posted": "2026-12-30",
+"state": "new",
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Specialist - Neuroscience line",
+"loc": "Globe International | Cairo, Egypt",
+"url": "https://eg.linkedin.com/jobs/view/product-specialist-%E2%80%93-neuroscience-line-at-globe-international-4507374572",
+"posted": "2026-12-30",
+"state": "new",
+"prio": "1"
+},
+{
+"src": "LinkedIn",
 "title": "AI Product Builder (Startup mentor)",
 "loc": "Expats with Roots | Cairo, Egypt",
 "url": "https://eg.linkedin.com/jobs/view/ai-product-builder-startup-mentor-at-expats-with-roots-4507307140",
 "posted": "2026-12-30",
-"state": "new",
+"state": "seen before",
 "prio": "1A"
-},
-{
-"src": "LinkedIn",
-"title": "Product Specialist (Haram & Giza Centers)",
-"loc": "iNova Pharmaceuticals | Cairo, Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/product-specialist-haram-giza-centers-at-inova-pharmaceuticals-4490424987",
-"posted": "2026-12-30",
-"state": "new",
-"prio": "1"
 },
 {
 "src": "Himalayas",
@@ -301,11 +258,65 @@
 "prio": "1"
 },
 {
+"src": "We Work Remotely",
+"title": "Forward Deployed Product Manager",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-04",
+"state": "seen before",
+"prio": "1"
+},
+{
 "src": "RemoteOK",
 "title": "Forward Deployed Product Manager New Verticals",
 "loc": "Remote (worldwide)",
 "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
 "posted": "2026-12-10",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Forward Deployed Product Manager, Consumer & Retail",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-04",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Forward Deployed Product Manager, Financial Services",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Forward Deployed Product Manager, Healthcare",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Forward Deployed Product Manager, Life Sciences",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Forward Deployed Product Manager, Manufacturing",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
 "state": "seen before",
 "prio": "1"
 },
@@ -328,6 +339,42 @@
 "prio": "1"
 },
 {
+"src": "We Work Remotely",
+"title": "IT Product Manager",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-03",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "IT Product Manager",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-03",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "Canonical",
+"title": "Junior Product Manager",
+"loc": "Home based - EMEA",
+"url": "https://job-boards.greenhouse.io/canonical/jobs/6980706",
+"posted": "2026-08-05",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "Himalayas",
+"title": "Junior Product Manager",
+"loc": "Remote (Egypt eligible)",
+"url": "https://himalayas.app/companies/canonical/jobs/junior-product-manager",
+"posted": "2026-11-19",
+"state": "seen before",
+"prio": "1"
+},
+{
 "src": "Himalayas",
 "title": "Launch your own AI product: monthly allowance from day one + profit share",
 "loc": "Remote (Egypt eligible)",
@@ -346,11 +393,20 @@
 "prio": "1"
 },
 {
-"src": "LinkedIn",
-"title": "Product Manager",
-"loc": "Paxton LLC | Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/product-manager-at-paxton-llc-4507038060",
-"posted": "2026-12-29",
+"src": "Canonical",
+"title": "Manager, Product Manager",
+"loc": "Home based - EMEA",
+"url": "https://job-boards.greenhouse.io/canonical/jobs/6458166",
+"posted": "2026-07-16",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Payments Infrastructure Product Manager",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/coinbase-payments-infrastructure-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-04",
 "state": "seen before",
 "prio": "1"
 },
@@ -359,6 +415,15 @@
 "title": "Product Manager",
 "loc": "BENO - Luxury At Your Service | Cairo, Cairo, Egypt",
 "url": "https://eg.linkedin.com/jobs/view/product-manager-at-beno-luxury-at-your-service-4505097577",
+"posted": "2026-12-29",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Manager",
+"loc": "Paxton LLC | Cairo, Egypt",
+"url": "https://eg.linkedin.com/jobs/view/product-manager-at-paxton-llc-4507038060",
 "posted": "2026-12-29",
 "state": "seen before",
 "prio": "1"
@@ -391,11 +456,38 @@
 "prio": "1"
 },
 {
+"src": "Canonical",
+"title": "Product Manager",
+"loc": "Home based - EMEA",
+"url": "https://job-boards.greenhouse.io/canonical/jobs/5029257",
+"posted": "2026-08-05",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "Canonical",
+"title": "Product Manager - AI",
+"loc": "Home based - EMEA",
+"url": "https://job-boards.greenhouse.io/canonical/jobs/6643476",
+"posted": "2026-08-05",
+"state": "seen before",
+"prio": "1A"
+},
+{
 "src": "Working Nomads",
 "title": "Product Manager - Cloud",
 "loc": "Remote (EMEA)",
 "url": "https://www.workingnomads.com/jobs/product-manager-cloud-canonical-2064008",
 "posted": "2026-12-01",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "Canonical",
+"title": "Product Manager - Cloud",
+"loc": "Home based - EMEA",
+"url": "https://job-boards.greenhouse.io/canonical/jobs/6643965",
+"posted": "2026-08-05",
 "state": "seen before",
 "prio": "1"
 },
@@ -409,6 +501,15 @@
 "prio": "1"
 },
 {
+"src": "Canonical",
+"title": "Product Manager - Data",
+"loc": "Home based - EMEA",
+"url": "https://job-boards.greenhouse.io/canonical/jobs/6643484",
+"posted": "2026-08-05",
+"state": "seen before",
+"prio": "1"
+},
+{
 "src": "Himalayas",
 "title": "Product Manager - Data & AI",
 "loc": "Remote (Egypt eligible)",
@@ -418,11 +519,29 @@
 "prio": "1A"
 },
 {
+"src": "Octopus by RTG",
+"title": "Product Manager - On-site - Full-time - Octopus by RTG",
+"loc": "Cairo, Egypt",
+"url": "https://apply.workable.com/j/5E244DF48E",
+"posted": "2026-03-08",
+"state": "seen before",
+"prio": "1"
+},
+{
 "src": "Himalayas",
 "title": "Product Manager - Security",
 "loc": "Remote (Egypt eligible)",
 "url": "https://himalayas.app/companies/canonical/jobs/product-manager-security",
 "posted": "2026-11-19",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "Canonical",
+"title": "Product Manager - Security",
+"loc": "Home based - EMEA",
+"url": "https://job-boards.greenhouse.io/canonical/jobs/6643483",
+"posted": "2026-08-05",
 "state": "seen before",
 "prio": "1"
 },
@@ -445,11 +564,74 @@
 "prio": "1"
 },
 {
+"src": "Canonical",
+"title": "Product Manager - Ubuntu",
+"loc": "Home based - EMEA",
+"url": "https://job-boards.greenhouse.io/canonical/jobs/6643481",
+"posted": "2026-08-05",
+"state": "seen before",
+"prio": "1"
+},
+{
 "src": "LinkedIn",
 "title": "Product Manager - Water Treatment",
 "loc": "Nalco Water, An Ecolab Company | Cairo, Cairo, Egypt",
 "url": "https://eg.linkedin.com/jobs/view/product-manager-water-treatment-at-nalco-water-an-ecolab-company-4409881813",
 "posted": "2026-12-27",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager II, Advanced Trading",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-advanced-trading?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager II, DeFi Borrow",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-defi-borrow?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager II, FP&A",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-fp-a?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager II, Payment Experiences",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-payment-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-06",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager II, Prime Onchain",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-prime-onchain?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-06",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager II, Wallets and DeFi",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-wallets-and-defi?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-06",
 "state": "seen before",
 "prio": "1"
 },
@@ -468,6 +650,51 @@
 "loc": "Remote (Egypt eligible)",
 "url": "https://himalayas.app/companies/enveritas/jobs/product-manager-data-platform",
 "posted": "2026-12-20",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager, Developer Ecosystem",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-developer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-02",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager, Identity",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-identity-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-06",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager, Identity",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-06",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager, Networking Features",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-networking-features?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-07",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager, Workload Connectivity",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-07",
 "state": "seen before",
 "prio": "1"
 },
@@ -495,6 +722,15 @@
 "loc": "iNova Pharmaceuticals | Cairo, Cairo, Egypt",
 "url": "https://eg.linkedin.com/jobs/view/product-specialist-dokki-manial-at-inova-pharmaceuticals-4481155682",
 "posted": "2026-12-25",
+"state": "seen before",
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Specialist (Haram & Giza Centers)",
+"loc": "iNova Pharmaceuticals | Cairo, Cairo, Egypt",
+"url": "https://eg.linkedin.com/jobs/view/product-specialist-haram-giza-centers-at-inova-pharmaceuticals-4490424987",
+"posted": "2026-12-30",
 "state": "seen before",
 "prio": "1"
 },
@@ -544,6 +780,15 @@
 "prio": "1"
 },
 {
+"src": "Canonical",
+"title": "Technical Product Manager",
+"loc": "Home based - EMEA",
+"url": "https://job-boards.greenhouse.io/canonical/jobs/6980703",
+"posted": "2026-08-05",
+"state": "seen before",
+"prio": "1"
+},
+{
 "src": "Working Nomads",
 "title": "AI Product Manager",
 "loc": "QuinStreet | USA",
@@ -559,6 +804,15 @@
 "url": "https://www.workingnomads.com/jobs/associate-product-manager-crackajack-digital-solutions-llc-2127347",
 "posted": "2026-12-27",
 "state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "Property Finder",
+"title": "Associate, Product Analytics",
+"loc": "Dubai, AE",
+"url": "https://propertyfinder.teamtailor.com/jobs/7308904-associate-product-analytics",
+"posted": "2026-03-01",
+"state": "left out: location not Egypt or remote",
 "prio": "1"
 },
 {
@@ -616,6 +870,15 @@
 "prio": "1"
 },
 {
+"src": "We Work Remotely",
+"title": "Director, AI Product Management (GTM)",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/samsara-director-ai-product-management-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-04",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1A"
+},
+{
 "src": "RemoteOK",
 "title": "Early Years Product Specialist",
 "loc": "NECSWS | UK Only",
@@ -661,6 +924,24 @@
 "prio": "1"
 },
 {
+"src": "RemoteOK",
+"title": "Head of Product Marketing",
+"loc": "Remote (Worldwide)",
+"url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
+"posted": "2026-12-24",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "Property Finder",
+"title": "Manager, Product Analytics",
+"loc": "Dubai, AE",
+"url": "https://propertyfinder.teamtailor.com/jobs/8708931-manager-product-analytics",
+"posted": "2026-11-12",
+"state": "left out: location not Egypt or remote",
+"prio": "1"
+},
+{
 "src": "Working Nomads",
 "title": "Principal Product Manager",
 "loc": "Twilio | USA",
@@ -685,6 +966,51 @@
 "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-strategic-initiatives-thyme-care-1137510",
 "posted": "2026-10-13",
 "state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Principal Product Manager, AI Software Factory",
+"loc": "Remote (EMEA Only)",
+"url": "https://weworkremotely.com/remote-jobs/gitlab-principal-product-manager-ai-software-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-21",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1A"
+},
+{
+"src": "We Work Remotely",
+"title": "Principal Product Manager, Tigris Agent Cloud",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-12",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Principal Product Specialist",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Principal Product Specialist-Web Security / SSE / Zero Trust",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-specialist-web-security-sse-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Principal, Product Manager ( L5)",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/twilio-principal-product-manager-l5?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-06",
+"state": "left out: senior or 2027 or coordinator title",
 "prio": "1"
 },
 {
@@ -985,6 +1311,33 @@
 "prio": "1"
 },
 {
+"src": "We Work Remotely",
+"title": "Senior Product Manager",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-07",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Senior Product Manager",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-06",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "Foodics",
+"title": "Senior Product Manager",
+"loc": "United Arab Emirates (remote)",
+"url": "https://apply.workable.com/j/085AB927AD",
+"posted": "2026-11-30",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
 "src": "RemoteOK",
 "title": "Senior Product Manager",
 "loc": "Intermedia | Europe",
@@ -1120,6 +1473,15 @@
 "prio": "1"
 },
 {
+"src": "We Work Remotely",
+"title": "Senior Product Manager - Admin & MSP",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-product-manager-admin-msp?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-10",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
 "src": "RemoteOK",
 "title": "Senior Product Manager - AI Services",
 "loc": "CDW | US Only",
@@ -1127,6 +1489,24 @@
 "posted": "2026-12-17",
 "state": "left out: location not open to Egypt",
 "prio": "1A"
+},
+{
+"src": "We Work Remotely",
+"title": "Senior Product Manager - Business Lending",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-business-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "Tamara",
+"title": "Senior Product Manager - Card Issuance",
+"loc": "Riyadh, Saudi Arabia",
+"url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4923367101",
+"posted": "2026-11-30",
+"state": "left out: location not Egypt or remote",
+"prio": "1"
 },
 {
 "src": "Working Nomads",
@@ -1144,6 +1524,24 @@
 "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
 "posted": "2026-12-20",
 "state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Senior Product Manager - Fraud",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-05",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "Property Finder",
+"title": "Senior Product Manager - Growth",
+"loc": "Dubai, AE",
+"url": "https://propertyfinder.teamtailor.com/jobs/8404359-senior-product-manager-growth",
+"posted": "2026-09-18",
+"state": "left out: location not Egypt or remote",
 "prio": "1"
 },
 {
@@ -1165,12 +1563,39 @@
 "prio": "1"
 },
 {
+"src": "We Work Remotely",
+"title": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-11",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
 "src": "RemoteOK",
 "title": "Senior Product Manager, Integrations",
 "loc": "AppGate Cybersecurity, Inc. | US Only",
 "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371",
 "posted": "2026-12-21",
 "state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "Jobicy",
+"title": "Senior Product Manager, Panel (Remote, EU/UK)",
+"loc": "Maze | Ireland, Netherlands, Portugal, Spain, UK",
+"url": "https://jobicy.com/jobs/173312-senior-product-manager-panel-remote-eu-uk-2",
+"posted": "2026-12-30",
+"state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Senior Product Manager, Web Experience",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-09",
+"state": "left out: senior or 2027 or coordinator title",
 "prio": "1"
 },
 {
@@ -1184,12 +1609,30 @@
 },
 {
 "src": "RemoteOK",
+"title": "Senior Product Strategist (Freelance | Mat Leave)",
+"loc": "Current | US Only",
+"url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
+"posted": "2026-12-25",
+"state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "RemoteOK",
 "title": "Sr. Product Manager - AI Builder",
 "loc": "Intermedia | Europe",
 "url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
 "posted": "2026-12-07",
 "state": "left out: location not open to Egypt",
 "prio": "1A"
+},
+{
+"src": "We Work Remotely",
+"title": "Sr. Product Manager, Ads Quality Delivery",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-03",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
 },
 {
 "src": "RemoteOK",
@@ -1210,6 +1653,24 @@
 "prio": "1"
 },
 {
+"src": "valU",
+"title": "Sr. Product Owner- Financial services",
+"loc": "Giza, , Egypt",
+"url": "https://jobs.smartrecruiters.com/ValU1/743999994023481",
+"posted": "2024-06-13",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Staff AI Product Manager",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-12",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1A"
+},
+{
 "src": "Working Nomads",
 "title": "Staff Product Manager",
 "loc": "Finite State | Canada, USA",
@@ -1225,6 +1686,33 @@
 "url": "https://www.workingnomads.com/jobs/staff-product-manager-twilio-2111539",
 "posted": "2026-12-19",
 "state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Staff Product Manager - Agentic Activation",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/6sense-staff-product-manager-agentic-activation?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-08",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Staff Product Manager, Databases",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/fivetran-staff-product-manager-databases?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-11-30",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Staff Product Manager, Privacy",
+"loc": "Remote (Anywhere in the World)",
+"url": "https://weworkremotely.com/remote-jobs/pinterest-staff-product-manager-privacy?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "2026-12-08",
+"state": "left out: senior or 2027 or coordinator title",
 "prio": "1"
 },
 {
@@ -1273,12 +1761,192 @@
 "prio": "1"
 },
 {
+"src": "Vodafone",
+"title": "VOIS EG Work Experience Programme 2027 - Product Management",
+"loc": "Egypt",
+"url": "https://jobs.vodafone.com/careers/job/563018698589113",
+"posted": "2026-12-16",
+"state": "left out: senior or 2027 or coordinator title",
+"prio": "1"
+},
+{
 "src": "Working Nomads",
 "title": "VP of Product",
 "loc": "The Zebra | USA",
 "url": "https://www.workingnomads.com/jobs/vp-of-product-the-zebra",
 "posted": "2026-12-02",
 "state": "left out: location not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Business Manager, Product Pricing & Forecasting",
+"loc": "\u014cURA | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/oura-business-manager-product-pricing-forecasting?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "EU Product Operations Expert - Assets & Liquidity",
+"loc": "Bybit | Europe Only",
+"url": "https://weworkremotely.com/remote-jobs/bybit-eu-product-operations-expert-assets-liquidity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "HCP Access - Product Manager",
+"loc": "Veeva Systems | Canada Only",
+"url": "https://weworkremotely.com/remote-jobs/veeva-systems-hcp-access-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager, Financial Operations",
+"loc": "Warner Music Group | Canada Only",
+"url": "https://weworkremotely.com/remote-jobs/warner-music-group-product-manager-financial-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager, Growth",
+"loc": "ClickHouse | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/clickhouse-product-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Product Manager, Procurement Integrations",
+"loc": "agiloft | Canada Only",
+"url": "https://weworkremotely.com/remote-jobs/agiloft-product-manager-procurement-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Regulatory Labelling Product Lead (Regulatory Consultant in Argentina)",
+"loc": "Syneos Health | Latin America Only",
+"url": "https://weworkremotely.com/remote-jobs/syneos-health-regulatory-labelling-product-lead-regulatory-consultant-in-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Senior Product Manager, Data Product & Integrations",
+"loc": "TRM Labs | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1A"
+},
+{
+"src": "We Work Remotely",
+"title": "Senior Product Manager, Gracenote Sports",
+"loc": "The Nielsen Company | UK Only",
+"url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-senior-product-manager-gracenote-sports?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Senior Product Manager, Integrations",
+"loc": "Hi Rasmus | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/hi-rasmus-senior-product-manager-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Senior Product Manager- Clinical Intelligence",
+"loc": "Reveleer | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Sr. Data Governance Product Manager (Remote)",
+"loc": "CrowdStrike | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Sr. Product Manager",
+"loc": "Model N | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/model-n-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Staff Product Manager, Authentication",
+"loc": "GitLab | UK Only",
+"url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Staff Product Manager, Compliance",
+"loc": "ClickHouse | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Staff Product Manager, Secrets Manager",
+"loc": "GitLab | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-secrets-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Technical Product Manager (AI) - PromoMats - Commercial Content",
+"loc": "Veeva Systems | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1A"
+},
+{
+"src": "We Work Remotely",
+"title": "Technical Product Manager, P2P Core (100% Remote)",
+"loc": "Tether Operations Limited | UK Only",
+"url": "https://weworkremotely.com/remote-jobs/tether-operations-limited-technical-product-manager-p2p-core-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
+"prio": "1"
+},
+{
+"src": "We Work Remotely",
+"title": "Technical Support Product Specialist (Voice)",
+"loc": "Intermedia | USA Only",
+"url": "https://weworkremotely.com/remote-jobs/intermedia-technical-support-product-specialist-voice?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+"posted": "",
+"state": "left out: region not open to Egypt",
 "prio": "1"
 }
 ],
@@ -1290,61 +1958,61 @@
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 13.6
+"seconds": 89.0
 },
 {
 "source": "LinkedIn: product manager week",
-"jobs_read": 65,
+"jobs_read": 64,
 "errors": [],
-"note": "guest list, 64 jobs; guest list, 10 jobs; title: Product Manager Jobs in Alexandria | LinkedIn; title: Product Manager Jobs in Egypt (65 Open Roles) | Li",
-"proof": "65 jobs read",
+"note": "guest list, 64 jobs; guest list, 10 jobs; title: Product Manager Jobs in Alexandria | LinkedIn",
+"proof": "64 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 647.0
+"seconds": 542.4
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 81,
+"jobs_read": 59,
 "errors": [],
-"note": "guest list, 77 jobs; guest list, 10 jobs; guest list, no results; title: Product Owner Jobs in Egypt (83 Open Roles) | Link",
-"proof": "81 jobs read",
+"note": "guest list, 20 jobs; guest list, 10 jobs; guest list, no results; title: Product Owner Jobs in Egypt (78 Open Roles) | Link",
+"proof": "59 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 498.0
+"seconds": 124.4
 },
 {
 "source": "LinkedIn: associate product manager week",
-"jobs_read": 32,
+"jobs_read": 30,
 "errors": [],
-"note": "guest list, 32 jobs; guest list, 10 jobs; title: Associate Product Manager Jobs in Giza (30 Open Ro; title: Associate Product Manager Jobs in Alexandria | Lin",
-"proof": "32 jobs read",
+"note": "title: Associate Product Manager Jobs in Egypt (30 Open R; title: Associate Product Manager Jobs in Cairo (29 Open R; title: Associate Product Manager Jobs in G",
+"proof": "30 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 400.9
+"seconds": 348.1
 },
 {
 "source": "LinkedIn: junior product manager week",
-"jobs_read": 20,
+"jobs_read": 27,
 "errors": [],
-"note": "guest list, 20 jobs; guest list, 10 jobs; guest list, no results",
-"proof": "20 jobs read",
+"note": "guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs; title: Junior Product Manager Jobs in Alexandria | Linked; title: Junior Product Manager Jo",
+"proof": "27 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 184.0
+"seconds": 441.6
 },
 {
 "source": "LinkedIn: technical product owner week",
-"jobs_read": 109,
+"jobs_read": 58,
 "errors": [],
-"note": "guest list, 108 jobs; guest list, 10 jobs; guest list, 1 jobs",
-"proof": "109 jobs read",
+"note": "guest list, 58 jobs, stopped at 59 by HTTP 429; guest list, 10 jobs; guest list, no results",
+"proof": "58 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 565.7
+"seconds": 207.9
 },
 {
 "source": "LinkedIn: junior product owner week",
 "jobs_read": 23,
 "errors": [],
-"note": "title: Junior Product Owner Jobs in Egypt (23 Open Roles); guest list, 10 jobs; guest list, no results",
+"note": "guest list, 23 jobs; guest list, 10 jobs; guest list, no results",
 "proof": "23 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 212.0
+"seconds": 217.8
 },
 {
 "source": "LinkedIn: product analyst week",
@@ -1353,7 +2021,7 @@
 "note": "guest list, 100 jobs; guest list, 10 jobs; guest list, 1 jobs",
 "proof": "101 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 308.0
+"seconds": 398.3
 },
 {
 "source": "LinkedIn: product operations week",
@@ -1362,43 +2030,43 @@
 "note": "guest list, 100 jobs; guest list, 10 jobs; guest list, no results",
 "proof": "100 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 216.0
+"seconds": 201.0
 },
 {
 "source": "LinkedIn: ai product week",
-"jobs_read": 45,
+"jobs_read": 43,
 "errors": [],
-"note": "guest list, 45 jobs; guest list, 10 jobs; guest list, 1 jobs",
-"proof": "45 jobs read",
+"note": "guest list, 43 jobs; guest list, 10 jobs; title: Ai Product Jobs in Giza (39 Open Roles) | LinkedIn; guest list, no results",
+"proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 313.9
+"seconds": 237.0
 },
 {
 "source": "LinkedIn: product intern week",
 "jobs_read": 3,
 "errors": [],
-"note": "guest list, 3 jobs; guest list, 2 jobs; guest list, no results",
+"note": "guest list, 3 jobs; guest list, 2 jobs; title: Product Intern Jobs in Giza (2 Open Roles) | Linke; guest list, no results; title: Product Intern Jobs in Egypt (",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 33.0
+"seconds": 228.8
 },
 {
 "source": "LinkedIn: product trainee week",
 "jobs_read": 48,
 "errors": [],
-"note": "guest list, 48 jobs; guest list, 10 jobs; title: Product Trainee Jobs in Giza (42 Open Roles) | Lin; title: Product Trainee Jobs in Alexandria (2 Open Roles) ",
+"note": "guest list, 48 jobs; guest list, 10 jobs; guest list, 2 jobs; title: Product Trainee Jobs in Egypt (49 Open Roles) | Li",
 "proof": "48 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 357.3
+"seconds": 357.2
 },
 {
 "source": "LinkedIn: digital product week",
-"jobs_read": 59,
+"jobs_read": 105,
 "errors": [],
-"note": "title: Digital Product Jobs in Egypt (121 Open Roles) | L; guest list, 10 jobs; guest list, no results",
-"proof": "59 jobs read",
+"note": "guest list, 105 jobs; guest list, 10 jobs; guest list, no results",
+"proof": "105 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 257.9
+"seconds": 308.1
 },
 {
 "source": "LinkedIn: product entry week",
@@ -1407,7 +2075,7 @@
 "note": "guest list, 20 jobs; guest list, 10 jobs; guest list, no results",
 "proof": "20 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 154.0
+"seconds": 123.9
 },
 {
 "source": "Himalayas: product manager",
@@ -1416,7 +2084,7 @@
 "note": "himalayas: 20 listed of 123, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.3
+"seconds": 3.4
 },
 {
 "source": "Himalayas: product owner",
@@ -1425,7 +2093,7 @@
 "note": "himalayas: 16 listed of 16, kept 15",
 "proof": "15 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.3
+"seconds": 3.4
 },
 {
 "source": "Himalayas: product analyst",
@@ -1434,7 +2102,7 @@
 "note": "himalayas: 19 listed of 19, kept 15",
 "proof": "15 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.3
+"seconds": 4.2
 },
 {
 "source": "Himalayas: associate product manager",
@@ -1461,7 +2129,7 @@
 "note": "remoteok: 61 listed, kept 4; remoteok: 8 listed, kept 3",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.1
+"seconds": 2.9
 },
 {
 "source": "Working Nomads: product search",
@@ -1470,268 +2138,268 @@
 "note": "workingnomads search: 100 listed, kept 6",
 "proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.4
+"seconds": 1.8
 },
 {
 "source": "Amazon",
-"jobs_read": 0,
+"jobs_read": 74,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "74 Egypt jobs reported",
+"proof": "74 jobs read",
+"status": "OK",
+"seconds": 1.4
 },
 {
 "source": "Orascom",
-"jobs_read": 0,
+"jobs_read": 6,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "6 jobs total",
+"proof": "6 jobs read",
+"status": "OK",
+"seconds": 1.8
 },
 {
 "source": "Oracle (eeho)",
-"jobs_read": 0,
+"jobs_read": 21,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "21 jobs total",
+"proof": "21 jobs read",
+"status": "OK",
+"seconds": 2.0
 },
 {
 "source": "Vodafone",
-"jobs_read": 0,
+"jobs_read": 23,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "count 23",
+"proof": "23 jobs read",
+"status": "OK",
+"seconds": 6.6
 },
 {
 "source": "Microsoft",
-"jobs_read": 0,
+"jobs_read": 4,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "count 4",
+"proof": "4 jobs read",
+"status": "OK",
+"seconds": 3.8
 },
 {
 "source": "valU",
-"jobs_read": 0,
+"jobs_read": 9,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "9 total",
+"proof": "9 jobs read",
+"status": "OK",
+"seconds": 1.2
 },
 {
 "source": "Canonical",
-"jobs_read": 0,
+"jobs_read": 319,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "319 jobs on the board",
+"proof": "319 jobs read",
+"status": "OK",
+"seconds": 1.1
 },
 {
 "source": "Careem",
 "jobs_read": 0,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "7 jobs on the board",
+"proof": "site reports 7 in its list",
+"status": "OK",
+"seconds": 1.1
 },
 {
 "source": "Dell Technologies",
 "jobs_read": 0,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "644 Dell jobs worldwide, 0 in Egypt",
+"proof": "site reports 644 in its list",
+"status": "OK",
+"seconds": 2.4
 },
 {
 "source": "Orascom (careers-page)",
-"jobs_read": 0,
+"jobs_read": 10,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "manatal feed 10 of 10 jobs",
+"proof": "10 jobs read",
+"status": "OK",
+"seconds": 1.4
 },
 {
 "source": "Sarmad",
 "jobs_read": 0,
 "errors": [],
-"note": "not read: over the 65 minute budget",
+"note": "workable feed 0 jobs",
 "proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"status": "SUSPICIOUS (fewer jobs than usual)",
+"seconds": 1.1
 },
 {
 "source": "Octopus by RTG",
-"jobs_read": 0,
+"jobs_read": 50,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "workable feed 69 jobs",
+"proof": "50 jobs read",
+"status": "OK",
+"seconds": 1.3
 },
 {
 "source": "Infomineo",
-"jobs_read": 0,
+"jobs_read": 11,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "workable feed 11 jobs",
+"proof": "11 jobs read",
+"status": "OK",
+"seconds": 1.2
 },
 {
 "source": "Misr Technology Services",
-"jobs_read": 0,
+"jobs_read": 5,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "applytojob list 5 jobs",
+"proof": "5 jobs read",
+"status": "OK",
+"seconds": 1.6
 },
 {
 "source": "Himalayas: product entry",
-"jobs_read": 0,
+"jobs_read": 11,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "himalayas: 20 listed of 20, kept 11",
+"proof": "11 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 2.3
 },
 {
 "source": "Himalayas: analyst entry",
-"jobs_read": 0,
+"jobs_read": 13,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "himalayas: 20 listed of 28, kept 13",
+"proof": "13 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 2.3
 },
 {
 "source": "Himalayas: ai entry",
-"jobs_read": 0,
+"jobs_read": 10,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "himalayas: 20 listed of 118, kept 10",
+"proof": "10 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 2.3
 },
 {
 "source": "Himalayas: operations entry",
-"jobs_read": 0,
+"jobs_read": 10,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "himalayas: 20 listed of 37, kept 10",
+"proof": "10 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 2.3
 },
 {
 "source": "We Work Remotely: product",
-"jobs_read": 0,
+"jobs_read": 47,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "wwr: 133 listed, kept 50",
+"proof": "47 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 1.2
 },
 {
 "source": "Remotive: product and business",
 "jobs_read": 0,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "remotive: 10 listed, kept 0",
+"proof": "site reports 10 in its list",
+"status": "OK",
+"seconds": 2.1
 },
 {
 "source": "Jobicy: anywhere and EMEA",
-"jobs_read": 0,
+"jobs_read": 1,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "jobicy: 5 listed, kept 0; jobicy: 100 listed, kept 1",
+"proof": "1 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 2.5
 },
 {
 "source": "RemoteOK",
-"jobs_read": 0,
+"jobs_read": 1,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "remoteok: 100 listed, kept 1",
+"proof": "1 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 1.5
 },
 {
 "source": "Working Nomads",
 "jobs_read": 0,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "workingnomads: 35 listed, kept 0",
+"proof": "site reports 35 in its list",
+"status": "OK",
+"seconds": 1.6
 },
 {
 "source": "Thndr",
-"jobs_read": 0,
+"jobs_read": 10,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "ashby feed 16 jobs",
+"proof": "10 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 1.0
 },
 {
 "source": "Foodics",
-"jobs_read": 0,
+"jobs_read": 9,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "workable feed 29 jobs",
+"proof": "9 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 1.2
 },
 {
 "source": "Tamara",
-"jobs_read": 0,
+"jobs_read": 8,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "43 jobs on the board",
+"proof": "8 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 1.1
 },
 {
 "source": "Jumia",
-"jobs_read": 0,
+"jobs_read": 6,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "25 jobs on the board",
+"proof": "6 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 1.1
 },
 {
 "source": "Property Finder",
-"jobs_read": 0,
+"jobs_read": 21,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "teamtailor feed 40 jobs",
+"proof": "21 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 2.3
 },
 {
 "source": "Dubizzle",
 "jobs_read": 0,
 "errors": [],
-"note": "not read: over the 65 minute budget",
-"proof": "",
-"status": "SKIPPED (time budget)",
-"seconds": 0
+"note": "workable feed 45 jobs",
+"proof": "site reports 45 in its list",
+"status": "OK",
+"seconds": 1.2
 },
 {
 "source": "Nawy",

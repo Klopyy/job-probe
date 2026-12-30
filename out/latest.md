@@ -1,35 +1,35 @@
-# Scan output 2026-12-30 12:27 UTC (normal)
+# Scan output 2026-12-30 15:53 UTC (normal)
 
-**INCOMPLETE RUN: 68 of 89 sources were not read (over the 65 minute budget). The next run catches their jobs.**
+**INCOMPLETE RUN: 39 of 89 sources were not read (over the 65 minute budget). The next run catches their jobs.**
 
-New jobs after the cheap rules: 20. Dropped by the rules (listed in dropped.txt): 7. Sources read: 21. Problems: 0.
+New jobs after the cheap rules: 16. Dropped by the rules (listed in dropped.txt): 11. Sources read: 50. Problems: 1.
 
-Product radar: 113 product-family jobs read (out/product_radar.md).
+Product radar: 193 product-family jobs read (out/product_radar.md).
+
+## Sources with problems (say so in the report)
+
+- Sarmad: SUSPICIOUS (fewer jobs than usual)  workable feed 0 jobs
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | IBM Maximo Consultant | Trivers / Egypt | 2026-12-28 | - not a target role |  | https://eg.linkedin.com/jobs/view/ibm-maximo-consultant-at-trivers-4506682909 |
-| LinkedIn | Data Scientist | Al Ahly Momkn / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/data-scientist-at-al-ahly-momkn-4506503959 |
-| LinkedIn | Oracle Consulting - Cloud / Fusion Financial (PPM or EPM) Consultant (Contractor for Pharos team) | Oracle / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-fusion-financial-ppm-or-epm-consultant-contractor-for-pharos-team-at-oracle-4461878197 |
-| LinkedIn | E-commerce & CRM Specialist | HR Egypt Network - HREN / Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/e-commerce-crm-specialist-at-hr-egypt-network-hren-4507350839 |
-| LinkedIn | Software Engineer II - QuantumBlack | QuantumBlack, AI by McKinsey / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/software-engineer-ii-quantumblack-at-quantumblack-ai-by-mckinsey-4500042033 |
-| LinkedIn | Associate Commercial | talabat / Qesm El Maadi, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/associate-commercial-at-talabat-4506504817 |
-| LinkedIn | Co-Founder / CTO | EMA.AI / Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/co-founder-cto-at-ema-ai-4507364368 |
-| LinkedIn | Software Engineer I - QuantumBlack | QuantumBlack, AI by McKinsey / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/software-engineer-i-quantumblack-at-quantumblack-ai-by-mckinsey-4500041138 |
-| LinkedIn | Oracle E-Business Suite Technical / Techno-Functional Consultant | Müller's Solutions / Cairo, Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/oracle-e-business-suite-technical-techno-functional-consultant-at-m%C3%BCller-s-solutions-4507345835 |
-| LinkedIn | Oracle E-Business Suite SCM Consultant | Müller's Solutions / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/oracle-e-business-suite-scm-consultant-at-m%C3%BCller-s-solutions-4507356442 |
-| LinkedIn | Pre-Sales Consultant / Software Solutions / Egypt | Rawaj-HCM / Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/pre-sales-consultant-software-solutions-egypt-at-rawaj-hcm-4506515614 |
-| LinkedIn | E-commerce Operations Specialist.. | SuLinda / Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/e-commerce-operations-specialist-at-sulinda-4507368292 |
-| LinkedIn | Trade Investment Optimization Expert | Coca-Cola HBC / Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/trade-investment-optimization-expert-at-coca-cola-hbc-4507362373 |
-| LinkedIn | Research Specialist | Zilla Capital / Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/research-specialist-at-zilla-capital-4507361044 |
-| LinkedIn | Automotive Content Specialist | dubizzle Egypt / New Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/automotive-content-specialist-at-dubizzle-egypt-4483560692 |
-| LinkedIn | UN Women International Consultant: Programme Analyst, WPSHA - Cairo, Egypt | UN Women / Cairo, Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/un-women-international-consultant-programme-analyst-wpsha-cairo-egypt-at-un-women-4507354710 |
-| LinkedIn | Associate Engineer - Factory Innovation, MEA | Mars / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/associate-engineer-factory-innovation-mea-at-mars-4499014772 |
-| LinkedIn | AI Product Builder (Startup mentor) | Expats with Roots / Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/ai-product-builder-startup-mentor-at-expats-with-roots-4507307140 |
-| LinkedIn | Product Specialist (Haram & Giza Centers) | iNova Pharmaceuticals / Cairo, Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/product-specialist-haram-giza-centers-at-inova-pharmaceuticals-4490424987 |
-| LinkedIn | SW QA Engineer - Simcenter X (AltairOne Apps) | Siemens / Qesm 2nd New Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/sw-qa-engineer-%E2%80%93-simcenter-x-altairone-apps-at-siemens-4483224608 |
+| Amazon | Sort Center SV, ATS | Cairo, EGY | 2026-12-30 | - not a target role | Fulfillment / Warehouse Associate | https://www.amazon.jobs/en/jobs/10624126/sort-center-sv-ats |
+| LinkedIn | Product Manager | Al Ahly Momkn / Cairo, Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/product-manager-at-al-ahly-momkn-4506520660 |
+| LinkedIn | Capacity Planning PM,1P UltraFast, Quick Commerce, Amazon Now | Amazon / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/capacity-planning-pm-1p-ultrafast-quick-commerce-amazon-now-at-amazon-4507365618 |
+| LinkedIn | Software Project Management Section Head | GB Corp / 6th of October, Al Jizah, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/software-project-management-section-head-at-gb-corp-4507364678 |
+| LinkedIn | Marketing Manager - NAB | The HEINEKEN Company / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/marketing-manager-nab-at-the-heineken-company-4482963121 |
+| LinkedIn | Oracle Financials Application Consultant | TalentMeetup / Giza, Al Jizah, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/oracle-financials-application-consultant-at-talentmeetup-4507382592 |
+| LinkedIn | Data Analyst I | Breadfast / Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/data-analyst-i-at-breadfast-4507367766 |
+| LinkedIn | Data & Analytics Quality Engineer | etisalat cx solutions / Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/data-analytics-quality-engineer-at-etisalat-cx-solutions-4507385277 |
+| LinkedIn | PMO Manager (ELV - Network) | Integrated Technics / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/pmo-manager-elv-network-at-integrated-technics-4505369811 |
+| LinkedIn | Swift Manager (Ops. Department) | Abu Dhabi Islamic Bank - Egypt / Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/swift-manager-ops-department-at-abu-dhabi-islamic-bank-egypt-4505373799 |
+| LinkedIn | Outbound Operations Specialist | Comfy / Giza, Al Jizah, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/outbound-operations-specialist-at-comfy-4507376497 |
+| LinkedIn | Student Marketeer - Ain Shams Univeristy | Red Bull / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/student-marketeer-ain-shams-univeristy-at-red-bull-4057708140 |
+| LinkedIn | Product Specialist - Neuroscience line | Globe International / Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/product-specialist-%E2%80%93-neuroscience-line-at-globe-international-4507374572 |
+| LinkedIn | Customer Success Specialist (On-site) | Fornikil Technology / New Cairo, Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/customer-success-specialist-on-site-at-fornikil-technology-4507370749 |
+| LinkedIn | Fashion Designer & Product Developer | EGY GOMLA / Giza, Al Jizah, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/fashion-designer-product-developer-at-egy-gomla-3637808639 |
+| Vodafone | FS Collection Ops Associate Manager | Cairo, Egypt | 2026-12-30 | - not a target role | onsite | https://jobs.vodafone.com/careers/job/563018698708868 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
@@ -43,18 +43,18 @@ No jobs needed reading this run.
 | Source | Status | Jobs read | Requirements read | Note |
 |---|---|---|---|---|
 | LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: product manager week | OK (has jobs now) | 65 | - | guest list, 64 jobs; guest list, 10 jobs; title: Product Manager Jobs in Alexandria / LinkedIn; titl |
-| LinkedIn: product owner week | OK (has jobs now) | 81 | - | guest list, 77 jobs; guest list, 10 jobs; guest list, no results; title: Product Owner Jobs in Egypt |
-| LinkedIn: associate product manager week | OK (has jobs now) | 32 | - | guest list, 32 jobs; guest list, 10 jobs; title: Associate Product Manager Jobs in Giza (30 Open Ro; |
-| LinkedIn: junior product manager week | OK (has jobs now) | 20 | - | guest list, 20 jobs; guest list, 10 jobs; guest list, no results |
-| LinkedIn: technical product owner week | OK (has jobs now) | 109 | - | guest list, 108 jobs; guest list, 10 jobs; guest list, 1 jobs |
-| LinkedIn: junior product owner week | OK (has jobs now) | 23 | - | title: Junior Product Owner Jobs in Egypt (23 Open Roles); guest list, 10 jobs; guest list, no resul |
+| LinkedIn: product manager week | OK (has jobs now) | 64 | - | guest list, 64 jobs; guest list, 10 jobs; title: Product Manager Jobs in Alexandria / LinkedIn |
+| LinkedIn: product owner week | OK (has jobs now) | 59 | - | guest list, 20 jobs; guest list, 10 jobs; guest list, no results; title: Product Owner Jobs in Egypt |
+| LinkedIn: associate product manager week | OK (has jobs now) | 30 | - | title: Associate Product Manager Jobs in Egypt (30 Open R; title: Associate Product Manager Jobs in  |
+| LinkedIn: junior product manager week | OK (has jobs now) | 27 | - | guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs; title: Junior Product Manager J |
+| LinkedIn: technical product owner week | OK (has jobs now) | 58 | - | guest list, 58 jobs, stopped at 59 by HTTP 429; guest list, 10 jobs; guest list, no results |
+| LinkedIn: junior product owner week | OK (has jobs now) | 23 | - | guest list, 23 jobs; guest list, 10 jobs; guest list, no results |
 | LinkedIn: product analyst week | OK (has jobs now) | 101 | - | guest list, 100 jobs; guest list, 10 jobs; guest list, 1 jobs |
 | LinkedIn: product operations week | OK (has jobs now) | 100 | - | guest list, 100 jobs; guest list, 10 jobs; guest list, no results |
-| LinkedIn: ai product week | OK (has jobs now) | 45 | - | guest list, 45 jobs; guest list, 10 jobs; guest list, 1 jobs |
-| LinkedIn: product intern week | OK (has jobs now) | 3 | - | guest list, 3 jobs; guest list, 2 jobs; guest list, no results |
-| LinkedIn: product trainee week | OK (has jobs now) | 48 | - | guest list, 48 jobs; guest list, 10 jobs; title: Product Trainee Jobs in Giza (42 Open Roles) / Lin; |
-| LinkedIn: digital product week | OK (has jobs now) | 59 | - | title: Digital Product Jobs in Egypt (121 Open Roles) / L; guest list, 10 jobs; guest list, no resul |
+| LinkedIn: ai product week | OK (has jobs now) | 43 | - | guest list, 43 jobs; guest list, 10 jobs; title: Ai Product Jobs in Giza (39 Open Roles) / LinkedIn; |
+| LinkedIn: product intern week | OK (has jobs now) | 3 | - | guest list, 3 jobs; guest list, 2 jobs; title: Product Intern Jobs in Giza (2 Open Roles) / Linke; g |
+| LinkedIn: product trainee week | OK (has jobs now) | 48 | - | guest list, 48 jobs; guest list, 10 jobs; guest list, 2 jobs; title: Product Trainee Jobs in Egypt ( |
+| LinkedIn: digital product week | OK (has jobs now) | 105 | - | guest list, 105 jobs; guest list, 10 jobs; guest list, no results |
 | LinkedIn: product entry week | OK (has jobs now) | 20 | - | guest list, 20 jobs; guest list, 10 jobs; guest list, no results |
 | Himalayas: product manager | OK (has jobs now) | 9 | - | himalayas: 20 listed of 123, kept 9 |
 | Himalayas: product owner | OK (has jobs now) | 15 | - | himalayas: 16 listed of 16, kept 15 |
@@ -63,35 +63,35 @@ No jobs needed reading this run.
 | Remotive: product search | OK | 0 | - | remotive: 10 listed, kept 0 |
 | RemoteOK: product | OK (has jobs now) | 4 | - | remoteok: 61 listed, kept 4; remoteok: 8 listed, kept 3 |
 | Working Nomads: product search | OK (has jobs now) | 6 | - | workingnomads search: 100 listed, kept 6 |
-| Amazon | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Orascom | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Oracle (eeho) | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Vodafone | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Microsoft | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| valU | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Canonical | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Careem | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Dell Technologies | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Orascom (careers-page) | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Sarmad | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Octopus by RTG | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Infomineo | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Misr Technology Services | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Himalayas: product entry | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Himalayas: analyst entry | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Himalayas: ai entry | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Himalayas: operations entry | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| We Work Remotely: product | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Remotive: product and business | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Jobicy: anywhere and EMEA | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| RemoteOK | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Working Nomads | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Thndr | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Foodics | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Tamara | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Jumia | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Property Finder | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Dubizzle | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
+| Amazon | OK | 74 | - | 74 Egypt jobs reported |
+| Orascom | OK | 6 | - | 6 jobs total |
+| Oracle (eeho) | OK | 21 | - | 21 jobs total |
+| Vodafone | OK | 23 | - | count 23 |
+| Microsoft | OK | 4 | - | count 4 |
+| valU | OK | 9 | - | 9 total |
+| Canonical | OK | 319 | - | 319 jobs on the board |
+| Careem | OK | 0 | - | 7 jobs on the board |
+| Dell Technologies | OK | 0 | - | 644 Dell jobs worldwide, 0 in Egypt |
+| Orascom (careers-page) | OK | 10 | - | manatal feed 10 of 10 jobs |
+| Sarmad | SUSPICIOUS (fewer jobs than usual) | 0 | - | workable feed 0 jobs |
+| Octopus by RTG | OK | 50 | - | workable feed 69 jobs |
+| Infomineo | OK | 11 | - | workable feed 11 jobs |
+| Misr Technology Services | OK | 5 | - | applytojob list 5 jobs |
+| Himalayas: product entry | OK (has jobs now) | 11 | - | himalayas: 20 listed of 20, kept 11 |
+| Himalayas: analyst entry | OK (has jobs now) | 13 | - | himalayas: 20 listed of 28, kept 13 |
+| Himalayas: ai entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 118, kept 10 |
+| Himalayas: operations entry | OK (has jobs now) | 10 | - | himalayas: 20 listed of 37, kept 10 |
+| We Work Remotely: product | OK (has jobs now) | 47 | - | wwr: 133 listed, kept 50 |
+| Remotive: product and business | OK | 0 | - | remotive: 10 listed, kept 0 |
+| Jobicy: anywhere and EMEA | OK (has jobs now) | 1 | - | jobicy: 5 listed, kept 0; jobicy: 100 listed, kept 1 |
+| RemoteOK | OK (has jobs now) | 1 | - | remoteok: 100 listed, kept 1 |
+| Working Nomads | OK | 0 | - | workingnomads: 35 listed, kept 0 |
+| Thndr | OK (has jobs now) | 10 | - | ashby feed 16 jobs |
+| Foodics | OK (has jobs now) | 9 | - | workable feed 29 jobs |
+| Tamara | OK (has jobs now) | 8 | - | 43 jobs on the board |
+| Jumia | OK (has jobs now) | 6 | - | 25 jobs on the board |
+| Property Finder | OK (has jobs now) | 21 | - | teamtailor feed 40 jobs |
+| Dubizzle | OK | 0 | - | workable feed 45 jobs |
 | Nawy | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
 | Tabby | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
 | Brimore | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |

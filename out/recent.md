@@ -2,16 +2,6 @@
 
 | Run | Source | Title | Location | Posted | Requirements | Link |
 |---|---|---|---|---|---|---|
-| 12-29 04:25 | Nestle | Occupational Health Advisor | York, YN, GB, YO31 8TA | 2026-12-29 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/York-Occupational-Health-Advisor-YN-YO31-8TA/1461761133/ |
-| 12-29 04:25 | Nestle | Vet Ambassador | Zagreb, HR | 2026-12-29 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Zagreb-Vet-Ambassador/1461627633/ |
-| 12-29 04:25 | Nestle | Intern CDT | Kyiv, M_K, UA, 03150 | 2026-12-29 | X Yrs: entry level / Lang: English | https://jobdetails.nestle.com/job/Kyiv-Intern-CDT-M_K-03150/1450692733/ |
-| 12-29 04:25 | Nestle | Visiteur Médical Nutrition Martinique/Guyane | Le Lamentin, FR | 2026-12-29 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Le-Lamentin-Visiteur-M%C3%A9dical-Nutrition-MartiniqueGuyane/1461918433/ |
-| 12-29 04:25 | Nestle | Especialista de Transportes | Araçariguama, SP, BR, 18147-000 | 2026-12-29 | - Yrs: not stated | https://jobdetails.nestle.com/job/Ara%C3%A7ariguama-Especialista-de-Transportes-SP-18147-000/1449954433/ |
-| 12-29 04:25 | Nestle | Manufacturing Excellence Manager | Gympie, QLD, AU, 4570 | 2026-12-29 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Gympie-Manufacturing-Excellence-Manager-QLD-4570/1461590733/ |
-| 12-29 04:25 | Nestle | Chef-fe d'équipe (Troisiéme Clé) - Anjou | Montreal, CA | 2026-12-29 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Montreal-Chef-fe-d&apos;%C3%A9quipe-%28Troisi%C3%A9me-Cl%C3%A9%29-Anjou-QC/1461941733/ |
-| 12-29 04:25 | Nestle | Customer Business Manager | Parnell, NZ, 1010 | 2026-12-29 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Parnell-Customer-Business-Manager-1010/1461583833/ |
-| 12-29 04:25 | Nestle | Security Patrol (Part-Time) | Gray Summit, MO, US, 63039 | 2026-12-29 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Gray-Summit-Security-Patrol-%28Part-Time%29-MO-63039/1461942833/ |
-| 12-29 04:25 | Nestle | Medical Delegate | Bangkok, TH | 2026-12-29 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Bangkok-Medical-Delegate/1461620733/ |
 | 12-29 12:13 | Amazon | Seller Support Associate - English & Arabic, Seller Partner Support | EGY | 2026-12-29 | - Yrs: not stated / Lang: English / Degree: bachelor's | https://www.amazon.jobs/en/jobs/10638396/seller-support-associate-english-arabic-seller-partner-support |
 | 12-29 12:13 | IBM | Data & AnalyticsSAP HANA Master Data GovernanceProfessionalGiza, EG | Egypt |  | - Yrs: not stated / Degree: master | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150036&source=WEB_Search_NA |
 | 12-29 12:13 | Jobicy | Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) | Remote (EMEA, USA) | 2026-12-29 | X Yrs: 5 yrs / Degree: master | https://jobicy.com/jobs/173048-threat-intelligence-analyst-crypto-transnational-crime-organizations-2 |
@@ -132,3 +122,19 @@
 | 12-30 12:27 | LinkedIn | AI Product Builder (Startup mentor) | Expats with Roots / Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/ai-product-builder-startup-mentor-at-expats-with-roots-4507307140 |
 | 12-30 12:27 | LinkedIn | Product Specialist (Haram & Giza Centers) | iNova Pharmaceuticals / Cairo, Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/product-specialist-haram-giza-centers-at-inova-pharmaceuticals-4490424987 |
 | 12-30 12:27 | LinkedIn | SW QA Engineer - Simcenter X (AltairOne Apps) | Siemens / Qesm 2nd New Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/sw-qa-engineer-%E2%80%93-simcenter-x-altairone-apps-at-siemens-4483224608 |
+| 12-30 15:53 | Amazon | Sort Center SV, ATS | Cairo, EGY | 2026-12-30 | - Fulfillment / Warehouse Associate | https://www.amazon.jobs/en/jobs/10624126/sort-center-sv-ats |
+| 12-30 15:53 | LinkedIn | Product Manager | Al Ahly Momkn / Cairo, Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/product-manager-at-al-ahly-momkn-4506520660 |
+| 12-30 15:53 | LinkedIn | Capacity Planning PM,1P UltraFast, Quick Commerce, Amazon Now | Amazon / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/capacity-planning-pm-1p-ultrafast-quick-commerce-amazon-now-at-amazon-4507365618 |
+| 12-30 15:53 | LinkedIn | Software Project Management Section Head | GB Corp / 6th of October, Al Jizah, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/software-project-management-section-head-at-gb-corp-4507364678 |
+| 12-30 15:53 | LinkedIn | Marketing Manager - NAB | The HEINEKEN Company / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/marketing-manager-nab-at-the-heineken-company-4482963121 |
+| 12-30 15:53 | LinkedIn | Oracle Financials Application Consultant | TalentMeetup / Giza, Al Jizah, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/oracle-financials-application-consultant-at-talentmeetup-4507382592 |
+| 12-30 15:53 | LinkedIn | Data Analyst I | Breadfast / Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/data-analyst-i-at-breadfast-4507367766 |
+| 12-30 15:53 | LinkedIn | Data & Analytics Quality Engineer | etisalat cx solutions / Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/data-analytics-quality-engineer-at-etisalat-cx-solutions-4507385277 |
+| 12-30 15:53 | LinkedIn | PMO Manager (ELV - Network) | Integrated Technics / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/pmo-manager-elv-network-at-integrated-technics-4505369811 |
+| 12-30 15:53 | LinkedIn | Swift Manager (Ops. Department) | Abu Dhabi Islamic Bank - Egypt / Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/swift-manager-ops-department-at-abu-dhabi-islamic-bank-egypt-4505373799 |
+| 12-30 15:53 | LinkedIn | Outbound Operations Specialist | Comfy / Giza, Al Jizah, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/outbound-operations-specialist-at-comfy-4507376497 |
+| 12-30 15:53 | LinkedIn | Student Marketeer - Ain Shams Univeristy | Red Bull / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/student-marketeer-ain-shams-univeristy-at-red-bull-4057708140 |
+| 12-30 15:53 | LinkedIn | Product Specialist - Neuroscience line | Globe International / Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/product-specialist-%E2%80%93-neuroscience-line-at-globe-international-4507374572 |
+| 12-30 15:53 | LinkedIn | Customer Success Specialist (On-site) | Fornikil Technology / New Cairo, Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/customer-success-specialist-on-site-at-fornikil-technology-4507370749 |
+| 12-30 15:53 | LinkedIn | Fashion Designer & Product Developer | EGY GOMLA / Giza, Al Jizah, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/fashion-designer-product-developer-at-egy-gomla-3637808639 |
+| 12-30 15:53 | Vodafone | FS Collection Ops Associate Manager | Cairo, Egypt | 2026-12-30 | - onsite | https://jobs.vodafone.com/careers/job/563018698708868 |
