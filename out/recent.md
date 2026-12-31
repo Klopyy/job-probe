@@ -2,11 +2,6 @@
 
 | Run | Source | Title | Location | Posted | Requirements | Link |
 |---|---|---|---|---|---|---|
-| 12-30 04:53 | Himalayas | Client Implementation & Operations Analyst | Remote (Egypt eligible) | 2026-12-30 | B Hire Hangar / Entry-level | https://himalayas.app/companies/hire-hangar/jobs/client-implementation-operations-analyst |
-| 12-30 04:53 | LinkedIn | Sales Support Specialist | ABB / Cairo, Cairo, Egypt | 2026-12-28 | -  | https://eg.linkedin.com/jobs/view/sales-support-specialist-at-abb-4506818882 |
-| 12-30 04:53 | LinkedIn | Supply Chain Analyst III | TSC / Al Ḩamul, Kafr ash Shaykh, Egypt | 2026-12-29 | B  | https://eg.linkedin.com/jobs/view/supply-chain-analyst-iii-at-tsc-4507316236 |
-| 12-30 04:53 | LinkedIn | SAS Financial Crimes Monitoring Solutions Consultant | DataScience Middle East / Cairo, Egypt | 2026-12-29 | B  | https://eg.linkedin.com/jobs/view/sas-financial-crimes-monitoring-solutions-consultant-at-datascience-middle-east-4507311615 |
-| 12-30 04:53 | LinkedIn | Athar Program | Nestlé / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/athar-program-at-nestl%C3%A9-4507332062 |
 | 12-30 12:27 | LinkedIn | IBM Maximo Consultant | Trivers / Egypt | 2026-12-28 | -  | https://eg.linkedin.com/jobs/view/ibm-maximo-consultant-at-trivers-4506682909 |
 | 12-30 12:27 | LinkedIn | Data Scientist | Al Ahly Momkn / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/data-scientist-at-al-ahly-momkn-4506503959 |
 | 12-30 12:27 | LinkedIn | Oracle Consulting - Cloud / Fusion Financial (PPM or EPM) Consultant (Contractor for Pharos team) | Oracle / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-fusion-financial-ppm-or-epm-consultant-contractor-for-pharos-team-at-oracle-4461878197 |
@@ -75,3 +70,24 @@
 | 12-31 13:08 | LinkedIn | Instock Manager, MENA Instock Mgt | Amazon / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/instock-manager-mena-instock-mgt-at-amazon-4492074925 |
 | 12-31 13:08 | LinkedIn | Artificial Intelligence Engineer | TP / Qesm El Maadi, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/artificial-intelligence-engineer-at-tp-4507581640 |
 | 12-31 13:08 | LinkedIn | Machine Learning Engineer | TP / Qesm El Maadi, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/machine-learning-engineer-at-tp-4507576831 |
+| 12-31 16:17 | LinkedIn | Data Engineer-Data Platforms-Databricks Internships | IBM / Giza, Cairo, Egypt | 2026-12-29 | B  | https://eg.linkedin.com/jobs/view/data-engineer-data-platforms-databricks-internships-at-ibm-4505095871 |
+| 12-31 16:17 | LinkedIn | Arabic Language Expert | SME Careers / Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/arabic-language-expert-at-sme-careers-4475547379 |
+| 12-31 16:17 | LinkedIn | Frontend Developer | Axis / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/frontend-developer-at-axis-4506582293 |
+| 12-31 16:17 | LinkedIn | Category Manager ( Toys, Mom&Baby ) | Breadfast / Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/category-manager-toys-mom-baby-at-breadfast-4507593881 |
+| 12-31 16:17 | LinkedIn | Category Manager ( Home ) | Breadfast / Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/category-manager-home-at-breadfast-4507598626 |
+| 12-31 16:17 | LinkedIn | Vendor Manager - 1 year project, Other Hardlines (OHL) | Amazon / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/vendor-manager-1-year-project-other-hardlines-ohl-at-amazon-4492765073 |
+| 12-31 16:17 | LinkedIn | Oracle Consulting - Cloud / Fusion Financial (PPM or EPM) Consultant (Contractor for Pharos team) | Oracle / Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-fusion-financial-ppm-or-epm-consultant-contractor-for-pharos-team-at-oracle-4461864205 |
+| 12-31 16:17 | LinkedIn | Brand Specialist (E-commerce & Strategic Account Management), AVS (Amazon Vendor Services) | Amazon / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/brand-specialist-e-commerce-strategic-account-management-avs-amazon-vendor-services-at-amazon-4488029367 |
+| 12-31 16:17 | LinkedIn | Brand Specialist, AVS (Amazon Vendor Services) | Amazon / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/brand-specialist-avs-amazon-vendor-services-at-amazon-4490394734 |
+| 12-31 16:17 | LinkedIn | ETIC, Solution Architecture - Manager | PwC Egypt Technology and Innovation Centre (ETIC)  | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/etic-solution-architecture-manager-at-pwc-egypt-technology-and-innovation-centre-etic-4490479137 |
+| 12-31 16:17 | LinkedIn | Investigation Specialist I | Amazon / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/investigation-specialist-i-at-amazon-4490343064 |
+| 12-31 16:17 | LinkedIn | Instock Manager, MENA Consumer Electronics | Amazon / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/instock-manager-mena-consumer-electronics-at-amazon-4490132324 |
+| 12-31 16:17 | LinkedIn | Sales Product Specialist (Richard Wolf Endoscopy products) | GESCA / Cairo, Egypt | 2026-12-31 | B  | https://eg.linkedin.com/jobs/view/sales-product-specialist-richard-wolf-endoscopy-products-at-gesca-4507806246 |
+| 12-31 16:17 | LinkedIn | Customer Success Specialist | Brightaira / Cairo, Cairo, Egypt | 2026-12-31 | B  | https://eg.linkedin.com/jobs/view/customer-success-specialist-at-brightaira-4507588026 |
+| 12-31 16:17 | LinkedIn | Product Specialist (Minya Governorate) | iNova Pharmaceuticals / Cairo, Cairo, Egypt | 2026-12-31 | B  | https://eg.linkedin.com/jobs/view/product-specialist-minya-governorate-at-inova-pharmaceuticals-4490434712 |
+| 12-31 16:17 | LinkedIn | Consultant, Assoc | Halliburton / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/consultant-assoc-at-halliburton-4506728285 |
+| 12-31 16:17 | LinkedIn | Quality Engineer III | geidea / New Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/quality-engineer-iii-at-geidea-4507593139 |
+| 12-31 16:17 | LinkedIn | Marketing Analyst | Visa / Cairo, Egypt | 2026-12-31 | B  | https://eg.linkedin.com/jobs/view/marketing-analyst-at-visa-4500436527 |
+| 12-31 16:17 | LinkedIn | Marketing Manager | eGate Technology Group / New Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/marketing-manager-at-egate-technology-group-4507580560 |
+| 12-31 16:17 | LinkedIn | Front-End Developer (React / Next.js) - AI-Assisted Development | SamTech ME Group / New Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/front-end-developer-react-next-js-%E2%80%93-ai-assisted-development-at-samtech-me-group-4507590152 |
+| 12-31 16:17 | LinkedIn | Marketing Specialist | Fruitful Solutions / Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/marketing-specialist-at-fruitful-solutions-4507062765 |
