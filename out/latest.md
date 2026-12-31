@@ -1,26 +1,24 @@
-# Scan output 2026-12-31 01:09 UTC (normal)
+# Scan output 2026-12-31 05:17 UTC (normal)
 
-**INCOMPLETE RUN: 79 of 89 sources were not read (run cancelled (SIGINT)). The next run catches their jobs.**
+**INCOMPLETE RUN: 77 of 89 sources were not read (run cancelled (SIGINT)). The next run catches their jobs.**
 
-New jobs after the cheap rules: 11. Dropped by the rules (listed in dropped.txt): 1. Sources read: 10. Problems: 0.
+New jobs after the cheap rules: 5. Dropped by the rules (listed in dropped.txt): 2. Sources read: 12. Problems: 1.
 
-Product radar: 11 product-family jobs read (out/product_radar.md).
+Product radar: 14 product-family jobs read (out/product_radar.md).
+
+## Sources with problems (say so in the report)
+
+- LinkedIn: ai entry week: UNREADABLE  title: Log In or Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | AI/ML Engineer (SaaS) | Nexus Analytica / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/ai-ml-engineer-saas-at-nexus-analytica-4506542616 |
-| LinkedIn | SaaS Product Manager | Nexus Analytica / Cairo, Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/saas-product-manager-at-nexus-analytica-4506555616 |
-| LinkedIn | Business Unit Manager - Derma | HAYAH Laboratories / Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/business-unit-manager-derma-at-hayah-laboratories-4507530113 |
-| LinkedIn | Oracle Fusion Techno-Functional Consultant | MACRO GROUP Pharmaceuticals / Cairo, Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/oracle-fusion-techno-functional-consultant-at-macro-group-pharmaceuticals-4506564847 |
-| LinkedIn | Oracle Banking Technical Consultant - Egypt (Contractor) | Oracle / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/oracle-banking-technical-consultant-egypt-contractor-at-oracle-4481849488 |
-| LinkedIn | Development Engineer | Speedaf Egypt / Giza, Al Jizah, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/development-engineer-at-speedaf-egypt-4505389111 |
-| LinkedIn | Junior Quantitative Python Engineer | Stochastic / Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/junior-quantitative-python-engineer-at-stochastic-4507507018 |
-| LinkedIn | Fashion Trend Analysis | EDS / Cairo, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/fashion-trend-analysis-at-eds-4506536580 |
-| LinkedIn | Sales - Net Revenue Management Boost Graduate Program | Henkel / Cairo, Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/sales-net-revenue-management-boost-graduate-program-at-henkel-4507510051 |
-| LinkedIn | Pricing Analyst | Planet Tours & Travel / Cairo, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/pricing-analyst-at-planet-tours-travel-4507521130 |
-| LinkedIn | Programme Manager (PRO) | Save the Children International / Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/programme-manager-pro-at-save-the-children-international-4507399433 |
+| LinkedIn | Sap Solution Manager/Jira Consultant | DXC Technology / Cairo, Egypt | 2026-12-29 | - not a target role |  | https://eg.linkedin.com/jobs/view/sap-solution-manager-jira-consultant-at-dxc-technology-4507035109 |
+| LinkedIn | Program “SHINE” - Development Program for People with Disabilities | Procter & Gamble / 6th of October, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/program-%E2%80%9Cshine%E2%80%9D-%E2%80%93-development-program-for-people-with-disabilities-at-procter-gamble-4456316728 |
+| LinkedIn | Sales Engineer | NILEMED / Heliopolis, Cairo, Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/sales-engineer-at-nilemed-4505388870 |
+| LinkedIn | Specialist Product Specification | DöhlerGroup / Giza, Al Jizah, Egypt | 2026-12-30 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/specialist-product-specification-at-d%C3%B6hlergroup-4497464250 |
+| LinkedIn | PROGRAM MANAGER - PATIENT SUPPORT PROGRAM (PSP) | KAP Resources / Giza, Al Jizah, Egypt | 2026-12-31 | - not a target role |  | https://eg.linkedin.com/jobs/view/program-manager-%E2%80%93-patient-support-program-psp-at-kap-resources-4507545616 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
@@ -33,18 +31,18 @@ No jobs needed reading this run.
 
 | Source | Status | Jobs read | Requirements read | Note |
 |---|---|---|---|---|
-| LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: product manager week | OK (has jobs now) | 40 | - | sign-up page for Giza, Egypt; guest list, 40 jobs, stopped at 40 by HTTP 429; guest list, 10 jobs; g |
-| LinkedIn: product owner week | OK (has jobs now) | 71 | - | title: Product Owner Jobs in Egypt (75 Open Roles) / Link; guest list, 61 jobs; guest list, 10 jobs; |
-| LinkedIn: associate product manager week | OK (has jobs now) | 29 | - | guest list, 29 jobs; title: Associate Product Manager Jobs in Cairo (28 Open R; guest list, 10 jobs; |
-| LinkedIn: junior product manager week | OK (has jobs now) | 20 | - | sign-up page for Cairo, Egypt and Alexandria, Egypt; guest list, 20 jobs; guest list, 10 jobs |
-| LinkedIn: technical product owner week | OK (has jobs now) | 108 | - | sign-up page for Giza, Egypt; guest list, 108 jobs; guest list, 10 jobs; guest list, no results |
-| LinkedIn: junior product owner week | OK (has jobs now) | 24 | - | sign-up page for Cairo, Egypt and Egypt; title: Junior Product Owner Jobs in Egypt (24 Open Roles);  |
-| LinkedIn: product analyst week | OK (has jobs now) | 101 | - | guest list, 100 jobs; guest list, 10 jobs; guest list, 1 jobs |
-| LinkedIn: product operations week | OK (has jobs now) | 67 | - | title: Product Operations Jobs in Egypt (111 Open Roles) ; title: Product Operations Jobs in Cairo ( |
-| LinkedIn: ai product week | OK (has jobs now) | 43 | - | sign-up page for Egypt; guest list, 43 jobs; guest list, 10 jobs; title: Ai Product Jobs in Giza (39 |
-| LinkedIn: product intern week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
-| LinkedIn: product trainee week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: ai entry week | UNREADABLE | 0 | - | title: Log In or Sign Up / LinkedIn (LinkedIn asked for a login, page not readable) |
+| LinkedIn: product manager week | OK (has jobs now) | 60 | - | sign-up page for Alexandria, Egypt; guest list, 60 jobs; guest list, 10 jobs |
+| LinkedIn: product owner week | OK (has jobs now) | 10 | - | sign-up page for Egypt and Cairo, Egypt and Alexandria, Egypt; guest list, 10 jobs |
+| LinkedIn: associate product manager week | OK (has jobs now) | 29 | - | sign-up page for Egypt and Alexandria, Egypt; title: Associate Product Manager Jobs in Cairo (29 Ope |
+| LinkedIn: junior product manager week | OK (has jobs now) | 10 | - | sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results |
+| LinkedIn: technical product owner week | OK (has jobs now) | 107 | - | title: Technical Product Owner Jobs in Egypt (173 Open Ro; guest list, 98 jobs, stopped at 99 by HTT |
+| LinkedIn: junior product owner week | OK (has jobs now) | 24 | - | guest list, 10 jobs; title: Junior Product Owner Jobs in Giza (24 Open Roles) ; guest list, no resul |
+| LinkedIn: product analyst week | OK (has jobs now) | 60 | - | sign-up page for Alexandria, Egypt; title: Product Analyst Jobs in Egypt (112 Open Roles) / L; guest |
+| LinkedIn: product operations week | OK (has jobs now) | 100 | - | sign-up page for Giza, Egypt; guest list, 100 jobs; guest list, 10 jobs; guest list, no results |
+| LinkedIn: ai product week | OK (has jobs now) | 39 | - | sign-up page for Egypt; guest list, 39 jobs; guest list, 10 jobs; guest list, no results |
+| LinkedIn: product intern week | OK (has jobs now) | 2 | - | sign-up page for Cairo, Egypt and Egypt; title: Product Intern Jobs in Egypt (2 Open Roles) / Link;  |
+| LinkedIn: product trainee week | OK (has jobs now) | 54 | - | title: Product Trainee Jobs in Egypt (54 Open Roles) / Li; guest list, 47 jobs; guest list, 10 jobs; |
 | LinkedIn: digital product week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
 | LinkedIn: product entry week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
 | Himalayas: product manager | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
