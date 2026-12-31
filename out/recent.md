@@ -2,28 +2,6 @@
 
 | Run | Source | Title | Location | Posted | Requirements | Link |
 |---|---|---|---|---|---|---|
-| 12-29 22:56 | Amazon | UTR ICQA Manager EG, Amazon Now - ICQA | Cairo, EGY | 2026-12-29 | - Project/Program/Product Management--Non-Tech | https://www.amazon.jobs/en/jobs/10638499/utr-icqa-manager-eg-amazon-now-icqa |
-| 12-29 22:56 | IBM | Data & AnalyticsData Engineer-Data Platforms-Databricks InternshipsInternshipGiza, EG | Egypt |  | B  | https://careers.ibm.com/en_US/careers/JobDetail?jobId=151428&source=WEB_Search_NA |
-| 12-29 22:56 | IBM | SalesAccount Manager (Red Hat) - EgyptProfessionalMultiple Cities | Egypt |  | -  | https://careers.ibm.com/en_US/careers/JobDetail?jobId=150697&source=WEB_Search_NA |
-| 12-29 22:56 | IBM | Data & AnalyticsData Engineer-Data Platforms-Databricks InternshipsInternshipGiza, EG | Egypt |  | B  | https://careers.ibm.com/en_US/careers/JobDetail?jobId=151427&source=WEB_Search_NA |
-| 12-29 22:56 | IBM | Data & AnalyticsData Engineer-Data Platforms-Databricks InternshipsInternshipGiza, EG | Egypt |  | B  | https://careers.ibm.com/en_US/careers/JobDetail?jobId=151425&source=WEB_Search_NA |
-| 12-29 22:56 | LinkedIn | IIoT Product Manager | Veragates HUB / Cairo, Cairo, Egypt | 2026-12-29 | B  | https://eg.linkedin.com/jobs/view/iiot-product-manager-at-veragates-hub-4507044881 |
-| 12-29 22:56 | LinkedIn | Product Manager | BENO - Luxury At Your Service / Cairo, Cairo, Egyp | 2026-12-29 | B  | https://eg.linkedin.com/jobs/view/product-manager-at-beno-luxury-at-your-service-4505097577 |
-| 12-29 22:56 | LinkedIn | SAP Program Manager | QStaffers / Sheikh Zayed City, Cairo, Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/sap-program-manager-at-qstaffers-4506223656 |
-| 12-29 22:56 | LinkedIn | Software Manager | BENO - Luxury At Your Service / Cairo, Cairo, Egyp | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/software-manager-at-beno-luxury-at-your-service-4505311049 |
-| 12-29 22:56 | LinkedIn | Sap Solution Manager/Jira Consultant | DXC Technology / Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/sap-solution-manager-jira-consultant-at-dxc-technology-4506225872 |
-| 12-29 22:56 | LinkedIn | Project Design Authority | Akkodis / Cairo, Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/project-design-authority-at-akkodis-4505840679 |
-| 12-29 22:56 | LinkedIn | Oracle EBS Financial Consultant | TalentMeetup / Giza, Al Jizah, Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/oracle-ebs-financial-consultant-at-talentmeetup-4507064237 |
-| 12-29 22:56 | LinkedIn | Salesforce Developer | WorkMotion / Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/salesforce-developer-at-workmotion-4505097269 |
-| 12-29 22:56 | LinkedIn | Planning & MI Analyst | Bupa UK / Cairo, Cairo, Egypt | 2026-12-29 | B  | https://eg.linkedin.com/jobs/view/planning-mi-analyst-at-bupa-uk-4507057823 |
-| 12-29 22:56 | LinkedIn | FP&A Analyst | QStaffers / Sheikh Zayed City, Cairo, Egypt | 2026-12-29 | B  | https://eg.linkedin.com/jobs/view/fp-a-analyst-at-qstaffers-4506228692 |
-| 12-29 22:56 | LinkedIn | Marketer | Kira / Cairo, Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/marketer-at-kira-4507075901 |
-| 12-29 22:56 | LinkedIn | Logistics Operations Excellence & Productivity Leader, MEAT | GE HealthCare / Cairo, Cairo, Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/logistics-operations-excellence-productivity-leader-meat-at-ge-healthcare-4507052711 |
-| 12-29 22:56 | LinkedIn | Enterprise Customer Success Manager- Remote | BeyondTrust / Egypt | 2026-12-29 | B  | https://eg.linkedin.com/jobs/view/enterprise-customer-success-manager-remote-at-beyondtrust-4507071492 |
-| 12-29 22:56 | LinkedIn | Software Sales Intern | FourStack Systems / Egypt | 2026-12-29 | B  | https://eg.linkedin.com/jobs/view/software-sales-intern-at-fourstack-systems-4507064387 |
-| 12-29 22:56 | LinkedIn | Fluent English Customer Care - US Market - Grads | COB Solution / Qesm El Maadi, Cairo, Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/fluent-english-customer-care-us-market-grads-at-cob-solution-4505324019 |
-| 12-29 22:56 | LinkedIn | Furniture Sales Engineer | belong / Qesm El Maadi, Cairo, Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/furniture-sales-engineer-at-belong-4507069646 |
-| 12-29 22:56 | LinkedIn | General Accountant | NUT Botanicals / Qesm El Sheikh Zaid, Al Jizah, Eg | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/general-accountant-at-nut-botanicals-4507090788 |
 | 12-30 04:53 | Himalayas | Client Implementation & Operations Analyst | Remote (Egypt eligible) | 2026-12-30 | B Hire Hangar / Entry-level | https://himalayas.app/companies/hire-hangar/jobs/client-implementation-operations-analyst |
 | 12-30 04:53 | LinkedIn | Sales Support Specialist | ABB / Cairo, Cairo, Egypt | 2026-12-28 | -  | https://eg.linkedin.com/jobs/view/sales-support-specialist-at-abb-4506818882 |
 | 12-30 04:53 | LinkedIn | Supply Chain Analyst III | TSC / Al Ḩamul, Kafr ash Shaykh, Egypt | 2026-12-29 | B  | https://eg.linkedin.com/jobs/view/supply-chain-analyst-iii-at-tsc-4507316236 |
@@ -81,3 +59,19 @@
 | 12-31 05:17 | LinkedIn | Sales Engineer | NILEMED / Heliopolis, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/sales-engineer-at-nilemed-4505388870 |
 | 12-31 05:17 | LinkedIn | Specialist Product Specification | DöhlerGroup / Giza, Al Jizah, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/specialist-product-specification-at-d%C3%B6hlergroup-4497464250 |
 | 12-31 05:17 | LinkedIn | PROGRAM MANAGER - PATIENT SUPPORT PROGRAM (PSP) | KAP Resources / Giza, Al Jizah, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/program-manager-%E2%80%93-patient-support-program-psp-at-kap-resources-4507545616 |
+| 12-31 13:08 | LinkedIn | Pasante en Inteligencia Artificial y Automatización - Caiman | Holcim Latinoamérica / Suez, As Suways, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/pasante-en-inteligencia-artificial-y-automatizaci%C3%B3n-caiman-at-holcim-latinoam%C3%A9rica-4506712072 |
+| 12-31 13:08 | LinkedIn | 01115300229 | Marketeers Research FZE / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/01115300229-at-marketeers-research-fze-4507581886 |
+| 12-31 13:08 | LinkedIn | Product Manager | Takka / Cairo, Egypt | 2026-12-31 | B  | https://eg.linkedin.com/jobs/view/product-manager-at-takka-4505734667 |
+| 12-31 13:08 | LinkedIn | Platform Manager | geidea / Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/platform-manager-at-geidea-4507576844 |
+| 12-31 13:08 | LinkedIn | Agile Delivery Manager | geidea / Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/agile-delivery-manager-at-geidea-4507579922 |
+| 12-31 13:08 | LinkedIn | Oracle Financial Applications Consultant | TalentMeetup / Giza, Al Jizah, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/oracle-financial-applications-consultant-at-talentmeetup-4507580502 |
+| 12-31 13:08 | LinkedIn | SAP Success Factors Specialist | Solution Leaders Fayez Engineering / Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/sap-success-factors-specialist-at-solution-leaders-fayez-engineering-4507559950 |
+| 12-31 13:08 | LinkedIn | Oracle Consulting - HCM Fusion Consultant - Contractor for Pharos team | Oracle / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-hcm-fusion-consultant-contractor-for-pharos-team-at-oracle-4482210702 |
+| 12-31 13:08 | LinkedIn | Oracle Fusion HCM Consultant | NTG Clarity / Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/oracle-fusion-hcm-consultant-at-ntg-clarity-4505724649 |
+| 12-31 13:08 | LinkedIn | Oracle Transportation Management OTM | HCLTech / Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/oracle-transportation-management-otm-at-hcltech-4506713657 |
+| 12-31 13:08 | LinkedIn | Market Business Analyst | Marketeers Research FZE / Cairo, Egypt | 2026-12-31 | B  | https://eg.linkedin.com/jobs/view/market-business-analyst-at-marketeers-research-fze-4507802119 |
+| 12-31 13:08 | LinkedIn | Information Technology Operations Specialist | J&T Express Middle East / Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/information-technology-operations-specialist-at-j-t-express-middle-east-4505738644 |
+| 12-31 13:08 | LinkedIn | Supply Chain Analyst | Procter & Gamble / Cairo, Cairo, Egypt | 2026-12-31 | B  | https://eg.linkedin.com/jobs/view/supply-chain-analyst-at-procter-gamble-4448849243 |
+| 12-31 13:08 | LinkedIn | Instock Manager, MENA Instock Mgt | Amazon / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/instock-manager-mena-instock-mgt-at-amazon-4492074925 |
+| 12-31 13:08 | LinkedIn | Artificial Intelligence Engineer | TP / Qesm El Maadi, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/artificial-intelligence-engineer-at-tp-4507581640 |
+| 12-31 13:08 | LinkedIn | Machine Learning Engineer | TP / Qesm El Maadi, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/machine-learning-engineer-at-tp-4507576831 |
