@@ -1,4 +1,63 @@
-LinkedIn | Senior Full-Stack Engineer - 3-Months Contract | COGNNA | Egypt | 2026-12-31 | senior or 2027 or coordinator title
-LinkedIn | Senior Data Engineer - 3-months Contract | COGNNA | Egypt | 2026-12-31 | senior or 2027 or coordinator title
-LinkedIn | Senior Hardware Engineer | Siemens EDA (Siemens Digital Industries Software) | Cairo, Cairo, Egypt | 2026-12-31 | senior or 2027 or coordinator title
-LinkedIn | C++ Senior Software Engineer | Siemens EDA (Siemens Digital Industries Software) | Qesm 2nd New Cairo, Cairo, Egypt | 2027-01-01 | senior or 2027 or coordinator title
+RemoteOK | Principal Product Manager Strategic Initiatives | Remote (Remote) | 2026-10-13 | senior or 2027 or coordinator title
+Himalayas | Product and Commercial Marketing Lead | Remote (Egypt eligible) | 2026-12-02 | senior or 2027 or coordinator title
+Himalayas | Head of Product - AdTech | Remote (Egypt eligible) | 2026-12-02 | senior or 2027 or coordinator title
+Himalayas | Product Marketing Manager | Remote (Egypt eligible) | 2026-11-05 | older than 14 days
+Himalayas | Senior Product Manager, Core Product - 100% Remote - EMEA | Remote (Egypt eligible) | 2026-11-19 | senior or 2027 or coordinator title
+Himalayas | Director of Technical Program Management | Remote (Egypt eligible) | 2026-12-02 | senior or 2027 or coordinator title
+Himalayas | Senior Product Designer | Remote (Egypt eligible) | 2026-12-01 | senior or 2027 or coordinator title
+Himalayas | Technical Product Manager - Global, Remote | Remote (Egypt eligible) | 2026-12-16 | older than 14 days
+Himalayas | Founding Product Lead - ModelVault | Remote (Egypt eligible) | 2026-11-21 | senior or 2027 or coordinator title
+Himalayas | Senior Product Manager | Remote (Egypt eligible) | 2026-11-20 | senior or 2027 or coordinator title
+Himalayas | Product Manager - AI | Remote (Egypt eligible) | 2026-11-19 | older than 14 days
+Himalayas | Product Manager | Remote (Egypt eligible) | 2026-11-19 | older than 14 days
+RemoteOK | Staff Product Manager User Growth | Remote (worldwide) | 2026-12-03 | senior or 2027 or coordinator title
+We Work Remotely | Senior / Staff Threat Intelligence Analyst, Hacks | Remote (Anywhere in the World) | 2026-10-21 | senior or 2027 or coordinator title
+We Work Remotely | Legal Analyst | Remote (Anywhere in the World) | 2026-12-13 | older than 14 days
+We Work Remotely | Senior Credit and Collections Associate | Remote (Anywhere in the World) | 2026-12-12 | senior or 2027 or coordinator title
+We Work Remotely | Associate Manager, Broker-dealer Compliance | Remote (Anywhere in the World) | 2026-12-10 | older than 14 days
+We Work Remotely | Senior Analyst, Strategic Finance | Remote (Anywhere in the World) | 2026-12-08 | senior or 2027 or coordinator title
+We Work Remotely | Risk & Monitoring Analyst III | Remote (Anywhere in the World) | 2026-12-07 | older than 14 days
+We Work Remotely | People Technology Analyst | United Kingdom | Remote | Remote (Anywhere in the World) | 2026-12-05 | older than 14 days
+We Work Remotely | People Technology Analyst | Spain | Remote | Remote (Anywhere in the World) | 2026-12-05 | older than 14 days
+We Work Remotely | People Technology Analyst | Ireland| Remote | Remote (Anywhere in the World) | 2026-12-04 | older than 14 days
+We Work Remotely | People Technology Analyst | Germany | Remote | Remote (Anywhere in the World) | 2026-12-04 | language the candidate lacks
+We Work Remotely | Product Counsel | Remote (Anywhere in the World) | 2026-12-04 | older than 14 days
+We Work Remotely | Prime Operations Assistant | Remote (Anywhere in the World) | 2026-12-04 | older than 14 days
+We Work Remotely | Analyst II, Treasury Operations | Remote (Anywhere in the World) | 2026-12-03 | older than 14 days
+We Work Remotely | Compliance Analyst II, Fair Lending | Remote (Anywhere in the World) | 2026-12-02 | older than 14 days
+Remote company: Sourcegraph | Product Manager [IC5] | Remote (Remote) | 2026-12-07 | older than 14 days
+Remote company: Wikimedia | Group Product Manager, Data Platforms | Remote (Remote) | 2026-11-06 | older than 14 days
+Remote company: Wikimedia | Product Marketing Designer (Contract) | Remote (Remote) | 2026-12-11 | older than 14 days
+Remote company: Wikimedia | Trust & Safety Lead, Product and Community Practice | Remote (Remote) | 2026-12-11 | senior or 2027 or coordinator title
+Remote company: PostHog | Product Manager, Observability (ex-founder or ex-product engineer) | Remote (Remote) | 2026-10-06 | older than 14 days
+Remote company: Supabase | Senior Product Designer | Remote (Remote, Global) | 2026-12-21 | senior or 2027 or coordinator title
+Remote company: Supabase | Product Lead - Infrastructure | Remote (Remote, Global) | 2026-06-01 | senior or 2027 or coordinator title
+Remote company: Supabase | Product Manager - Auth | Remote (Remote, Global) | 2026-10-07 | older than 14 days
+Remote company: Supabase | Product Manager - Spark | Remote (Remote, Global) | 2026-10-31 | older than 14 days
+Remote company: Supabase | Product Manager - Postgres | Remote (Remote, Global) | 2026-11-10 | older than 14 days
+Remote company: Supabase | Product Lead - Analytics & OLAP | Remote (Remote, Global) | 2026-12-15 | senior or 2027 or coordinator title
+Remote company: Supabase | Product Security Engineer | Remote (Remote, Global) | 2026-11-25 | older than 14 days
+Remote company: Oyster | Senior Director, Product (Employer of Record) | Remote (EMEA, Toronto, Ireland, Portugal, United Kingdom, Spain) | 2026-10-02 | senior or 2027 or coordinator title
+Vodafone | Devices Vendor Management Sr Specialist | Giza, Egypt | 2026-12-31 | senior or 2027 or coordinator title
+Vodafone | Talent Acquisition Business Partner German Speaker (VOIS) | Giza, Egypt | 2026-12-30 | language the candidate lacks
+Canonical | Senior HR Generalist - APAC | Home Based - APAC | 2026-12-31 | senior or 2027 or coordinator title
+Octopus by RTG | Data Warehouse Senior Consultant - Hybrid - RTG | Immediate hiring | Cairo, Egypt | 2026-12-31 | senior or 2027 or coordinator title
+Himalayas | Portuguese Audio Evaluations Specialist - Freelance AI Trainer Project | Remote (Egypt eligible) | 2026-11-28 | language the candidate lacks
+Himalayas | Junior Team Lead (AV) - EMEA market | Remote (Egypt eligible) | 2026-12-31 | senior or 2027 or coordinator title
+e& (Etisalat Misr) | CVM Senior analyst.CVM & Customer Experience | Egypt | 2026-12-31 | senior or 2027 or coordinator title
+e& (Etisalat Misr) | ES Contract & VOM Senior Analyst.Enterprise Security | Egypt | 2026-12-30 | senior or 2027 or coordinator title
+LinkedIn | Senior Procurement Engineer | Innovo Group | Cairo, Cairo, Egypt | 2026-12-31 | senior or 2027 or coordinator title
+LinkedIn | Senior GRC Analyst | Boubyan Digital Factory | Cairo, Egypt | 2026-12-31 | senior or 2027 or coordinator title
+LinkedIn | B2B- Spanish partner success | Concentrix | Egypt | 2027-01-01 | language the candidate lacks
+LinkedIn | Senior CRM Executive | ADD Properties | 6th of October, Al Jizah, Egypt | 2026-12-29 | senior or 2027 or coordinator title
+LinkedIn | Customer Support Specialist (French Speaker) | Hexaware Technologies | Cairo, Cairo, Egypt | 2026-12-31 | language the candidate lacks
+LinkedIn | Senior Financial Account Manager | mazeed | Giza, Al Jizah, Egypt | 2026-12-31 | senior or 2027 or coordinator title
+LinkedIn | Technical Support Advisor (German) | Sign-On Bonus Available | Satellite Broadband Project | Concentrix | Giza, Al Jizah, Egypt | 2026-12-28 | language the candidate lacks
+LinkedIn | Bilingual French and English Customer Support Representative | TTEC | Cairo, Cairo, Egypt | 2026-12-28 | language the candidate lacks
+LinkedIn | German & French Customer Advisors | Konecta | Cairo, Egypt | 2026-12-27 | language the candidate lacks
+LinkedIn | Senior Associate RSO (Retail Store Operations) - CADF | Chalhoub Group | Cairo, Egypt | 2026-12-31 | senior or 2027 or coordinator title
+Deloitte | Deloitte Innovation Hub | Procurement Technology Analyst, Cairo, Egypt | Egypt | 2026-08-23 | older than 14 days
+Deloitte | Deloitte Innovation Hub | Supply Chain Strategy & Network Design Business Analyst, Cairo, Egypt | Egypt | 2026-10-20 | older than 14 days
+Deloitte | Deloitte Innovation Hub I Senior Infrastructure Engineer, Cairo. Egypt | Egypt | 2026-09-15 | senior or 2027 or coordinator title
+Nestle | Medical Delegate Sr. | Piura, PE | 2027-01-01 | senior or 2027 or coordinator title
+Nestle | CES Advisor - German Speaker | Linda a Velha, PT, 2799-554 +1 more… | 2027-01-01 | language the candidate lacks

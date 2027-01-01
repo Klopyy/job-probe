@@ -1159,6 +1159,14 @@
 "563018698708868": {
 "first": "2026-12-30",
 "title": "FS Collection Ops Associate Manager"
+},
+"563018698557216": {
+"first": "2027-01-01",
+"title": "Devices Vendor Management Sr Specialist"
+},
+"563018698713481": {
+"first": "2027-01-01",
+"title": "Talent Acquisition Business Partner German Speaker (VOIS)"
 }
 },
 "Microsoft": {
@@ -2537,6 +2545,10 @@
 "8456286": {
 "first": "2026-12-18",
 "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu"
+},
+"8523244": {
+"first": "2027-01-01",
+"title": "Senior HR Generalist - APAC"
 }
 },
 "Careem": {},
@@ -3092,6 +3104,14 @@
 "Reporting & Target Management Senior Analyst.Corporate Sales\\\\.|28/Dec/2026#1": {
 "first": "2026-12-28",
 "title": "Reporting & Target Management Senior Analyst.Corporate Sales\\\\."
+},
+"CVM Senior analyst.CVM & Customer Experience|31/Dec/2026#1": {
+"first": "2027-01-01",
+"title": "CVM Senior analyst.CVM & Customer Experience"
+},
+"ES Contract & VOM Senior Analyst.Enterprise Security|30/Dec/2026#1": {
+"first": "2027-01-01",
+"title": "ES Contract & VOM Senior Analyst.Enterprise Security"
 }
 },
 "PwC ETIC": {
@@ -3746,6 +3766,18 @@
 "265644": {
 "first": "2026-12-22",
 "title": "Manager | Audit & Assurance | Office Management | Egypt"
+},
+"259294": {
+"first": "2027-01-01",
+"title": "Deloitte Innovation Hub | Procurement Technology Analyst, Cairo, Egypt"
+},
+"262287": {
+"first": "2027-01-01",
+"title": "Deloitte Innovation Hub | Supply Chain Strategy & Network Design Business Analys"
+},
+"260533": {
+"first": "2027-01-01",
+"title": "Deloitte Innovation Hub I Senior Infrastructure Engineer, Cairo. Egypt"
 }
 },
 "Nestle": {
@@ -5128,6 +5160,46 @@
 "1461620733": {
 "first": "2026-12-29",
 "title": "Medical Delegate"
+},
+"1463064833": {
+"first": "2027-01-01",
+"title": "Medical Delegate Sr."
+},
+"1463107033": {
+"first": "2027-01-01",
+"title": "Regulatory Operations & Compliance Specialist"
+},
+"1463149433": {
+"first": "2027-01-01",
+"title": "Regional Business Manager New Business Development - Phoenix"
+},
+"1463175133": {
+"first": "2027-01-01",
+"title": "Analista Mantenimiento Instrumentista"
+},
+"1463174733": {
+"first": "2027-01-01",
+"title": "Expert Packaging Engineer"
+},
+"1463004533": {
+"first": "2027-01-01",
+"title": "Vendor Life Cycle Associate"
+},
+"1463188133": {
+"first": "2027-01-01",
+"title": "Retail Assistant Store Manager, Aventura"
+},
+"1463070533": {
+"first": "2027-01-01",
+"title": "Line Operator"
+},
+"1463180233": {
+"first": "2027-01-01",
+"title": "Analista Mantenimiento Instrumentista"
+},
+"1463055533": {
+"first": "2027-01-01",
+"title": "CES Advisor - German Speaker"
 }
 },
 "SAP": {
@@ -5514,6 +5586,10 @@
 "R000163437": {
 "first": "2026-12-15",
 "title": "P&G PEAKathon 2026: The Ultimate Student Business Challenge Challenge Assumption"
+},
+"R000163800": {
+"first": "2027-01-01",
+"title": "Material Process Delivery - Specialist"
 }
 },
 "Talabat": {
@@ -5933,6 +6009,10 @@
 "105167344560": {
 "first": "2026-12-28",
 "title": "Manufacturing Excellence Coordinator"
+},
+"105285105168": {
+"first": "2027-01-01",
+"title": "Quality Engineer"
 }
 },
 "Accenture": {
@@ -6116,6 +6196,14 @@
 "Junior Sales Executive B2B|Dec 21, 2026": {
 "first": "2026-12-21",
 "title": "Junior Sales Executive B2B"
+},
+"Telesales Agent B2C|Dec 30, 2026": {
+"first": "2027-01-01",
+"title": "Telesales Agent B2C"
+},
+"Talent Acquisition Business Partner \\ Talent Acquisition Manager|Dec 30, 2026": {
+"first": "2027-01-01",
+"title": "Talent Acquisition Business Partner \\ Talent Acquisition Manager"
 }
 },
 "MNT-Halan": {
@@ -16119,6 +16207,198 @@
 "4499722329": {
 "first": "2027-01-01",
 "title": "C++ Senior Software Engineer"
+},
+"4447997734": {
+"first": "2027-01-01",
+"title": "SAP Plant Maintenance Consultant"
+},
+"4498765555": {
+"first": "2027-01-01",
+"title": "Package Consultant-SAP HANA FIN FI"
+},
+"4505374592": {
+"first": "2027-01-01",
+"title": "Business Development Specialist - ERP & Odoo"
+},
+"4507312993": {
+"first": "2027-01-01",
+"title": "Oracle EBS Developer"
+},
+"4507347727": {
+"first": "2027-01-01",
+"title": "Oracle E-Business Suite Financials Consultant"
+},
+"4490868902": {
+"first": "2027-01-01",
+"title": "Project & Order Management Engineer - Panel Builders"
+},
+"4505371944": {
+"first": "2027-01-01",
+"title": "IT Purchasing Team Leader"
+},
+"4507032089": {
+"first": "2027-01-01",
+"title": "General Accountant - Cairo"
+},
+"4506529554": {
+"first": "2027-01-01",
+"title": "Odoo Developer - Part time"
+},
+"4506708552": {
+"first": "2027-01-01",
+"title": "Senior Procurement Engineer"
+},
+"4507398431": {
+"first": "2027-01-01",
+"title": "Junior Accountant Payable"
+},
+"4505739802": {
+"first": "2027-01-01",
+"title": "Senior GRC Analyst"
+},
+"4507059174": {
+"first": "2027-01-01",
+"title": "Group Financial Controller"
+},
+"4507369269": {
+"first": "2027-01-01",
+"title": "Procurement Executive"
+},
+"4506231493": {
+"first": "2027-01-01",
+"title": "Associate Accountant, Accounts Payable"
+},
+"4506220735": {
+"first": "2027-01-01",
+"title": "Legal Associate"
+},
+"4507589365": {
+"first": "2027-01-01",
+"title": "Sales Engineer required - Recent graduate"
+},
+"4507568949": {
+"first": "2027-01-01",
+"title": "Junior Structural Design Engineer - Consultant"
+},
+"4505371626": {
+"first": "2027-01-01",
+"title": "SAAS Customer Success Manager"
+},
+"4505702043": {
+"first": "2027-01-01",
+"title": "Client Success Partner"
+},
+"4507376218": {
+"first": "2027-01-01",
+"title": "Account Management Specialist"
+},
+"4465576171": {
+"first": "2027-01-01",
+"title": "Customer Management Analyst"
+},
+"4506265130": {
+"first": "2027-01-01",
+"title": "Merchant Growth Executive (Account Manager)"
+},
+"4507076426": {
+"first": "2027-01-01",
+"title": "Account Management Engineer"
+},
+"4507351741": {
+"first": "2027-01-01",
+"title": "Account Management Engineer"
+},
+"4507878863": {
+"first": "2027-01-01",
+"title": "B2B- Spanish partner success"
+},
+"4507034522": {
+"first": "2027-01-01",
+"title": "\u0645\u0647\u0646\u062f\u0633\u0629 \u062e\u062f\u0645\u0629 \u0645\u0627 \u0628\u0639\u062f \u0627\u0644\u0628\u064a\u0639"
+},
+"4507021181": {
+"first": "2027-01-01",
+"title": "Senior CRM Executive"
+},
+"4507582768": {
+"first": "2027-01-01",
+"title": "Customer Support Specialist (French Speaker)"
+},
+"4500006402": {
+"first": "2027-01-01",
+"title": "Account Manager"
+},
+"4506724476": {
+"first": "2027-01-01",
+"title": "Onboarding Specialist"
+},
+"4500463888": {
+"first": "2027-01-01",
+"title": "Key Account Manager (Private Health Insurance)"
+},
+"4506585806": {
+"first": "2027-01-01",
+"title": "Senior Financial Account Manager"
+},
+"4505736861": {
+"first": "2027-01-01",
+"title": "Customer Relationship Management Executive"
+},
+"4484050742": {
+"first": "2027-01-01",
+"title": "Project Logistics Customer Excellence Supervisor"
+},
+"4496413463": {
+"first": "2027-01-01",
+"title": "Technical Support Advisor (German) | Sign-On Bonus Available | Satellite Broadba"
+},
+"4493675121": {
+"first": "2027-01-01",
+"title": "Amazon Coordinator"
+},
+"4474509292": {
+"first": "2027-01-01",
+"title": "Bilingual French and English Customer Support Representative"
+},
+"4507377232": {
+"first": "2027-01-01",
+"title": "Customer Support Team Leader - Ed-Tech"
+},
+"4504722953": {
+"first": "2027-01-01",
+"title": "German & French Customer Advisors"
+},
+"4506226628": {
+"first": "2027-01-01",
+"title": "Budget Control Analyst"
+},
+"4498775281": {
+"first": "2027-01-01",
+"title": "Enterprise C&E Assoc Analyst"
+},
+"4507806087": {
+"first": "2027-01-01",
+"title": "Workforce Management Analyst"
+},
+"4490468765": {
+"first": "2027-01-01",
+"title": "Senior Associate RSO (Retail Store Operations) - CADF"
+},
+"4504729831": {
+"first": "2027-01-01",
+"title": "Pricing and Quoting Professional"
+},
+"4505750163": {
+"first": "2027-01-01",
+"title": "Country Claim Specialist (Chinese Speaker)"
+},
+"4506693461": {
+"first": "2027-01-01",
+"title": "Supply Chain Specialist"
+},
+"4506803950": {
+"first": "2027-01-01",
+"title": "Investment Operations Specialist"
 }
 },
 "Orascom (careers-page)": {
@@ -16489,6 +16769,10 @@
 "D00DE55A6F": {
 "first": "2026-12-27",
 "title": "People Transformation Manager - RTG"
+},
+"A0EB01560F": {
+"first": "2027-01-01",
+"title": "Data Warehouse Senior Consultant - Hybrid - RTG | Immediate hiring"
 }
 },
 "Infomineo": {
@@ -16939,6 +17223,70 @@
 "https://himalayas.app/companies/beyondtrust/jobs/enterprise-customer-success-manager-9791630114": {
 "first": "2026-12-31",
 "title": "Enterprise Customer Success Manager"
+},
+"https://himalayas.app/companies/mrsool/jobs/analyst-performance": {
+"first": "2027-01-01",
+"title": "Analyst , Performance"
+},
+"https://himalayas.app/companies/micro1/jobs/product-and-commercial-marketing-lead": {
+"first": "2027-01-01",
+"title": "Product and Commercial Marketing Lead"
+},
+"https://himalayas.app/companies/yodo1/jobs/product-manager-adtech": {
+"first": "2027-01-01",
+"title": "Product Manager - AdTech"
+},
+"https://himalayas.app/companies/yodo1/jobs/head-of-product-adtech": {
+"first": "2027-01-01",
+"title": "Head of Product - AdTech"
+},
+"https://himalayas.app/companies/hire-hangar/jobs/product-marketing-manager-8363263085": {
+"first": "2027-01-01",
+"title": "Product Marketing Manager"
+},
+"https://himalayas.app/companies/hostaway/jobs/senior-product-manager-core-product-100-remote-emea": {
+"first": "2027-01-01",
+"title": "Senior Product Manager, Core Product - 100% Remote - EMEA"
+},
+"https://himalayas.app/companies/brahma-ai/jobs/director-of-technical-program-management": {
+"first": "2027-01-01",
+"title": "Director of Technical Program Management"
+},
+"https://himalayas.app/companies/codepath/jobs/senior-product-designer-1565625775": {
+"first": "2027-01-01",
+"title": "Senior Product Designer"
+},
+"https://himalayas.app/companies/tjm-labs/jobs/technical-product-manager-global-remote": {
+"first": "2027-01-01",
+"title": "Technical Product Manager - Global, Remote"
+},
+"https://himalayas.app/companies/jouster/jobs/founding-product-lead-modelvault-1544111844": {
+"first": "2027-01-01",
+"title": "Founding Product Lead - ModelVault"
+},
+"https://himalayas.app/companies/nucs-ai/jobs/senior-product-manager": {
+"first": "2027-01-01",
+"title": "Senior Product Manager"
+},
+"https://himalayas.app/companies/canonical/jobs/product-manager-ai": {
+"first": "2027-01-01",
+"title": "Product Manager - AI"
+},
+"https://himalayas.app/companies/canonical/jobs/product-manager": {
+"first": "2027-01-01",
+"title": "Product Manager"
+},
+"https://himalayas.app/companies/inv/jobs/portuguese-audio-evaluations-specialist-freelance-ai-trainer-project-1624705927": {
+"first": "2027-01-01",
+"title": "Portuguese Audio Evaluations Specialist - Freelance AI Trainer Project"
+},
+"https://himalayas.app/companies/inv/jobs/investment-specialist-freelance-ai-trainer-project": {
+"first": "2027-01-01",
+"title": "Investment Specialist - Freelance AI Trainer Project"
+},
+"https://himalayas.app/companies/tsmg/jobs/junior-team-lead-av-emea-market": {
+"first": "2027-01-01",
+"title": "Junior Team Lead (AV) - EMEA market"
 }
 },
 "We Work Remotely: product": {
@@ -17445,6 +17793,62 @@
 "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager": {
 "first": "2026-12-27",
 "title": "Staff AI Product Manager"
+},
+"https://weworkremotely.com/remote-jobs/trm-labs-senior-staff-threat-intelligence-analyst-hacks": {
+"first": "2027-01-01",
+"title": "Senior / Staff Threat Intelligence Analyst, Hacks"
+},
+"https://weworkremotely.com/remote-jobs/clover-health-legal-analyst": {
+"first": "2027-01-01",
+"title": "Legal Analyst"
+},
+"https://weworkremotely.com/remote-jobs/instacart-senior-credit-and-collections-associate": {
+"first": "2027-01-01",
+"title": "Senior Credit and Collections Associate"
+},
+"https://weworkremotely.com/remote-jobs/coinbase-associate-manager-broker-dealer-compliance": {
+"first": "2027-01-01",
+"title": "Associate Manager, Broker-dealer Compliance"
+},
+"https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-analyst-strategic-finance": {
+"first": "2027-01-01",
+"title": "Senior Analyst, Strategic Finance"
+},
+"https://weworkremotely.com/remote-jobs/coinbase-risk-monitoring-analyst-iii": {
+"first": "2027-01-01",
+"title": "Risk & Monitoring Analyst III"
+},
+"https://weworkremotely.com/remote-jobs/grafana-labs-people-technology-analyst-united-kingdom-remote": {
+"first": "2027-01-01",
+"title": "People Technology Analyst | United Kingdom | Remote"
+},
+"https://weworkremotely.com/remote-jobs/grafana-labs-people-technology-analyst-spain-remote": {
+"first": "2027-01-01",
+"title": "People Technology Analyst | Spain | Remote"
+},
+"https://weworkremotely.com/remote-jobs/grafana-labs-people-technology-analyst-ireland-remote": {
+"first": "2027-01-01",
+"title": "People Technology Analyst | Ireland| Remote"
+},
+"https://weworkremotely.com/remote-jobs/grafana-labs-people-technology-analyst-germany-remote": {
+"first": "2027-01-01",
+"title": "People Technology Analyst | Germany | Remote"
+},
+"https://weworkremotely.com/remote-jobs/instacart-product-counsel": {
+"first": "2027-01-01",
+"title": "Product Counsel"
+},
+"https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant": {
+"first": "2027-01-01",
+"title": "Prime Operations Assistant"
+},
+"https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations": {
+"first": "2027-01-01",
+"title": "Analyst II, Treasury Operations"
+},
+"https://weworkremotely.com/remote-jobs/affirm-compliance-analyst-ii-fair-lending": {
+"first": "2027-01-01",
+"title": "Compliance Analyst II, Fair Lending"
 }
 },
 "Remotive: product and business": {},
@@ -17502,6 +17906,14 @@
 "1139492": {
 "first": "2026-12-27",
 "title": "Head of Product Marketing"
+},
+"1137510": {
+"first": "2027-01-01",
+"title": "Principal Product Manager Strategic Initiatives"
+},
+"1138497": {
+"first": "2027-01-01",
+"title": "Staff Product Manager User Growth"
 }
 },
 "Working Nomads": {
@@ -18081,5 +18493,88 @@
 "first": "2026-12-27",
 "title": "Data Engineer"
 }
+},
+"Remote First Jobs: product": {},
+"Remote company: GitLab": {},
+"Remote company: Mozilla": {},
+"Remote company: Elastic": {},
+"Remote company: Grafana Labs": {},
+"Remote company: Vercel": {},
+"Remote company: Sourcegraph": {
+"6278329004": {
+"first": "2027-01-01",
+"title": "Product Manager [IC5]"
 }
+},
+"Remote company: Wikimedia": {
+"8346045": {
+"first": "2027-01-01",
+"title": "Group Product Manager, Data Platforms"
+},
+"8472765": {
+"first": "2027-01-01",
+"title": "Product Marketing Designer (Contract)"
+},
+"8473395": {
+"first": "2027-01-01",
+"title": "Trust & Safety Lead, Product and Community Practice"
+}
+},
+"Remote company: Airtable": {},
+"Remote company: Turing": {},
+"Remote company: PostHog": {
+"3c592b84-8b34-4ae4-ae23-cadce8f2212d": {
+"first": "2027-01-01",
+"title": "Product Manager, Observability (ex-founder or ex-product engineer)"
+}
+},
+"Remote company: Supabase": {
+"5fba74d3-460a-49e5-86cf-d566599bc631": {
+"first": "2027-01-01",
+"title": "Senior Product Designer"
+},
+"47bcfdb8-b954-423e-8a9e-85256434575c": {
+"first": "2027-01-01",
+"title": "Product Lead - Infrastructure"
+},
+"9a4c9984-07c7-4b47-982f-371de3f6ff50": {
+"first": "2027-01-01",
+"title": "Product Manager - Auth"
+},
+"85f4d148-4602-4139-802a-962705133892": {
+"first": "2027-01-01",
+"title": "Product Manager - Spark"
+},
+"a9ad80ae-4514-41c0-8062-35963d33748e": {
+"first": "2027-01-01",
+"title": "Product Manager - Postgres"
+},
+"0cb7cb9d-adf2-4820-975e-f4ddd2028b01": {
+"first": "2027-01-01",
+"title": "Product Lead - Analytics & OLAP"
+},
+"62ad3b86-3a18-435a-ab29-dc62b77154e5": {
+"first": "2027-01-01",
+"title": "Product Security Engineer"
+},
+"14a394e1-2325-4a8d-9506-e109ed8d0902": {
+"first": "2027-01-01",
+"title": "Support Associate"
+}
+},
+"Remote company: Linear": {},
+"Remote company: n8n": {},
+"Remote company: Oyster": {
+"7835b377-7646-43a1-b917-b63f1e579869": {
+"first": "2027-01-01",
+"title": "Senior Director, Product (Employer of Record)"
+}
+},
+"Remote company: Kraken": {},
+"Remote company: Zapier": {},
+"Remote company: Webflow": {},
+"Remote company: 1Password": {},
+"Remote company: Buffer": {},
+"Remote company: Toptal": {},
+"Remote company: Hugging Face": {}
 }

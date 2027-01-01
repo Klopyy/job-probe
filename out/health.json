@@ -1,805 +1,1196 @@
 [
  {
   "source": "LinkedIn: ai entry week",
-  "jobs_read": 40,
-  "errors": [],
-  "note": "guest list, 40 jobs",
-  "proof": "40 jobs read",
-  "status": "OK (has jobs now)",
-  "seconds": 74.0
+  "jobs_read": 0,
+  "errors": [
+   "LinkedIn refused this search (, nothing read, stopped at 0 by HTTP 429)"
+  ],
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429",
+  "proof": "site reports 429 in its list",
+  "status": "UNREADABLE",
+  "seconds": 23.2
  },
  {
   "source": "LinkedIn: product manager week",
-  "jobs_read": 70,
+  "jobs_read": 30,
   "errors": [],
-  "note": "sign-up page for Alexandria, Egypt; guest list, 70 jobs; guest list, 10 jobs",
-  "proof": "70 jobs read",
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 30 jobs, stopped at 30 by HTTP 429; time share used, 3 of 5 places not read",
+  "proof": "30 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 573.4
+  "seconds": 112.2
  },
  {
   "source": "LinkedIn: product owner week",
-  "jobs_read": 10,
-  "errors": [
-   "Error('Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.linkedin.com/jobs/search?keywor on https://www.linkedin.com/jobs/search?keywords=product%20owner&location"
-  ],
-  "note": "sign-up page for Egypt; guest list, 10 jobs; guest list, no results",
-  "proof": "10 jobs read",
+  "jobs_read": 20,
+  "errors": [],
+  "note": "guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs; guest list, nothing read, stopped at 0 by HTTP 429; time share used, 1 of 5 places not read",
+  "proof": "20 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 257.5
+  "seconds": 116.7
  },
  {
   "source": "LinkedIn: associate product manager week",
-  "jobs_read": 32,
+  "jobs_read": 10,
   "errors": [],
-  "note": "sign-up page for Cairo, Egypt and Alexandria, Egypt; guest list, 32 jobs; guest list, 10 jobs",
-  "proof": "32 jobs read",
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 10 jobs",
+  "proof": "10 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 475.4
+  "seconds": 96.0
  },
  {
   "source": "LinkedIn: junior product manager week",
   "jobs_read": 10,
   "errors": [],
-  "note": "sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results",
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 10 jobs",
   "proof": "10 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 287.4
+  "seconds": 116.0
  },
  {
   "source": "LinkedIn: technical product owner week",
-  "jobs_read": 59,
+  "jobs_read": 20,
   "errors": [],
-  "note": "sign-up page for Giza, Egypt; guest list, 40 jobs, stopped at 40 by HTTP 429; guest list, 10 jobs; guest list, no results; title: Technical Product Owner Jobs i",
-  "proof": "59 jobs read",
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 20 jobs, stopped at 20 by HTTP 429; time share used, 1 of 5 places not read",
+  "proof": "20 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 415.1
+  "seconds": 96.4
  },
  {
   "source": "LinkedIn: junior product owner week",
-  "jobs_read": 28,
+  "jobs_read": 20,
   "errors": [],
-  "note": "sign-up page for Alexandria, Egypt; guest list, 28 jobs; guest list, 10 jobs",
-  "proof": "28 jobs read",
+  "note": "guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs; guest list, nothing read, stopped at 0 by HTTP 429; time share used, 1 of 5 places not read",
+  "proof": "20 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 383.6
+  "seconds": 96.7
  },
  {
   "source": "LinkedIn: product analyst week",
-  "jobs_read": 91,
+  "jobs_read": 11,
   "errors": [],
-  "note": "sign-up page for Egypt; guest list, 87 jobs; guest list, 10 jobs; guest list, 1 jobs, stopped at 1 by HTTP 429; guest list, 30 jobs",
-  "proof": "91 jobs read",
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 10 jobs, stopped at 10 by HTTP 429; guest list, 10 jobs; guest list, 1 jobs, stopped at 1, time ",
+  "proof": "11 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 791.1
+  "seconds": 94.8
  },
  {
   "source": "LinkedIn: product operations week",
-  "jobs_read": 11,
+  "jobs_read": 10,
   "errors": [],
-  "note": "sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results",
-  "proof": "11 jobs read",
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, no results; guest list, 10 jobs, stopped at 10, time share used",
+  "proof": "10 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 287.3
+  "seconds": 95.9
  },
  {
   "source": "LinkedIn: ai product week",
-  "jobs_read": 42,
+  "jobs_read": 10,
   "errors": [],
-  "note": "sign-up page for Alexandria, Egypt; guest list, 42 jobs; guest list, 10 jobs",
-  "proof": "42 jobs read",
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, no results; guest list, 10 jobs, stopped at 10, time share used",
+  "proof": "10 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 462.6
+  "seconds": 96.0
  },
  {
   "source": "LinkedIn: product intern week",
   "jobs_read": 3,
   "errors": [],
-  "note": "sign-up page for Egypt and Giza, Egypt; guest list, 1 jobs; guest list, no results; guest list, 3 jobs",
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, no results; guest list, 3 jobs, stopped at 3 by HTTP 429",
   "proof": "3 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 318.8
+  "seconds": 97.5
  },
  {
   "source": "LinkedIn: product trainee week",
-  "jobs_read": 52,
+  "jobs_read": 10,
   "errors": [],
-  "note": "sign-up page for Cairo, Egypt and Alexandria, Egypt; guest list, 52 jobs; guest list, 10 jobs",
-  "proof": "52 jobs read",
+  "note": "guest list, 10 jobs, stopped at 10 by HTTP 429; guest list, 10 jobs; guest list, nothing read, stopped at 0 by HTTP 429; time share used, 1 of 5 places not read",
+  "proof": "10 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 404.0
+  "seconds": 94.8
  },
  {
   "source": "LinkedIn: digital product week",
-  "jobs_read": 108,
+  "jobs_read": 10,
   "errors": [],
-  "note": "guest list, 108 jobs; guest list, 10 jobs; title: Digital Product Jobs in Giza (91 Open Roles) | Lin; guest list, no results",
-  "proof": "108 jobs read",
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 10 jobs; time share used, 1 of 5 places not read",
+  "proof": "10 jobs read",
   "status": "OK (has jobs now)",
-  "seconds": 473.4
+  "seconds": 92.9
  },
  {
   "source": "LinkedIn: product entry week",
   "jobs_read": 0,
-  "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "errors": [
+   "LinkedIn refused this search (, nothing read, stopped at 0 by HTTP 429)"
+  ],
+  "note": "guest list, nothing read, stopped at 0 by HTTP 429",
+  "proof": "site reports 429 in its list",
+  "status": "UNREADABLE",
+  "seconds": 116.2
  },
  {
   "source": "Himalayas: product manager",
-  "jobs_read": 0,
+  "jobs_read": 9,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "himalayas: 20 listed of 123, kept 9",
+  "proof": "9 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 3.3
  },
  {
   "source": "Himalayas: product owner",
-  "jobs_read": 0,
+  "jobs_read": 16,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "himalayas: 17 listed of 17, kept 16",
+  "proof": "16 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 3.3
  },
  {
   "source": "Himalayas: product analyst",
-  "jobs_read": 0,
+  "jobs_read": 14,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "himalayas: 18 listed of 18, kept 14",
+  "proof": "14 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 3.3
  },
  {
   "source": "Himalayas: associate product manager",
-  "jobs_read": 0,
+  "jobs_read": 1,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "himalayas: 2 listed of 2, kept 1",
+  "proof": "1 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 3.1
  },
  {
   "source": "Remotive: product search",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "remotive: 9 listed, kept 0",
+  "proof": "site reports 9 in its list",
+  "status": "OK",
+  "seconds": 1.1
  },
  {
   "source": "RemoteOK: product",
-  "jobs_read": 0,
+  "jobs_read": 5,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "remoteok: 60 listed, kept 5; remoteok: 8 listed, kept 4",
+  "proof": "5 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 2.9
  },
  {
   "source": "Working Nomads: product search",
+  "jobs_read": 4,
+  "errors": [],
+  "note": "workingnomads search: 100 listed, kept 4",
+  "proof": "4 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.4
+ },
+ {
+  "source": "Himalayas: ai product owner, open to Egypt",
+  "jobs_read": 8,
+  "errors": [],
+  "note": "himalayas: 8 listed of 8, kept 8",
+  "proof": "8 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 3.2
+ },
+ {
+  "source": "Himalayas: ai product owner, all countries",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
+  "note": "himalayas: 20 listed of 588, kept 0",
+  "proof": "site reports 588 in its list",
+  "status": "OK",
+  "seconds": 3.2
+ },
+ {
+  "source": "Himalayas: ai product manager, open to Egypt",
+  "jobs_read": 13,
+  "errors": [],
+  "note": "himalayas: 20 listed of 49, kept 13",
+  "proof": "13 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 3.3
+ },
+ {
+  "source": "Himalayas: ai product manager, all countries",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "himalayas: 20 listed of 2940, kept 0",
+  "proof": "site reports 2940 in its list",
+  "status": "OK",
+  "seconds": 3.2
+ },
+ {
+  "source": "Himalayas: associate ai product manager, open to Egypt",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "himalayas: 0 listed of 0, kept 0",
   "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "status": "UNVERIFIED (0 jobs and nothing on the page confirms the list was read)",
+  "seconds": 3.1
+ },
+ {
+  "source": "Himalayas: associate ai product manager, all countries",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "himalayas: 20 listed of 41, kept 0",
+  "proof": "site reports 41 in its list",
+  "status": "OK",
+  "seconds": 3.3
+ },
+ {
+  "source": "Himalayas: generative ai product, open to Egypt",
+  "jobs_read": 2,
+  "errors": [],
+  "note": "himalayas: 4 listed of 4, kept 2",
+  "proof": "2 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 3.1
+ },
+ {
+  "source": "Himalayas: generative ai product, all countries",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "himalayas: 20 listed of 464, kept 0",
+  "proof": "site reports 464 in its list",
+  "status": "OK",
+  "seconds": 3.2
+ },
+ {
+  "source": "Himalayas: llm product, open to Egypt",
+  "jobs_read": 7,
+  "errors": [],
+  "note": "himalayas: 14 listed of 14, kept 7",
+  "proof": "7 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 3.2
+ },
+ {
+  "source": "Himalayas: llm product, all countries",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "himalayas: 20 listed of 770, kept 0",
+  "proof": "site reports 770 in its list",
+  "status": "OK",
+  "seconds": 3.2
+ },
+ {
+  "source": "Himalayas: ml product manager, open to Egypt",
+  "jobs_read": 9,
+  "errors": [],
+  "note": "himalayas: 12 listed of 12, kept 9",
+  "proof": "9 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 3.3
+ },
+ {
+  "source": "Himalayas: ml product manager, all countries",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "himalayas: 20 listed of 392, kept 0",
+  "proof": "site reports 392 in its list",
+  "status": "OK",
+  "seconds": 3.2
+ },
+ {
+  "source": "Remotive: ai product",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "remotive: 9 listed, kept 0",
+  "proof": "site reports 9 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "Jobicy: product and ai",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "jobicy: 100 listed, kept 0",
+  "proof": "site reports 100 in its list",
+  "status": "OK",
+  "seconds": 2.9
+ },
+ {
+  "source": "RemoteOK: ai",
+  "jobs_read": 1,
+  "errors": [],
+  "note": "remoteok: 2 listed, kept 1",
+  "proof": "1 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.3
+ },
+ {
+  "source": "We Work Remotely: all other",
+  "jobs_read": 14,
+  "errors": [],
+  "note": "wwr: 195 listed, kept 14",
+  "proof": "14 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.6
+ },
+ {
+  "source": "Working Nomads: ai product",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "workingnomads search: 22 listed, kept 0",
+  "proof": "site reports 22 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote First Jobs: product",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "remotefirstjobs: 100 listed, kept 0",
+  "proof": "site reports 100 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote company: GitLab",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "greenhouse board: 242 listed, kept 0",
+  "proof": "site reports 242 in its list",
+  "status": "OK",
+  "seconds": 1.3
+ },
+ {
+  "source": "Remote company: Mozilla",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "greenhouse board: 119 listed, kept 0",
+  "proof": "site reports 119 in its list",
+  "status": "OK",
+  "seconds": 1.2
+ },
+ {
+  "source": "Remote company: Elastic",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "greenhouse board: 293 listed, kept 0",
+  "proof": "site reports 293 in its list",
+  "status": "OK",
+  "seconds": 1.4
+ },
+ {
+  "source": "Remote company: Grafana Labs",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "greenhouse board: 93 listed, kept 0",
+  "proof": "site reports 93 in its list",
+  "status": "OK",
+  "seconds": 1.2
+ },
+ {
+  "source": "Remote company: Vercel",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "greenhouse board: 80 listed, kept 0",
+  "proof": "site reports 80 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote company: Sourcegraph",
+  "jobs_read": 1,
+  "errors": [],
+  "note": "greenhouse board: 8 listed, kept 1",
+  "proof": "1 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote company: Wikimedia",
+  "jobs_read": 3,
+  "errors": [],
+  "note": "greenhouse board: 17 listed, kept 3",
+  "proof": "3 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.2
+ },
+ {
+  "source": "Remote company: Airtable",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "greenhouse board: 10 listed, kept 0",
+  "proof": "site reports 10 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote company: Turing",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "greenhouse board: 30 listed, kept 0",
+  "proof": "site reports 30 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote company: PostHog",
+  "jobs_read": 1,
+  "errors": [],
+  "note": "ashby board: 7 listed, kept 1",
+  "proof": "1 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote company: Supabase",
+  "jobs_read": 8,
+  "errors": [],
+  "note": "ashby board: 76 listed, kept 8",
+  "proof": "8 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.1,
+  "req_read": 1,
+  "req_tried": 1
+ },
+ {
+  "source": "Remote company: Linear",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "ashby board: 31 listed, kept 0",
+  "proof": "site reports 31 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote company: n8n",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "ashby board: 79 listed, kept 0",
+  "proof": "site reports 79 in its list",
+  "status": "OK",
+  "seconds": 1.2
+ },
+ {
+  "source": "Remote company: Oyster",
+  "jobs_read": 1,
+  "errors": [],
+  "note": "ashby board: 14 listed, kept 1",
+  "proof": "1 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.0
+ },
+ {
+  "source": "Remote company: Kraken",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "ashby board: 44 listed, kept 0",
+  "proof": "site reports 44 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote company: Zapier",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "ashby board: 1 listed, kept 0",
+  "proof": "site reports 1 in its list",
+  "status": "OK",
+  "seconds": 1.0
+ },
+ {
+  "source": "Remote company: Webflow",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "ashby board: 17 listed, kept 0",
+  "proof": "site reports 17 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote company: 1Password",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "ashby board: 65 listed, kept 0",
+  "proof": "site reports 65 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "Remote company: Buffer",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "ashby board: 2 listed, kept 0",
+  "proof": "site reports 2 in its list",
+  "status": "OK",
+  "seconds": 1.0
+ },
+ {
+  "source": "Remote company: Toptal",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "lever board: 10 listed, kept 0",
+  "proof": "site reports 10 in its list",
+  "status": "OK",
+  "seconds": 2.3
+ },
+ {
+  "source": "Remote company: Hugging Face",
+  "jobs_read": 0,
+  "errors": [],
+  "note": "workable board: 7 listed, kept 0",
+  "proof": "site reports 7 in its list",
+  "status": "OK",
+  "seconds": 1.1
+ },
+ {
+  "source": "LinkedIn: remote ai product manager week",
+  "jobs_read": 5,
+  "errors": [],
+  "note": "47 read, 5 open to Egypt; guest list, nothing read, stopped at 0 by HTTP 429; guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs, stopped at 10",
+  "proof": "5 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 180.6
+ },
+ {
+  "source": "LinkedIn: remote ai product owner week",
+  "jobs_read": 10,
+  "errors": [],
+  "note": "33 read, 10 open to Egypt; guest list, nothing read, stopped at 0 by HTTP 429; guest list, 30 jobs, stopped at 30 by HTTP 429; guest list, 10 jobs, stopped at 1",
+  "proof": "10 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 162.1
+ },
+ {
+  "source": "LinkedIn: remote generative ai product week",
+  "jobs_read": 10,
+  "errors": [],
+  "note": "22 read, 10 open to Egypt; guest list, nothing read, stopped at 0 by HTTP 429; guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs, stopped at 1",
+  "proof": "10 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 141.6
  },
  {
   "source": "Amazon",
-  "jobs_read": 0,
+  "jobs_read": 73,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "73 Egypt jobs reported",
+  "proof": "73 jobs read",
+  "status": "OK",
+  "seconds": 1.5
  },
  {
   "source": "Orascom",
-  "jobs_read": 0,
+  "jobs_read": 6,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "6 jobs total",
+  "proof": "6 jobs read",
+  "status": "OK",
+  "seconds": 1.6
  },
  {
   "source": "Oracle (eeho)",
-  "jobs_read": 0,
+  "jobs_read": 20,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "20 jobs total",
+  "proof": "20 jobs read",
+  "status": "OK",
+  "seconds": 1.9
  },
  {
   "source": "Vodafone",
-  "jobs_read": 0,
+  "jobs_read": 22,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "count 22",
+  "proof": "22 jobs read",
+  "status": "OK",
+  "seconds": 6.4
  },
  {
   "source": "Microsoft",
-  "jobs_read": 0,
+  "jobs_read": 4,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "count 4",
+  "proof": "4 jobs read",
+  "status": "OK",
+  "seconds": 46.1
  },
  {
   "source": "valU",
-  "jobs_read": 0,
+  "jobs_read": 9,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "9 total",
+  "proof": "9 jobs read",
+  "status": "OK",
+  "seconds": 1.2
  },
  {
   "source": "Canonical",
-  "jobs_read": 0,
+  "jobs_read": 320,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "320 jobs on the board",
+  "proof": "320 jobs read",
+  "status": "OK",
+  "seconds": 1.2
  },
  {
   "source": "Careem",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "7 jobs on the board",
+  "proof": "site reports 7 in its list",
+  "status": "OK",
+  "seconds": 1.1
  },
  {
   "source": "Dell Technologies",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "555 Dell jobs worldwide, 0 in Egypt",
+  "proof": "site reports 555 in its list",
+  "status": "OK",
+  "seconds": 1.4
  },
  {
   "source": "Orascom (careers-page)",
-  "jobs_read": 0,
+  "jobs_read": 10,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "manatal feed 10 of 10 jobs",
+  "proof": "10 jobs read",
+  "status": "OK",
+  "seconds": 1.2
  },
  {
   "source": "Sarmad",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
+  "note": "workable feed 0 jobs",
   "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "status": "SUSPICIOUS (fewer jobs than usual)",
+  "seconds": 1.1
  },
  {
   "source": "Octopus by RTG",
-  "jobs_read": 0,
+  "jobs_read": 51,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "workable feed 70 jobs",
+  "proof": "51 jobs read",
+  "status": "OK",
+  "seconds": 1.1
  },
  {
   "source": "Infomineo",
-  "jobs_read": 0,
+  "jobs_read": 11,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "workable feed 11 jobs",
+  "proof": "11 jobs read",
+  "status": "OK",
+  "seconds": 1.1
  },
  {
   "source": "Misr Technology Services",
-  "jobs_read": 0,
+  "jobs_read": 5,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "applytojob list 5 jobs",
+  "proof": "5 jobs read",
+  "status": "OK",
+  "seconds": 1.1
  },
  {
   "source": "Himalayas: product entry",
-  "jobs_read": 0,
+  "jobs_read": 10,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "himalayas: 19 listed of 19, kept 10",
+  "proof": "10 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 2.2
  },
  {
   "source": "Himalayas: analyst entry",
-  "jobs_read": 0,
+  "jobs_read": 10,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "himalayas: 18 listed of 18, kept 10",
+  "proof": "10 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 2.2
  },
  {
   "source": "Himalayas: ai entry",
-  "jobs_read": 0,
+  "jobs_read": 5,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "himalayas: 20 listed of 102, kept 5",
+  "proof": "5 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 2.1
  },
  {
   "source": "Himalayas: operations entry",
-  "jobs_read": 0,
+  "jobs_read": 11,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "himalayas: 20 listed of 35, kept 11",
+  "proof": "11 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 2.2
  },
  {
   "source": "We Work Remotely: product",
-  "jobs_read": 0,
+  "jobs_read": 41,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "wwr: 125 listed, kept 44",
+  "proof": "41 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.5
  },
  {
   "source": "Remotive: product and business",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "remotive: 9 listed, kept 0",
+  "proof": "site reports 9 in its list",
+  "status": "OK",
+  "seconds": 2.2
  },
  {
   "source": "Jobicy: anywhere and EMEA",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "jobicy: 5 listed, kept 0; jobicy: 100 listed, kept 0",
+  "proof": "site reports 100 in its list",
+  "status": "OK",
+  "seconds": 2.5
  },
  {
   "source": "RemoteOK",
-  "jobs_read": 0,
+  "jobs_read": 1,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "remoteok: 100 listed, kept 1",
+  "proof": "1 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.6
  },
  {
   "source": "Working Nomads",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "workingnomads: 35 listed, kept 0",
+  "proof": "site reports 35 in its list",
+  "status": "OK",
+  "seconds": 1.2
  },
  {
   "source": "Thndr",
-  "jobs_read": 0,
+  "jobs_read": 10,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "ashby feed 16 jobs",
+  "proof": "10 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.1
  },
  {
   "source": "Foodics",
-  "jobs_read": 0,
+  "jobs_read": 9,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "workable feed 28 jobs",
+  "proof": "9 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.1
  },
  {
   "source": "Tamara",
-  "jobs_read": 0,
+  "jobs_read": 8,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "44 jobs on the board",
+  "proof": "8 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.1
  },
  {
   "source": "Jumia",
-  "jobs_read": 0,
+  "jobs_read": 6,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "25 jobs on the board",
+  "proof": "6 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.1
  },
  {
   "source": "Property Finder",
-  "jobs_read": 0,
+  "jobs_read": 21,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "teamtailor feed 40 jobs",
+  "proof": "21 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.9
  },
  {
   "source": "Dubizzle",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "workable feed 46 jobs",
+  "proof": "site reports 46 in its list",
+  "status": "OK",
+  "seconds": 1.1
  },
  {
   "source": "Nawy",
-  "jobs_read": 0,
+  "jobs_read": 59,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "workable feed 60 jobs",
+  "proof": "59 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.1
  },
  {
   "source": "Tabby",
-  "jobs_read": 0,
+  "jobs_read": 6,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "pinpoint feed 20 jobs",
+  "proof": "6 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.9
  },
  {
   "source": "Brimore",
-  "jobs_read": 0,
+  "jobs_read": 5,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "5 total",
+  "proof": "5 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 1.2
  },
  {
   "source": "Geidea",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "1 rows",
+  "proof": "site reports 1 in its list",
+  "status": "OK",
+  "seconds": 2.0
  },
  {
   "source": "e& (Etisalat Misr)",
-  "jobs_read": 0,
+  "jobs_read": 125,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "25 taleo rows",
+  "proof": "125 jobs read",
+  "status": "OK",
+  "seconds": 24.9
  },
  {
   "source": "PwC ETIC",
-  "jobs_read": 0,
+  "jobs_read": 11,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "workday cards",
+  "proof": "11 jobs read",
+  "status": "OK",
+  "seconds": 19.8
  },
  {
   "source": "Valeo",
-  "jobs_read": 0,
+  "jobs_read": 16,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "workday cards",
+  "proof": "16 jobs read",
+  "status": "OK",
+  "seconds": 9.8
  },
  {
   "source": "SAP",
-  "jobs_read": 0,
+  "jobs_read": 1,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "1 rows",
+  "proof": "1 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 11.8
  },
  {
   "source": "P&G",
-  "jobs_read": 0,
+  "jobs_read": 10,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "pg cards",
+  "proof": "10 jobs read",
+  "status": "OK",
+  "seconds": 10.6,
+  "req_read": 1,
+  "req_tried": 1
  },
  {
   "source": "Talabat",
-  "jobs_read": 0,
+  "jobs_read": 8,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "21 tiles on the page",
+  "proof": "8 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 9.8
  },
  {
   "source": "Canonical (page check)",
-  "jobs_read": 0,
+  "jobs_read": 319,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "319 titles on the page",
+  "proof": "319 jobs read",
+  "status": "OK",
+  "seconds": 10.4
  },
  {
   "source": "IBM",
-  "jobs_read": 0,
+  "jobs_read": 22,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "ibm list loaded",
+  "proof": "22 jobs read",
+  "status": "OK",
+  "seconds": 10.3
  },
  {
   "source": "Mastercard",
-  "jobs_read": 0,
+  "jobs_read": 2,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "mastercard cards",
+  "proof": "2 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 10.2
  },
  {
   "source": "Unilever Egypt",
-  "jobs_read": 0,
+  "jobs_read": 4,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "unilever cards",
+  "proof": "4 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 10.4,
+  "req_read": 0,
+  "req_tried": 1
  },
  {
   "source": "Accenture",
-  "jobs_read": 0,
+  "jobs_read": 3,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "accenture cards (4 own links)",
+  "proof": "3 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 9.9
  },
  {
   "source": "Google",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "0 jobs matched",
+  "proof": "page says 0 jobs",
+  "status": "OK",
+  "seconds": 9.6
  },
  {
   "source": "Noon",
-  "jobs_read": 0,
+  "jobs_read": 32,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "noon cards",
+  "proof": "32 jobs read",
+  "status": "OK",
+  "seconds": 29.3
  },
  {
   "source": "Vezeeta",
-  "jobs_read": 0,
+  "jobs_read": 6,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "vezeeta rows",
+  "proof": "6 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 10.7
  },
  {
   "source": "MNT-Halan",
-  "jobs_read": 0,
+  "jobs_read": 16,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "halan cards",
+  "proof": "16 jobs read",
+  "status": "OK",
+  "seconds": 9.6
  },
  {
   "source": "Fawry",
-  "jobs_read": 0,
+  "jobs_read": 12,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "fawry rows",
+  "proof": "12 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 12.2
  },
  {
   "source": "Vertextech",
-  "jobs_read": 0,
+  "jobs_read": 10,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "vertextech cards",
+  "proof": "10 jobs read",
+  "status": "OK",
+  "seconds": 9.6
  },
  {
   "source": "Rabbit",
-  "jobs_read": 0,
+  "jobs_read": 5,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "rabbit rows",
+  "proof": "5 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 10.3
  },
  {
   "source": "Luciq",
-  "jobs_read": 0,
+  "jobs_read": 7,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "luciq lines (3 with their own link)",
+  "proof": "7 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 9.7
  },
  {
   "source": "PayTabs",
-  "jobs_read": 0,
+  "jobs_read": 2,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "paytabs vacancies",
+  "proof": "2 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 10.9
  },
  {
   "source": "Buckhill",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "12 departments say No open positions (expected 12)",
+  "proof": "site reports 12 in its list",
+  "status": "OK (no open positions)",
+  "seconds": 9.9
  },
  {
   "source": "Bayzat",
-  "jobs_read": 0,
+  "jobs_read": 6,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "whitecarrot cards 13; whitecarrot cards 11",
+  "proof": "6 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 19.7
  },
  {
   "source": "LinkedIn: business analyst week",
-  "jobs_read": 0,
+  "jobs_read": 20,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "guest list, 20 jobs, stopped at 20 by HTTP 429",
+  "proof": "20 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 100.6
  },
  {
   "source": "LinkedIn: ba erp entry week",
-  "jobs_read": 0,
+  "jobs_read": 40,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "guest list, 40 jobs",
+  "proof": "40 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 119.0
  },
  {
   "source": "LinkedIn: odoo erp week",
-  "jobs_read": 0,
+  "jobs_read": 40,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "guest list, 40 jobs",
+  "proof": "40 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 164.0
  },
  {
   "source": "LinkedIn: graduate program week",
-  "jobs_read": 0,
+  "jobs_read": 20,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "guest list, 20 jobs, stopped at 20 by HTTP 429",
+  "proof": "20 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 115.7
  },
  {
   "source": "LinkedIn: implementation consultant week",
   "jobs_read": 0,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
+  "note": "title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)",
   "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "status": "UNREADABLE",
+  "seconds": 111.4
  },
  {
   "source": "LinkedIn: customer success week",
-  "jobs_read": 0,
+  "jobs_read": 40,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "guest list, 40 jobs",
+  "proof": "40 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 119.0
  },
  {
   "source": "LinkedIn: business operations analyst week",
-  "jobs_read": 0,
+  "jobs_read": 40,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "guest list, 40 jobs",
+  "proof": "40 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 58.8
  },
  {
   "source": "Capgemini",
   "jobs_read": 0,
-  "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
+  "errors": [
+   "403 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code",
+   "403 on https://cg-jobstream-api.azurewebsites.net/api/job-search?country_code"
+  ],
+  "note": "",
   "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "status": "UNREADABLE",
+  "seconds": 0.1
  },
  {
   "source": "Deloitte",
-  "jobs_read": 0,
+  "jobs_read": 38,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "deloitte cards",
+  "proof": "38 jobs read",
+  "status": "OK",
+  "seconds": 87.5
  },
  {
   "source": "Deloitte",
-  "jobs_read": 0,
+  "jobs_read": 43,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "deloitte cards",
+  "proof": "43 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 98.0
  },
  {
   "source": "Nestle",
-  "jobs_read": 0,
+  "jobs_read": 11,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "1 rows; 10 rows",
+  "proof": "11 jobs read",
+  "status": "OK",
+  "seconds": 40.5,
+  "req_read": 3,
+  "req_tried": 3
  },
  {
   "source": "Orange Business",
-  "jobs_read": 0,
+  "jobs_read": 68,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "orange cards",
+  "proof": "68 jobs read",
+  "status": "OK",
+  "seconds": 79.3
  },
  {
   "source": "Odoo",
-  "jobs_read": 0,
+  "jobs_read": 10,
   "errors": [],
-  "note": "not read: run cancelled (SIGINT)",
-  "proof": "",
-  "status": "SKIPPED (time budget)",
-  "seconds": 0
+  "note": "odoo cards (Egypt or remote or EMEA only)",
+  "proof": "10 jobs read",
+  "status": "OK (has jobs now)",
+  "seconds": 59.8
  }
 ]
