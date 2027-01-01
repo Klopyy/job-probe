@@ -83,7 +83,7 @@ class Paging(unittest.TestCase):
         scan.LI_SEEN.clear()
         scan.LI_SEEN.update(str(n) for n in known)
         try:
-            scan.li_guest("https://www.linkedin.com/jobs/search?keywords=x&location=%s&f_TPR=r604800" % location, {}, 100)
+            scan.li_guest("https://www.linkedin.com/jobs/search?keywords=x&location=%s&f_TPR=r604800" % location, {}, 100, 1e12)
         finally:
             scan.http_get, scan.p_linkedin, scan.time.sleep = old
             scan.LI_SEEN.clear()
@@ -95,6 +95,44 @@ class Paging(unittest.TestCase):
     def test_known_jobs_end_a_list_early(self):
         self.assertEqual(self.pages_read("Egypt", range(100)), 2)
         self.assertEqual(self.pages_read("Cairo%2C%20Egypt", range(100)), 1)
+
+
+class OpenToEgypt(unittest.TestCase):
+    def test_open(self):
+        for place in ("", "Remote", "Worldwide", "Anywhere in the World", "Remote, EMEA", "Home based - EMEA", "MENA", "Middle East", "Africa",
+                      "Cairo, Egypt", "Europe, Middle East", "Any Location", [], ["Egypt", "Spain"]):
+            with self.subTest(place):
+                self.assertTrue(scan.remote_open(place)[0])
+
+    def test_blocked(self):
+        for place in ("US only", "USA - Remote", "United Kingdom", "Remote, EU only", "Remote, AMER", "South Africa", "Germany", ["United States"]):
+            with self.subTest(place):
+                self.assertFalse(scan.remote_open(place)[0])
+
+    def test_posting_text(self):
+        self.assertFalse(scan.remote_open("Worldwide", "Candidates must be located in Germany.")[0])
+        self.assertFalse(scan.remote_open("Remote", "This role is US only.")[0])
+        self.assertTrue(scan.remote_open("Remote", "Join us only if you love building.")[0])
+        self.assertTrue(scan.remote_open("Remote", "You must be based in EMEA.")[0])
+        self.assertTrue(scan.remote_open("Lisbon", "We are contractor friendly.")[0])
+
+    def test_work_from_anywhere_does_not_override_a_country(self):
+        self.assertFalse(scan.remote_open("USA", "Work from anywhere.")[0])
+
+    def test_remote_ai_product_titles_are_1a(self):
+        for t in ("AI Product Manager", "AI Product Owner", "Associate AI Product Manager", "Generative AI Product Manager",
+                  "LLM Product Manager", "ML Product Manager", "Product Manager, Machine Learning"):
+            with self.subTest(t):
+                self.assertEqual(grade.prio(t), "1A")
+                self.assertTrue(scan.is_remote_ai(t))
+
+    def test_company_board(self):
+        scan.LEFT_OUT.clear()
+        body = '{"jobs": [{"id": 1, "title": "AI Product Manager", "location": {"name": "Remote, EMEA"}, "absolute_url": "u1"}, {"id": 2, "title": "AI Product Manager", "location": {"name": "Remote, US"}, "absolute_url": "u2"}]}'
+        kept = scan.p_ats(body, name="Remote company: X", ats="greenhouse", company="X")[0]
+        self.assertEqual([j["url"] for j in kept], ["u1"])
+        self.assertIn("blocked by region", scan.LEFT_OUT[0]["state"])
+        scan.LEFT_OUT.clear()
 
 
 class Order(unittest.TestCase):

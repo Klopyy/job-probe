@@ -1,0 +1,23 @@
+[
+ {"name": "GitLab", "ats": "greenhouse", "slug": "gitlab"},
+ {"name": "Mozilla", "ats": "greenhouse", "slug": "mozilla"},
+ {"name": "Elastic", "ats": "greenhouse", "slug": "elastic"},
+ {"name": "Grafana Labs", "ats": "greenhouse", "slug": "grafanalabs"},
+ {"name": "Vercel", "ats": "greenhouse", "slug": "vercel"},
+ {"name": "Sourcegraph", "ats": "greenhouse", "slug": "sourcegraph91"},
+ {"name": "Wikimedia", "ats": "greenhouse", "slug": "wikimedia"},
+ {"name": "Airtable", "ats": "greenhouse", "slug": "airtable"},
+ {"name": "Turing", "ats": "greenhouse", "slug": "turing"},
+ {"name": "PostHog", "ats": "ashby", "slug": "posthog"},
+ {"name": "Supabase", "ats": "ashby", "slug": "supabase"},
+ {"name": "Linear", "ats": "ashby", "slug": "linear"},
+ {"name": "n8n", "ats": "ashby", "slug": "n8n"},
+ {"name": "Oyster", "ats": "ashby", "slug": "oyster"},
+ {"name": "Kraken", "ats": "ashby", "slug": "kraken.com"},
+ {"name": "Zapier", "ats": "ashby", "slug": "zapier"},
+ {"name": "Webflow", "ats": "ashby", "slug": "webflow"},
+ {"name": "1Password", "ats": "ashby", "slug": "1password"},
+ {"name": "Buffer", "ats": "ashby", "slug": "buffer"},
+ {"name": "Toptal", "ats": "lever", "slug": "toptal"},
+ {"name": "Hugging Face", "ats": "workable", "slug": "huggingface"}
+]

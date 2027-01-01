@@ -148,9 +148,21 @@ def load_json(path, default):
     return data
 
 
+# Seconds after the start by which each LinkedIn product phase should be done. The rest of the 65 minutes is for everything else.
+PHASE_END = {False: 22 * 60, True: 32 * 60}  # False: Egypt product searches, True: remote AI product searches
+
+
+def li_deadline(src, sources, done):
+    """time.monotonic() by which this LinkedIn product search should stop paging: an even share of the time left in its phase."""
+    remote = bool(src.get("remote"))
+    left = sum(1 for s in sources[done:] if s.get("li") and s.get("product") and bool(s.get("remote")) == remote)
+    now = time.monotonic()
+    return now + max(20, (STARTED + PHASE_END[remote] - now) / max(1, left))
+
+
 def bucket_name(name):
     """Sources that search one board share one list of seen jobs."""
-    for prefix, bucket in (("LinkedIn", "LinkedIn"), ("Himalayas", "Himalayas"), ("RemoteOK", "RemoteOK"), ("Working Nomads", "Working Nomads"), ("Remotive", "Remotive: product and business")):
+    for prefix, bucket in (("LinkedIn", "LinkedIn"), ("Himalayas", "Himalayas"), ("RemoteOK", "RemoteOK"), ("Working Nomads", "Working Nomads"), ("Remotive", "Remotive: product and business"), ("Jobicy", "Jobicy: anywhere and EMEA"), ("We Work Remotely", "We Work Remotely: product")):
         if name.startswith(prefix):
             return bucket
     return name
@@ -177,6 +189,14 @@ PRODUCT_TITLE = re.compile(r"\bproducts?\b|(?-i:\bAPM\b)|\u0645\u0646\u062a\u062
 LEFT_OUT = []  # product-family jobs a source filter did not keep, for out/product_radar.md
 
 
+def is_remote_ai(title):
+    return grade.is_product_family(title) and bool(grade.P_AI.search(title))
+
+
+def remote_ai_md(rows, stamp):
+    return radar_md(rows, stamp).replace("# Product radar", "# Remote AI product jobs", 1).replace("product-family jobs read", "remote AI product jobs read", 1)
+
+
 def leave_out(src, title, loc, url, posted, why):
     title = T(title)
     if grade.is_product_family(title):
@@ -185,20 +205,21 @@ def leave_out(src, title, loc, url, posted, why):
 
 def radar_rows(read, listed, dropped_why):
     """Every product-family job read this run: listed as new, seen before, or left out (with the reason)."""
-    rows, got = [], set()
+    rows = []
     for j in read:
         if not grade.is_product_family(j["title"]):
             continue
         k = (j["src"], j["key"])
         state = "new" if k in listed else ("left out: " + dropped_why[k]) if k in dropped_why else (
             "left out: " + drop_reason(j)) if drop_reason(j) else "seen before"
-        rows.append(dict(src=j["src"], title=j["title"], loc=j["loc"][:100], url=j["url"], posted=j["posted"], state=state))
-    out = []
+        rows.append(dict(src=j["src"], title=j["title"], loc=j["loc"][:100], url=j["url"], posted=j["posted"], state=state, remote=bool(j.get("remote"))))
+    out, got = [], {}
     for r in rows + LEFT_OUT:
         k = r["url"] or (r["title"].lower(), r["loc"].lower())
         if k in got:
+            got[k]["remote"] = got[k].get("remote") or r.get("remote", False)
             continue
-        got.add(k)
+        got[k] = r
         r["prio"] = grade.prio(r["title"])
         out.append(r)
     out.sort(key=lambda r: (not r["state"] == "new", r["state"].startswith("left out"), r["posted"] == "", r["title"].lower()))
@@ -773,6 +794,87 @@ def p_wnsearch(body, name="", **k):
     return out, "workingnomads search: %d listed, kept %d" % (len(d), len(out))
 
 
+REMOTE_MARK = re.compile(r"remote|anywhere|worldwide|home[- ]based|distributed|global|emea|any location|egypt|cairo", re.I)
+
+
+def ats_rows(ats, body):
+    """(key, title, place, is_remote, posted, url, description) from a Greenhouse, Ashby, Lever or Workable board."""
+    import html
+    d = json.loads(body)
+    rows = d if isinstance(d, list) else d.get("jobs", [])
+    for x in rows:
+        if ats == "greenhouse":
+            place = (x.get("location") or {}).get("name") or ""
+            yield x.get("id"), x.get("title"), place, False, x.get("first_published") or x.get("updated_at"), x.get("absolute_url"), html.unescape(x.get("content") or "")
+        elif ats == "ashby":
+            if x.get("isListed") is False:
+                continue
+            place = ", ".join(v for v in [x.get("location")] + [s.get("location") for s in x.get("secondaryLocations") or []] if v)
+            yield x.get("id"), x.get("title"), place, bool(x.get("isRemote")), x.get("publishedAt"), x.get("jobUrl"), x.get("descriptionPlain") or ""
+        elif ats == "lever":
+            c = x.get("categories") or {}
+            place = ", ".join(c.get("allLocations") or [c.get("location") or ""])
+            ms = x.get("createdAt")
+            posted = datetime.fromtimestamp(ms / 1000, timezone.utc).date().isoformat() if ms else ""
+            yield x.get("id"), x.get("text"), place, x.get("workplaceType") == "remote", posted, x.get("hostedUrl"), x.get("descriptionPlain") or ""
+        elif ats == "workable":
+            place = ", ".join(v for v in (x.get("city"), x.get("country")) if v)
+            yield x.get("shortcode"), x.get("title"), place, bool(x.get("telecommuting")), x.get("published_on"), x.get("url"), x.get("description") or ""
+
+
+def p_ats(body, name="", ats="", company="", **k):
+    """A remote-first company's own job board. Same title screen as the remote boards, then the Egypt test."""
+    out, n = [], 0
+    for key, title, place, is_remote, posted, url, desc in ats_rows(ats, body):
+        n += 1
+        title = T(title)
+        if not (remote_title_ok(title) and (WWR_JUNIOR.search(title) or PRODUCT_TITLE.search(title))):
+            continue
+        desc = T(BeautifulSoup(desc, "lxml").get_text(" "))
+        if not (is_remote or REMOTE_MARK.search(place + " " + title)):
+            ok, why = False, "not a remote job: " + place[:60]
+        else:
+            ok, why = remote_open(place, title + " " + desc)
+        if not ok:
+            leave_out(name, title, "%s | %s" % (company, place), url, posted, "blocked by region, " + why)
+            continue
+        j = job(name, key or url, title, "Remote (%s)" % (place[:80] or "worldwide"), str(posted or ""), url or "", company)
+        j["desc"] = desc
+        out.append(j)
+    return out, "%s board: %d listed, kept %d" % (ats, n, len(out))
+
+
+def p_rfj(body, name="", **k):
+    """Remote First Jobs product RSS. The feed gives no region, so a job is kept only when its text says it is open."""
+    from email.utils import parsedate_to_datetime
+    out, n = [], 0
+    for it in BeautifulSoup(body, "xml").find_all("item"):
+        n += 1
+        def tx(tag):
+            e = it.find(tag)
+            return T(e.get_text()) if e else ""
+        title, _, company = tx("title").rpartition(" at ")
+        if not title:
+            title, company = company, ""
+        if not PRODUCT_TITLE.search(title):
+            continue
+        desc = tx("description")
+        try:
+            posted = parsedate_to_datetime(tx("pubDate")).date().isoformat()
+        except Exception:
+            posted = ""
+        ok, why = remote_open("", title + " " + desc)
+        if ok and not (SAYS_OPEN_RE.search(desc) or CONTRACTOR_RE.search(desc)):
+            ok, why = False, "region not stated on the feed, check the link"
+        if not ok:
+            leave_out(name, title, "%s | Remote" % company, tx("link"), posted, "blocked by region, " + why)
+            continue
+        j = job(name, tx("guid") or tx("link"), title, "Remote (open)", posted, tx("link"), company)
+        j["desc"] = desc
+        out.append(j)
+    return out, "remotefirstjobs: %d listed, kept %d" % (n, len(out))
+
+
 def p_applytojob(h, name="", **k):
     """JazzHR applytojob.com list page (no posting dates)."""
     out = []
@@ -813,6 +915,10 @@ def p_himalayas(body, name="", **k):
             leave_out(name, title, "Remote", x.get("applicationLink"), x.get("pubDate"), "title screen")
             continue
         link = (x.get("applicationLink") or "").split("?")[0]
+        ok, why = remote_open(x.get("locationRestrictions") or [], title + " " + BeautifulSoup(x.get("description") or "", "lxml").get_text(" "))
+        if not ok:
+            leave_out(name, title, "%s | %s" % (x.get("companyName") or "", "Remote"), link, x.get("pubDate"), "blocked by region, " + why)
+            continue
         j = job(name, x.get("guid") or link, title, "Remote (Egypt eligible)", str(x.get("pubDate") or ""), link,
                 "%s | %s" % (x.get("companyName") or "", "/".join(x.get("seniority") or [])))
         j["desc"] = T(BeautifulSoup(x.get("description") or "", "lxml").get_text(" "))
@@ -835,8 +941,9 @@ def p_wwr(body, name="", **k):
         company, _, title = raw.partition(": ")
         if not title:
             company, title = "", raw
-        if region and not re.search(r"anywhere|worldwide|emea|africa|middle east", region, re.I):
-            leave_out(name, title, "%s | %s" % (company, region), tx("link"), "", "region not open to Egypt")
+        ok, why = remote_open(region, title + " " + BeautifulSoup(tx("description"), "lxml").get_text(" "))
+        if not ok:
+            leave_out(name, title, "%s | %s" % (company, region), tx("link"), "", "blocked by region, " + why)
             continue
         if not remote_title_ok(title):
             continue
@@ -853,17 +960,46 @@ def p_wwr(body, name="", **k):
     return out, "wwr: %d listed, kept %d" % (n, len(out))
 
 
-# Places that include Egypt. A remote job is kept only when its location is empty (no restriction) or names one of these.
-OPEN_PLACE = {"anywhere", "worldwide", "global", "anywhere in the world", "egypt", "emea", "mena", "middle east", "africa"}
+# ---------------------------------------------------------------- is a remote job open to Egypt?
+
+OPEN_WORD = re.compile(r"\b(anywhere|worldwide|world-wide|global|globally|any location|egypt|cairo|giza|alexandria|emea|mena|middle east|(?<!south )africa)\b", re.I)
+# "US", "UK" and "EU" are matched in capitals only, so "join us only if" is not a restriction.
+_AREA = r"(?:(?-i:US|U\.S\.|USA|UK|EU)|United States|United Kingdom|European Union|Europe|Canada|LATAM|APAC|North America|Americas|India)"
+ONLY_RE = re.compile(r"(?<![\w.])" + _AREA + r"(?:[- ]based)?(?:[- ](?:residents?|candidates?|applicants?))?[- ]only\b"
+                     r"|\b(?:authori[sz]ed|eligible) to work in (?:the )?" + _AREA + r"(?![\w.])(?!\s*(?:or|,|and)\b)", re.I)
+MUST_RE = re.compile(r"\bmust (?:be )?(?:located|based|resid(?:e|ing)|liv(?:e|ing)) (?:with)?in (?!a |an |one )(?:the )?([A-Za-z][A-Za-z ,/&.\-]{1,50})", re.I)
+# For boards that give no location at all: the text has to say plainly that the job is open everywhere.
+SAYS_OPEN_RE = re.compile(r"\bwork from anywhere in the world\b|\bremote\b[ ,\-(]{0,3}(worldwide|anywhere|global)\b|\b(worldwide|anywhere|fully global)\b[ ,\-(]{0,3}remote\b|\bopen to (candidates )?(worldwide|anywhere)\b|\b(EMEA|MENA|Middle East|Egypt)\b", re.I)
+CONTRACTOR_RE = re.compile(r"contractor[- ]friendly|\bhir(?:e|ing) (?:contractors? |people |talent )?(?:from )?(?:anywhere|worldwide|globally)\b", re.I)
 
 
-def open_to_egypt(place):
-    """True for '', 'Worldwide', 'Europe, EMEA' or '..., the Middle East'; False for 'UK', 'USA only' or 'South Africa'."""
-    place = T(re.sub(r"\([^)]*\)", " ", str(place or "")))
-    if not place:
-        return True
-    parts = re.split(r"[,;/|]|\band\b|&", place.lower())
-    return any(re.sub(r"^\s*(remote\s*-\s*)?(the\s+)?|(\s*-\s*remote)?\s*$", "", x) in OPEN_PLACE for x in parts)
+def remote_open(place, text=""):
+    """(open, reason) for a remote job. place: the location as the board gives it, or a list of allowed countries."""
+    text = T(text)[:20000]
+    m = ONLY_RE.search(text)
+    if m:
+        return False, "the posting says '%s'" % m.group(0)[:50]
+    m = MUST_RE.search(text)
+    if m and "time" not in m.group(1).lower() and not OPEN_WORD.search(m.group(1)):
+        return False, "the posting says '%s'" % m.group(0)[:60]
+    if isinstance(place, (list, tuple)):
+        if not place:
+            return True, "no country limit"
+        if OPEN_WORD.search(", ".join(place)):
+            return True, "Egypt or its region is on the list"
+        return False, "limited to " + ", ".join(place[:3]) + ("" if len(place) <= 3 else " and %d more" % (len(place) - 3))
+    place = T(str(place or ""))
+    m = ONLY_RE.search(place)
+    if m:
+        return False, "location says '%s'" % m.group(0)[:50]
+    if OPEN_WORD.search(place):
+        return True, "open region"
+    rest = re.sub(r"100%|\b(fully|remote|first|home[- ]based|work from home|wfh|distributed)\b|[()\[\]\-\u2013,;/|:.]", " ", place, flags=re.I)
+    if not rest.strip():
+        return True, "no region named"
+    if CONTRACTOR_RE.search(text):
+        return True, "contractor friendly"
+    return False, "location: " + place[:60]
 
 
 def keep_remote(src, rows):
@@ -872,8 +1008,9 @@ def keep_remote(src, rows):
     out = []
     for key, title, company, place, posted, url, extra, desc in rows:
         title = T(title)
-        if not open_to_egypt(place):
-            leave_out(src, title, "%s | %s" % (company or "", place or ""), url, posted, "location not open to Egypt")
+        ok, why = remote_open(place, title + " " + BeautifulSoup(desc or "", "lxml").get_text(" "))
+        if not ok:
+            leave_out(src, title, "%s | %s" % (company or "", place or ""), url, posted, "blocked by region, " + why)
             continue
         if not (remote_title_ok(title) and (WWR_JUNIOR.search(title) or PRODUCT_TITLE.search(title))):
             continue
@@ -1021,6 +1158,37 @@ for src in SOURCES:
     if src["name"] in ("LinkedIn: customer success week", "LinkedIn: business operations analyst week", "LinkedIn: graduate program week"):
         src["daily"] = True  # read in the first scan of the day only, to leave room for the product searches
 
+# ---- remote AI product searches (read right after the Egypt product searches)
+def board(name, urls, parser, args, **more):
+    return dict(name=name, kind="http", urls=urls, parser=parser, args=args, min=0, zero_ok=True, product=True, remote=True, **more)
+
+
+for q in ("ai product owner", "ai product manager", "associate ai product manager", "generative ai product", "llm product", "ml product manager"):
+    for label, country in (("open to Egypt", "&country=EG"), ("all countries", "")):
+        SOURCES.append(board("Himalayas: %s, %s" % (q, label), ["https://himalayas.app/jobs/api/search?q=%s%s&sort=recent&limit=20&offset=%d" % (q.replace(" ", "%20"), country, n) for n in (0, 20, 40)],
+                             "himalayas", dict(name="Himalayas")))
+SOURCES += [
+    board("Remotive: ai product", ["https://remotive.com/api/remote-jobs?search=ai%20product"], "remotive", dict(name="Remotive")),
+    board("Jobicy: product and ai", ["https://jobicy.com/api/v2/remote-jobs?count=100&industry=product", "https://jobicy.com/api/v2/remote-jobs?count=100&tag=ai"], "jobicy", dict(name="Jobicy")),
+    board("RemoteOK: ai", ["https://remoteok.com/api?tags=ai"], "remoteok", dict(name="RemoteOK")),
+    board("We Work Remotely: all other", ["https://weworkremotely.com/categories/all-other-remote-jobs.rss"], "wwr", dict(name="We Work Remotely")),
+    board("Working Nomads: ai product", ["https://www.workingnomads.com/jobsapi/_search?q=title:product%20AND%20title:AI&size=100&_source=title,locations,slug,company,pub_date,description"], "wnsearch", dict(name="Working Nomads")),
+    board("Remote First Jobs: product", ["https://remotefirstjobs.com/rss/jobs/product.rss"], "rfj", dict(name="Remote First Jobs")),
+]
+ATS_URL = {"greenhouse": "https://boards-api.greenhouse.io/v1/boards/%s/jobs?content=true", "ashby": "https://api.ashbyhq.com/posting-api/job-board/%s",
+           "lever": "https://api.lever.co/v0/postings/%s?mode=json", "workable": "https://apply.workable.com/api/v1/widget/accounts/%s?details=true"}
+for c in load_json(os.path.join(os.path.dirname(os.path.abspath(__file__)), "remote_companies.json"), []):
+    SOURCES.append(board("Remote company: " + c["name"], [ATS_URL[c["ats"]] % c["slug"]], "ats", dict(name="Remote company: " + c["name"], ats=c["ats"], company=c["name"])))
+
+LI_REMOTE_PLACES = ("Worldwide", "EMEA", "Middle%20East", "Africa", "Egypt")
+for q in ("ai product manager", "ai product owner", "generative ai product"):
+    SOURCES.append(dict(name="LinkedIn: remote %s week" % q, kind="page", urls=[LI + "keywords=%s&location=%s&f_TPR=r604800&f_WT=2" % (q.replace(" ", "%20"), loc) for loc in LI_REMOTE_PLACES],
+                        parser="linkedin", args=dict(name="LinkedIn"), li=True, product=True, remote=True, li_limit=100, min=0, zero_ok=True))
+
+for src in SOURCES:
+    if src["name"].split(":")[0] in ("Himalayas", "Remotive", "Jobicy", "RemoteOK", "Working Nomads", "We Work Remotely", "Jobicy", "RemoteOK", "Working Nomads") or src["name"] in ("RemoteOK", "Working Nomads"):
+        src["remote"] = True
+
 # Read order: product searches first (the time budget never skips them), then cheap and important, so a cut-short run still covers them.
 LI_CORE = ("business analyst", "ba erp entry")
 SLOW_PAGES = ("Capgemini", "Deloitte", "Orange Business", "Odoo", "Nestle")
@@ -1028,15 +1196,17 @@ SLOW_PAGES = ("Capgemini", "Deloitte", "Orange Business", "Odoo", "Nestle")
 
 def read_order(src):
     if src.get("product"):
-        return (0, 0 if src.get("li") else 1)
+        if src.get("remote"):
+            return (2, 0) if src.get("li") else (1, 0)
+        return (0, 0) if src.get("li") else (3, 0)
     if src["name"] in SLOW_PAGES:
-        return (5, 0)
+        return (8, 0)
     if src["kind"] == "http":
-        return (1, 0)  # plain requests, seconds each: employer feeds and remote boards
+        return (4, 0)  # plain requests, seconds each: employer feeds and remote boards
     if src.get("li"):
         label = src["name"].split(": ", 1)[1].rsplit(" week", 1)[0]
-        return (3, LI_CORE.index(label)) if label in LI_CORE else (4, 0)
-    return (2, 0)
+        return (6, LI_CORE.index(label)) if label in LI_CORE else (7, 0)
+    return (5, 0)
 
 
 SOURCES.sort(key=read_order)
@@ -1072,20 +1242,20 @@ def http_get(url):
 LI_SEEN = set()  # job ids already read by product searches in this run
 
 
-def li_guest(url, args, limit=40):
+def li_guest(url, args, limit=40, deadline=None):
     """LinkedIn public guest list first (plain request, no login wall, same cards). None means: use the browser instead.
     Reads pages of about 10 until the limit or the end of the list."""
     base = url.replace("https://www.linkedin.com/jobs/search?", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?")
     if base == url:
         return None
-    product = limit > 40
+    product = deadline is not None  # product searches: short waits, no browser fallback, a time share
     # The city and remote lists mostly repeat the Egypt list, and the searches repeat each other: leave a list once it adds nothing.
     patience = 2 if re.search(r"location=Egypt&f_TPR", url) else 1  # pages in a row with only known jobs
     got, ids, start, stale, short = [], set(), 0, 0, ""
     time.sleep(3 if product else 6)  # be gentle: LinkedIn answers 429 (too many requests) when searches come back to back
     while start < limit:
         status, body = http_get(base + "&start=%d" % start)
-        for wait in (15, 30, 45):
+        for wait in ((20,) if product else (15, 30, 45)):
             if status != 429:
                 break
             time.sleep(wait)
@@ -1106,9 +1276,14 @@ def li_guest(url, args, limit=40):
             stale = stale + 1 if all(j["key"] in LI_SEEN for j in fresh) else 0
             if stale >= patience:
                 break
+        if product and time.monotonic() > deadline:
+            short = ", stopped at %d, time share used" % start
+            break
         time.sleep(1.5)
     if product:
         LI_SEEN.update(ids)
+        if not got:
+            return [], "guest list, nothing read" + short
     return (got, "guest list, %d jobs%s" % (len(got), short)) if got else None
 
 
@@ -1200,7 +1375,12 @@ def read_source(src, ctx):
     jobs, notes, errors = [], [], []
     walled = []  # LinkedIn locations that gave nothing but the sign-up page
     empty_seen = False
-    for url in src["urls"]:
+    left_before = len(LEFT_OUT)
+    deadline = src.get("deadline")
+    for n_url, url in enumerate(src["urls"]):
+        if deadline and jobs and time.monotonic() > deadline:
+            notes.append("time share used, %d of %d places not read" % (len(src["urls"]) - n_url, len(src["urls"])))
+            break
         try:
             if src["kind"] == "http":
                 status, body = http_get(url)
@@ -1215,7 +1395,7 @@ def read_source(src, ctx):
                 got, note = parser(body, **args)
             else:
                 got, note = [], ""
-                guest_try = li_guest(url, args, src.get("li_limit", 40)) if src.get("li") else None
+                guest_try = li_guest(url, args, src.get("li_limit", 40), deadline) if src.get("li") else None
                 if guest_try:
                     got, note = guest_try
                 for h in ([] if guest_try else render(ctx, url, src)):
@@ -1246,6 +1426,24 @@ def read_source(src, ctx):
         uniq.append(j)
     if walled:  # the source is unreadable only if no location gave jobs
         notes = ["sign-up page for " + " and ".join(w for w, _ in walled)] + notes if jobs else notes + [n for _, n in walled]
+    if src.get("li") and src.get("remote"):  # LinkedIn "remote" results still name a country: only Egypt or its region counts
+        keep = []
+        for j in uniq:
+            place = j["loc"].split("|")[-1]
+            ok = bool(OPEN_WORD.search(place))
+            if ok:
+                keep.append(j)
+            else:
+                leave_out(j["src"], j["title"], j["loc"], j["url"], j["posted"], "blocked by region, LinkedIn remote job listed in " + T(place)[:40])
+        read_n, uniq = len(uniq), keep
+        notes.insert(0, "%d read, %d open to Egypt" % (read_n, len(keep)))
+    if src.get("remote"):
+        for j in uniq:
+            j["remote"] = True
+        for r in LEFT_OUT[left_before:]:
+            r["remote"] = True
+    if deadline and not jobs and any("HTTP" in n for n in notes):
+        errors.append("LinkedIn refused this search (%s)" % next(n for n in notes if "HTTP" in n)[-40:])
     if src.get("remote_filter"):
         for j in uniq:
             if not REMOTE_OK.search(j["loc"] + " " + j["title"]):
@@ -1335,7 +1533,9 @@ def main(mode):
         enrich.selftest(ctx, http_get, live)
         browser.close()
         return
-    for src in SOURCES:
+    for n_src, src in enumerate(SOURCES):
+        if src.get("li") and src.get("product"):
+            src = dict(src, deadline=li_deadline(src, SOURCES, n_src))
         if src.get("daily") and mode == "normal" and read_today(src["name"]):
             health.append(dict(source=src["name"], jobs_read=0, errors=[], note="already read in an earlier run today", proof="", status="NOT DUE (first scan of the day only)", seconds=0))
             continue
@@ -1419,7 +1619,11 @@ def main(mode):
     all_new.sort(key=lambda j: (j["src"], j["posted"] or "0"), reverse=False)
     radar = radar_rows(read_jobs, {(j["src"], j["key"]) for j in all_new}, dropped_why)
     write_atomic("out/product_radar.md", radar_md(radar, stamp))
-    write_atomic("out/latest.json", json.dumps(dict(run=stamp, mode=mode, new=all_new, radar=radar, health=health), indent=0))
+    remote_ai = [r for r in radar if r.get("remote") and is_remote_ai(r["title"])]
+    write_atomic("out/remote_ai_po.md", remote_ai_md(remote_ai, stamp))
+    ai_open = [r for r in remote_ai if not r["state"].startswith("left out: blocked by region")]
+    ai_line = "Remote AI product: %d jobs read, %d open to Egypt, %d new (out/remote_ai_po.md)." % (len(remote_ai), len(ai_open), sum(r["state"] == "new" for r in remote_ai))
+    write_atomic("out/latest.json", json.dumps(dict(run=stamp, mode=mode, new=all_new, remote_ai=remote_ai, radar=radar, health=health), indent=0))
     write_atomic("out/health.json", json.dumps(health, indent=1))
     try:  # one line per source per normal run, kept for about a month, so problems can be seen over time
         if mode == "normal":
@@ -1453,7 +1657,7 @@ def main(mode):
     bad = [h for h in health if h["status"].startswith(("UNREADABLE", "SUSPICIOUS", "ALERT", "UNVERIFIED"))]
     skipped = [h["source"] for h in health if h["status"].startswith("SKIPPED")]
     not_due = sum(h["status"].startswith("NOT DUE") for h in health)
-    L = ["# Scan output %s (%s)" % (stamp, mode), ""]
+    L = ["# Scan output %s (%s)" % (stamp, mode), "", ai_line, ""]
     if len(skipped) > 0.2 * len(health):
         L += ["**INCOMPLETE RUN: %d of %d sources were not read (%s). The next run catches their jobs.**" % (len(skipped), len(health), stop_reason() or "stopped early"), ""]
     L += ["New jobs after the cheap rules: %d. Dropped by the rules (listed in dropped.txt): %d. Sources read: %d. Problems: %d." % (len(all_new), len(dropped), len(health) - len(skipped) - not_due, len(bad)), "",
@@ -1489,6 +1693,7 @@ def main(mode):
             R.append("| %s | %s | %s | %s | %s | %s | %s |" % (r["run"][5:16], j["src"], j["title"].replace("|", "/"), j["loc"].replace("|", "/")[:50], j["posted"] or j["posted_text"], (j.get("fit_draft", "") + " " + (j.get("req") or j["info"])).replace("|", "/")[:130], j["url"]))
     write_atomic("out/recent.md", "\n".join(R) + "\n")
     write_atomic("state/seen.json", json.dumps(seen, indent=0))  # last: if killed before this, jobs repeat instead of vanish
+    print("%s took %d s" % (ai_line, time.monotonic() - STARTED), flush=True)
     print("done: %d new, %d dropped, %d problems, %d skipped" % (len(all_new), len(dropped), len(bad), len(skipped)), flush=True)
     if STOP_SIGNAL:
         os._exit(0)  # everything is saved; closing the browser could outlast the few seconds left
