@@ -1,16 +1,18 @@
-# Scan output 2027-01-01 05:17 UTC (normal)
+# Scan output 2027-01-01 13:22 UTC (normal)
 
-**INCOMPLETE RUN: 76 of 89 sources were not read (run cancelled (SIGINT)). The next run catches their jobs.**
+**INCOMPLETE RUN: 80 of 89 sources were not read (run cancelled (SIGINT)). The next run catches their jobs.**
 
-New jobs after the cheap rules: 1. Dropped by the rules (listed in dropped.txt): 1. Sources read: 13. Problems: 0.
+New jobs after the cheap rules: 3. Dropped by the rules (listed in dropped.txt): 0. Sources read: 9. Problems: 0.
 
-Product radar: 18 product-family jobs read (out/product_radar.md).
+Product radar: 13 product-family jobs read (out/product_radar.md).
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| LinkedIn | Arabic Language Expert | SME Careers / Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/arabic-language-expert-at-sme-careers-4475536878 |
+| LinkedIn | Assistant Product Manager - Pharma | Integra for Pharmaceutical Industries / Cairo, Egypt | 2027-01-01 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/assistant-product-manager-pharma-at-integra-for-pharmaceutical-industries-4507900066 |
+| LinkedIn | Support Operations Engineer, EGYPT | nsave / Cairo, Cairo, Egypt | 2027-01-01 | - not a target role |  | https://eg.linkedin.com/jobs/view/support-operations-engineer-egypt-at-nsave-4506790341 |
+| LinkedIn | Client Consulting Manager; Client Consulting | Visa / Cairo, Egypt | 2027-01-01 | - not a target role |  | https://eg.linkedin.com/jobs/view/client-consulting-manager-client-consulting-at-visa-4500874590 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
@@ -23,19 +25,19 @@ No jobs needed reading this run.
 
 | Source | Status | Jobs read | Requirements read | Note |
 |---|---|---|---|---|
-| LinkedIn: ai entry week | OK (has jobs now) | 60 | - | title: Ai Product OR Ai Analyst OR Generative Ai Jobs in  |
-| LinkedIn: product manager week | OK (has jobs now) | 76 | - | sign-up page for Giza, Egypt; guest list, 76 jobs; guest list, 10 jobs; guest list, no results |
-| LinkedIn: product owner week | OK (has jobs now) | 10 | - | sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results |
-| LinkedIn: associate product manager week | OK (has jobs now) | 33 | - | sign-up page for Egypt; guest list, 10 jobs; title: Associate Product Manager Jobs in Giza (33 Open  |
-| LinkedIn: junior product manager week | OK (has jobs now) | 31 | - | sign-up page for Alexandria, Egypt; guest list, 31 jobs; guest list, 10 jobs; title: Junior Product  |
-| LinkedIn: technical product owner week | OK (has jobs now) | 59 | - | sign-up page for Giza, Egypt; title: Technical Product Owner Jobs in Egypt (176 Open Ro; guest list, |
-| LinkedIn: junior product owner week | OK (has jobs now) | 10 | - | sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results |
-| LinkedIn: product analyst week | OK (has jobs now) | 107 | - | title: Product Analyst Jobs in Egypt (114 Open Roles) / L; title: Product Analyst Jobs in Cairo (100 |
-| LinkedIn: product operations week | OK (has jobs now) | 11 | - | sign-up page for Giza, Egypt; guest list, 10 jobs, stopped at 10 by HTTP 429; guest list, 10 jobs; g |
-| LinkedIn: ai product week | OK (has jobs now) | 41 | - | sign-up page for Egypt; guest list, 40 jobs; title: Ai Product Jobs in Giza (40 Open Roles) / Linked |
-| LinkedIn: product intern week | OK (has jobs now) | 2 | - | sign-up page for Alexandria, Egypt; title: Product Intern Jobs in Egypt (2 Open Roles) / Link; title |
-| LinkedIn: product trainee week | OK (has jobs now) | 53 | - | sign-up page for Giza, Egypt; guest list, 53 jobs, stopped at 53 by HTTP 429; guest list, 10 jobs; g |
-| LinkedIn: digital product week | OK (has jobs now) | 10 | - | sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results |
+| LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
+| LinkedIn: product manager week | OK (has jobs now) | 60 | - | sign-up page for Giza, Egypt; guest list, 30 jobs, stopped at 30 by HTTP 429; guest list, 10 jobs; g |
+| LinkedIn: product owner week | OK (has jobs now) | 68 | - | sign-up page for Alexandria, Egypt; title: Product Owner Jobs in Egypt (82 Open Roles) / Link; title |
+| LinkedIn: associate product manager week | OK (has jobs now) | 32 | - | sign-up page for Egypt; guest list, 10 jobs; title: Associate Product Manager Jobs in Giza (31 Open  |
+| LinkedIn: junior product manager week | OK (has jobs now) | 30 | - | sign-up page for Egypt; guest list, 30 jobs; guest list, 10 jobs; guest list, no results |
+| LinkedIn: technical product owner week | OK (has jobs now) | 68 | - | sign-up page for Egypt and Alexandria, Egypt; guest list, 68 jobs, stopped at 69 by HTTP 429; guest  |
+| LinkedIn: junior product owner week | OK (has jobs now) | 28 | - | sign-up page for Egypt; guest list, 10 jobs; title: Junior Product Owner Jobs in Giza (27 Open Roles |
+| LinkedIn: product analyst week | OK (has jobs now) | 96 | - | sign-up page for Alexandria, Egypt; title: Product Analyst Jobs in Egypt (102 Open Roles) / L; guest |
+| LinkedIn: product operations week | OK (has jobs now) | 70 | - | sign-up page for Giza, Egypt; guest list, 70 jobs, stopped at 70 by HTTP 429; guest list, 10 jobs; g |
+| LinkedIn: ai product week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: product intern week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: product trainee week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: digital product week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
 | LinkedIn: product entry week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
 | Himalayas: product manager | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
 | Himalayas: product owner | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |

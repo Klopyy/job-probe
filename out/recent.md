@@ -2,17 +2,6 @@
 
 | Run | Source | Title | Location | Posted | Requirements | Link |
 |---|---|---|---|---|---|---|
-| 12-31 01:09 | LinkedIn | AI/ML Engineer (SaaS) | Nexus Analytica / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/ai-ml-engineer-saas-at-nexus-analytica-4506542616 |
-| 12-31 01:09 | LinkedIn | SaaS Product Manager | Nexus Analytica / Cairo, Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/saas-product-manager-at-nexus-analytica-4506555616 |
-| 12-31 01:09 | LinkedIn | Business Unit Manager - Derma | HAYAH Laboratories / Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/business-unit-manager-derma-at-hayah-laboratories-4507530113 |
-| 12-31 01:09 | LinkedIn | Oracle Fusion Techno-Functional Consultant | MACRO GROUP Pharmaceuticals / Cairo, Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/oracle-fusion-techno-functional-consultant-at-macro-group-pharmaceuticals-4506564847 |
-| 12-31 01:09 | LinkedIn | Oracle Banking Technical Consultant - Egypt (Contractor) | Oracle / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/oracle-banking-technical-consultant-egypt-contractor-at-oracle-4481849488 |
-| 12-31 01:09 | LinkedIn | Development Engineer | Speedaf Egypt / Giza, Al Jizah, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/development-engineer-at-speedaf-egypt-4505389111 |
-| 12-31 01:09 | LinkedIn | Junior Quantitative Python Engineer | Stochastic / Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/junior-quantitative-python-engineer-at-stochastic-4507507018 |
-| 12-31 01:09 | LinkedIn | Fashion Trend Analysis | EDS / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/fashion-trend-analysis-at-eds-4506536580 |
-| 12-31 01:09 | LinkedIn | Sales - Net Revenue Management Boost Graduate Program | Henkel / Cairo, Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/sales-net-revenue-management-boost-graduate-program-at-henkel-4507510051 |
-| 12-31 01:09 | LinkedIn | Pricing Analyst | Planet Tours & Travel / Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/pricing-analyst-at-planet-tours-travel-4507521130 |
-| 12-31 01:09 | LinkedIn | Programme Manager (PRO) | Save the Children International / Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/programme-manager-pro-at-save-the-children-international-4507399433 |
 | 12-31 05:17 | LinkedIn | Sap Solution Manager/Jira Consultant | DXC Technology / Cairo, Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/sap-solution-manager-jira-consultant-at-dxc-technology-4507035109 |
 | 12-31 05:17 | LinkedIn | Program “SHINE” - Development Program for People with Disabilities | Procter & Gamble / 6th of October, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/program-%E2%80%9Cshine%E2%80%9D-%E2%80%93-development-program-for-people-with-disabilities-at-procter-gamble-4456316728 |
 | 12-31 05:17 | LinkedIn | Sales Engineer | NILEMED / Heliopolis, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/sales-engineer-at-nilemed-4505388870 |
@@ -67,3 +56,6 @@
 | 12-31 22:20 | LinkedIn | DevOps Engineer (SaaS) | Nexus Analytica / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/devops-engineer-saas-at-nexus-analytica-4506748248 |
 | 12-31 22:20 | LinkedIn | B2:C1 English Speaker- Grads | COB Solution / Qesm El Maadi, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/b2-c1-english-speaker-grads-at-cob-solution-4505765330 |
 | 01-01 05:17 | LinkedIn | Arabic Language Expert | SME Careers / Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/arabic-language-expert-at-sme-careers-4475536878 |
+| 01-01 13:22 | LinkedIn | Assistant Product Manager - Pharma | Integra for Pharmaceutical Industries / Cairo, Egy | 2027-01-01 | B  | https://eg.linkedin.com/jobs/view/assistant-product-manager-pharma-at-integra-for-pharmaceutical-industries-4507900066 |
+| 01-01 13:22 | LinkedIn | Support Operations Engineer, EGYPT | nsave / Cairo, Cairo, Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/support-operations-engineer-egypt-at-nsave-4506790341 |
+| 01-01 13:22 | LinkedIn | Client Consulting Manager; Client Consulting | Visa / Cairo, Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/client-consulting-manager-client-consulting-at-visa-4500874590 |

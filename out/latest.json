@@ -1,15 +1,41 @@
 {
-"run": "2027-01-01 05:17 UTC",
+"run": "2027-01-01 13:22 UTC",
 "mode": "normal",
 "new": [
 {
 "src": "LinkedIn",
-"key": "4475536878",
-"title": "Arabic Language Expert",
-"loc": "SME Careers | Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/arabic-language-expert-at-sme-careers-4475536878",
+"key": "4507900066",
+"title": "Assistant Product Manager - Pharma",
+"loc": "Integra for Pharmaceutical Industries | Cairo, Egypt",
+"posted": "2027-01-01",
+"posted_text": "2027-01-01",
+"url": "https://eg.linkedin.com/jobs/view/assistant-product-manager-pharma-at-integra-for-pharmaceutical-industries-4507900066",
+"info": "",
+"prio": "1",
+"fit_draft": "B",
+"fit_why": "requirements not read, check the link"
+},
+{
+"src": "LinkedIn",
+"key": "4506790341",
+"title": "Support Operations Engineer, EGYPT",
+"loc": "nsave | Cairo, Cairo, Egypt",
+"posted": "2027-01-01",
+"posted_text": "2027-01-01",
+"url": "https://eg.linkedin.com/jobs/view/support-operations-engineer-egypt-at-nsave-4506790341",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4500874590",
+"title": "Client Consulting Manager; Client Consulting",
+"loc": "Visa | Cairo, Egypt",
+"posted": "2027-01-01",
+"posted_text": "2027-01-01",
+"url": "https://eg.linkedin.com/jobs/view/client-consulting-manager-client-consulting-at-visa-4500874590",
 "info": "",
 "prio": "-",
 "fit_draft": "-",
@@ -17,6 +43,15 @@
 }
 ],
 "radar": [
+{
+"src": "LinkedIn",
+"title": "Assistant Product Manager - Pharma",
+"loc": "Integra for Pharmaceutical Industries | Cairo, Egypt",
+"url": "https://eg.linkedin.com/jobs/view/assistant-product-manager-pharma-at-integra-for-pharmaceutical-industries-4507900066",
+"posted": "2027-01-01",
+"state": "new",
+"prio": "1"
+},
 {
 "src": "LinkedIn",
 "title": "IIoT Product Manager",
@@ -91,60 +126,6 @@
 },
 {
 "src": "LinkedIn",
-"title": "Product Specialist (Dokki & Manial)",
-"loc": "iNova Pharmaceuticals | Cairo, Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/product-specialist-dokki-manial-at-inova-pharmaceuticals-4481155682",
-"posted": "2026-12-25",
-"state": "seen before",
-"prio": "1"
-},
-{
-"src": "LinkedIn",
-"title": "Product Specialist (Haram & Giza Centers)",
-"loc": "iNova Pharmaceuticals | Cairo, Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/product-specialist-haram-giza-centers-at-inova-pharmaceuticals-4490424987",
-"posted": "2026-12-30",
-"state": "seen before",
-"prio": "1"
-},
-{
-"src": "LinkedIn",
-"title": "Product Specialist (Minya Governorate)",
-"loc": "iNova Pharmaceuticals | Cairo, Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/product-specialist-minya-governorate-at-inova-pharmaceuticals-4490434712",
-"posted": "2026-12-31",
-"state": "seen before",
-"prio": "1"
-},
-{
-"src": "LinkedIn",
-"title": "Product Specialist - Neuroscience line",
-"loc": "Globe International | Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/product-specialist-%E2%80%93-neuroscience-line-at-globe-international-4507374572",
-"posted": "2026-12-30",
-"state": "seen before",
-"prio": "1"
-},
-{
-"src": "LinkedIn",
-"title": "SaaS Product Manager",
-"loc": "Nexus Analytica | Cairo, Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/saas-product-manager-at-nexus-analytica-4506555616",
-"posted": "2026-12-30",
-"state": "seen before",
-"prio": "1"
-},
-{
-"src": "LinkedIn",
-"title": "Sales Product Specialist (Richard Wolf Endoscopy products)",
-"loc": "GESCA | Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/sales-product-specialist-richard-wolf-endoscopy-products-at-gesca-4507806246",
-"posted": "2026-12-31",
-"state": "seen before",
-"prio": "1"
-},
-{
-"src": "LinkedIn",
 "title": "Product Lead",
 "loc": "Al Ahly Momkn | Cairo, Cairo, Egypt",
 "url": "https://eg.linkedin.com/jobs/view/product-lead-at-al-ahly-momkn-4506599951",
@@ -183,120 +164,120 @@
 "health": [
 {
 "source": "LinkedIn: ai entry week",
-"jobs_read": 60,
+"jobs_read": 40,
 "errors": [],
-"note": "title: Ai Product OR Ai Analyst OR Generative Ai Jobs in ",
-"proof": "60 jobs read",
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 112.4
+"seconds": 58.7
 },
 {
 "source": "LinkedIn: product manager week",
-"jobs_read": 76,
+"jobs_read": 60,
 "errors": [],
-"note": "sign-up page for Giza, Egypt; guest list, 76 jobs; guest list, 10 jobs; guest list, no results",
-"proof": "76 jobs read",
+"note": "sign-up page for Giza, Egypt; guest list, 30 jobs, stopped at 30 by HTTP 429; guest list, 10 jobs; guest list, no results; title: Product Manager Jobs in Egypt ",
+"proof": "60 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 572.5
+"seconds": 502.9
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 10,
+"jobs_read": 68,
 "errors": [],
-"note": "sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results",
-"proof": "10 jobs read",
+"note": "sign-up page for Alexandria, Egypt; title: Product Owner Jobs in Egypt (82 Open Roles) | Link; title: Product Owner Jobs in Cairo (68 Open Roles) | Link; guest ",
+"proof": "68 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 317.1
+"seconds": 513.8
 },
 {
 "source": "LinkedIn: associate product manager week",
-"jobs_read": 33,
+"jobs_read": 32,
 "errors": [],
-"note": "sign-up page for Egypt; guest list, 10 jobs; title: Associate Product Manager Jobs in Giza (33 Open Ro; title: Associate Product Manager Jobs in Alexandria | Li",
-"proof": "33 jobs read",
+"note": "sign-up page for Egypt; guest list, 10 jobs; title: Associate Product Manager Jobs in Giza (31 Open Ro; title: Associate Product Manager Jobs in Alexandria | Li",
+"proof": "32 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 437.7
+"seconds": 528.1
 },
 {
 "source": "LinkedIn: junior product manager week",
-"jobs_read": 31,
+"jobs_read": 30,
 "errors": [],
-"note": "sign-up page for Alexandria, Egypt; guest list, 31 jobs; guest list, 10 jobs; title: Junior Product Manager Jobs in Giza (31 Open Roles",
-"proof": "31 jobs read",
+"note": "sign-up page for Egypt; guest list, 30 jobs; guest list, 10 jobs; guest list, no results",
+"proof": "30 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 475.0
+"seconds": 413.0
 },
 {
 "source": "LinkedIn: technical product owner week",
-"jobs_read": 59,
+"jobs_read": 68,
 "errors": [],
-"note": "sign-up page for Giza, Egypt; title: Technical Product Owner Jobs in Egypt (176 Open Ro; guest list, 10 jobs; guest list, no results",
-"proof": "59 jobs read",
+"note": "sign-up page for Egypt and Alexandria, Egypt; guest list, 68 jobs, stopped at 69 by HTTP 429; guest list, 10 jobs",
+"proof": "68 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 332.1
+"seconds": 750.9
 },
 {
 "source": "LinkedIn: junior product owner week",
-"jobs_read": 10,
+"jobs_read": 28,
 "errors": [],
-"note": "sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results",
-"proof": "10 jobs read",
+"note": "sign-up page for Egypt; guest list, 10 jobs; title: Junior Product Owner Jobs in Giza (27 Open Roles) ; title: Junior Product Owner Jobs in Alexandria | LinkedI",
+"proof": "28 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 362.2
+"seconds": 788.9
 },
 {
 "source": "LinkedIn: product analyst week",
-"jobs_read": 107,
+"jobs_read": 96,
 "errors": [],
-"note": "title: Product Analyst Jobs in Egypt (114 Open Roles) | L; title: Product Analyst Jobs in Cairo (100 Open Roles) | L; guest list, 99 jobs; guest list, 1 jobs; g",
-"proof": "107 jobs read",
+"note": "sign-up page for Alexandria, Egypt; title: Product Analyst Jobs in Egypt (102 Open Roles) | L; guest list, 88 jobs; guest list, 10 jobs; guest list, 20 jobs, st",
+"proof": "96 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 673.7
+"seconds": 1073.7
 },
 {
 "source": "LinkedIn: product operations week",
-"jobs_read": 11,
+"jobs_read": 70,
 "errors": [],
-"note": "sign-up page for Giza, Egypt; guest list, 10 jobs, stopped at 10 by HTTP 429; guest list, 10 jobs; guest list, no results",
-"proof": "11 jobs read",
+"note": "sign-up page for Giza, Egypt; guest list, 70 jobs, stopped at 70 by HTTP 429; guest list, 10 jobs; guest list, no results",
+"proof": "70 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 304.2
+"seconds": 615.5
 },
 {
 "source": "LinkedIn: ai product week",
-"jobs_read": 41,
+"jobs_read": 0,
 "errors": [],
-"note": "sign-up page for Egypt; guest list, 40 jobs; title: Ai Product Jobs in Giza (40 Open Roles) | LinkedIn; title: Ai Product Jobs in Alexandria | LinkedIn; guest l",
-"proof": "41 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 610.8
+"note": "not read: run cancelled (SIGINT)",
+"proof": "",
+"status": "SKIPPED (time budget)",
+"seconds": 0
 },
 {
 "source": "LinkedIn: product intern week",
-"jobs_read": 2,
+"jobs_read": 0,
 "errors": [],
-"note": "sign-up page for Alexandria, Egypt; title: Product Intern Jobs in Egypt (2 Open Roles) | Link; title: Product Intern Jobs in Cairo (1 Open Role) | Linke; guest ",
-"proof": "2 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 438.7
+"note": "not read: run cancelled (SIGINT)",
+"proof": "",
+"status": "SKIPPED (time budget)",
+"seconds": 0
 },
 {
 "source": "LinkedIn: product trainee week",
-"jobs_read": 53,
+"jobs_read": 0,
 "errors": [],
-"note": "sign-up page for Giza, Egypt; guest list, 53 jobs, stopped at 53 by HTTP 429; guest list, 10 jobs; guest list, 2 jobs",
-"proof": "53 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 418.5
+"note": "not read: run cancelled (SIGINT)",
+"proof": "",
+"status": "SKIPPED (time budget)",
+"seconds": 0
 },
 {
 "source": "LinkedIn: digital product week",
-"jobs_read": 10,
+"jobs_read": 0,
 "errors": [],
-"note": "sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results",
-"proof": "10 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 287.1
+"note": "not read: run cancelled (SIGINT)",
+"proof": "",
+"status": "SKIPPED (time budget)",
+"seconds": 0
 },
 {
 "source": "LinkedIn: product entry week",
