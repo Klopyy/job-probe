@@ -1,282 +1,15 @@
 {
-"run": "2027-01-01 17:17 UTC",
+"run": "2027-01-01 22:22 UTC",
 "mode": "normal",
 "new": [
 {
-"src": "Himalayas",
-"key": "https://himalayas.app/companies/yodo1/jobs/product-manager-adtech",
-"title": "Product Manager - AdTech",
-"loc": "Remote (Egypt eligible)",
-"posted": "2026-12-22",
-"posted_text": "1797970322",
-"url": "https://himalayas.app/companies/yodo1/jobs/product-manager-adtech",
-"info": "Yodo1 | Mid-level",
-"remote": true,
-"req": "Yrs: 3 yrs",
-"yrs": "3 yrs",
-"yrs_min": 3,
-"yrs_hi": 3,
-"langs": "",
-"langs_req": "",
-"excerpt": "An AI-first product mindset and a track record of building AdTech products WHO WE ARE | WHAT WE DO At Yodo1 , we don't just build and grow games, we turn them into global successes that become household names. With 14+ years in the games space, we've reached 3.5 billion+ players and supported 6,000+ developers worldwide. From ga",
-"req_status": "ok",
-"req_via": "list feed",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "1",
-"fit_draft": "X",
-"fit_why": "needs 3+ years"
-},
-{
-"src": "Himalayas",
-"key": "https://himalayas.app/companies/inv/jobs/investment-specialist-freelance-ai-trainer-project",
-"title": "Investment Specialist - Freelance AI Trainer Project",
-"loc": "Remote (Egypt eligible)",
-"posted": "2026-12-29",
-"posted_text": "1798586396",
-"url": "https://himalayas.app/companies/inv/jobs/investment-specialist-freelance-ai-trainer-project",
-"info": "Invisible Technologies | Entry-level",
-"remote": true,
-"req": "Yrs: not stated",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "Are you knowledgeable about investments and eager to shape the future of AI? Large-scale language models are evolving from simple conversational tools into systems capable of analyzing financial markets, interpreting investment strategies, and supporting decision-making across asset classes. With high-quality training",
-"req_status": "ok",
-"req_via": "list feed",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Himalayas",
-"key": "https://himalayas.app/companies/mrsool/jobs/analyst-performance",
-"title": "Analyst , Performance",
-"loc": "Remote (Egypt eligible)",
+"src": "LinkedIn",
+"key": "4506589512",
+"title": "Customer Engineer- Hyper-V, SCVMM",
+"loc": "Sonata Software | Cairo, Egypt",
 "posted": "2026-12-31",
-"posted_text": "1798756472",
-"url": "https://himalayas.app/companies/mrsool/jobs/analyst-performance",
-"info": "Mrsool | Mid-level",
-"remote": true,
-"req": "Yrs: 3+ yrs",
-"yrs": "3+ yrs",
-"yrs_min": 3,
-"yrs_hi": 3,
-"langs": "",
-"langs_req": "",
-"excerpt": "What Are We Looking For\u2753 3+ years of experience in an analytical role within technology, marketplace, operations, finance, or management consulting Strong analytical and quantitative skills, with a proven ability to break down complex, ambiguous problems and structure them into clear analysis Advanced SQL, with the ability to wr",
-"req_status": "ok",
-"req_via": "list feed",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "3",
-"fit_draft": "X",
-"fit_why": "needs 3+ years"
-},
-{
-"src": "LinkedIn",
-"key": "4504729831",
-"title": "Pricing and Quoting Professional",
-"loc": "CEVA Logistics | Egypt",
-"posted": "2026-12-27",
-"posted_text": "2026-12-27",
-"url": "https://eg.linkedin.com/jobs/view/pricing-and-quoting-professional-at-ceva-logistics-4504729831",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4506693461",
-"title": "Supply Chain Specialist",
-"loc": "Optimarc Pharma | Cairo, Egypt",
-"posted": "2026-12-28",
-"posted_text": "2026-12-28",
-"url": "https://eg.linkedin.com/jobs/view/supply-chain-specialist-at-optimarc-pharma-4506693461",
-"info": "",
-"req": "Yrs: not stated | Lang: English | Degree: bachelor",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": ", negotiating & succeeding for best price offers. \u00b7 Shipments management as full process till clearance and delivery. \u00b7 Act an essential role in promotion of our supplier\u2019s products and their registration. \u00b7 Weekly analytical reports submission for all inquiries, samples, shipments and orders status. \u00b7 Monthly plan to follow up ",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4506803950",
-"title": "Investment Operations Specialist",
-"loc": "The HR Game | Cairo, Cairo, Egypt",
-"posted": "2026-12-28",
-"posted_text": "2026-12-28",
-"url": "https://eg.linkedin.com/jobs/view/investment-operations-specialist-at-the-hr-game-4506803950",
-"info": "",
-"req": "Yrs: not stated | Lang: Arabic, English | Level: Not Applicable | Degree: bachelor's; degree in accounting, finance, or a related field",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "Arabic, English",
-"langs_req": "Arabic, English",
-"excerpt": "Work with product and engineering to automate reconciliations and improve our ledger processes Coordinate with brokers, custodians, banks, fund managers, and auditors Requirements Bachelor's degree in Accounting, Finance, or a related field 3-5 years in fund accounting, investment operations, audit, or financial accounting, idea",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "bachelor's; degree in accounting, finance, or a related field",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507032089",
-"title": "General Accountant - Cairo",
-"loc": "Orascom Development Egypt | Cairo, Cairo, Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/general-accountant-cairo-at-orascom-development-egypt-4507032089",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507059174",
-"title": "Group Financial Controller",
-"loc": "dopay | Cairo, Cairo, Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/group-financial-controller-at-dopay-4507059174",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4506231493",
-"title": "Associate Accountant, Accounts Payable",
-"loc": "QStaffers | Sheikh Zayed City, Cairo, Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/associate-accountant-accounts-payable-at-qstaffers-4506231493",
-"info": "",
-"req": "Yrs: 2-3 yrs | Degree: master; bachelor's; degree in accounting, finance or a related field",
-"yrs": "2-3 yrs",
-"yrs_min": 2,
-"yrs_hi": 3,
-"langs": "",
-"langs_req": "",
-"excerpt": "Bachelor's degree in Accounting, Finance or a related field 2 to 3 years of experience in accounts payable, general accounting or a similar role, preferably in real estate, construction, services or another project based business Working knowledge of accounting principles and tax and VAT filing procedures Familiarity with accoun",
-"req_status": "ok",
-"req_via": "page",
-"deg": "master; bachelor's; degree in accounting, finance or a related field",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4506220735",
-"title": "Legal Associate",
-"loc": "JTI | New Cairo, Cairo, Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/legal-associate-at-jti-4506220735",
-"info": "",
-"req": "Yrs: 2+ yrs | Lang: English, French (preferred) | Degree: bachelor's; degree in law or equivalent qualifications or enrolled in th",
-"yrs": "2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "English, French (preferred)",
-"langs_req": "English",
-"excerpt": "Bachelor's degree in Law or equivalent qualifications or enrolled in the English or French section of the Faculty of Law. Recent graduate or early-career professional with up to 2 years of experience. Previous internship experience at a law firm or within an in-house legal department is an advantage. Proficiency in English, both",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor's; degree in law or equivalent qualifications or enrolled in th",
-"grad": "",
-"entry": true,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4506265130",
-"title": "Merchant Growth Executive (Account Manager)",
-"loc": "Paymob | Cairo, Cairo, Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/merchant-growth-executive-account-manager-at-paymob-4506265130",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507076426",
-"title": "Account Management Engineer",
-"loc": "Abou Ghaly Motors | New Cairo, Cairo, Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/account-management-engineer-at-abou-ghaly-motors-4507076426",
+"posted_text": "2026-12-31",
+"url": "https://eg.linkedin.com/jobs/view/customer-engineer-hyper-v-scvmm-at-sonata-software-4506589512",
 "info": "",
 "req": "Yrs: not stated",
 "yrs": "",
@@ -296,1004 +29,29 @@
 },
 {
 "src": "LinkedIn",
-"key": "4507034522",
-"title": "\u0645\u0647\u0646\u062f\u0633\u0629 \u062e\u062f\u0645\u0629 \u0645\u0627 \u0628\u0639\u062f \u0627\u0644\u0628\u064a\u0639",
-"loc": "Comex Commercial Company | Qesm El Sheikh Zaid, Al Jizah, Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/%D9%85%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%AE%D8%AF%D9%85%D8%A9-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-at-comex-commercial-company-4507034522",
+"key": "4507889995",
+"title": "Sales And Marketing Intern",
+"loc": "InstaC\u00f3digo | Egypt",
+"posted": "2027-01-01",
+"posted_text": "2027-01-01",
+"url": "https://eg.linkedin.com/jobs/view/sales-and-marketing-intern-at-instac%C3%B3digo-4507889995",
 "info": "",
-"req": "not read (title not in the target areas)",
+"req": "Yrs: not stated | Level: Internship",
 "yrs": "",
 "yrs_min": null,
 "yrs_hi": null,
 "langs": "",
 "langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4493675121",
-"title": "Amazon Coordinator",
-"loc": "Palm Outsourcing | Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/amazon-coordinator-at-palm-outsourcing-4493675121",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507377232",
-"title": "Customer Support Team Leader - Ed-Tech",
-"loc": "Sprix EdTech | New Cairo, Cairo, Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/customer-support-team-leader-ed-tech-at-sprix-edtech-4507377232",
-"info": "",
-"req": "Yrs: 3-5 yrs | Lang: Arabic, English",
-"yrs": "3-5 yrs",
-"yrs_min": 3,
-"yrs_hi": 5,
-"langs": "Arabic, English",
-"langs_req": "Arabic, English",
-"excerpt": "\u2022 3\u20135 years experience in customer support leadership role. \u2022 Strong Arabic and English communication skills. \u2022 Organized, proactive, and able to manage multiple tasks. \u2022 Familiarity with CRM systems and basic design tools is an advantage. Soft Skills \u2022 Leadership \u2022 Client Management \u2022 Operational Coordination \u2022 Communication \u2022 ",
-"req_status": "ok",
-"req_via": "page",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4506226628",
-"title": "Budget Control Analyst",
-"loc": "QStaffers | Sheikh Zayed City, Cairo, Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/budget-control-analyst-at-qstaffers-4506226628",
-"info": "",
-"req": "Yrs: 1-3 yrs | Lang: Arabic, English | Degree: bachelor's; degree in accounting, finance, commerce or business administ",
-"yrs": "1-3 yrs",
-"yrs_min": 1,
-"yrs_hi": 3,
-"langs": "Arabic, English",
-"langs_req": "Arabic, English",
-"excerpt": "Bachelor's degree in Accounting, Finance, Commerce or Business Administration 1 to 3 years of experience in budgeting, cost control or financial analysis, preferably in real estate, construction or another project based business Experience in budget monitoring, commitment tracking and variance reporting Advanced Microsoft Excel ",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor's; degree in accounting, finance, commerce or business administ",
-"grad": "",
-"entry": false,
-"prio": "3",
-"fit_draft": "B",
-"fit_why": "range 1-3 caps at B"
-},
-{
-"src": "LinkedIn",
-"key": "4505374592",
-"title": "Business Development Specialist - ERP & Odoo",
-"loc": "MDARJ - \u0645\u062f\u0627\u0631\u062c | Alexandria, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/business-development-specialist-%E2%80%93-erp-odoo-at-mdarj-%D9%85%D8%AF%D8%A7%D8%B1%D8%AC-4505374592",
-"info": "",
-"req": "Yrs: 2+ yrs (preferred) | Lang: English | Level: Mid-Senior level",
-"yrs": "2+ yrs (preferred)",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "- 2+ years of experience in B2B Sales, preferably in ERP, SaaS, or software solutions. - Strong practical knowledge of Odoo ERP is highly preferred. - Good understanding of ERP systems and business processes. - Ability to understand client requirements and translate them into suitable technical solutions. - Excellent communicati",
+"excerpt": "Candidates should possess strong Communication and Customer Service skills to interact professionally with clients and internal teams. Candidates should possess foundational Sales and Sales Management skills to support lead generation, pipeline tracking, and sales reporting. Candidates should possess Training-related skills, inc",
 "req_status": "ok",
 "req_via": "linkedin guest page",
-"level": "Mid-Senior level",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "2",
-"fit_draft": "B",
-"fit_why": "no years stated in the posting"
-},
-{
-"src": "LinkedIn",
-"key": "4507312993",
-"title": "Oracle EBS Developer",
-"loc": "NOK Human Capital | 10th of Ramadan, Sharkia, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/oracle-ebs-developer-at-nok-human-capital-4507312993",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507347727",
-"title": "Oracle E-Business Suite Financials Consultant",
-"loc": "M\u00fcller's Solutions | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/oracle-e-business-suite-financials-consultant-at-m%C3%BCller-s-solutions-4507347727",
-"info": "",
-"req": "Yrs: 7+ yrs | Lang: Arabic",
-"yrs": "7+ yrs",
-"yrs_min": 7,
-"yrs_hi": 7,
-"langs": "Arabic",
-"langs_req": "Arabic",
-"excerpt": "At least 7 years of relevant Oracle EBS experience as a Financials functional consultant Fluent spoken Arabic (mandatory) Strong experience in Oracle EBS implementation and post-implementation support Hands-on experience in L1, L2 and L3 support Strong troubleshooting, root cause analysis and incident resolution skills Experienc",
-"req_status": "ok",
-"req_via": "page",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4505371944",
-"title": "IT Purchasing Team Leader",
-"loc": "Abu Dhabi Islamic Bank - Egypt | Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/it-purchasing-team-leader-at-abu-dhabi-islamic-bank-egypt-4505371944",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4506529554",
-"title": "Odoo Developer - Part time",
-"loc": "York Towers | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/odoo-developer-part-time-at-york-towers-4506529554",
-"info": "",
-"req": "Yrs: 3+ yrs",
-"yrs": "3+ yrs",
-"yrs_min": 3,
-"yrs_hi": 3,
-"langs": "",
-"langs_req": "",
-"excerpt": "gathering and development to integration, testing, and user training. This role requires strong technical expertise in the Odoo framework, excellent problem-solving skills, and the ability to align system functionality with business objectives. This is a Part -time, remote position focused exclusively on internal projects, with ",
-"req_status": "ok",
-"req_via": "page",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "2",
-"fit_draft": "X",
-"fit_why": "needs 3+ years"
-},
-{
-"src": "LinkedIn",
-"key": "4507398431",
-"title": "Junior Accountant Payable",
-"loc": "Saipem | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/junior-accountant-payable-at-saipem-4507398431",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507369269",
-"title": "Procurement Executive",
-"loc": "AGRANA Nile Fruits | El Obour, Al Qalyubiyah, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/procurement-executive-at-agrana-nile-fruits-4507369269",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4505371626",
-"title": "SAAS Customer Success Manager",
-"loc": "Engagesoft | Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/saas-customer-success-manager-at-engagesoft-4505371626",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "3",
-"fit_draft": "B",
-"fit_why": "requirements not read, check the link"
-},
-{
-"src": "LinkedIn",
-"key": "4505702043",
-"title": "Client Success Partner",
-"loc": "Wing Assistant | Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/client-success-partner-at-wing-assistant-4505702043",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507376218",
-"title": "Account Management Specialist",
-"loc": "PetroApp | \u0628\u062a\u0631\u0648\u0622\u0628 | Qesm El Maadi, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/account-management-specialist-at-petroapp-%D8%A8%D8%AA%D8%B1%D9%88%D8%A2%D8%A8-4507376218",
-"info": "",
-"req": "Yrs: 2-4 yrs | Degree: bachelor's; degree in business administration, marketing, commerce, or a",
-"yrs": "2-4 yrs",
-"yrs_min": 2,
-"yrs_hi": 4,
-"langs": "",
-"langs_req": "",
-"excerpt": "Monitor account performance, customer satisfaction, and retention Maintain accurate and up-to-date client information and records Prepare regular reports on account performance and sales activities Proactively identify opportunities to increase client engagement and revenue Requirements Bachelor's degree in Business Administrati",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor's; degree in business administration, marketing, commerce, or a",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507351741",
-"title": "Account Management Engineer",
-"loc": "Abou Ghaly Motors | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/account-management-engineer-at-abou-ghaly-motors-4507351741",
-"info": "",
-"req": "Yrs: 0-2 yrs (preferred) | Lang: English | Level: Associate | Degree: bachelor's; degree in mechatronics engineering, automotive engineering,",
-"yrs": "0-2 yrs (preferred)",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "Bachelor's degree in Mechatronics Engineering, Automotive Engineering, or Mechanical Engineering is mandatory 0-2 years of experience, preferably in the automotive or aftersales industry Fresh graduates are encouraged to apply Basic understanding of automotive systems, vehicle maintenance, and workshop operations Excellent commu",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Associate",
-"deg": "bachelor's; degree in mechatronics engineering, automotive engineering,",
-"grad": "",
-"entry": true,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4500006402",
-"title": "Account Manager",
-"loc": "Palm Outsourcing | Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/account-manager-at-palm-outsourcing-4500006402",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4484050742",
-"title": "Project Logistics Customer Excellence Supervisor",
-"loc": "Kuehne+Nagel | Cairo, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/project-logistics-customer-excellence-supervisor-at-kuehne%2Bnagel-4484050742",
-"info": "",
-"req": "Yrs: 3+ yrs | Lang: English, Arabic",
-"yrs": "3+ yrs",
-"yrs_min": 3,
-"yrs_hi": 3,
-"langs": "English, Arabic",
-"langs_req": "English, Arabic",
-"excerpt": "are consistently exceeded, service quality remains best-in-class, and financial targets are achieved. How you create impact Lead and develop the Customer Excellence team to deliver outstanding service and operational performance. Manage customer relationships, ensuring high satisfaction levels and effective resolution of escalat",
-"req_status": "ok",
-"req_via": "page",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4447997734",
-"title": "SAP Plant Maintenance Consultant",
-"loc": "DXC Technology | Egypt",
-"posted": "2026-12-31",
-"posted_text": "2026-12-31",
-"url": "https://eg.linkedin.com/jobs/view/sap-plant-maintenance-consultant-at-dxc-technology-4447997734",
-"info": "",
-"req": "Yrs: 8+ yrs | Degree: master",
-"yrs": "8+ yrs",
-"yrs_min": 8,
-"yrs_hi": 8,
-"langs": "",
-"langs_req": "",
-"excerpt": ", and translate them into SAP solutions. Strong analytical and problem-solving skills with a customer-focused mindset. Ability to manage multiple priorities and work effectively in a collaborative team environment. Results-oriented with a strong sense of ownership and accountability. Excellent verbal and written communication sk",
-"req_status": "ok",
-"req_via": "page",
-"deg": "master",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507589365",
-"title": "Sales Engineer required - Recent graduate",
-"loc": "Madar (Egypt) | Qesm El Obour, Al Qalyubiyah, Egypt",
-"posted": "2026-12-31",
-"posted_text": "2026-12-31",
-"url": "https://eg.linkedin.com/jobs/view/sales-engineer-required-%E2%80%93-recent-graduate-at-madar-egypt-4507589365",
-"info": "",
-"req": "Yrs: entry level | Degree: bachelor; degree in civil engineering",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "Bachelor\u2019s degree in Civil Engineering. Recent graduate or with limited experience (experience is not essential). Own a car and hold a valid driving licence. Communication, persuasion and negotiation skills. Ability to conduct field research, use Google Maps and locate project sites. Ambition, a desire to learn and a drive to ac",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor; degree in civil engineering",
-"grad": "",
-"entry": true,
-"prio": "3",
-"fit_draft": "B",
-"fit_why": "years ok, priority 3 role"
-},
-{
-"src": "LinkedIn",
-"key": "4507568949",
-"title": "Junior Structural Design Engineer - Consultant",
-"loc": "The HR Game | El Mohandessin, Al Jizah, Egypt",
-"posted": "2026-12-31",
-"posted_text": "2026-12-31",
-"url": "https://eg.linkedin.com/jobs/view/junior-structural-design-engineer-consultant-at-the-hr-game-4507568949",
-"info": "",
-"req": "Yrs: 1+ yrs (preferred), 1+ yrs | Degree: bachelor's; degree in civil engineering",
-"yrs": "1+ yrs (preferred), 1+ yrs",
-"yrs_min": 1,
-"yrs_hi": 1,
-"langs": "",
-"langs_req": "",
-"excerpt": "Participate in technical reviews and design coordination meetings Review structural drawings and documentation under the supervision of senior engineers Support the preparation of technical documentation and respond to design-related comments Ensure assigned tasks are completed accurately and within project deadlines Work Detail",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor's; degree in civil engineering",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4465576171",
-"title": "Customer Management Analyst",
-"loc": "NCR Atleos | Giza, Al Jizah, Egypt",
-"posted": "2026-12-31",
-"posted_text": "2026-12-31",
-"url": "https://eg.linkedin.com/jobs/view/customer-management-analyst-at-ncr-atleos-4465576171",
-"info": "",
-"req": "Yrs: 0-1 yrs | Degree: diploma",
-"yrs": "0-1 yrs",
-"yrs_min": 0,
-"yrs_hi": 1,
-"langs": "",
-"langs_req": "",
-"excerpt": "Technical/Vocational certification or High School diploma or, 0-1 years of related experience. Detailed oriented, analytical, and/or technical experience, preferably within NCR ATLEOS services. Demonstrated proficiencies with Microsoft Office Suite software, excellent in Microsoft Excel. Excellent written and verbal communicatio",
-"req_status": "ok",
-"req_via": "page",
-"deg": "diploma",
-"grad": "",
-"entry": true,
-"prio": "3",
-"fit_draft": "B",
-"fit_why": "years ok, priority 3 role"
-},
-{
-"src": "LinkedIn",
-"key": "4506724476",
-"title": "Onboarding Specialist",
-"loc": "Cartona | Giza, Al Jizah, Egypt",
-"posted": "2026-12-31",
-"posted_text": "2026-12-31",
-"url": "https://eg.linkedin.com/jobs/view/onboarding-specialist-at-cartona-4506724476",
-"info": "",
-"req": "Yrs: not stated",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "Join LinkedIn Not you? Remove photo Email Password (6+ characters) First name Last name By clicking Agree & Join, you agree to the LinkedIn User Agreement , Privacy Policy , and Cookie Policy . Agree & Join or Already on Linkedin? Sign in Sign in Email or phone Password Show Forgot password? Sign in or By clicking Cont",
-"req_status": "ok",
-"req_via": "page",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4500463888",
-"title": "Key Account Manager (Private Health Insurance)",
-"loc": "Opella | Cairo, Cairo, Egypt",
-"posted": "2026-12-31",
-"posted_text": "2026-12-31",
-"url": "https://eg.linkedin.com/jobs/view/key-account-manager-private-health-insurance-at-opella-4500463888",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4505736861",
-"title": "Customer Relationship Management Executive",
-"loc": "Al-Futtaim | Cairo, Egypt",
-"posted": "2026-12-31",
-"posted_text": "2026-12-31",
-"url": "https://eg.linkedin.com/jobs/view/customer-relationship-management-executive-at-al-futtaim-4505736861",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4507806087",
-"title": "Workforce Management Analyst",
-"loc": "TP | Cairo, Egypt",
-"posted": "2026-12-31",
-"posted_text": "2026-12-31",
-"url": "https://eg.linkedin.com/jobs/view/workforce-management-analyst-at-tp-4507806087",
-"info": "",
-"req": "Yrs: not stated | Lang: English",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "\u2022 Graduate \u2022 Fluency in English. \u2022 2 to 5 years on Contact Center\u2019s and shared services for international markets and/or related industries. \u2022 Working knowledge of Microsoft Office Suite (Highly skilled in MS Excel). \u2022 Analytical ability. \u2022 Flexibility. \u2022 Planning C Organizing. \u2022 Problem solving. \u2022 Time management. Key Responsib",
-"req_status": "ok",
-"req_via": "page",
+"level": "Internship",
 "deg": "",
 "grad": "",
 "entry": false,
 "prio": "3",
 "fit_draft": "B",
 "fit_why": "no years stated in the posting"
-},
-{
-"src": "LinkedIn",
-"key": "4505750163",
-"title": "Country Claim Specialist (Chinese Speaker)",
-"loc": "J&T Express Middle East | Cairo, Egypt",
-"posted": "2026-12-31",
-"posted_text": "2026-12-31",
-"url": "https://eg.linkedin.com/jobs/view/country-claim-specialist-chinese-speaker-at-j-t-express-middle-east-4505750163",
-"info": "",
-"req": "Yrs: 2+ yrs | Lang: Chinese, English, Arabic | Degree: bachelor's",
-"yrs": "2+ yrs",
-"yrs_min": 2,
-"yrs_hi": 2,
-"langs": "Chinese, English, Arabic",
-"langs_req": "Chinese, English, Arabic",
-"excerpt": "members and help set up claims processes for new clients and business lines. What You'll Bring \u2022 Bachelor's degree or above in any major \u2022 At least 2 years' experience in claims, logistics operations, e-commerce complaints, bill review or data analysis \u2022 Strong Excel skills, including pivot tables and lookups with the ability to",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor's",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4498765555",
-"title": "Package Consultant-SAP HANA FIN FI",
-"loc": "IBM | Giza, Cairo, Egypt",
-"posted": "2027-01-01",
-"posted_text": "2027-01-01",
-"url": "https://eg.linkedin.com/jobs/view/package-consultant-sap-hana-fin-fi-at-ibm-4498765555",
-"info": "",
-"req": "Yrs: 8+ yrs | Degree: bachelor's; bachelor; degree in finance, accounting, business administration, or i",
-"yrs": "8+ yrs",
-"yrs_min": 8,
-"yrs_hi": 8,
-"langs": "",
-"langs_req": "",
-"excerpt": "Understand and analyze business requirements to develop effective solutions that meet client expectations. Deliver Comprehensive Solutions: Develop and implement comprehensive solutions, leveraging knowledge of SAP HANA FIN FI and working with the latest technologies. Collaborate with Clients and Teams: Embody IBM core values wh",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor's; bachelor; degree in finance, accounting, business administration, or i",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4490868902",
-"title": "Project & Order Management Engineer - Panel Builders",
-"loc": "Eaton | New Heliopolis, Cairo, Egypt",
-"posted": "2027-01-01",
-"posted_text": "2027-01-01",
-"url": "https://eg.linkedin.com/jobs/view/project-order-management-engineer-panel-builders-at-eaton-4490868902",
-"info": "",
-"req": "Yrs: 2-3 yrs | Lang: English (preferred) | Level: Not Applicable | Degree: bachelor; diploma; bsc",
-"yrs": "2-3 yrs",
-"yrs_min": 2,
-"yrs_hi": 3,
-"langs": "English (preferred)",
-"langs_req": "",
-"excerpt": ", daily/weekly projects reviews, risk mitigation measures, ensuring system data integrity Maintaining financial control measures, claim resolution and bonds/letter of credits Maintain company objectives throughout the order cycle while managing progress billing, accurate invoicing, on-time shipments, logistical planning and coor",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "bachelor; diploma; bsc",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4498775281",
-"title": "Enterprise C&E Assoc Analyst",
-"loc": "PepsiCo | New Cairo, Cairo, Egypt",
-"posted": "2027-01-01",
-"posted_text": "2027-01-01",
-"url": "https://eg.linkedin.com/jobs/view/enterprise-c-e-assoc-analyst-at-pepsico-4498775281",
-"info": "",
-"req": "Yrs: 2-5 yrs | Lang: English | Level: Not Applicable | Degree: bachelor's; degree in business administration, law, finance, accounting,",
-"yrs": "2-5 yrs",
-"yrs_min": 2,
-"yrs_hi": 5,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "are managed accurately, timely, and in accordance with established policies, procedures, and quality standards. While the position is based in Egypt, it is part of a global, corporate-based Center of Excellence supporting stakeholders and compliance programs across multiple regions. The successful candidate should be comfortable",
-"req_status": "ok",
-"req_via": "linkedin guest page",
-"level": "Not Applicable",
-"deg": "bachelor's; degree in business administration, law, finance, accounting,",
-"grad": "",
-"entry": false,
-"prio": "3",
-"fit_draft": "B",
-"fit_why": "range 2-5 caps at B"
-},
-{
-"src": "Nestle",
-"key": "1463107033",
-"title": "Regulatory Operations & Compliance Specialist",
-"loc": "Bridgewater, NJ, US, 08807",
-"posted": "2027-01-01",
-"posted_text": "Jan 1, 2027",
-"url": "https://jobdetails.nestle.com/job/Bridgewater-Regulatory-Operations-&-Compliance-Specialist-NJ-08807/1463107033/",
-"info": "",
-"req": "Yrs: 3+ yrs | Degree: bachelor; degree in regulatory affairs, life sciences, food science, n",
-"yrs": "3+ yrs",
-"yrs_min": 3,
-"yrs_hi": 3,
-"langs": "",
-"langs_req": "",
-"excerpt": ", while leveraging digital tools to strengthen regulatory records, workflows, and data. Priority consideration will be given to candidates within commutable distance of Bridgewater, NJ; Solon, OH; or Arlington, VA. RESPONSIBILITIES Compliance & Regulatory Execution Interpret and apply regulatory requirements, policies, and proce",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor; degree in regulatory affairs, life sciences, food science, n",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1463149433",
-"title": "Regional Business Manager New Business Development - Phoenix",
-"loc": "Phoenix, AZ, US, 85043",
-"posted": "2027-01-01",
-"posted_text": "Jan 1, 2027",
-"url": "https://jobdetails.nestle.com/job/Phoenix-Regional-Business-Manager-New-Business-Development-Phoenix-AZ-85043/1463149433/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1463175133",
-"title": "Analista Mantenimiento Instrumentista",
-"loc": "Silao GTO, MX",
-"posted": "2027-01-01",
-"posted_text": "Jan 1, 2027",
-"url": "https://jobdetails.nestle.com/job/Silao-GTO-Analista-Mantenimiento-Instrumentista/1463175133/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1463174733",
-"title": "Expert Packaging Engineer",
-"loc": "St. Louis, MO, US, 63102",
-"posted": "2027-01-01",
-"posted_text": "Jan 1, 2027",
-"url": "https://jobdetails.nestle.com/job/St_-Louis-Expert-Packaging-Engineer-MO-63102/1463174733/",
-"info": "",
-"req": "Yrs: not stated | Degree: master; bachelor; degree in engineering or related field",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": ", and startup to protect design intent and capture feedback for future designs. Lead engineering design activities from concept development through detailed design, procurement, and construction support. Develop and maintain the design basis, user requirements, operational narratives, scope of work, feasibility studies, funding ",
-"req_status": "ok",
-"req_via": "page",
-"deg": "master; bachelor; degree in engineering or related field",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1463004533",
-"title": "Vendor Life Cycle Associate",
-"loc": "Lviv, UA, 79048",
-"posted": "2027-01-01",
-"posted_text": "Jan 1, 2027",
-"url": "https://jobdetails.nestle.com/job/Lviv-Vendor-Life-Cycle-Associate-79048/1463004533/",
-"info": "",
-"req": "Yrs: not stated | Lang: English",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "Follow up with suppliers on outstanding Responsible Supplier Audits confirmation dates and information, Supplier Audit tracking; Key requirements: An experienced professional in analytics Skilled in MS Office, particularly in MS Excel A great communicator and a team player A professional with customer-first mindset Confident in ",
-"req_status": "ok",
-"req_via": "page",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1463188133",
-"title": "Retail Assistant Store Manager, Aventura",
-"loc": "Aventura, FL, US, 33180",
-"posted": "2027-01-01",
-"posted_text": "Jan 1, 2027",
-"url": "https://jobdetails.nestle.com/job/Aventura-Retail-Assistant-Store-Manager%2C-Aventura-FL-33180/1463188133/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1463070533",
-"title": "Line Operator",
-"loc": "Medford, WI, US, 54451",
-"posted": "2027-01-01",
-"posted_text": "Jan 1, 2027",
-"url": "https://jobdetails.nestle.com/job/Medford-Line-Operator-WI-54451/1463070533/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Nestle",
-"key": "1463180233",
-"title": "Analista Mantenimiento Instrumentista",
-"loc": "Silao GTO, MX",
-"posted": "2027-01-01",
-"posted_text": "Jan 1, 2027",
-"url": "https://jobdetails.nestle.com/job/Silao-GTO-Analista-Mantenimiento-Instrumentista/1463180233/",
-"info": "",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "P&G",
-"key": "R000163800",
-"title": "Material Process Delivery - Specialist",
-"loc": "Egypt",
-"posted": "",
-"posted_text": "",
-"url": "https://www.pgcareers.com/global/en/job/R000163800/Material-Process-Delivery-Specialist",
-"info": "",
-"req": "Yrs: 0-3 yrs | Lang: English | Degree: bachelor",
-"yrs": "0-3 yrs",
-"yrs_min": 0,
-"yrs_hi": 3,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "that our products need to meet. Responsibilities : Supports the execution of all initiatives in the site and owns and leads start up and validation of all roll out lines and simpler process changes. Support for technical learning plan, execution and data gathering. Owner for Validation System across module. Provide plant saving ",
-"req_status": "ok",
-"req_via": "page",
-"deg": "bachelor",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Remote company: Supabase",
-"key": "14a394e1-2325-4a8d-9506-e109ed8d0902",
-"title": "Support Associate",
-"loc": "Remote (Remote, AMER)",
-"posted": "2026-12-19",
-"posted_text": "2026-12-19T00:04:18.808+00:00",
-"url": "https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902",
-"info": "Supabase",
-"remote": true,
-"req": "Yrs: entry level | Lang: English",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "English",
-"langs_req": "English",
-"excerpt": "- You are comfortable handling repetitive, foundational, and less glamorous support work. You understand the larger picture and the impact of this work. - You are disciplined with your time and comfortable managing a high volume of customer requests while balancing competing priorities and independent learning. - You are self mo",
-"req_status": "ok",
-"req_via": "list feed",
-"deg": "",
-"grad": "",
-"entry": true,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Unilever Egypt",
-"key": "105285105168",
-"title": "Quality Engineer",
-"loc": "Alexandria, Alexandria Governorate",
-"posted": "",
-"posted_text": "",
-"url": "/en/job/alexandria/quality-engineer/34155/105285105168",
-"info": "",
-"req": "not read (no link)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "no link",
-"req_via": "",
-"deg": "",
-"grad": "",
-"entry": false,
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Vezeeta",
-"key": "Telesales Agent B2C|Dec 30, 2026",
-"title": "Telesales Agent B2C",
-"loc": "Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "Dec 30, 2026",
-"url": "https://vezeetacareers.zenats.com/",
-"info": "Shamel",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "Vezeeta",
-"key": "Talent Acquisition Business Partner \\ Talent Acquisition Manager|Dec 30, 2026",
-"title": "Talent Acquisition Business Partner \\ Talent Acquisition Manager",
-"loc": "Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "Dec 30, 2026",
-"url": "https://vezeetacareers.zenats.com/",
-"info": "People & Culture",
-"req": "not read (title not in the target areas)",
-"yrs": "",
-"yrs_min": null,
-"yrs_hi": null,
-"langs": "",
-"langs_req": "",
-"excerpt": "",
-"req_status": "skipped (title not relevant)",
-"req_via": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
 }
 ],
 "remote_ai": [
@@ -1303,6 +61,16 @@
 "loc": "Remote (Egypt eligible)",
 "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share",
 "posted": "2026-12-24",
+"state": "seen before",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "Himalayas",
+"title": "Product Manager - AI",
+"loc": "Remote (Egypt eligible)",
+"url": "https://himalayas.app/companies/canonical/jobs/product-manager-ai",
+"posted": "2026-11-19",
 "state": "seen before",
 "remote": true,
 "prio": "1A"
@@ -1328,6 +96,16 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "(Junior) Product Manager (m/w/d) AI & Digital Innovation Steuer",
+"loc": "CHECK24 | Dortmund, North Rhine-Westphalia, Germany",
+"url": "https://de.linkedin.com/jobs/view/junior-product-manager-m-w-d-ai-digital-innovation-steuer-at-check24-4465813558",
+"posted": "2026-12-27",
+"state": "left out: blocked by region, LinkedIn remote job listed in Dortmund, North Rhine-Westphalia, German",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Remote First Jobs",
 "title": "AI Engineer (Technical Product Owner)",
 "loc": "Foxelli Group | Remote",
@@ -1339,21 +117,31 @@
 },
 {
 "src": "LinkedIn",
-"title": "AI Product Lead",
-"loc": "Delphi Consulting | Dubai, United Arab Emirates",
-"url": "https://ae.linkedin.com/jobs/view/ai-product-lead-at-delphi-consulting-4504777553",
-"posted": "2026-12-28",
-"state": "left out: blocked by region, LinkedIn remote job listed in Dubai, United Arab Emirates",
+"title": "AI Principal Product Manager - Technical, Amazon Customer Service",
+"loc": "Amazon | Vancouver, British Columbia, Canada",
+"url": "https://ca.linkedin.com/jobs/view/ai-principal-product-manager-technical-amazon-customer-service-at-amazon-4469261808",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Vancouver, British Columbia, Canada",
 "remote": true,
 "prio": "1A"
 },
 {
 "src": "LinkedIn",
-"title": "AI Product Lead (D9AFC55)",
-"loc": "Referment | Dubai, Dubai, United Arab Emirates",
-"url": "https://ae.linkedin.com/jobs/view/ai-product-lead-d9afc55-at-referment-4507322485",
-"posted": "2026-12-30",
-"state": "left out: blocked by region, LinkedIn remote job listed in Dubai, Dubai, United Arab Emirates",
+"title": "AI Product Builder - Product Owner / Product Manager IA (H/F)",
+"loc": "Onepoint | Paris, \u00cele-de-France, France",
+"url": "https://fr.linkedin.com/jobs/view/ai-product-builder-%E2%80%93-product-owner-product-manager-ia-h-f-at-onepoint-4498779171",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Paris, \u00cele-de-France, France",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Lead",
+"loc": "Delphi Consulting | Dubai, United Arab Emirates",
+"url": "https://ae.linkedin.com/jobs/view/ai-product-lead-at-delphi-consulting-4504777553",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Dubai, United Arab Emirates",
 "remote": true,
 "prio": "1A"
 },
@@ -1370,10 +158,70 @@
 {
 "src": "LinkedIn",
 "title": "AI Product Manager",
+"loc": "Sea | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/ai-product-manager-at-sea-4506136771",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager",
+"loc": "DB Recruitment | Dublin, County Dublin, Ireland",
+"url": "https://ie.linkedin.com/jobs/view/ai-product-manager-at-db-recruitment-4498390869",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Dublin, County Dublin, Ireland",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager",
 "loc": "Air Apps | Lisboa, Lisbon, Portugal",
 "url": "https://pt.linkedin.com/jobs/view/ai-product-manager-at-air-apps-4478284608",
 "posted": "2026-12-28",
 "state": "left out: blocked by region, LinkedIn remote job listed in Lisboa, Lisbon, Portugal",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager",
+"loc": "Telesign | Belgrade, Serbia",
+"url": "https://rs.linkedin.com/jobs/view/ai-product-manager-at-telesign-4472876229",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Belgrade, Serbia",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager (Manager / Senior Manager)",
+"loc": "Capgemini Invent | London, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/ai-product-manager-manager-senior-manager-at-capgemini-invent-4507364551",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in London, England, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager - 26563",
+"loc": "comblack | Tel Aviv District, Israel",
+"url": "https://il.linkedin.com/jobs/view/ai-product-manager-26563-at-comblack-4507582929",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tel Aviv District, Israel",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager - Business",
+"loc": "Ardena | Oss, North Brabant, Netherlands",
+"url": "https://nl.linkedin.com/jobs/view/ai-product-manager-business-at-ardena-4505596313",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Oss, North Brabant, Netherlands",
 "remote": true,
 "prio": "1A"
 },
@@ -1418,12 +266,52 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "AI Product Owner",
+"loc": "Legal 500 | Leeds, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/ai-product-owner-at-legal-500-4460736295",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Leeds, England, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Solution Product Owner",
+"loc": "Sanofi | Barcelona, Catalonia, Spain",
+"url": "https://es.linkedin.com/jobs/view/ai-solution-product-owner-at-sanofi-4507823242",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Barcelona, Catalonia, Spain",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI-first Product Manager",
+"loc": "Axo Group | Oslo, Oslo, Norway",
+"url": "https://no.linkedin.com/jobs/view/ai-first-product-manager-at-axo-group-4506780049",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Oslo, Oslo, Norway",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Jobicy",
 "title": "Applied Product Manager, AI Agents",
 "loc": "Samsara | USA",
 "url": "https://jobicy.com/jobs/173850-applied-product-manager-ai-agents",
 "posted": "2026-12-31",
 "state": "left out: blocked by region, location: USA",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Assoc Director, IT Data and AI Product Owner",
+"loc": "Gilead Sciences | Cork, County Cork, Ireland",
+"url": "https://ie.linkedin.com/jobs/view/assoc-director-it-data-and-ai-product-owner-at-gilead-sciences-4454498767",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in Cork, County Cork, Ireland",
 "remote": true,
 "prio": "1A"
 },
@@ -1458,6 +346,36 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "Especialista Data & AI Product Owner en \u00c1reas Corporativas",
+"loc": "Iberia | Greater Madrid Metropolitan Area",
+"url": "https://es.linkedin.com/jobs/view/especialista-data-ai-product-owner-en-%C3%A1reas-corporativas-at-iberia-4496339719",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Greater Madrid Metropolitan Area",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Global AI Product Owner - CFO",
+"loc": "National Grid | Warwick, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/global-ai-product-owner-cfo-at-national-grid-4505750534",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Warwick, England, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Global IT Product Owner Director - Agentic AI",
+"loc": "Boston Consulting Group (BCG) | London, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/global-it-product-owner-director-agentic-ai-at-boston-consulting-group-bcg-4489655682",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in London, England, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Working Nomads",
 "title": "Group Product Manager - AI Experience",
 "loc": "n8n | Germany, Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmar",
@@ -1474,6 +392,16 @@
 "url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7",
 "posted": "2026-11-27",
 "state": "left out: blocked by region, location: Germany, Bosnia, Norway, Estonia, Netherlands, Hungary, Port",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Head of AI Product",
+"loc": "OurRitual | Tel Aviv-Yafo, Tel Aviv District, Israel",
+"url": "https://il.linkedin.com/jobs/view/head-of-ai-product-at-ourritual-4491585452",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tel Aviv-Yafo, Tel Aviv District, Israel",
 "remote": true,
 "prio": "1A"
 },
@@ -1518,12 +446,52 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "Pilote / Product Owner Agentic AI Microsoft Exp\u00e9riment\u00e9 H/F",
+"loc": "EY | Paris, \u00cele-de-France, France",
+"url": "https://fr.linkedin.com/jobs/view/pilote-product-owner-agentic-ai-microsoft-exp%C3%A9riment%C3%A9-h-f-at-ey-4434851630",
+"posted": "2026-12-27",
+"state": "left out: blocked by region, LinkedIn remote job listed in Paris, \u00cele-de-France, France",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Principal Product Manager - Agentic Support Automation",
+"loc": "Wise | London Area, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/principal-product-manager-agentic-support-automation-at-wise-4497556004",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in London Area, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Principal Product Manager - AI Content Understanding & Feed Relevance",
+"loc": "LinkedIn | Sunnyvale, CA",
+"url": "https://www.linkedin.com/jobs/view/principal-product-manager-ai-content-understanding-feed-relevance-at-linkedin-4483132983",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Sunnyvale, CA",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Jobicy",
 "title": "Principal Product Manager, AI & Brand Experience",
 "loc": "Later | USA",
 "url": "https://jobicy.com/jobs/173906-principal-product-manager-ai-brand-experience",
 "posted": "2026-12-31",
 "state": "left out: blocked by region, location: USA",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Principal Product Manager, AI Platform",
+"loc": "Electronic Arts (EA) | Vancouver, British Columbia, Canada",
+"url": "https://ca.linkedin.com/jobs/view/principal-product-manager-ai-platform-at-electronic-arts-ea-4435917881",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Vancouver, British Columbia, Canada",
 "remote": true,
 "prio": "1A"
 },
@@ -1559,11 +527,51 @@
 },
 {
 "src": "LinkedIn",
+"title": "Principal Product Manager, AI- Collaboration Experiences (Hybrid)",
+"loc": "Cisco | Milpitas, CA",
+"url": "https://www.linkedin.com/jobs/view/principal-product-manager-ai-collaboration-experiences-hybrid-at-cisco-4507567445",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Milpitas, CA",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Principal Product Manager, Technical ES, Mission AI",
+"loc": "Amazon Web Services (AWS) | Arlington, VA",
+"url": "https://www.linkedin.com/jobs/view/principal-product-manager-technical-es-mission-ai-at-amazon-web-services-aws-4490072565",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Arlington, VA",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
 "title": "Principal Technical Product Manager - Rufus Shopping AI",
 "loc": "Amazon | London, England, United Kingdom",
 "url": "https://uk.linkedin.com/jobs/view/principal-technical-product-manager-rufus-shopping-ai-at-amazon-4492436185",
 "posted": "2026-12-31",
 "state": "left out: blocked by region, LinkedIn remote job listed in London, England, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Principal/Senior Product Manager, AI and Agent",
+"loc": "OKX | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/principal-senior-product-manager-ai-and-agent-at-okx-4322995094",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Principal/Senior Product Manager, AI and Agent",
+"loc": "OKX | Hong Kong, Hong Kong SAR",
+"url": "https://hk.linkedin.com/jobs/view/principal-senior-product-manager-ai-and-agent-at-okx-4323084837",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Hong Kong, Hong Kong SAR",
 "remote": true,
 "prio": "1A"
 },
@@ -1694,16 +702,6 @@
 "url": "https://www.workingnomads.com/jobs/product-manager-edge-cloud-ai-gcore",
 "posted": "2026-12-08",
 "state": "left out: blocked by region, location: Poland, Serbia, Germany, Luxembourg",
-"remote": true,
-"prio": "1A"
-},
-{
-"src": "Himalayas",
-"title": "Product Manager - AI",
-"loc": "Remote (Egypt eligible)",
-"url": "https://himalayas.app/companies/canonical/jobs/product-manager-ai",
-"posted": "2026-11-19",
-"state": "left out: older than 14 days",
 "remote": true,
 "prio": "1A"
 },
@@ -1918,6 +916,16 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "Product Manager II, Generative AI, Google Cloud",
+"loc": "Google | Seattle, WA",
+"url": "https://www.linkedin.com/jobs/view/product-manager-ii-generative-ai-google-cloud-at-google-4489743420",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Seattle, WA",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Working Nomads",
 "title": "Product Manager II, Maps AI",
 "loc": "Mapbox | USA",
@@ -1944,6 +952,16 @@
 "url": "https://za.linkedin.com/jobs/view/product-manager-ai-data-and-bi-at-eduvos-4496760079",
 "posted": "2026-12-26",
 "state": "left out: blocked by region, LinkedIn remote job listed in Cape Town, Western Cape, South Africa",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Product Owner AI Software Factory (w/m/d)",
+"loc": "1&1 | Karlsruhe, Baden-W\u00fcrttemberg, Germany",
+"url": "https://de.linkedin.com/jobs/view/product-owner-ai-software-factory-w-m-d-at-1-1-4506714048",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Karlsruhe, Baden-W\u00fcrttemberg, Germany",
 "remote": true,
 "prio": "1A"
 },
@@ -2009,6 +1027,26 @@
 },
 {
 "src": "LinkedIn",
+"title": "SA12328 Software Product Manager - AI Features(Enterprise Networking)",
+"loc": "ASUS | Taipei City, Taiwan",
+"url": "https://tw.linkedin.com/jobs/view/sa12328-software-product-manager-ai-features-enterprise-networking-at-asus-4504749757",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Taipei City, Taiwan",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior AI Product Manager",
+"loc": "Singtel | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/senior-ai-product-manager-at-singtel-4500440720",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
 "title": "Senior AI Product Manager, Germany & Austria - BCG X",
 "loc": "BCG X | Berlin, Berlin, Germany",
 "url": "https://de.linkedin.com/jobs/view/senior-ai-product-manager-germany-austria-bcg-x-at-bcg-x-4499394152",
@@ -2028,12 +1066,72 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "Senior AI Product Manager, United States - BCG X",
+"loc": "BCG X | Miami, FL",
+"url": "https://www.linkedin.com/jobs/view/senior-ai-product-manager-united-states-bcg-x-at-bcg-x-4500182504",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Miami, FL",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior AI Technical Product Manager",
+"loc": "Humana | Fort Lauderdale, FL",
+"url": "https://www.linkedin.com/jobs/view/senior-ai-technical-product-manager-at-humana-4491116247",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Fort Lauderdale, FL",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior AI Technical Product Manager",
+"loc": "Humana | Tampa, FL",
+"url": "https://www.linkedin.com/jobs/view/senior-ai-technical-product-manager-at-humana-4491113313",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tampa, FL",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "RemoteOK",
 "title": "Senior Growth Product Manager AI Native",
 "loc": "Magic Eden | Melbourne",
 "url": "https://remoteOK.com/remote-jobs/remote-senior-growth-product-manager-ai-native-magic-eden-1137414",
 "posted": "2026-09-22",
 "state": "left out: blocked by region, location: Melbourne",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Manager - AI & Digital Products - Dubai Holding Hospitality Assets",
+"loc": "Dubai Holding | Dubai, United Arab Emirates",
+"url": "https://ae.linkedin.com/jobs/view/senior-manager-%E2%80%93-ai-digital-products-dubai-holding-hospitality-assets-at-dubai-holding-4506665925",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Dubai, United Arab Emirates",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager (AI Solutions), Trust & Safety",
+"loc": "TikTok | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/senior-product-manager-ai-solutions-trust-safety-at-tiktok-4505291895",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager (AI-Enabled Products), Tech-Biz Foresighting",
+"loc": "A*STAR - Agency for Science, Technology and Research | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/senior-product-manager-ai-enabled-products-tech-biz-foresighting-at-a-star-agency-for-science-technology-and-research-4490440530",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
 "remote": true,
 "prio": "1A"
 },
@@ -2058,12 +1156,42 @@
 "prio": "1A"
 },
 {
+"src": "Remote First Jobs",
+"title": "Senior Product Manager - AI Migrations",
+"loc": "Snowflake | Remote",
+"url": "https://remotefirstjobs.com/companies/snowflake/jobs/senior-product-manager-ai-migrations-916479",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "RemoteOK",
 "title": "Senior Product Manager - AI Services",
 "loc": "CDW | US Only",
 "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
 "posted": "2026-12-17",
 "state": "left out: blocked by region, location says 'US Only'",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager - AI, NBS AI and OPS",
+"loc": "Amazon | Shanghai, Shanghai, China",
+"url": "https://cn.linkedin.com/jobs/view/senior-product-manager-ai-nbs-ai-and-ops-at-amazon-4456765588",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Shanghai, Shanghai, China",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager - AI-First Learning, Careers & Apprenticeships",
+"loc": "Hero Vired | Gurugram, Haryana, India",
+"url": "https://in.linkedin.com/jobs/view/senior-product-manager-ai-first-learning-careers-apprenticeships-at-hero-vired-4505715927",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Gurugram, Haryana, India",
 "remote": true,
 "prio": "1A"
 },
@@ -2078,12 +1206,42 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "Senior Product Manager - Data and AI Platform",
+"loc": "SAP | S\u00e3o Leopoldo, Rio Grande do Sul, Brazil",
+"url": "https://br.linkedin.com/jobs/view/senior-product-manager-data-and-ai-platform-at-sap-4491306859",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in S\u00e3o Leopoldo, Rio Grande do Sul, Brazil",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager AI Security",
+"loc": "Zscaler | Zagreb, Zagreb, Croatia",
+"url": "https://hr.linkedin.com/jobs/view/senior-product-manager-ai-security-at-zscaler-4490354997",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Zagreb, Zagreb, Croatia",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Remote company: Turing",
 "title": "Senior Product Manager, AI",
 "loc": "Turing | New York, New York, United States",
 "url": "https://job-boards.greenhouse.io/turing/jobs/6150811004",
 "posted": "2026-08-25",
 "state": "left out: blocked by region, not a remote job: New York, New York, United States",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager, AI",
+"loc": "tastytrade | Chicago, IL",
+"url": "https://www.linkedin.com/jobs/view/senior-product-manager-ai-at-tastytrade-4500077193",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Chicago, IL",
 "remote": true,
 "prio": "1A"
 },
@@ -2109,6 +1267,26 @@
 },
 {
 "src": "LinkedIn",
+"title": "Senior Product Manager, AI Inference - Dynamo",
+"loc": "NVIDIA | Santa Clara, CA",
+"url": "https://www.linkedin.com/jobs/view/senior-product-manager-ai-inference-dynamo-at-nvidia-4497732174",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Santa Clara, CA",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager, AI Platform & Ecosystem",
+"loc": "Wrike | Nicosia, Nicosia, Cyprus",
+"url": "https://cy.linkedin.com/jobs/view/senior-product-manager-ai-platform-ecosystem-at-wrike-4490745842",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Nicosia, Nicosia, Cyprus",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
 "title": "Senior Product Manager, AI Platform & Ecosystem",
 "loc": "Wrike | Lisbon, Lisbon, Portugal",
 "url": "https://pt.linkedin.com/jobs/view/senior-product-manager-ai-platform-ecosystem-at-wrike-4490747741",
@@ -2119,11 +1297,31 @@
 },
 {
 "src": "LinkedIn",
+"title": "Senior Product Manager, AI Platform & Ecosystem",
+"loc": "Wrike | Tallinn, Harjumaa, Estonia",
+"url": "https://ee.linkedin.com/jobs/view/senior-product-manager-ai-platform-ecosystem-at-wrike-4490752557",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tallinn, Harjumaa, Estonia",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
 "title": "Senior Product Manager, AI-Native Platform",
 "loc": "Similarweb | Tel Aviv-Yafo, Tel Aviv District, Israel",
 "url": "https://il.linkedin.com/jobs/view/senior-product-manager-ai-native-platform-at-similarweb-4479557786",
 "posted": "2026-12-31",
 "state": "left out: blocked by region, LinkedIn remote job listed in Tel Aviv-Yafo, Tel Aviv District, Israel",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager, Applied AI - Financial Markets",
+"loc": "LSEG | New York, NY",
+"url": "https://www.linkedin.com/jobs/view/senior-product-manager-applied-ai-%E2%80%94-financial-markets-at-lseg-4427770499",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in New York, NY",
 "remote": true,
 "prio": "1A"
 },
@@ -2148,6 +1346,26 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "Senior Product Owner - AI-Native Software Delivery",
+"loc": "Swedbank | Sundbyberg, Stockholm County, Sweden",
+"url": "https://se.linkedin.com/jobs/view/senior-product-owner-%E2%80%93-ai-native-software-delivery-at-swedbank-4496493095",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in Sundbyberg, Stockholm County, Sweden",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Staff Product Manager - AI Agents",
+"loc": "Sonar | Geneva, Geneva, Switzerland",
+"url": "https://ch.linkedin.com/jobs/view/senior-staff-product-manager-ai-agents-at-sonar-4502216834",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in Geneva, Geneva, Switzerland",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Jobicy",
 "title": "Senior Technical Product Manager - AI Compute Platform",
 "loc": "Nebius | Europe",
@@ -2168,12 +1386,32 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "Specialist, AI Product Owner",
+"loc": "Danfoss | Sofia, Sofia City, Bulgaria",
+"url": "https://bg.linkedin.com/jobs/view/specialist-ai-product-owner-at-danfoss-4500865796",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Sofia, Sofia City, Bulgaria",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "RemoteOK",
 "title": "Sr. Product Manager - AI Builder",
 "loc": "Intermedia | Europe",
 "url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
 "posted": "2026-12-07",
 "state": "left out: blocked by region, location: Europe",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Sr. Product Manager, Databricks AI",
+"loc": "Databricks | Seattle, WA",
+"url": "https://www.linkedin.com/jobs/view/sr-product-manager-databricks-ai-at-databricks-4297752027",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Seattle, WA",
 "remote": true,
 "prio": "1A"
 },
@@ -2438,6 +1676,26 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "Vice President, AI Product Manager",
+"loc": "Archer | New York, NY",
+"url": "https://www.linkedin.com/jobs/view/vice-president-ai-product-manager-at-archer-4500111513",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in New York, NY",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Vice President, AI Product Manager",
+"loc": "JPMorganChase | New York, NY",
+"url": "https://www.linkedin.com/jobs/view/vice-president-ai-product-manager-at-jpmorganchase-4481557090",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in New York, NY",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "We Work Remotely",
 "title": "Senior Product Manager, Data Product & Integrations",
 "loc": "TRM Labs | USA Only",
@@ -2459,26 +1717,6 @@
 }
 ],
 "radar": [
-{
-"src": "Himalayas",
-"title": "Product Manager - AdTech",
-"loc": "Remote (Egypt eligible)",
-"url": "https://himalayas.app/companies/yodo1/jobs/product-manager-adtech",
-"posted": "2026-12-22",
-"state": "new",
-"remote": true,
-"prio": "1"
-},
-{
-"src": "LinkedIn",
-"title": "Assistant Product Manager - Pharma",
-"loc": "Integra for Pharmaceutical Industries | Cairo, Egypt",
-"url": "https://eg.linkedin.com/jobs/view/assistant-product-manager-pharma-at-integra-for-pharmaceutical-industries-4507900066",
-"posted": "2027-01-01",
-"state": "seen before",
-"remote": false,
-"prio": "1"
-},
 {
 "src": "Himalayas",
 "title": "Associate Product Management Consultant (f/m/x)",
@@ -2590,6 +1828,16 @@
 "prio": "1"
 },
 {
+"src": "Remote company: Wikimedia",
+"title": "Group Product Manager, Data Platforms",
+"loc": "Remote (Remote)",
+"url": "https://job-boards.greenhouse.io/wikimedia/jobs/8346045",
+"posted": "2026-11-06",
+"state": "seen before",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "LinkedIn",
 "title": "IIoT Product Manager",
 "loc": "Veragates HUB | Cairo, Cairo, Egypt",
@@ -2686,7 +1934,7 @@
 "url": "https://eg.linkedin.com/jobs/view/product-manager-at-al-ahly-momkn-4506520660",
 "posted": "2026-12-30",
 "state": "seen before",
-"remote": false,
+"remote": true,
 "prio": "1"
 },
 {
@@ -2740,6 +1988,16 @@
 "prio": "1"
 },
 {
+"src": "Himalayas",
+"title": "Product Manager",
+"loc": "Remote (Egypt eligible)",
+"url": "https://himalayas.app/companies/canonical/jobs/product-manager",
+"posted": "2026-11-19",
+"state": "seen before",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "Canonical",
 "title": "Product Manager",
 "loc": "Home based - EMEA",
@@ -2770,6 +2028,26 @@
 "prio": "1"
 },
 {
+"src": "Himalayas",
+"title": "Product Manager - AdTech",
+"loc": "Remote (Egypt eligible)",
+"url": "https://himalayas.app/companies/yodo1/jobs/product-manager-adtech",
+"posted": "2026-12-22",
+"state": "seen before",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Himalayas",
+"title": "Product Manager - AI",
+"loc": "Remote (Egypt eligible)",
+"url": "https://himalayas.app/companies/canonical/jobs/product-manager-ai",
+"posted": "2026-11-19",
+"state": "seen before",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Canonical",
 "title": "Product Manager - AI",
 "loc": "Home based - EMEA",
@@ -2778,6 +2056,16 @@
 "state": "seen before",
 "remote": false,
 "prio": "1A"
+},
+{
+"src": "Remote company: Supabase",
+"title": "Product Manager - Auth",
+"loc": "Remote (Remote, Global)",
+"url": "https://jobs.ashbyhq.com/supabase/9a4c9984-07c7-4b47-982f-371de3f6ff50",
+"posted": "2026-10-07",
+"state": "seen before",
+"remote": true,
+"prio": "1"
 },
 {
 "src": "Canonical",
@@ -2830,6 +2118,16 @@
 "prio": "1"
 },
 {
+"src": "Remote company: Supabase",
+"title": "Product Manager - Postgres",
+"loc": "Remote (Remote, Global)",
+"url": "https://jobs.ashbyhq.com/supabase/a9ad80ae-4514-41c0-8062-35963d33748e",
+"posted": "2026-11-10",
+"state": "seen before",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "Himalayas",
 "title": "Product Manager - Security",
 "loc": "Remote (Egypt eligible)",
@@ -2847,6 +2145,16 @@
 "posted": "2026-08-05",
 "state": "seen before",
 "remote": false,
+"prio": "1"
+},
+{
+"src": "Remote company: Supabase",
+"title": "Product Manager - Spark",
+"loc": "Remote (Remote, Global)",
+"url": "https://jobs.ashbyhq.com/supabase/85f4d148-4602-4139-802a-962705133892",
+"posted": "2026-10-31",
+"state": "seen before",
+"remote": true,
 "prio": "1"
 },
 {
@@ -2887,6 +2195,16 @@
 "posted": "2026-12-27",
 "state": "seen before",
 "remote": false,
+"prio": "1"
+},
+{
+"src": "Remote company: Sourcegraph",
+"title": "Product Manager [IC5]",
+"loc": "Remote (Remote)",
+"url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6278329004",
+"posted": "2026-12-07",
+"state": "seen before",
+"remote": true,
 "prio": "1"
 },
 {
@@ -2971,16 +2289,6 @@
 },
 {
 "src": "We Work Remotely",
-"title": "Product Manager, Developer Ecosystem",
-"loc": "Remote (Anywhere in the World)",
-"url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-developer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-"posted": "2026-12-02",
-"state": "seen before",
-"remote": true,
-"prio": "1"
-},
-{
-"src": "We Work Remotely",
 "title": "Product Manager, Identity",
 "loc": "Remote (Anywhere in the World)",
 "url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-identity-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
@@ -3005,6 +2313,16 @@
 "loc": "Remote (Anywhere in the World)",
 "url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-networking-features?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
 "posted": "2026-12-07",
+"state": "seen before",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Remote company: PostHog",
+"title": "Product Manager, Observability (ex-founder or ex-product engineer)",
+"loc": "Remote (Remote)",
+"url": "https://jobs.ashbyhq.com/PostHog/3c592b84-8b34-4ae4-ae23-cadce8f2212d",
+"posted": "2026-10-06",
 "state": "seen before",
 "remote": true,
 "prio": "1"
@@ -3057,6 +2375,36 @@
 "posted": "2026-11-27",
 "state": "seen before",
 "remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Specialist (Haram & Giza Centers)",
+"loc": "iNova Pharmaceuticals | Cairo, Cairo, Egypt",
+"url": "https://eg.linkedin.com/jobs/view/product-specialist-haram-giza-centers-at-inova-pharmaceuticals-4490424987",
+"posted": "2026-12-30",
+"state": "seen before",
+"remote": false,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Specialist (Minya Governorate)",
+"loc": "iNova Pharmaceuticals | Cairo, Cairo, Egypt",
+"url": "https://eg.linkedin.com/jobs/view/product-specialist-minya-governorate-at-inova-pharmaceuticals-4490434712",
+"posted": "2026-12-31",
+"state": "seen before",
+"remote": false,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Specialist - Neuroscience line",
+"loc": "Globe International | Cairo, Egypt",
+"url": "https://eg.linkedin.com/jobs/view/product-specialist-%E2%80%93-neuroscience-line-at-globe-international-4507374572",
+"posted": "2026-12-30",
+"state": "seen before",
+"remote": false,
 "prio": "1"
 },
 {
@@ -3120,6 +2468,16 @@
 "prio": "1"
 },
 {
+"src": "Himalayas",
+"title": "Technical Product Manager - Global, Remote",
+"loc": "Remote (Egypt eligible)",
+"url": "https://himalayas.app/companies/tjm-labs/jobs/technical-product-manager-global-remote",
+"posted": "2026-12-16",
+"state": "seen before",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "Noon",
 "title": "Associate Product Manager",
 "loc": "Cairo, Egypt",
@@ -3128,6 +2486,16 @@
 "state": "seen before",
 "remote": false,
 "prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "(Junior) Product Manager (m/w/d) AI & Digital Innovation Steuer",
+"loc": "CHECK24 | Dortmund, North Rhine-Westphalia, Germany",
+"url": "https://de.linkedin.com/jobs/view/junior-product-manager-m-w-d-ai-digital-innovation-steuer-at-check24-4465813558",
+"posted": "2026-12-27",
+"state": "left out: blocked by region, LinkedIn remote job listed in Dortmund, North Rhine-Westphalia, German",
+"remote": true,
+"prio": "1A"
 },
 {
 "src": "Remote First Jobs",
@@ -3141,21 +2509,31 @@
 },
 {
 "src": "LinkedIn",
-"title": "AI Product Lead",
-"loc": "Delphi Consulting | Dubai, United Arab Emirates",
-"url": "https://ae.linkedin.com/jobs/view/ai-product-lead-at-delphi-consulting-4504777553",
-"posted": "2026-12-28",
-"state": "left out: blocked by region, LinkedIn remote job listed in Dubai, United Arab Emirates",
+"title": "AI Principal Product Manager - Technical, Amazon Customer Service",
+"loc": "Amazon | Vancouver, British Columbia, Canada",
+"url": "https://ca.linkedin.com/jobs/view/ai-principal-product-manager-technical-amazon-customer-service-at-amazon-4469261808",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Vancouver, British Columbia, Canada",
 "remote": true,
 "prio": "1A"
 },
 {
 "src": "LinkedIn",
-"title": "AI Product Lead (D9AFC55)",
-"loc": "Referment | Dubai, Dubai, United Arab Emirates",
-"url": "https://ae.linkedin.com/jobs/view/ai-product-lead-d9afc55-at-referment-4507322485",
-"posted": "2026-12-30",
-"state": "left out: blocked by region, LinkedIn remote job listed in Dubai, Dubai, United Arab Emirates",
+"title": "AI Product Builder - Product Owner / Product Manager IA (H/F)",
+"loc": "Onepoint | Paris, \u00cele-de-France, France",
+"url": "https://fr.linkedin.com/jobs/view/ai-product-builder-%E2%80%93-product-owner-product-manager-ia-h-f-at-onepoint-4498779171",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Paris, \u00cele-de-France, France",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Lead",
+"loc": "Delphi Consulting | Dubai, United Arab Emirates",
+"url": "https://ae.linkedin.com/jobs/view/ai-product-lead-at-delphi-consulting-4504777553",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Dubai, United Arab Emirates",
 "remote": true,
 "prio": "1A"
 },
@@ -3172,10 +2550,70 @@
 {
 "src": "LinkedIn",
 "title": "AI Product Manager",
+"loc": "Sea | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/ai-product-manager-at-sea-4506136771",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager",
+"loc": "DB Recruitment | Dublin, County Dublin, Ireland",
+"url": "https://ie.linkedin.com/jobs/view/ai-product-manager-at-db-recruitment-4498390869",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Dublin, County Dublin, Ireland",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager",
 "loc": "Air Apps | Lisboa, Lisbon, Portugal",
 "url": "https://pt.linkedin.com/jobs/view/ai-product-manager-at-air-apps-4478284608",
 "posted": "2026-12-28",
 "state": "left out: blocked by region, LinkedIn remote job listed in Lisboa, Lisbon, Portugal",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager",
+"loc": "Telesign | Belgrade, Serbia",
+"url": "https://rs.linkedin.com/jobs/view/ai-product-manager-at-telesign-4472876229",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Belgrade, Serbia",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager (Manager / Senior Manager)",
+"loc": "Capgemini Invent | London, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/ai-product-manager-manager-senior-manager-at-capgemini-invent-4507364551",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in London, England, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager - 26563",
+"loc": "comblack | Tel Aviv District, Israel",
+"url": "https://il.linkedin.com/jobs/view/ai-product-manager-26563-at-comblack-4507582929",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tel Aviv District, Israel",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Product Manager - Business",
+"loc": "Ardena | Oss, North Brabant, Netherlands",
+"url": "https://nl.linkedin.com/jobs/view/ai-product-manager-business-at-ardena-4505596313",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Oss, North Brabant, Netherlands",
 "remote": true,
 "prio": "1A"
 },
@@ -3220,12 +2658,52 @@
 "prio": "1A"
 },
 {
+"src": "LinkedIn",
+"title": "AI Product Owner",
+"loc": "Legal 500 | Leeds, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/ai-product-owner-at-legal-500-4460736295",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Leeds, England, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI Solution Product Owner",
+"loc": "Sanofi | Barcelona, Catalonia, Spain",
+"url": "https://es.linkedin.com/jobs/view/ai-solution-product-owner-at-sanofi-4507823242",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Barcelona, Catalonia, Spain",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "AI-first Product Manager",
+"loc": "Axo Group | Oslo, Oslo, Norway",
+"url": "https://no.linkedin.com/jobs/view/ai-first-product-manager-at-axo-group-4506780049",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Oslo, Oslo, Norway",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Jobicy",
 "title": "Applied Product Manager, AI Agents",
 "loc": "Samsara | USA",
 "url": "https://jobicy.com/jobs/173850-applied-product-manager-ai-agents",
 "posted": "2026-12-31",
 "state": "left out: blocked by region, location: USA",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Assoc Director, IT Data and AI Product Owner",
+"loc": "Gilead Sciences | Cork, County Cork, Ireland",
+"url": "https://ie.linkedin.com/jobs/view/assoc-director-it-data-and-ai-product-owner-at-gilead-sciences-4454498767",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in Cork, County Cork, Ireland",
 "remote": true,
 "prio": "1A"
 },
@@ -3319,16 +2797,6 @@
 "prio": "1"
 },
 {
-"src": "Remote First Jobs",
-"title": "Chief Product Officer",
-"loc": "Viz.ai | Remote",
-"url": "https://remotefirstjobs.com/companies/viz-ai/jobs/chief-product-officer-914971",
-"posted": "2026-12-31",
-"state": "left out: blocked by region, region not stated on the feed, check the link",
-"remote": true,
-"prio": "1"
-},
-{
 "src": "RemoteOK",
 "title": "CMC Product Lead (Regulatory Consultant in Argentina)",
 "loc": "Syneos Health | Latin America",
@@ -3394,16 +2862,6 @@
 "loc": "Point One Navigation | Remote",
 "url": "https://remotefirstjobs.com/companies/point-one-navigation/jobs/director-of-product-915295",
 "posted": "2027-01-01",
-"state": "left out: blocked by region, region not stated on the feed, check the link",
-"remote": true,
-"prio": "1"
-},
-{
-"src": "Remote First Jobs",
-"title": "Director of Product - EHR Integrations & Data",
-"loc": "Viz.ai | Remote",
-"url": "https://remotefirstjobs.com/companies/viz-ai/jobs/director-of-product-ehr-integrations-data-914984",
-"posted": "2026-12-31",
 "state": "left out: blocked by region, region not stated on the feed, check the link",
 "remote": true,
 "prio": "1"
@@ -3509,6 +2967,16 @@
 "prio": "1"
 },
 {
+"src": "Remote First Jobs",
+"title": "Director, Product Management - Data Transformation (Frontier Engineering)",
+"loc": "Snowflake | Remote",
+"url": "https://remotefirstjobs.com/companies/snowflake/jobs/director-product-management-data-transformation-frontier-engineering-916409",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "Working Nomads",
 "title": "Director, Product Management, AI Factory",
 "loc": "Armada | USA",
@@ -3535,6 +3003,26 @@
 "url": "https://ke.linkedin.com/jobs/view/enterprise-product-manager-network-as-a-service-naas-at-airtel-kenya-4505551321",
 "posted": "2026-12-28",
 "state": "left out: blocked by region, LinkedIn remote job listed in Kenya",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Especialista Data & AI Product Owner en \u00c1reas Corporativas",
+"loc": "Iberia | Greater Madrid Metropolitan Area",
+"url": "https://es.linkedin.com/jobs/view/especialista-data-ai-product-owner-en-%C3%A1reas-corporativas-at-iberia-4496339719",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Greater Madrid Metropolitan Area",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "EY-Parthenon - Strategy and Execution - Growth Platforms - Product Manager - Director",
+"loc": "EY-Parthenon | Houston, TX",
+"url": "https://www.linkedin.com/jobs/view/ey-parthenon-strategy-and-execution-growth-platforms-product-manager-director-at-ey-parthenon-4467771614",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Houston, TX",
 "remote": true,
 "prio": "1"
 },
@@ -3589,6 +3077,26 @@
 "prio": "1"
 },
 {
+"src": "LinkedIn",
+"title": "Global AI Product Owner - CFO",
+"loc": "National Grid | Warwick, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/global-ai-product-owner-cfo-at-national-grid-4505750534",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Warwick, England, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Global IT Product Owner Director - Agentic AI",
+"loc": "Boston Consulting Group (BCG) | London, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/global-it-product-owner-director-agentic-ai-at-boston-consulting-group-bcg-4489655682",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in London, England, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Working Nomads",
 "title": "Group Product Manager",
 "loc": "Lodgify | Europe",
@@ -3619,26 +3127,6 @@
 "prio": "1A"
 },
 {
-"src": "Remote First Jobs",
-"title": "Group Product Manager - Insurance",
-"loc": "Jane App | Remote",
-"url": "https://remotefirstjobs.com/companies/janeapp/jobs/group-product-manager-insurance-914852",
-"posted": "2026-12-31",
-"state": "left out: blocked by region, region not stated on the feed, check the link",
-"remote": true,
-"prio": "1"
-},
-{
-"src": "Remote company: Wikimedia",
-"title": "Group Product Manager, Data Platforms",
-"loc": "Remote (Remote)",
-"url": "https://job-boards.greenhouse.io/wikimedia/jobs/8346045",
-"posted": "2026-11-06",
-"state": "left out: older than 14 days",
-"remote": true,
-"prio": "1"
-},
-{
 "src": "Jobicy",
 "title": "Group Product Manager, On-Prem",
 "loc": "Tailscale | USA",
@@ -3647,6 +3135,16 @@
 "state": "left out: blocked by region, location: USA",
 "remote": true,
 "prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Head of AI Product",
+"loc": "OurRitual | Tel Aviv-Yafo, Tel Aviv District, Israel",
+"url": "https://il.linkedin.com/jobs/view/head-of-ai-product-at-ourritual-4491585452",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tel Aviv-Yafo, Tel Aviv District, Israel",
+"remote": true,
+"prio": "1A"
 },
 {
 "src": "Working Nomads",
@@ -3719,6 +3217,16 @@
 "prio": "1"
 },
 {
+"src": "Remote First Jobs",
+"title": "Head of Product Management LIMS / LIS Clinical Diagnostics",
+"loc": "Eurofins | Remote",
+"url": "https://remotefirstjobs.com/companies/eurofins/jobs/head-of-product-management-lims-lis-clinical-diagnostics-916637",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "RemoteOK",
 "title": "Head of Product Marketing",
 "loc": "Remote (Worldwide)",
@@ -3745,6 +3253,16 @@
 "url": "https://jobs.ashbyhq.com/n8n/bc280555-bb85-4fee-836c-3a93bf58beff",
 "posted": "2026-12-01",
 "state": "left out: blocked by region, location: Germany, Norway, Estonia, Latvia, Slovenia, Netherlands, Hun",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "IPB - Digital & Data Transformation - Product Manager, Client Communications - Vice President",
+"loc": "Archer | London, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/ipb-digital-data-transformation-product-manager-client-communications-vice-president-at-archer-4505276580",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in London, England, United Kingdom",
 "remote": true,
 "prio": "1"
 },
@@ -3898,6 +3416,16 @@
 "prio": "1"
 },
 {
+"src": "LinkedIn",
+"title": "Pilote / Product Owner Agentic AI Microsoft Exp\u00e9riment\u00e9 H/F",
+"loc": "EY | Paris, \u00cele-de-France, France",
+"url": "https://fr.linkedin.com/jobs/view/pilote-product-owner-agentic-ai-microsoft-exp%C3%A9riment%C3%A9-h-f-at-ey-4434851630",
+"posted": "2026-12-27",
+"state": "left out: blocked by region, LinkedIn remote job listed in Paris, \u00cele-de-France, France",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Working Nomads",
 "title": "Principal Product Manager",
 "loc": "Twilio | USA",
@@ -3929,13 +3457,53 @@
 },
 {
 "src": "LinkedIn",
-"title": "Principal Product Manager - Technical, AWS Forward Deployed Engineering",
-"loc": "Amazon Web Services (AWS) | London, England, United Kingdom",
-"url": "https://uk.linkedin.com/jobs/view/principal-product-manager-technical-aws-forward-deployed-engineering-at-amazon-web-services-aws-4499482368",
-"posted": "2026-12-31",
-"state": "left out: blocked by region, LinkedIn remote job listed in London, England, United Kingdom",
+"title": "Principal Product Manager",
+"loc": "MaintainX | Toronto, Ontario, Canada",
+"url": "https://ca.linkedin.com/jobs/view/principal-product-manager-at-maintainx-4445776912",
+"posted": "2026-12-27",
+"state": "left out: blocked by region, LinkedIn remote job listed in Toronto, Ontario, Canada",
 "remote": true,
 "prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Principal Product Manager",
+"loc": "Attest | London Area, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/principal-product-manager-at-attest-4505078568",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in London Area, United Kingdom",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Principal Product Manager ( Idira, Agent Identity Security )",
+"loc": "Palo Alto Networks | Petah Tikva, Center District, Israel",
+"url": "https://il.linkedin.com/jobs/view/principal-product-manager-idira-agent-identity-security-at-palo-alto-networks-4489397473",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in Petah Tikva, Center District, Israel",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Principal Product Manager - Agentic Support Automation",
+"loc": "Wise | London Area, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/principal-product-manager-agentic-support-automation-at-wise-4497556004",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in London Area, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Principal Product Manager - AI Content Understanding & Feed Relevance",
+"loc": "LinkedIn | Sunnyvale, CA",
+"url": "https://www.linkedin.com/jobs/view/principal-product-manager-ai-content-understanding-feed-relevance-at-linkedin-4483132983",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Sunnyvale, CA",
+"remote": true,
+"prio": "1A"
 },
 {
 "src": "Remote company: Elastic",
@@ -3964,6 +3532,16 @@
 "url": "https://jobicy.com/jobs/173906-principal-product-manager-ai-brand-experience",
 "posted": "2026-12-31",
 "state": "left out: blocked by region, location: USA",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Principal Product Manager, AI Platform",
+"loc": "Electronic Arts (EA) | Vancouver, British Columbia, Canada",
+"url": "https://ca.linkedin.com/jobs/view/principal-product-manager-ai-platform-at-electronic-arts-ea-4435917881",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Vancouver, British Columbia, Canada",
 "remote": true,
 "prio": "1A"
 },
@@ -3998,14 +3576,14 @@
 "prio": "1A"
 },
 {
-"src": "Jobicy",
-"title": "Principal Product Manager, Clinical Data Analytics",
-"loc": "Tendo | USA",
-"url": "https://jobicy.com/jobs/172407-principal-product-manager-clinical-data-analytics",
-"posted": "2026-12-28",
-"state": "left out: blocked by region, location: USA",
+"src": "LinkedIn",
+"title": "Principal Product Manager, AI- Collaboration Experiences (Hybrid)",
+"loc": "Cisco | Milpitas, CA",
+"url": "https://www.linkedin.com/jobs/view/principal-product-manager-ai-collaboration-experiences-hybrid-at-cisco-4507567445",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Milpitas, CA",
 "remote": true,
-"prio": "1"
+"prio": "1A"
 },
 {
 "src": "Jobicy",
@@ -4014,6 +3592,16 @@
 "url": "https://jobicy.com/jobs/165142-principal-product-manager-revenue-cycle-management",
 "posted": "2026-12-28",
 "state": "left out: blocked by region, location: USA",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Remote First Jobs",
+"title": "Principal Product Manager, Search",
+"loc": "Getty Images | Remote",
+"url": "https://remotefirstjobs.com/companies/getty-images/jobs/principal-product-manager-search-916379",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
 "remote": true,
 "prio": "1"
 },
@@ -4036,6 +3624,16 @@
 "state": "left out: blocked by region, not a remote job: United States",
 "remote": true,
 "prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Principal Product Manager, Technical ES, Mission AI",
+"loc": "Amazon Web Services (AWS) | Arlington, VA",
+"url": "https://www.linkedin.com/jobs/view/principal-product-manager-technical-es-mission-ai-at-amazon-web-services-aws-4490072565",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Arlington, VA",
+"remote": true,
+"prio": "1A"
 },
 {
 "src": "We Work Remotely",
@@ -4078,6 +3676,26 @@
 "prio": "1"
 },
 {
+"src": "LinkedIn",
+"title": "Principal/Senior Product Manager, AI and Agent",
+"loc": "OKX | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/principal-senior-product-manager-ai-and-agent-at-okx-4322995094",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Principal/Senior Product Manager, AI and Agent",
+"loc": "OKX | Hong Kong, Hong Kong SAR",
+"url": "https://hk.linkedin.com/jobs/view/principal-senior-product-manager-ai-and-agent-at-okx-4323084837",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Hong Kong, Hong Kong SAR",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Working Nomads",
 "title": "Principle Product Manager",
 "loc": "\u200eConnectWise | USA",
@@ -4094,7 +3712,7 @@
 "url": "https://eg.linkedin.com/jobs/view/product-lead-at-al-ahly-momkn-4506599951",
 "posted": "2026-12-31",
 "state": "left out: senior or 2027 or coordinator title",
-"remote": true,
+"remote": false,
 "prio": "1"
 },
 {
@@ -4278,16 +3896,6 @@
 "prio": "1"
 },
 {
-"src": "Himalayas",
-"title": "Product Manager",
-"loc": "Remote (Egypt eligible)",
-"url": "https://himalayas.app/companies/canonical/jobs/product-manager",
-"posted": "2026-11-19",
-"state": "left out: older than 14 days",
-"remote": true,
-"prio": "1"
-},
-{
 "src": "RemoteOK",
 "title": "Product Manager",
 "loc": "Super Dispatch | Europe",
@@ -4354,6 +3962,36 @@
 "url": "https://himalayas.app/companies/bip-brasil/jobs/product-manager",
 "posted": "2026-12-31",
 "state": "left out: blocked by region, limited to Brazil",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Jobicy",
+"title": "Product Manager",
+"loc": "hims & hers | USA",
+"url": "https://jobicy.com/jobs/174362-product-manager-8",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, location: USA",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Jobicy",
+"title": "Product Manager",
+"loc": "Solace | USA",
+"url": "https://jobicy.com/jobs/174353-product-manager-7",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, the posting says 'must be based in the United States. Up for the Challenge'",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Jobicy",
+"title": "Product Manager",
+"loc": "Limbic | USA",
+"url": "https://jobicy.com/jobs/174339-product-manager-6",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, location: USA",
 "remote": true,
 "prio": "1"
 },
@@ -4450,6 +4088,26 @@
 {
 "src": "LinkedIn",
 "title": "Product Manager",
+"loc": "NielsenIQ | Pune/Pimpri-Chinchwad Area",
+"url": "https://in.linkedin.com/jobs/view/product-manager-at-nielseniq-4498698931",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Pune/Pimpri-Chinchwad Area",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Manager",
+"loc": "PaleBlueDot AI | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/product-manager-at-palebluedot-ai-4505531303",
+"posted": "2026-12-27",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Manager",
 "loc": "Easygenerator | Dubai, Dubai, United Arab Emirates",
 "url": "https://ae.linkedin.com/jobs/view/product-manager-at-easygenerator-4482084976",
 "posted": "2026-12-26",
@@ -4464,6 +4122,16 @@
 "url": "https://ng.linkedin.com/jobs/view/product-manager-at-sproutly-4506703928",
 "posted": "2026-12-29",
 "state": "left out: blocked by region, LinkedIn remote job listed in Nigeria",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Manager",
+"loc": "Corsearch | Netherlands",
+"url": "https://nl.linkedin.com/jobs/view/product-manager-at-corsearch-4500401759",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Netherlands",
 "remote": true,
 "prio": "1"
 },
@@ -4496,16 +4164,6 @@
 "state": "left out: blocked by region, location: Argentina",
 "remote": true,
 "prio": "1"
-},
-{
-"src": "Himalayas",
-"title": "Product Manager - AI",
-"loc": "Remote (Egypt eligible)",
-"url": "https://himalayas.app/companies/canonical/jobs/product-manager-ai",
-"posted": "2026-11-19",
-"state": "left out: older than 14 days",
-"remote": true,
-"prio": "1A"
 },
 {
 "src": "LinkedIn",
@@ -4688,12 +4346,12 @@
 "prio": "1A"
 },
 {
-"src": "Remote company: Supabase",
-"title": "Product Manager - Auth",
-"loc": "Remote (Remote, Global)",
-"url": "https://jobs.ashbyhq.com/supabase/9a4c9984-07c7-4b47-982f-371de3f6ff50",
-"posted": "2026-10-07",
-"state": "left out: older than 14 days",
+"src": "LinkedIn",
+"title": "Product Manager - Gaming VAS Products Africa",
+"loc": "Digital Virgo | Casablanca, Casablanca-Settat, Morocco",
+"url": "https://ma.linkedin.com/jobs/view/product-manager-%E2%80%93-gaming-vas-products-africa-at-digital-virgo-4505575221",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Casablanca, Casablanca-Settat, Morocco",
 "remote": true,
 "prio": "1"
 },
@@ -4718,36 +4376,6 @@
 "prio": "1"
 },
 {
-"src": "Remote company: Supabase",
-"title": "Product Manager - Postgres",
-"loc": "Remote (Remote, Global)",
-"url": "https://jobs.ashbyhq.com/supabase/a9ad80ae-4514-41c0-8062-35963d33748e",
-"posted": "2026-11-10",
-"state": "left out: older than 14 days",
-"remote": true,
-"prio": "1"
-},
-{
-"src": "Remote company: Supabase",
-"title": "Product Manager - Spark",
-"loc": "Remote (Remote, Global)",
-"url": "https://jobs.ashbyhq.com/supabase/85f4d148-4602-4139-802a-962705133892",
-"posted": "2026-10-31",
-"state": "left out: older than 14 days",
-"remote": true,
-"prio": "1"
-},
-{
-"src": "Remote company: Sourcegraph",
-"title": "Product Manager [IC5]",
-"loc": "Remote (Remote)",
-"url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6278329004",
-"posted": "2026-12-07",
-"state": "left out: older than 14 days",
-"remote": true,
-"prio": "1"
-},
-{
 "src": "RemoteOK",
 "title": "Product Manager AI",
 "loc": "YipitData | US Remote",
@@ -4764,6 +4392,16 @@
 "url": "https://fr.linkedin.com/jobs/view/product-manager-ia-%E2%80%93-multi-produits-llm-mcp-at-skapa-ia-4505578778",
 "posted": "2026-12-28",
 "state": "left out: blocked by region, LinkedIn remote job listed in Paris, \u00cele-de-France, France",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Product Manager II, Generative AI, Google Cloud",
+"loc": "Google | Seattle, WA",
+"url": "https://www.linkedin.com/jobs/view/product-manager-ii-generative-ai-google-cloud-at-google-4489743420",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Seattle, WA",
 "remote": true,
 "prio": "1A"
 },
@@ -4898,6 +4536,26 @@
 "prio": "1"
 },
 {
+"src": "LinkedIn",
+"title": "Product Manager, Enterprise Solutions",
+"loc": "Meta | Dublin, County Dublin, Ireland",
+"url": "https://ie.linkedin.com/jobs/view/product-manager-enterprise-solutions-at-meta-4497466372",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Dublin, County Dublin, Ireland",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Manager, Enterprise Solutions",
+"loc": "Meta | London, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/product-manager-enterprise-solutions-at-meta-4497461365",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in London, England, United Kingdom",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "Working Nomads",
 "title": "Product Manager, Global Self-Serve Product",
 "loc": "Stripe | Singapore",
@@ -4924,16 +4582,6 @@
 "url": "https://job-boards.greenhouse.io/vercel/jobs/6209044004",
 "posted": "2026-09-28",
 "state": "left out: blocked by region, not a remote job: Hybrid - San Francisco",
-"remote": true,
-"prio": "1"
-},
-{
-"src": "Remote company: PostHog",
-"title": "Product Manager, Observability (ex-founder or ex-product engineer)",
-"loc": "Remote (Remote)",
-"url": "https://jobs.ashbyhq.com/PostHog/3c592b84-8b34-4ae4-ae23-cadce8f2212d",
-"posted": "2026-10-06",
-"state": "left out: older than 14 days",
 "remote": true,
 "prio": "1"
 },
@@ -5079,31 +4727,101 @@
 },
 {
 "src": "LinkedIn",
-"title": "PRODUCT OWNER",
-"loc": "Axis Pensions Ltd Rwanda | Ghana",
-"url": "https://gh.linkedin.com/jobs/view/product-owner-at-axis-pensions-ltd-rwanda-4507347942",
-"posted": "2026-12-30",
-"state": "left out: blocked by region, LinkedIn remote job listed in Ghana",
+"title": "Product Owner & Data Scientist",
+"loc": "Volkswagen Group Digital Solutions [Portugal] | Porto, Porto, Portugal",
+"url": "https://pt.linkedin.com/jobs/view/product-owner-data-scientist-at-volkswagen-group-digital-solutions-portugal-4489790211",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in Porto, Porto, Portugal",
 "remote": true,
 "prio": "1"
 },
 {
 "src": "LinkedIn",
-"title": "Product owner (F/H)",
-"loc": "Sofrecom Maroc | Casablanca-Settat, Morocco",
-"url": "https://ma.linkedin.com/jobs/view/product-owner-f-h-at-sofrecom-maroc-4497672786",
+"title": "Product Owner - Consumer Data Enrichment",
+"loc": "NielsenIQ | Lisbon Metropolitan Area",
+"url": "https://pt.linkedin.com/jobs/view/product-owner-consumer-data-enrichment-at-nielseniq-4499025951",
 "posted": "2026-12-30",
-"state": "left out: blocked by region, LinkedIn remote job listed in Casablanca-Settat, Morocco",
+"state": "left out: blocked by region, LinkedIn remote job listed in Lisbon Metropolitan Area",
 "remote": true,
 "prio": "1"
 },
 {
 "src": "LinkedIn",
-"title": "Product Owner - DataHub Connectivity - Tunis",
-"loc": "NeoXam | Ariana, Tunisia",
-"url": "https://tn.linkedin.com/jobs/view/product-owner-%E2%80%93-datahub-connectivity-tunis-at-neoxam-4490532846",
-"posted": "2026-12-26",
-"state": "left out: blocked by region, LinkedIn remote job listed in Ariana, Tunisia",
+"title": "Product Owner AI Software Factory (w/m/d)",
+"loc": "1&1 | Karlsruhe, Baden-W\u00fcrttemberg, Germany",
+"url": "https://de.linkedin.com/jobs/view/product-owner-ai-software-factory-w-m-d-at-1-1-4506714048",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Karlsruhe, Baden-W\u00fcrttemberg, Germany",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Product Owner Digital & IA - R&D",
+"loc": "Kaino | Paris, \u00cele-de-France, France",
+"url": "https://fr.linkedin.com/jobs/view/product-owner-digital-ia-%E2%80%93-r-d-at-kaino-4491541290",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Paris, \u00cele-de-France, France",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Owner f\u00fcr Agentic-Twin-Plattform explore (m/w/d)",
+"loc": "EXP Software GmbH | Pfaffenhofen an der Ilm, Bavaria, Germany",
+"url": "https://de.linkedin.com/jobs/view/product-owner-f%C3%BCr-agentic-twin-plattform-explore-m-w-d-at-exp-software-gmbh-4504741407",
+"posted": "2026-12-27",
+"state": "left out: blocked by region, LinkedIn remote job listed in Pfaffenhofen an der Ilm, Bavaria, German",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Owner IA (F/H)",
+"loc": "Thales | V\u00e9lizy-Villacoublay, \u00cele-de-France, France",
+"url": "https://fr.linkedin.com/jobs/view/product-owner-ia-f-h-at-thales-4484432307",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in V\u00e9lizy-Villacoublay, \u00cele-de-France, Fran",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Owner IA (H/F)",
+"loc": "MERITIS | Aix-en-Provence, Provence-Alpes-C\u00f4te d'Azur, France",
+"url": "https://fr.linkedin.com/jobs/view/product-owner-ia-h-f-at-meritis-4499137478",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Aix-en-Provence, Provence-Alpes-C\u00f4te d'A",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Owner IA - F/H",
+"loc": "Niji | Rennes, Brittany, France",
+"url": "https://fr.linkedin.com/jobs/view/product-owner-ia-f-h-at-niji-4435680441",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Rennes, Brittany, France",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Owner IA - Paris",
+"loc": "Neosoft | Paris, \u00cele-de-France, France",
+"url": "https://fr.linkedin.com/jobs/view/product-owner-ia-paris-at-neosoft-4500400483",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Paris, \u00cele-de-France, France",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Product Owner senior - Intelligence artificielle H/F",
+"loc": "NEXTON | Paris, \u00cele-de-France, France",
+"url": "https://fr.linkedin.com/jobs/view/product-owner-senior-%E2%80%93-intelligence-artificielle-h-f-at-nexton-4506557312",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Paris, \u00cele-de-France, France",
 "remote": true,
 "prio": "1"
 },
@@ -5219,16 +4937,6 @@
 },
 {
 "src": "Remote First Jobs",
-"title": "Pulmonologist / Senior Product Manager",
-"loc": "Viz.ai | Remote",
-"url": "https://remotefirstjobs.com/companies/viz-ai/jobs/pulmonologist-senior-product-manager-914973",
-"posted": "2026-12-31",
-"state": "left out: blocked by region, region not stated on the feed, check the link",
-"remote": true,
-"prio": "1"
-},
-{
-"src": "Remote First Jobs",
 "title": "Revenue Product Lead",
 "loc": "ClassDojo | Remote",
 "url": "https://remotefirstjobs.com/companies/classdojo/jobs/revenue-product-lead-915020",
@@ -5236,6 +4944,16 @@
 "state": "left out: blocked by region, region not stated on the feed, check the link",
 "remote": true,
 "prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "SA12328 Software Product Manager - AI Features(Enterprise Networking)",
+"loc": "ASUS | Taipei City, Taiwan",
+"url": "https://tw.linkedin.com/jobs/view/sa12328-software-product-manager-ai-features-enterprise-networking-at-asus-4504749757",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Taipei City, Taiwan",
+"remote": true,
+"prio": "1A"
 },
 {
 "src": "RemoteOK",
@@ -5259,6 +4977,16 @@
 },
 {
 "src": "LinkedIn",
+"title": "Senior AI Product Manager",
+"loc": "Singtel | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/senior-ai-product-manager-at-singtel-4500440720",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
 "title": "Senior AI Product Manager, Germany & Austria - BCG X",
 "loc": "BCG X | Berlin, Berlin, Germany",
 "url": "https://de.linkedin.com/jobs/view/senior-ai-product-manager-germany-austria-bcg-x-at-bcg-x-4499394152",
@@ -5276,6 +5004,46 @@
 "state": "left out: blocked by region, LinkedIn remote job listed in London, England, United Kingdom",
 "remote": true,
 "prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior AI Product Manager, United States - BCG X",
+"loc": "BCG X | Miami, FL",
+"url": "https://www.linkedin.com/jobs/view/senior-ai-product-manager-united-states-bcg-x-at-bcg-x-4500182504",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Miami, FL",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior AI Technical Product Manager",
+"loc": "Humana | Fort Lauderdale, FL",
+"url": "https://www.linkedin.com/jobs/view/senior-ai-technical-product-manager-at-humana-4491116247",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Fort Lauderdale, FL",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior AI Technical Product Manager",
+"loc": "Humana | Tampa, FL",
+"url": "https://www.linkedin.com/jobs/view/senior-ai-technical-product-manager-at-humana-4491113313",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tampa, FL",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "Jobicy",
+"title": "Senior Associate Product Manager",
+"loc": "Solace | USA",
+"url": "https://jobicy.com/jobs/174361-senior-associate-product-manager-2",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, the posting says 'must be based in the United States. Applicants must be based'",
+"remote": true,
+"prio": "1"
 },
 {
 "src": "Himalayas",
@@ -5359,11 +5127,41 @@
 },
 {
 "src": "LinkedIn",
+"title": "Senior Manager - AI & Digital Products - Dubai Holding Hospitality Assets",
+"loc": "Dubai Holding | Dubai, United Arab Emirates",
+"url": "https://ae.linkedin.com/jobs/view/senior-manager-%E2%80%93-ai-digital-products-dubai-holding-hospitality-assets-at-dubai-holding-4506665925",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Dubai, United Arab Emirates",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
 "title": "Senior Manager - Product Management",
 "loc": "Visa | Cairo, Egypt",
 "url": "https://eg.linkedin.com/jobs/view/senior-manager-product-management-at-visa-4499409341",
 "posted": "2026-12-29",
 "state": "left out: senior or 2027 or coordinator title",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Remote First Jobs",
+"title": "Senior Manager, Product Data Science",
+"loc": "Snowflake | Remote",
+"url": "https://remotefirstjobs.com/companies/snowflake/jobs/senior-manager-product-data-science-916387",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Remote First Jobs",
+"title": "Senior Manager, Product Management- Openflow",
+"loc": "Snowflake | Remote",
+"url": "https://remotefirstjobs.com/companies/snowflake/jobs/senior-manager-product-management-openflow-916481",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
 "remote": true,
 "prio": "1"
 },
@@ -5640,12 +5438,62 @@
 {
 "src": "LinkedIn",
 "title": "Senior Product Manager",
+"loc": "Microsoft | Redmond, WA",
+"url": "https://www.linkedin.com/jobs/view/senior-product-manager-at-microsoft-4490742259",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Redmond, WA",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager",
 "loc": "Upstream Security | Herzliya, Tel Aviv District, Israel",
 "url": "https://il.linkedin.com/jobs/view/senior-product-manager-at-upstream-security-4507042472",
 "posted": "2026-12-29",
 "state": "left out: blocked by region, LinkedIn remote job listed in Herzliya, Tel Aviv District, Israel",
 "remote": true,
 "prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager",
+"loc": "PointFive | Tel Aviv-Yafo, Tel Aviv District, Israel",
+"url": "https://il.linkedin.com/jobs/view/senior-product-manager-at-pointfive-4475822463",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tel Aviv-Yafo, Tel Aviv District, Israel",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager",
+"loc": "Terra Security | Tel Aviv-Yafo, Tel Aviv District, Israel",
+"url": "https://il.linkedin.com/jobs/view/senior-product-manager-at-terra-security-4505572057",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tel Aviv-Yafo, Tel Aviv District, Israel",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager (AI Solutions), Trust & Safety",
+"loc": "TikTok | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/senior-product-manager-ai-solutions-trust-safety-at-tiktok-4505291895",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager (AI-Enabled Products), Tech-Biz Foresighting",
+"loc": "A*STAR - Agency for Science, Technology and Research | Singapore, Singapore",
+"url": "https://sg.linkedin.com/jobs/view/senior-product-manager-ai-enabled-products-tech-biz-foresighting-at-a-star-agency-for-science-technology-and-research-4490440530",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Singapore, Singapore",
+"remote": true,
+"prio": "1A"
 },
 {
 "src": "Remote company: n8n",
@@ -5664,6 +5512,16 @@
 "url": "https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a",
 "posted": "2026-10-22",
 "state": "left out: blocked by region, location: Germany, Bosnia, Romania, Norway, Estonia, Latvia, Slovenia,",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager (m/w/d)",
+"loc": "Skalar - Digitale Steuerberatung | Munich, Bavaria, Germany",
+"url": "https://de.linkedin.com/jobs/view/senior-product-manager-m-w-d-at-skalar-%E2%80%93-digitale-steuerberatung-4505796940",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Munich, Bavaria, Germany",
 "remote": true,
 "prio": "1"
 },
@@ -5868,6 +5726,16 @@
 "prio": "1"
 },
 {
+"src": "Remote First Jobs",
+"title": "Senior Product Manager - Agent Marketplace",
+"loc": "Snowflake | Remote",
+"url": "https://remotefirstjobs.com/companies/snowflake/jobs/senior-product-manager-agent-marketplace-916422",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "LinkedIn",
 "title": "Senior Product Manager - Agentic AI",
 "loc": "BigID | Tel Aviv-Yafo, Tel Aviv District, Israel",
@@ -5898,12 +5766,42 @@
 "prio": "1A"
 },
 {
+"src": "Remote First Jobs",
+"title": "Senior Product Manager - AI Migrations",
+"loc": "Snowflake | Remote",
+"url": "https://remotefirstjobs.com/companies/snowflake/jobs/senior-product-manager-ai-migrations-916479",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "RemoteOK",
 "title": "Senior Product Manager - AI Services",
 "loc": "CDW | US Only",
 "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
 "posted": "2026-12-17",
 "state": "left out: blocked by region, location says 'US Only'",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager - AI, NBS AI and OPS",
+"loc": "Amazon | Shanghai, Shanghai, China",
+"url": "https://cn.linkedin.com/jobs/view/senior-product-manager-ai-nbs-ai-and-ops-at-amazon-4456765588",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Shanghai, Shanghai, China",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager - AI-First Learning, Careers & Apprenticeships",
+"loc": "Hero Vired | Gurugram, Haryana, India",
+"url": "https://in.linkedin.com/jobs/view/senior-product-manager-ai-first-learning-careers-apprenticeships-at-hero-vired-4505715927",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in Gurugram, Haryana, India",
 "remote": true,
 "prio": "1A"
 },
@@ -5967,6 +5865,26 @@
 "prio": "1"
 },
 {
+"src": "LinkedIn",
+"title": "Senior Product Manager - CoreAI",
+"loc": "Microsoft | Redmond, WA",
+"url": "https://www.linkedin.com/jobs/view/senior-product-manager-coreai-at-microsoft-4482869636",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Redmond, WA",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager - Data and AI Platform",
+"loc": "SAP | S\u00e3o Leopoldo, Rio Grande do Sul, Brazil",
+"url": "https://br.linkedin.com/jobs/view/senior-product-manager-data-and-ai-platform-at-sap-4491306859",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in S\u00e3o Leopoldo, Rio Grande do Sul, Brazil",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "RemoteOK",
 "title": "Senior Product Manager - Financials",
 "loc": "Buildertrend | US Only",
@@ -6003,6 +5921,16 @@
 "url": "https://propertyfinder.teamtailor.com/jobs/8404359-senior-product-manager-growth",
 "posted": "2026-09-18",
 "state": "left out: location not Egypt or remote",
+"prio": "1"
+},
+{
+"src": "Remote First Jobs",
+"title": "Senior Product Manager - Horizontal UI Experiences",
+"loc": "Snowflake | Remote",
+"url": "https://remotefirstjobs.com/companies/snowflake/jobs/senior-product-manager-horizontal-ui-experiences-916389",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
 "prio": "1"
 },
 {
@@ -6116,6 +6044,16 @@
 "prio": "1"
 },
 {
+"src": "LinkedIn",
+"title": "Senior Product Manager AI Security",
+"loc": "Zscaler | Zagreb, Zagreb, Croatia",
+"url": "https://hr.linkedin.com/jobs/view/senior-product-manager-ai-security-at-zscaler-4490354997",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Zagreb, Zagreb, Croatia",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Jobicy",
 "title": "Senior Product Manager I - Finance & Procurement Systems (Remote Eligible)",
 "loc": "Smartsheet | USA",
@@ -6146,6 +6084,36 @@
 "prio": "1"
 },
 {
+"src": "LinkedIn",
+"title": "Senior Product Manager | Europe",
+"loc": "Cast AI | Estonia",
+"url": "https://ee.linkedin.com/jobs/view/senior-product-manager-europe-at-cast-ai-4506857377",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Estonia",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager | Europe",
+"loc": "Cast AI | Finland",
+"url": "https://fi.linkedin.com/jobs/view/senior-product-manager-europe-at-cast-ai-4506865203",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Finland",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Himalayas",
+"title": "Senior Product Manager, Accounting",
+"loc": "Zillow Group | Remote",
+"url": "https://himalayas.app/companies/zillow-group/jobs/senior-product-manager-accounting",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, limited to United States",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "RemoteOK",
 "title": "Senior Product Manager, Ads Ranking",
 "loc": "Reddit | US Only",
@@ -6162,6 +6130,16 @@
 "url": "https://job-boards.greenhouse.io/turing/jobs/6150811004",
 "posted": "2026-08-25",
 "state": "left out: blocked by region, not a remote job: New York, New York, United States",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager, AI",
+"loc": "tastytrade | Chicago, IL",
+"url": "https://www.linkedin.com/jobs/view/senior-product-manager-ai-at-tastytrade-4500077193",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in Chicago, IL",
 "remote": true,
 "prio": "1A"
 },
@@ -6187,11 +6165,41 @@
 },
 {
 "src": "LinkedIn",
+"title": "Senior Product Manager, AI Inference - Dynamo",
+"loc": "NVIDIA | Santa Clara, CA",
+"url": "https://www.linkedin.com/jobs/view/senior-product-manager-ai-inference-dynamo-at-nvidia-4497732174",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Santa Clara, CA",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager, AI Platform & Ecosystem",
+"loc": "Wrike | Nicosia, Nicosia, Cyprus",
+"url": "https://cy.linkedin.com/jobs/view/senior-product-manager-ai-platform-ecosystem-at-wrike-4490745842",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Nicosia, Nicosia, Cyprus",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
 "title": "Senior Product Manager, AI Platform & Ecosystem",
 "loc": "Wrike | Lisbon, Lisbon, Portugal",
 "url": "https://pt.linkedin.com/jobs/view/senior-product-manager-ai-platform-ecosystem-at-wrike-4490747741",
 "posted": "2026-12-26",
 "state": "left out: blocked by region, LinkedIn remote job listed in Lisbon, Lisbon, Portugal",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager, AI Platform & Ecosystem",
+"loc": "Wrike | Tallinn, Harjumaa, Estonia",
+"url": "https://ee.linkedin.com/jobs/view/senior-product-manager-ai-platform-ecosystem-at-wrike-4490752557",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tallinn, Harjumaa, Estonia",
 "remote": true,
 "prio": "1A"
 },
@@ -6276,6 +6284,16 @@
 "prio": "1"
 },
 {
+"src": "LinkedIn",
+"title": "Senior Product Manager, Applied AI - Financial Markets",
+"loc": "LSEG | New York, NY",
+"url": "https://www.linkedin.com/jobs/view/senior-product-manager-applied-ai-%E2%80%94-financial-markets-at-lseg-4427770499",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in New York, NY",
+"remote": true,
+"prio": "1A"
+},
+{
 "src": "Remote company: GitLab",
 "title": "Senior Product Manager, Authentication",
 "loc": "GitLab | Remote, United Kingdom",
@@ -6302,6 +6320,16 @@
 "url": "https://remotefirstjobs.com/companies/january/jobs/senior-product-manager-borrower-reach-915326",
 "posted": "2027-01-01",
 "state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Manager, Business Context",
+"loc": "Gong | Tel Aviv-Yafo, Tel Aviv District, Israel",
+"url": "https://il.linkedin.com/jobs/view/senior-product-manager-business-context-at-gong-4498983323",
+"posted": "2026-12-28",
+"state": "left out: blocked by region, LinkedIn remote job listed in Tel Aviv-Yafo, Tel Aviv District, Israel",
 "remote": true,
 "prio": "1"
 },
@@ -6446,22 +6474,22 @@
 "prio": "1"
 },
 {
+"src": "Remote First Jobs",
+"title": "Senior Product Manager, Streaming Platform",
+"loc": "Snowflake | Remote",
+"url": "https://remotefirstjobs.com/companies/snowflake/jobs/senior-product-manager-streaming-platform-916533",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "LinkedIn",
 "title": "Senior Product Manager, Technical, AWS Forward Deployed Engineering",
 "loc": "Amazon Web Services (AWS) | Dubai, Dubai, United Arab Emirates",
 "url": "https://ae.linkedin.com/jobs/view/senior-product-manager-technical-aws-forward-deployed-engineering-at-amazon-web-services-aws-4498153625",
 "posted": "2026-12-31",
 "state": "left out: blocked by region, LinkedIn remote job listed in Dubai, Dubai, United Arab Emirates",
-"remote": true,
-"prio": "1"
-},
-{
-"src": "Remote First Jobs",
-"title": "Senior Product Manager, Unblocking",
-"loc": "Apify | Remote",
-"url": "https://remotefirstjobs.com/companies/apify/jobs/senior-product-manager-unblocking-914885",
-"posted": "2026-12-31",
-"state": "left out: blocked by region, region not stated on the feed, check the link",
 "remote": true,
 "prio": "1"
 },
@@ -6496,12 +6524,42 @@
 "prio": "1A"
 },
 {
+"src": "Remote First Jobs",
+"title": "Senior Product Manager: Extensible Compute",
+"loc": "Snowflake | Remote",
+"url": "https://remotefirstjobs.com/companies/snowflake/jobs/senior-product-manager-extensible-compute-916516",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Remote First Jobs",
+"title": "Senior Product Owner",
+"loc": "Sia | Remote",
+"url": "https://remotefirstjobs.com/companies/sia-partners/jobs/senior-product-owner-916159",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "LinkedIn",
 "title": "Senior Product Owner - AI & Digital Products",
 "loc": "i3 | City Of London, England, United Kingdom",
 "url": "https://uk.linkedin.com/jobs/view/senior-product-owner-%E2%80%93-ai-digital-products-at-i3-4505313250",
 "posted": "2026-12-29",
 "state": "left out: blocked by region, LinkedIn remote job listed in City Of London, England, United Kingdom",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Product Owner - AI-Native Software Delivery",
+"loc": "Swedbank | Sundbyberg, Stockholm County, Sweden",
+"url": "https://se.linkedin.com/jobs/view/senior-product-owner-%E2%80%93-ai-native-software-delivery-at-swedbank-4496493095",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in Sundbyberg, Stockholm County, Sweden",
 "remote": true,
 "prio": "1A"
 },
@@ -6544,6 +6602,16 @@
 "state": "left out: blocked by region, region not stated on the feed, check the link",
 "remote": true,
 "prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Senior Staff Product Manager - AI Agents",
+"loc": "Sonar | Geneva, Geneva, Switzerland",
+"url": "https://ch.linkedin.com/jobs/view/senior-staff-product-manager-ai-agents-at-sonar-4502216834",
+"posted": "2026-12-29",
+"state": "left out: blocked by region, LinkedIn remote job listed in Geneva, Geneva, Switzerland",
+"remote": true,
+"prio": "1A"
 },
 {
 "src": "Remote First Jobs",
@@ -6594,6 +6662,26 @@
 "state": "left out: blocked by region, region not stated on the feed, check the link",
 "remote": true,
 "prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Senior/Principal Product Manager - MLOps",
+"loc": "Radiant | Gloucester, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/senior-principal-product-manager-mlops-at-radiant-4476324088",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Gloucester, England, United Kingdom",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Specialist, AI Product Owner",
+"loc": "Danfoss | Sofia, Sofia City, Bulgaria",
+"url": "https://bg.linkedin.com/jobs/view/specialist-ai-product-owner-at-danfoss-4500865796",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in Sofia, Sofia City, Bulgaria",
+"remote": true,
+"prio": "1A"
 },
 {
 "src": "LinkedIn",
@@ -6676,12 +6764,32 @@
 "prio": "1"
 },
 {
+"src": "LinkedIn",
+"title": "Sr Product Manager, Career Agents",
+"loc": "LinkedIn | Sunnyvale, CA",
+"url": "https://www.linkedin.com/jobs/view/sr-product-manager-career-agents-at-linkedin-4483176143",
+"posted": "2026-12-27",
+"state": "left out: blocked by region, LinkedIn remote job listed in Sunnyvale, CA",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "Himalayas",
 "title": "Sr Product Manager, Growth",
 "loc": "Thrivent Financial for Lutherans | Remote",
 "url": "https://himalayas.app/companies/thrivent-financial-for-lutherans/jobs/sr-product-manager-growth",
 "posted": "2026-12-31",
 "state": "left out: blocked by region, limited to United States",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Sr Product Manager, Technical, AWS Forward Deployed Engineering",
+"loc": "Amazon Web Services (AWS) | London, England, United Kingdom",
+"url": "https://uk.linkedin.com/jobs/view/sr-product-manager-technical-aws-forward-deployed-engineering-at-amazon-web-services-aws-4498143895",
+"posted": "2026-12-31",
+"state": "left out: blocked by region, LinkedIn remote job listed in London, England, United Kingdom",
 "remote": true,
 "prio": "1"
 },
@@ -6734,6 +6842,16 @@
 "state": "left out: blocked by region, location: USA",
 "remote": true,
 "prio": "1"
+},
+{
+"src": "LinkedIn",
+"title": "Sr. Product Manager, Databricks AI",
+"loc": "Databricks | Seattle, WA",
+"url": "https://www.linkedin.com/jobs/view/sr-product-manager-databricks-ai-at-databricks-4297752027",
+"posted": "2026-12-26",
+"state": "left out: blocked by region, LinkedIn remote job listed in Seattle, WA",
+"remote": true,
+"prio": "1A"
 },
 {
 "src": "Himalayas",
@@ -6822,6 +6940,16 @@
 "url": "https://www.workingnomads.com/jobs/staff-product-manager-phaidra-2134442",
 "posted": "2026-12-31",
 "state": "left out: blocked by region, location: USA - East, USA - Central, Canada",
+"remote": true,
+"prio": "1"
+},
+{
+"src": "Remote First Jobs",
+"title": "Staff Product Manager",
+"loc": "Snowflake | Remote",
+"url": "https://remotefirstjobs.com/companies/snowflake/jobs/staff-product-manager-916452",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
 "remote": true,
 "prio": "1"
 },
@@ -7346,16 +7474,6 @@
 "prio": "1A"
 },
 {
-"src": "Himalayas",
-"title": "Technical Product Manager - Global, Remote",
-"loc": "Remote (Egypt eligible)",
-"url": "https://himalayas.app/companies/tjm-labs/jobs/technical-product-manager-global-remote",
-"posted": "2026-12-16",
-"state": "left out: older than 14 days",
-"remote": true,
-"prio": "1"
-},
-{
 "src": "Working Nomads",
 "title": "Technical Product Manager, Developer Experience & Product-Led Growth",
 "loc": "Telnyx | Ireland, UK, USA",
@@ -7396,12 +7514,42 @@
 "prio": "1"
 },
 {
+"src": "Remote First Jobs",
+"title": "Technical Product Owner - Contact Center Migration- R01571766",
+"loc": "Brillio | Remote",
+"url": "https://remotefirstjobs.com/companies/brillio/jobs/technical-product-owner-contact-center-migration-r01571766-916371",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, region not stated on the feed, check the link",
+"remote": true,
+"prio": "1"
+},
+{
 "src": "Working Nomads",
 "title": "Technical Product Owner, AI-Directed Development",
 "loc": "CBT Nuggets | USA",
 "url": "https://www.workingnomads.com/jobs/technical-product-owner-ai-directed-development-cbt-nuggets-2117904",
 "posted": "2026-12-22",
 "state": "left out: blocked by region, location: USA",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Vice President, AI Product Manager",
+"loc": "Archer | New York, NY",
+"url": "https://www.linkedin.com/jobs/view/vice-president-ai-product-manager-at-archer-4500111513",
+"posted": "2027-01-01",
+"state": "left out: blocked by region, LinkedIn remote job listed in New York, NY",
+"remote": true,
+"prio": "1A"
+},
+{
+"src": "LinkedIn",
+"title": "Vice President, AI Product Manager",
+"loc": "JPMorganChase | New York, NY",
+"url": "https://www.linkedin.com/jobs/view/vice-president-ai-product-manager-at-jpmorganchase-4481557090",
+"posted": "2026-12-30",
+"state": "left out: blocked by region, LinkedIn remote job listed in New York, NY",
 "remote": true,
 "prio": "1A"
 },
@@ -7687,41 +7835,39 @@
 "health": [
 {
 "source": "LinkedIn: ai entry week",
-"jobs_read": 0,
-"errors": [
-"LinkedIn refused this search (, nothing read, stopped at 0 by HTTP 429)"
-],
-"note": "guest list, nothing read, stopped at 0 by HTTP 429",
-"proof": "site reports 429 in its list",
-"status": "UNREADABLE",
-"seconds": 23.2
+"jobs_read": 20,
+"errors": [],
+"note": "guest list, 20 jobs, stopped at 20 by HTTP 429",
+"proof": "20 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 47.1
 },
 {
 "source": "LinkedIn: product manager week",
-"jobs_read": 30,
+"jobs_read": 20,
 "errors": [],
-"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 30 jobs, stopped at 30 by HTTP 429; time share used, 3 of 5 places not read",
-"proof": "30 jobs read",
+"note": "guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs; guest list, nothing read, stopped at 0 by HTTP 429",
+"proof": "20 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 112.2
+"seconds": 119.8
 },
 {
 "source": "LinkedIn: product owner week",
-"jobs_read": 20,
-"errors": [],
-"note": "guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs; guest list, nothing read, stopped at 0 by HTTP 429; time share used, 1 of 5 places not read",
-"proof": "20 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 116.7
-},
-{
-"source": "LinkedIn: associate product manager week",
 "jobs_read": 10,
 "errors": [],
 "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 10 jobs",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 96.0
+"seconds": 96.1
+},
+{
+"source": "LinkedIn: associate product manager week",
+"jobs_read": 10,
+"errors": [],
+"note": "guest list, 10 jobs, stopped at 10 by HTTP 429; guest list, 10 jobs; guest list, nothing read, stopped at 0 by HTTP 429; time share used, 1 of 5 places not read",
+"proof": "10 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 114.7
 },
 {
 "source": "LinkedIn: junior product manager week",
@@ -7730,82 +7876,73 @@
 "note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 10 jobs",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 116.0
+"seconds": 96.2
 },
 {
 "source": "LinkedIn: technical product owner week",
-"jobs_read": 20,
+"jobs_read": 30,
 "errors": [],
-"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 20 jobs, stopped at 20 by HTTP 429; time share used, 1 of 5 places not read",
-"proof": "20 jobs read",
+"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 30 jobs, stopped at 30 by HTTP 429; guest list, 10 jobs; time share used, 2 of 5 places not read",
+"proof": "30 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 96.4
+"seconds": 95.6
 },
 {
 "source": "LinkedIn: junior product owner week",
+"jobs_read": 10,
+"errors": [],
+"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 10 jobs, stopped at 10 by HTTP 429; time share used, 1 of 5 places not read",
+"proof": "10 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 94.4
+},
+{
+"source": "LinkedIn: product analyst week",
+"jobs_read": 30,
+"errors": [],
+"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 30 jobs, stopped at 30 by HTTP 429; guest list, 10 jobs; time share used, 2 of 5 places not read",
+"proof": "30 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 95.7
+},
+{
+"source": "LinkedIn: product operations week",
+"jobs_read": 20,
+"errors": [],
+"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 20 jobs, stopped at 20 by HTTP 429; time share used, 2 of 5 places not read",
+"proof": "20 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 93.5
+},
+{
+"source": "LinkedIn: ai product week",
 "jobs_read": 20,
 "errors": [],
 "note": "guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs; guest list, nothing read, stopped at 0 by HTTP 429; time share used, 1 of 5 places not read",
 "proof": "20 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 96.7
-},
-{
-"source": "LinkedIn: product analyst week",
-"jobs_read": 11,
-"errors": [],
-"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 10 jobs, stopped at 10 by HTTP 429; guest list, 10 jobs; guest list, 1 jobs, stopped at 1, time ",
-"proof": "11 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 94.8
-},
-{
-"source": "LinkedIn: product operations week",
-"jobs_read": 10,
-"errors": [],
-"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, no results; guest list, 10 jobs, stopped at 10, time share used",
-"proof": "10 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 95.9
-},
-{
-"source": "LinkedIn: ai product week",
-"jobs_read": 10,
-"errors": [],
-"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, no results; guest list, 10 jobs, stopped at 10, time share used",
-"proof": "10 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 96.0
+"seconds": 96.6
 },
 {
 "source": "LinkedIn: product intern week",
-"jobs_read": 3,
+"jobs_read": 1,
 "errors": [],
-"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, no results; guest list, 3 jobs, stopped at 3 by HTTP 429",
-"proof": "3 jobs read",
+"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 1 jobs, stopped at 1 by HTTP 429; time share used, 1 of 5 places not read",
+"proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 97.5
+"seconds": 94.3
 },
 {
 "source": "LinkedIn: product trainee week",
-"jobs_read": 10,
+"jobs_read": 40,
 "errors": [],
-"note": "guest list, 10 jobs, stopped at 10 by HTTP 429; guest list, 10 jobs; guest list, nothing read, stopped at 0 by HTTP 429; time share used, 1 of 5 places not read",
-"proof": "10 jobs read",
+"note": "guest list, 40 jobs, stopped at 40 by HTTP 429; guest list, 10 jobs; time share used, 3 of 5 places not read",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 94.8
+"seconds": 94.4
 },
 {
 "source": "LinkedIn: digital product week",
-"jobs_read": 10,
-"errors": [],
-"note": "guest list, nothing read, stopped at 0 by HTTP 429; guest list, 10 jobs; time share used, 1 of 5 places not read",
-"proof": "10 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 92.9
-},
-{
-"source": "LinkedIn: product entry week",
 "jobs_read": 0,
 "errors": [
 "LinkedIn refused this search (, nothing read, stopped at 0 by HTTP 429)"
@@ -7813,16 +7950,25 @@
 "note": "guest list, nothing read, stopped at 0 by HTTP 429",
 "proof": "site reports 429 in its list",
 "status": "UNREADABLE",
-"seconds": 116.2
+"seconds": 115.7
+},
+{
+"source": "LinkedIn: product entry week",
+"jobs_read": 20,
+"errors": [],
+"note": "guest list, 20 jobs; guest list, nothing read, stopped at 0 by HTTP 429; time share used, 1 of 5 places not read",
+"proof": "20 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 74.9
 },
 {
 "source": "Himalayas: product manager",
 "jobs_read": 9,
 "errors": [],
-"note": "himalayas: 20 listed of 123, kept 9",
+"note": "himalayas: 20 listed of 123, kept 9; himalayas: 20 listed of 121, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.3
+"seconds": 3.2
 },
 {
 "source": "Himalayas: product owner",
@@ -7837,7 +7983,7 @@
 "source": "Himalayas: product analyst",
 "jobs_read": 14,
 "errors": [],
-"note": "himalayas: 18 listed of 18, kept 14",
+"note": "himalayas: 18 listed of 18, kept 14; himalayas: 17 listed of 17, kept 13",
 "proof": "14 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 3.3
@@ -7864,7 +8010,7 @@
 "source": "RemoteOK: product",
 "jobs_read": 5,
 "errors": [],
-"note": "remoteok: 60 listed, kept 5; remoteok: 8 listed, kept 4",
+"note": "remoteok: 59 listed, kept 5; remoteok: 8 listed, kept 4",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 2.9
@@ -7891,8 +8037,8 @@
 "source": "Himalayas: ai product owner, all countries",
 "jobs_read": 0,
 "errors": [],
-"note": "himalayas: 20 listed of 588, kept 0",
-"proof": "site reports 588 in its list",
+"note": "himalayas: 20 listed of 588, kept 0; himalayas: 20 listed of 589, kept 0",
+"proof": "site reports 589 in its list",
 "status": "OK",
 "seconds": 3.2
 },
@@ -7900,17 +8046,17 @@
 "source": "Himalayas: ai product manager, open to Egypt",
 "jobs_read": 13,
 "errors": [],
-"note": "himalayas: 20 listed of 49, kept 13",
+"note": "himalayas: 20 listed of 49, kept 13; himalayas: 20 listed of 48, kept 12",
 "proof": "13 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.3
+"seconds": 3.2
 },
 {
 "source": "Himalayas: ai product manager, all countries",
 "jobs_read": 0,
 "errors": [],
-"note": "himalayas: 20 listed of 2940, kept 0",
-"proof": "site reports 2940 in its list",
+"note": "himalayas: 20 listed of 2940, kept 0; himalayas: 20 listed of 2945, kept 0",
+"proof": "site reports 2945 in its list",
 "status": "OK",
 "seconds": 3.2
 },
@@ -7930,7 +8076,7 @@
 "note": "himalayas: 20 listed of 41, kept 0",
 "proof": "site reports 41 in its list",
 "status": "OK",
-"seconds": 3.3
+"seconds": 3.4
 },
 {
 "source": "Himalayas: generative ai product, open to Egypt",
@@ -7945,10 +8091,10 @@
 "source": "Himalayas: generative ai product, all countries",
 "jobs_read": 0,
 "errors": [],
-"note": "himalayas: 20 listed of 464, kept 0",
-"proof": "site reports 464 in its list",
+"note": "himalayas: 20 listed of 464, kept 0; himalayas: 20 listed of 465, kept 0",
+"proof": "site reports 465 in its list",
 "status": "OK",
-"seconds": 3.2
+"seconds": 3.3
 },
 {
 "source": "Himalayas: llm product, open to Egypt",
@@ -7975,7 +8121,7 @@
 "note": "himalayas: 12 listed of 12, kept 9",
 "proof": "9 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 3.3
+"seconds": 3.2
 },
 {
 "source": "Himalayas: ml product manager, all countries",
@@ -8015,10 +8161,10 @@
 },
 {
 "source": "We Work Remotely: all other",
-"jobs_read": 14,
+"jobs_read": 13,
 "errors": [],
-"note": "wwr: 195 listed, kept 14",
-"proof": "14 jobs read",
+"note": "wwr: 192 listed, kept 13",
+"proof": "13 jobs read",
 "status": "OK (has jobs now)",
 "seconds": 1.6
 },
@@ -8029,7 +8175,7 @@
 "note": "workingnomads search: 22 listed, kept 0",
 "proof": "site reports 22 in its list",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Remote First Jobs: product",
@@ -8047,7 +8193,7 @@
 "note": "greenhouse board: 242 listed, kept 0",
 "proof": "site reports 242 in its list",
 "status": "OK",
-"seconds": 1.3
+"seconds": 1.2
 },
 {
 "source": "Remote company: Mozilla",
@@ -8065,7 +8211,7 @@
 "note": "greenhouse board: 293 listed, kept 0",
 "proof": "site reports 293 in its list",
 "status": "OK",
-"seconds": 1.4
+"seconds": 1.3
 },
 {
 "source": "Remote company: Grafana Labs",
@@ -8101,7 +8247,7 @@
 "note": "greenhouse board: 17 listed, kept 3",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Remote company: Airtable",
@@ -8128,7 +8274,7 @@
 "note": "ashby board: 7 listed, kept 1",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.1
+"seconds": 3.1
 },
 {
 "source": "Remote company: Supabase",
@@ -8137,9 +8283,7 @@
 "note": "ashby board: 76 listed, kept 8",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.1,
-"req_read": 1,
-"req_tried": 1
+"seconds": 1.1
 },
 {
 "source": "Remote company: Linear",
@@ -8157,7 +8301,7 @@
 "note": "ashby board: 79 listed, kept 0",
 "proof": "site reports 79 in its list",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.1
 },
 {
 "source": "Remote company: Oyster",
@@ -8220,7 +8364,7 @@
 "note": "lever board: 10 listed, kept 0",
 "proof": "site reports 10 in its list",
 "status": "OK",
-"seconds": 2.3
+"seconds": 3.6
 },
 {
 "source": "Remote company: Hugging Face",
@@ -8235,28 +8379,28 @@
 "source": "LinkedIn: remote ai product manager week",
 "jobs_read": 5,
 "errors": [],
-"note": "47 read, 5 open to Egypt; guest list, nothing read, stopped at 0 by HTTP 429; guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs, stopped at 10",
+"note": "81 read, 5 open to Egypt; guest list, 40 jobs, stopped at 40 by HTTP 429; guest list, 10 jobs, stopped at 10 by HTTP 429; guest list, 20 jobs, stopped at 20 by ",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 180.6
+"seconds": 170.0
 },
 {
 "source": "LinkedIn: remote ai product owner week",
-"jobs_read": 10,
+"jobs_read": 0,
 "errors": [],
-"note": "33 read, 10 open to Egypt; guest list, nothing read, stopped at 0 by HTTP 429; guest list, 30 jobs, stopped at 30 by HTTP 429; guest list, 10 jobs, stopped at 1",
-"proof": "10 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 162.1
+"note": "62 read, 0 open to Egypt; guest list, nothing read, stopped at 0 by HTTP 429; guest list, 58 jobs, stopped at 60 by HTTP 429; guest list, 10 jobs",
+"proof": "site reports 429 in its list",
+"status": "OK",
+"seconds": 107.9
 },
 {
 "source": "LinkedIn: remote generative ai product week",
-"jobs_read": 10,
+"jobs_read": 20,
 "errors": [],
-"note": "22 read, 10 open to Egypt; guest list, nothing read, stopped at 0 by HTTP 429; guest list, 20 jobs, stopped at 20 by HTTP 429; guest list, 10 jobs, stopped at 1",
-"proof": "10 jobs read",
+"note": "69 read, 20 open to Egypt; guest list, nothing read, stopped at 0 by HTTP 429; guest list, 30 jobs, stopped at 30 by HTTP 429; guest list, 29 jobs, stopped at 2",
+"proof": "20 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 141.6
+"seconds": 191.2
 },
 {
 "source": "Amazon",
@@ -8265,7 +8409,7 @@
 "note": "73 Egypt jobs reported",
 "proof": "73 jobs read",
 "status": "OK",
-"seconds": 1.5
+"seconds": 1.6
 },
 {
 "source": "Orascom",
@@ -8274,7 +8418,7 @@
 "note": "6 jobs total",
 "proof": "6 jobs read",
 "status": "OK",
-"seconds": 1.6
+"seconds": 1.7
 },
 {
 "source": "Oracle (eeho)",
@@ -8283,7 +8427,7 @@
 "note": "20 jobs total",
 "proof": "20 jobs read",
 "status": "OK",
-"seconds": 1.9
+"seconds": 2.1
 },
 {
 "source": "Vodafone",
@@ -8301,7 +8445,7 @@
 "note": "count 4",
 "proof": "4 jobs read",
 "status": "OK",
-"seconds": 46.1
+"seconds": 4.5
 },
 {
 "source": "valU",
@@ -8310,7 +8454,7 @@
 "note": "9 total",
 "proof": "9 jobs read",
 "status": "OK",
-"seconds": 1.2
+"seconds": 1.3
 },
 {
 "source": "Canonical",
@@ -8337,7 +8481,7 @@
 "note": "555 Dell jobs worldwide, 0 in Egypt",
 "proof": "site reports 555 in its list",
 "status": "OK",
-"seconds": 1.4
+"seconds": 1.8
 },
 {
 "source": "Orascom (careers-page)",
@@ -8382,7 +8526,7 @@
 "note": "applytojob list 5 jobs",
 "proof": "5 jobs read",
 "status": "OK",
-"seconds": 1.1
+"seconds": 1.2
 },
 {
 "source": "Himalayas: product entry",
@@ -8400,7 +8544,7 @@
 "note": "himalayas: 18 listed of 18, kept 10",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.1
 },
 {
 "source": "Himalayas: ai entry",
@@ -8415,19 +8559,19 @@
 "source": "Himalayas: operations entry",
 "jobs_read": 11,
 "errors": [],
-"note": "himalayas: 20 listed of 35, kept 11",
+"note": "himalayas: 20 listed of 35, kept 11; himalayas: 20 listed of 36, kept 10",
 "proof": "11 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 2.2
+"seconds": 2.1
 },
 {
 "source": "We Work Remotely: product",
-"jobs_read": 41,
+"jobs_read": 40,
 "errors": [],
-"note": "wwr: 125 listed, kept 44",
-"proof": "41 jobs read",
+"note": "wwr: 123 listed, kept 43",
+"proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.5
+"seconds": 1.6
 },
 {
 "source": "Remotive: product and business",
@@ -8508,7 +8652,7 @@
 "note": "teamtailor feed 40 jobs",
 "proof": "21 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 1.9
+"seconds": 1.8
 },
 {
 "source": "Dubizzle",
@@ -8553,7 +8697,7 @@
 "note": "1 rows",
 "proof": "site reports 1 in its list",
 "status": "OK",
-"seconds": 2.0
+"seconds": 2.3
 },
 {
 "source": "e& (Etisalat Misr)",
@@ -8580,7 +8724,7 @@
 "note": "workday cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 9.8
+"seconds": 9.7
 },
 {
 "source": "SAP",
@@ -8589,7 +8733,7 @@
 "note": "1 rows",
 "proof": "1 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 11.8
+"seconds": 11.2
 },
 {
 "source": "P&G",
@@ -8598,9 +8742,7 @@
 "note": "pg cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 10.6,
-"req_read": 1,
-"req_tried": 1
+"seconds": 10.5
 },
 {
 "source": "Talabat",
@@ -8609,7 +8751,7 @@
 "note": "21 tiles on the page",
 "proof": "8 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.8
+"seconds": 10.1
 },
 {
 "source": "Canonical (page check)",
@@ -8618,7 +8760,7 @@
 "note": "319 titles on the page",
 "proof": "319 jobs read",
 "status": "OK",
-"seconds": 10.4
+"seconds": 16.7
 },
 {
 "source": "IBM",
@@ -8627,7 +8769,7 @@
 "note": "ibm list loaded",
 "proof": "22 jobs read",
 "status": "OK",
-"seconds": 10.3
+"seconds": 10.8
 },
 {
 "source": "Mastercard",
@@ -8636,7 +8778,7 @@
 "note": "mastercard cards",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.2
+"seconds": 10.0
 },
 {
 "source": "Unilever Egypt",
@@ -8645,9 +8787,7 @@
 "note": "unilever cards",
 "proof": "4 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.4,
-"req_read": 0,
-"req_tried": 1
+"seconds": 10.0
 },
 {
 "source": "Accenture",
@@ -8656,7 +8796,7 @@
 "note": "accenture cards (4 own links)",
 "proof": "3 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 9.9
+"seconds": 10.5
 },
 {
 "source": "Google",
@@ -8665,7 +8805,7 @@
 "note": "0 jobs matched",
 "proof": "page says 0 jobs",
 "status": "OK",
-"seconds": 9.6
+"seconds": 9.7
 },
 {
 "source": "Noon",
@@ -8674,7 +8814,7 @@
 "note": "noon cards",
 "proof": "32 jobs read",
 "status": "OK",
-"seconds": 29.3
+"seconds": 30.0
 },
 {
 "source": "Vezeeta",
@@ -8692,7 +8832,7 @@
 "note": "halan cards",
 "proof": "16 jobs read",
 "status": "OK",
-"seconds": 9.6
+"seconds": 9.7
 },
 {
 "source": "Fawry",
@@ -8701,7 +8841,7 @@
 "note": "fawry rows",
 "proof": "12 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 12.2
+"seconds": 11.3
 },
 {
 "source": "Vertextech",
@@ -8710,7 +8850,7 @@
 "note": "vertextech cards",
 "proof": "10 jobs read",
 "status": "OK",
-"seconds": 9.6
+"seconds": 9.4
 },
 {
 "source": "Rabbit",
@@ -8719,7 +8859,7 @@
 "note": "rabbit rows",
 "proof": "5 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.3
+"seconds": 10.1
 },
 {
 "source": "Luciq",
@@ -8737,7 +8877,7 @@
 "note": "paytabs vacancies",
 "proof": "2 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 10.9
+"seconds": 11.0
 },
 {
 "source": "Buckhill",
@@ -8755,46 +8895,10 @@
 "note": "whitecarrot cards 13; whitecarrot cards 11",
 "proof": "6 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 19.7
+"seconds": 19.1
 },
 {
 "source": "LinkedIn: business analyst week",
-"jobs_read": 20,
-"errors": [],
-"note": "guest list, 20 jobs, stopped at 20 by HTTP 429",
-"proof": "20 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 100.6
-},
-{
-"source": "LinkedIn: ba erp entry week",
-"jobs_read": 40,
-"errors": [],
-"note": "guest list, 40 jobs",
-"proof": "40 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 119.0
-},
-{
-"source": "LinkedIn: odoo erp week",
-"jobs_read": 40,
-"errors": [],
-"note": "guest list, 40 jobs",
-"proof": "40 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 164.0
-},
-{
-"source": "LinkedIn: graduate program week",
-"jobs_read": 20,
-"errors": [],
-"note": "guest list, 20 jobs, stopped at 20 by HTTP 429",
-"proof": "20 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 115.7
-},
-{
-"source": "LinkedIn: implementation consultant week",
 "jobs_read": 0,
 "errors": [],
 "note": "title: Sign Up | LinkedIn (LinkedIn asked for a login, page not readable)",
@@ -8803,22 +8907,58 @@
 "seconds": 111.4
 },
 {
-"source": "LinkedIn: customer success week",
+"source": "LinkedIn: ba erp entry week",
 "jobs_read": 40,
 "errors": [],
 "note": "guest list, 40 jobs",
 "proof": "40 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 119.0
+"seconds": 148.8
+},
+{
+"source": "LinkedIn: odoo erp week",
+"jobs_read": 40,
+"errors": [],
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 254.1
+},
+{
+"source": "LinkedIn: graduate program week",
+"jobs_read": 0,
+"errors": [],
+"note": "already read in an earlier run today",
+"proof": "",
+"status": "NOT DUE (first scan of the day only)",
+"seconds": 0
+},
+{
+"source": "LinkedIn: implementation consultant week",
+"jobs_read": 40,
+"errors": [],
+"note": "guest list, 40 jobs",
+"proof": "40 jobs read",
+"status": "OK (has jobs now)",
+"seconds": 59.0
+},
+{
+"source": "LinkedIn: customer success week",
+"jobs_read": 0,
+"errors": [],
+"note": "already read in an earlier run today",
+"proof": "",
+"status": "NOT DUE (first scan of the day only)",
+"seconds": 0
 },
 {
 "source": "LinkedIn: business operations analyst week",
-"jobs_read": 40,
+"jobs_read": 0,
 "errors": [],
-"note": "guest list, 40 jobs",
-"proof": "40 jobs read",
-"status": "OK (has jobs now)",
-"seconds": 58.8
+"note": "already read in an earlier run today",
+"proof": "",
+"status": "NOT DUE (first scan of the day only)",
+"seconds": 0
 },
 {
 "source": "Capgemini",
@@ -8834,12 +8974,12 @@
 },
 {
 "source": "Deloitte",
-"jobs_read": 38,
+"jobs_read": 39,
 "errors": [],
 "note": "deloitte cards",
-"proof": "38 jobs read",
+"proof": "39 jobs read",
 "status": "OK",
-"seconds": 87.5
+"seconds": 87.8
 },
 {
 "source": "Deloitte",
@@ -8848,7 +8988,7 @@
 "note": "deloitte cards",
 "proof": "43 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 98.0
+"seconds": 98.5
 },
 {
 "source": "Nestle",
@@ -8857,9 +8997,7 @@
 "note": "1 rows; 10 rows",
 "proof": "11 jobs read",
 "status": "OK",
-"seconds": 40.5,
-"req_read": 3,
-"req_tried": 3
+"seconds": 40.3
 },
 {
 "source": "Orange Business",
@@ -8868,7 +9006,7 @@
 "note": "orange cards",
 "proof": "68 jobs read",
 "status": "OK",
-"seconds": 79.3
+"seconds": 79.0
 },
 {
 "source": "Odoo",
@@ -8877,7 +9015,7 @@
 "note": "odoo cards (Egypt or remote or EMEA only)",
 "proof": "10 jobs read",
 "status": "OK (has jobs now)",
-"seconds": 59.8
+"seconds": 59.7
 }
 ]
 }
