@@ -1,26 +1,16 @@
-# Scan output 2026-12-31 22:20 UTC (normal)
+# Scan output 2027-01-01 05:17 UTC (normal)
 
-**INCOMPLETE RUN: 68 of 89 sources were not read (over the 65 minute budget). The next run catches their jobs.**
+**INCOMPLETE RUN: 76 of 89 sources were not read (run cancelled (SIGINT)). The next run catches their jobs.**
 
-New jobs after the cheap rules: 11. Dropped by the rules (listed in dropped.txt): 5. Sources read: 21. Problems: 0.
+New jobs after the cheap rules: 1. Dropped by the rules (listed in dropped.txt): 1. Sources read: 13. Problems: 0.
 
-Product radar: 123 product-family jobs read (out/product_radar.md).
+Product radar: 18 product-family jobs read (out/product_radar.md).
 
 ## New jobs
 
 | Source | Title | Location | Posted | Draft fit | Requirements (read from the job page) | Link |
 |---|---|---|---|---|---|---|
-| Himalayas | Enterprise Customer Success Manager | Remote (Egypt eligible) | 2026-12-30 | B requirements not read, check the link | BeyondTrust / Mid-level | https://himalayas.app/companies/beyondtrust/jobs/enterprise-customer-success-manager-9791630114 |
-| Himalayas | Product Owner | Remote (Egypt eligible) | 2026-12-31 | B requirements not read, check the link | micro1 / Mid-level | https://himalayas.app/companies/micro1/jobs/product-owner-487496134 |
-| LinkedIn | Deloitte Innovation Hub / Supply Chain Strategy & Network Design Business Analyst, Cairo, Egypt | Deloitte / Cairo, Cairo, Egypt | 2026-12-31 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-supply-chain-strategy-network-design-business-analyst-cairo-egypt-at-deloitte-4507821245 |
-| LinkedIn | Deloitte Innovation Hub / Procurement Technology Analyst, Cairo, Egypt | Deloitte / Cairo, Cairo, Egypt | 2026-12-31 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-procurement-technology-analyst-cairo-egypt-at-deloitte-4507807695 |
-| LinkedIn | Project Manager | iHorizons / Cairo, Cairo, Egypt | 2026-12-31 | - not a target role |  | https://eg.linkedin.com/jobs/view/project-manager-at-ihorizons-4506737521 |
-| LinkedIn | CMMS & Asset Management Manager | RATP Dev Mobility Cairo / Cairo, Cairo, Egypt | 2026-12-31 | - not a target role |  | https://eg.linkedin.com/jobs/view/cmms-asset-management-manager-at-ratp-dev-mobility-cairo-4500251995 |
-| LinkedIn | Functional Verification Consultant | Siemens EDA (Siemens Digital Industries Software) / Cairo, C | 2026-12-31 | - not a target role |  | https://eg.linkedin.com/jobs/view/functional-verification-consultant-at-siemens-eda-siemens-digital-industries-software-4506741431 |
-| LinkedIn | SAP EPPM/PS Functional Specialist | Solution Leaders Fayez Engineering / Cairo, Egypt | 2026-12-31 | B requirements not read, check the link |  | https://eg.linkedin.com/jobs/view/sap-eppm-ps-functional-specialist-at-solution-leaders-fayez-engineering-4507563837 |
-| LinkedIn | Africa Financial planning & Analysis Manager | Network International / Egypt | 2026-12-31 | - not a target role |  | https://eg.linkedin.com/jobs/view/africa-financial-planning-analysis-manager-at-network-international-4507582646 |
-| LinkedIn | DevOps Engineer (SaaS) | Nexus Analytica / Cairo, Cairo, Egypt | 2026-12-31 | - not a target role |  | https://eg.linkedin.com/jobs/view/devops-engineer-saas-at-nexus-analytica-4506748248 |
-| LinkedIn | B2:C1 English Speaker- Grads | COB Solution / Qesm El Maadi, Cairo, Egypt | 2026-12-31 | - not a target role |  | https://eg.linkedin.com/jobs/view/b2-c1-english-speaker-grads-at-cob-solution-4505765330 |
+| LinkedIn | Arabic Language Expert | SME Careers / Egypt | 2026-12-30 | - not a target role |  | https://eg.linkedin.com/jobs/view/arabic-language-expert-at-sme-careers-4475536878 |
 
 ## Requirement excerpts (text after the Requirements heading, for jobs that are worth a closer look)
 
@@ -33,95 +23,95 @@ No jobs needed reading this run.
 
 | Source | Status | Jobs read | Requirements read | Note |
 |---|---|---|---|---|
-| LinkedIn: ai entry week | OK (has jobs now) | 40 | - | guest list, 40 jobs |
-| LinkedIn: product manager week | OK (has jobs now) | 76 | - | guest list, 76 jobs; guest list, 10 jobs; title: Product Manager Jobs in Alexandria / LinkedIn |
-| LinkedIn: product owner week | OK (has jobs now) | 66 | - | title: Product Owner Jobs in Egypt (88 Open Roles) / Link; guest list, 10 jobs; title: Product Owner |
-| LinkedIn: associate product manager week | OK (has jobs now) | 33 | - | sign-up page for Alexandria, Egypt; guest list, 20 jobs; title: Associate Product Manager Jobs in Ca |
-| LinkedIn: junior product manager week | OK (has jobs now) | 31 | - | guest list, 31 jobs; guest list, 10 jobs; title: Junior Product Manager Jobs in Giza (31 Open Roles; |
-| LinkedIn: technical product owner week | OK (has jobs now) | 67 | - | title: Technical Product Owner Jobs in Egypt (181 Open Ro; guest list, 10 jobs; title: Technical Pro |
-| LinkedIn: junior product owner week | OK (has jobs now) | 28 | - | sign-up page for Giza, Egypt; title: Junior Product Owner Jobs in Egypt (29 Open Roles); guest list, |
-| LinkedIn: product analyst week | OK (has jobs now) | 100 | - | guest list, 100 jobs; guest list, 10 jobs; title: Product Analyst Jobs in Giza (100 Open Roles) / Li |
-| LinkedIn: product operations week | OK (has jobs now) | 100 | - | guest list, 99 jobs; guest list, 10 jobs; title: Product Operations Jobs in Giza (114 Open Roles) /; |
-| LinkedIn: ai product week | OK (has jobs now) | 45 | - | guest list, 45 jobs; guest list, 10 jobs; guest list, no results |
-| LinkedIn: product intern week | OK (has jobs now) | 2 | - | title: Product Intern Jobs in Egypt (2 Open Roles) / Link; guest list, 1 jobs; guest list, no result |
-| LinkedIn: product trainee week | OK (has jobs now) | 50 | - | sign-up page for Egypt; guest list, 48 jobs; guest list, 10 jobs; guest list, 2 jobs |
-| LinkedIn: digital product week | OK (has jobs now) | 66 | - | title: Digital Product Jobs in Egypt (125 Open Roles) / L; guest list, 10 jobs; title: Digital Produ |
-| LinkedIn: product entry week | OK (has jobs now) | 20 | - | sign-up page for Cairo, Egypt and Alexandria, Egypt; guest list, 20 jobs; guest list, 10 jobs |
-| Himalayas: product manager | OK (has jobs now) | 10 | - | himalayas: 20 listed of 122, kept 10 |
-| Himalayas: product owner | OK (has jobs now) | 16 | - | himalayas: 17 listed of 17, kept 16 |
-| Himalayas: product analyst | OK (has jobs now) | 12 | - | himalayas: 16 listed of 16, kept 12 |
-| Himalayas: associate product manager | OK (has jobs now) | 2 | - | himalayas: 2 listed of 2, kept 2 |
-| Remotive: product search | OK | 0 | - | remotive: 9 listed, kept 0 |
-| RemoteOK: product | OK (has jobs now) | 4 | - | remoteok: 61 listed, kept 4; remoteok: 8 listed, kept 3 |
-| Working Nomads: product search | OK (has jobs now) | 4 | - | workingnomads search: 100 listed, kept 4 |
-| Amazon | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Orascom | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Oracle (eeho) | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Vodafone | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Microsoft | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| valU | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Canonical | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Careem | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Dell Technologies | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Orascom (careers-page) | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Sarmad | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Octopus by RTG | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Infomineo | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Misr Technology Services | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Himalayas: product entry | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Himalayas: analyst entry | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Himalayas: ai entry | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Himalayas: operations entry | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| We Work Remotely: product | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Remotive: product and business | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Jobicy: anywhere and EMEA | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| RemoteOK | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Working Nomads | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Thndr | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Foodics | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Tamara | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Jumia | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Property Finder | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Dubizzle | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Nawy | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Tabby | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Brimore | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Geidea | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| e& (Etisalat Misr) | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| PwC ETIC | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Valeo | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| SAP | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| P&G | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Talabat | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Canonical (page check) | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| IBM | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Mastercard | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Unilever Egypt | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Accenture | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Google | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Noon | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Vezeeta | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| MNT-Halan | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Fawry | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Vertextech | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Rabbit | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Luciq | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| PayTabs | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Buckhill | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Bayzat | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| LinkedIn: business analyst week | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| LinkedIn: ba erp entry week | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| LinkedIn: odoo erp week | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| LinkedIn: graduate program week | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| LinkedIn: implementation consultant week | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| LinkedIn: customer success week | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| LinkedIn: business operations analyst week | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Capgemini | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Deloitte | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Deloitte | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Nestle | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Orange Business | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
-| Odoo | SKIPPED (time budget) | 0 | - | not read: over the 65 minute budget |
+| LinkedIn: ai entry week | OK (has jobs now) | 60 | - | title: Ai Product OR Ai Analyst OR Generative Ai Jobs in  |
+| LinkedIn: product manager week | OK (has jobs now) | 76 | - | sign-up page for Giza, Egypt; guest list, 76 jobs; guest list, 10 jobs; guest list, no results |
+| LinkedIn: product owner week | OK (has jobs now) | 10 | - | sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results |
+| LinkedIn: associate product manager week | OK (has jobs now) | 33 | - | sign-up page for Egypt; guest list, 10 jobs; title: Associate Product Manager Jobs in Giza (33 Open  |
+| LinkedIn: junior product manager week | OK (has jobs now) | 31 | - | sign-up page for Alexandria, Egypt; guest list, 31 jobs; guest list, 10 jobs; title: Junior Product  |
+| LinkedIn: technical product owner week | OK (has jobs now) | 59 | - | sign-up page for Giza, Egypt; title: Technical Product Owner Jobs in Egypt (176 Open Ro; guest list, |
+| LinkedIn: junior product owner week | OK (has jobs now) | 10 | - | sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results |
+| LinkedIn: product analyst week | OK (has jobs now) | 107 | - | title: Product Analyst Jobs in Egypt (114 Open Roles) / L; title: Product Analyst Jobs in Cairo (100 |
+| LinkedIn: product operations week | OK (has jobs now) | 11 | - | sign-up page for Giza, Egypt; guest list, 10 jobs, stopped at 10 by HTTP 429; guest list, 10 jobs; g |
+| LinkedIn: ai product week | OK (has jobs now) | 41 | - | sign-up page for Egypt; guest list, 40 jobs; title: Ai Product Jobs in Giza (40 Open Roles) / Linked |
+| LinkedIn: product intern week | OK (has jobs now) | 2 | - | sign-up page for Alexandria, Egypt; title: Product Intern Jobs in Egypt (2 Open Roles) / Link; title |
+| LinkedIn: product trainee week | OK (has jobs now) | 53 | - | sign-up page for Giza, Egypt; guest list, 53 jobs, stopped at 53 by HTTP 429; guest list, 10 jobs; g |
+| LinkedIn: digital product week | OK (has jobs now) | 10 | - | sign-up page for Egypt and Giza, Egypt; guest list, 10 jobs; guest list, no results |
+| LinkedIn: product entry week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Himalayas: product manager | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Himalayas: product owner | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Himalayas: product analyst | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Himalayas: associate product manager | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Remotive: product search | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| RemoteOK: product | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Working Nomads: product search | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Amazon | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Orascom | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Oracle (eeho) | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Vodafone | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Microsoft | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| valU | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Canonical | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Careem | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Dell Technologies | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Orascom (careers-page) | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Sarmad | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Octopus by RTG | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Infomineo | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Misr Technology Services | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Himalayas: product entry | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Himalayas: analyst entry | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Himalayas: ai entry | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Himalayas: operations entry | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| We Work Remotely: product | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Remotive: product and business | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Jobicy: anywhere and EMEA | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| RemoteOK | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Working Nomads | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Thndr | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Foodics | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Tamara | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Jumia | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Property Finder | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Dubizzle | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Nawy | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Tabby | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Brimore | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Geidea | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| e& (Etisalat Misr) | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| PwC ETIC | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Valeo | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| SAP | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| P&G | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Talabat | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Canonical (page check) | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| IBM | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Mastercard | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Unilever Egypt | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Accenture | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Google | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Noon | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Vezeeta | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| MNT-Halan | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Fawry | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Vertextech | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Rabbit | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Luciq | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| PayTabs | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Buckhill | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Bayzat | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: business analyst week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: ba erp entry week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: odoo erp week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: graduate program week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: implementation consultant week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: customer success week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| LinkedIn: business operations analyst week | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Capgemini | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Deloitte | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Deloitte | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Nestle | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Orange Business | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
+| Odoo | SKIPPED (time budget) | 0 | - | not read: run cancelled (SIGINT) |
 
 ## Known gaps (not readable directly, covered by other tools)
 

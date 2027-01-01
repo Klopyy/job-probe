@@ -2,22 +2,6 @@
 
 | Run | Source | Title | Location | Posted | Requirements | Link |
 |---|---|---|---|---|---|---|
-| 12-30 15:53 | Amazon | Sort Center SV, ATS | Cairo, EGY | 2026-12-30 | - Fulfillment / Warehouse Associate | https://www.amazon.jobs/en/jobs/10624126/sort-center-sv-ats |
-| 12-30 15:53 | LinkedIn | Product Manager | Al Ahly Momkn / Cairo, Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/product-manager-at-al-ahly-momkn-4506520660 |
-| 12-30 15:53 | LinkedIn | Capacity Planning PM,1P UltraFast, Quick Commerce, Amazon Now | Amazon / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/capacity-planning-pm-1p-ultrafast-quick-commerce-amazon-now-at-amazon-4507365618 |
-| 12-30 15:53 | LinkedIn | Software Project Management Section Head | GB Corp / 6th of October, Al Jizah, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/software-project-management-section-head-at-gb-corp-4507364678 |
-| 12-30 15:53 | LinkedIn | Marketing Manager - NAB | The HEINEKEN Company / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/marketing-manager-nab-at-the-heineken-company-4482963121 |
-| 12-30 15:53 | LinkedIn | Oracle Financials Application Consultant | TalentMeetup / Giza, Al Jizah, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/oracle-financials-application-consultant-at-talentmeetup-4507382592 |
-| 12-30 15:53 | LinkedIn | Data Analyst I | Breadfast / Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/data-analyst-i-at-breadfast-4507367766 |
-| 12-30 15:53 | LinkedIn | Data & Analytics Quality Engineer | etisalat cx solutions / Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/data-analytics-quality-engineer-at-etisalat-cx-solutions-4507385277 |
-| 12-30 15:53 | LinkedIn | PMO Manager (ELV - Network) | Integrated Technics / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/pmo-manager-elv-network-at-integrated-technics-4505369811 |
-| 12-30 15:53 | LinkedIn | Swift Manager (Ops. Department) | Abu Dhabi Islamic Bank - Egypt / Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/swift-manager-ops-department-at-abu-dhabi-islamic-bank-egypt-4505373799 |
-| 12-30 15:53 | LinkedIn | Outbound Operations Specialist | Comfy / Giza, Al Jizah, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/outbound-operations-specialist-at-comfy-4507376497 |
-| 12-30 15:53 | LinkedIn | Student Marketeer - Ain Shams Univeristy | Red Bull / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/student-marketeer-ain-shams-univeristy-at-red-bull-4057708140 |
-| 12-30 15:53 | LinkedIn | Product Specialist - Neuroscience line | Globe International / Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/product-specialist-%E2%80%93-neuroscience-line-at-globe-international-4507374572 |
-| 12-30 15:53 | LinkedIn | Customer Success Specialist (On-site) | Fornikil Technology / New Cairo, Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/customer-success-specialist-on-site-at-fornikil-technology-4507370749 |
-| 12-30 15:53 | LinkedIn | Fashion Designer & Product Developer | EGY GOMLA / Giza, Al Jizah, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/fashion-designer-product-developer-at-egy-gomla-3637808639 |
-| 12-30 15:53 | Vodafone | FS Collection Ops Associate Manager | Cairo, Egypt | 2026-12-30 | - onsite | https://jobs.vodafone.com/careers/job/563018698708868 |
 | 12-31 01:09 | LinkedIn | AI/ML Engineer (SaaS) | Nexus Analytica / Cairo, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/ai-ml-engineer-saas-at-nexus-analytica-4506542616 |
 | 12-31 01:09 | LinkedIn | SaaS Product Manager | Nexus Analytica / Cairo, Cairo, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/saas-product-manager-at-nexus-analytica-4506555616 |
 | 12-31 01:09 | LinkedIn | Business Unit Manager - Derma | HAYAH Laboratories / Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/business-unit-manager-derma-at-hayah-laboratories-4507530113 |
@@ -82,3 +66,4 @@
 | 12-31 22:20 | LinkedIn | Africa Financial planning & Analysis Manager | Network International / Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/africa-financial-planning-analysis-manager-at-network-international-4507582646 |
 | 12-31 22:20 | LinkedIn | DevOps Engineer (SaaS) | Nexus Analytica / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/devops-engineer-saas-at-nexus-analytica-4506748248 |
 | 12-31 22:20 | LinkedIn | B2:C1 English Speaker- Grads | COB Solution / Qesm El Maadi, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/b2-c1-english-speaker-grads-at-cob-solution-4505765330 |
+| 01-01 05:17 | LinkedIn | Arabic Language Expert | SME Careers / Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/arabic-language-expert-at-sme-careers-4475536878 |

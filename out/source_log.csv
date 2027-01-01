@@ -1,93 +1,4 @@
 run,source,status,jobs_read,proof,why
-2026-12-19 19:18 UTC,Nestle,OK,21,21 jobs read,10 rows; 1 rows
-2026-12-19 19:18 UTC,Orange Business,OK,68,68 jobs read,orange cards
-2026-12-19 19:18 UTC,Odoo,OK,10,10 jobs read,odoo cards (Egypt or remote or EMEA only)
-2026-12-20 04:20 UTC,Amazon,OK,77,77 jobs read,77 Egypt jobs reported
-2026-12-20 04:20 UTC,Capgemini,OK,17,17 jobs read,94 jobs reported (kept the junior-style ones)
-2026-12-20 04:20 UTC,Orascom,OK,7,7 jobs read,7 jobs total
-2026-12-20 04:20 UTC,Oracle (eeho),OK,25,25 jobs read,29 jobs total
-2026-12-20 04:20 UTC,Vodafone,OK,33,33 jobs read,count 33
-2026-12-20 04:20 UTC,Microsoft,OK,4,4 jobs read,count 4
-2026-12-20 04:20 UTC,valU,OK,9,9 jobs read,9 total
-2026-12-20 04:20 UTC,Canonical,OK,320,320 jobs read,320 jobs on the board
-2026-12-20 04:20 UTC,Careem,OK,0,site reports 7 in its list,7 jobs on the board
-2026-12-20 04:20 UTC,Dell Technologies,OK,0,site reports 687 in its list,687 Dell jobs worldwide; 0 in Egypt
-2026-12-20 04:20 UTC,Orascom (careers-page),OK,11,11 jobs read,manatal feed 11 of 11 jobs
-2026-12-20 04:20 UTC,Sarmad,SUSPICIOUS,0,none,workable feed 0 jobs
-2026-12-20 04:20 UTC,Octopus by RTG,UNREADABLE,0,none,404 on
-2026-12-20 04:20 UTC,Infomineo,OK,10,10 jobs read,workable feed 10 jobs
-2026-12-20 04:20 UTC,Misr Technology Services,OK,5,5 jobs read,applytojob list 5 jobs
-2026-12-20 04:20 UTC,Himalayas: product entry,OK,12,12 jobs read,himalayas: 20 listed of 20; kept 12
-2026-12-20 04:20 UTC,Himalayas: analyst entry,OK,10,10 jobs read,himalayas: 20 listed of 26; kept 10
-2026-12-20 04:20 UTC,Himalayas: ai entry,OK,3,3 jobs read,himalayas: 20 listed of 125; kept 3
-2026-12-20 04:20 UTC,Himalayas: operations entry,OK,9,9 jobs read,himalayas: 20 listed of 36; kept 9
-2026-12-20 04:20 UTC,We Work Remotely: product,OK,3,3 jobs read,wwr: 194 listed; kept 3
-2026-12-20 04:20 UTC,Remotive: product and business,OK,0,site reports 13 in its list,remotive: 13 listed; kept 0
-2026-12-20 04:20 UTC,Jobicy: anywhere and EMEA,OK,0,site reports 100 in its list,jobicy: 13 listed; kept 0; jobicy: 100 listed; kept 0
-2026-12-20 04:20 UTC,RemoteOK,OK,0,site reports 99 in its list,remoteok: 99 listed; kept 0
-2026-12-20 04:20 UTC,Working Nomads,OK,0,site reports 38 in its list,workingnomads: 38 listed; kept 0
-2026-12-20 04:20 UTC,e& (Etisalat Misr),OK,125,125 jobs read,25 taleo rows
-2026-12-20 04:20 UTC,PwC ETIC,OK,11,11 jobs read,workday cards
-2026-12-20 04:20 UTC,Valeo,OK,17,17 jobs read,workday cards
-2026-12-20 04:20 UTC,SAP,UNREADABLE,0,none,TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to " on
-2026-12-20 04:20 UTC,P&G,OK,10,10 jobs read,pg cards
-2026-12-20 04:20 UTC,Talabat,OK,4,4 jobs read,21 tiles on the page
-2026-12-20 04:20 UTC,Canonical (page check),OK,319,319 jobs read,319 titles on the page
-2026-12-20 04:20 UTC,IBM,OK,15,15 jobs read,ibm list loaded
-2026-12-20 04:20 UTC,Mastercard,OK,5,5 jobs read,mastercard cards
-2026-12-20 04:20 UTC,Unilever Egypt,OK,2,2 jobs read,unilever cards
-2026-12-20 04:20 UTC,Accenture,OK,3,3 jobs read,accenture cards (4 own links)
-2026-12-20 04:20 UTC,Google,OK,0,page says 0 jobs,0 jobs matched
-2026-12-20 04:20 UTC,Noon,OK,28,28 jobs read,noon cards
-2026-12-20 04:20 UTC,Vezeeta,OK,4,4 jobs read,vezeeta rows
-2026-12-20 04:20 UTC,MNT-Halan,OK,16,16 jobs read,halan cards
-2026-12-20 04:20 UTC,Fawry,OK,12,12 jobs read,fawry rows
-2026-12-20 04:20 UTC,Vertextech,OK,10,10 jobs read,vertextech cards
-2026-12-20 04:20 UTC,Rabbit,OK,5,5 jobs read,rabbit rows
-2026-12-20 04:20 UTC,Luciq,OK,7,7 jobs read,luciq lines (3 with their own link)
-2026-12-20 04:20 UTC,PayTabs,OK,2,2 jobs read,paytabs vacancies
-2026-12-20 04:20 UTC,Buckhill,OK,0,site reports 12 in its list,12 departments say No open positions (expected 12)
-2026-12-20 04:20 UTC,LinkedIn: product entry week,OK,46,46 jobs read,sign-up page for Alexandria; Egypt; guest list; 40 jobs
-2026-12-20 04:20 UTC,LinkedIn: product owner week,OK,48,48 jobs read,guest list; 40 jobs; title: Product Owner Jobs in Alexandria | LinkedIn
-2026-12-20 04:20 UTC,LinkedIn: product manager week,OK,40,40 jobs read,guest list; 40 jobs; title: Product Manager Jobs in Alexandria | LinkedIn; guest list; 30 
-2026-12-20 04:20 UTC,LinkedIn: business analyst week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-20 04:20 UTC,LinkedIn: ba erp entry week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-20 04:20 UTC,LinkedIn: associate product manager week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-20 04:20 UTC,LinkedIn: product analyst week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-20 04:20 UTC,LinkedIn: junior product owner week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-20 04:20 UTC,LinkedIn: odoo erp week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-20 04:20 UTC,LinkedIn: graduate program week,OK,39,39 jobs read,guest list; 39 jobs
-2026-12-20 04:20 UTC,LinkedIn: ai entry week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-20 04:20 UTC,LinkedIn: implementation consultant week,OK,39,39 jobs read,guest list; 40 jobs
-2026-12-20 04:20 UTC,LinkedIn: customer success week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-20 04:20 UTC,LinkedIn: business operations analyst week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-20 04:20 UTC,Deloitte,OK,39,39 jobs read,deloitte cards
-2026-12-20 04:20 UTC,Deloitte,OK,43,43 jobs read,deloitte cards
-2026-12-20 04:20 UTC,Nestle,UNREADABLE,0,none,TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to " on
-2026-12-20 04:20 UTC,Orange Business,OK,68,68 jobs read,orange cards
-2026-12-20 04:20 UTC,Odoo,OK,10,10 jobs read,odoo cards (Egypt or remote or EMEA only)
-2026-12-20 10:30 UTC,Amazon,OK,77,77 jobs read,77 Egypt jobs reported
-2026-12-20 10:30 UTC,Capgemini,OK,17,17 jobs read,94 jobs reported (kept the junior-style ones)
-2026-12-20 10:30 UTC,Orascom,OK,7,7 jobs read,7 jobs total
-2026-12-20 10:30 UTC,Oracle (eeho),OK,25,25 jobs read,29 jobs total
-2026-12-20 10:30 UTC,Vodafone,OK,33,33 jobs read,count 33
-2026-12-20 10:30 UTC,Microsoft,OK,4,4 jobs read,429 on
-2026-12-20 10:30 UTC,valU,OK,9,9 jobs read,9 total
-2026-12-20 10:30 UTC,Canonical,OK,320,320 jobs read,320 jobs on the board
-2026-12-20 10:30 UTC,Careem,OK,0,site reports 7 in its list,7 jobs on the board
-2026-12-20 10:30 UTC,Dell Technologies,OK,0,site reports 683 in its list,683 Dell jobs worldwide; 0 in Egypt
-2026-12-20 10:30 UTC,Orascom (careers-page),OK,11,11 jobs read,manatal feed 11 of 11 jobs
-2026-12-20 10:30 UTC,Sarmad,SUSPICIOUS,0,none,workable feed 0 jobs
-2026-12-20 10:30 UTC,Octopus by RTG,UNREADABLE,0,none,404 on
-2026-12-20 10:30 UTC,Infomineo,OK,10,10 jobs read,workable feed 10 jobs
-2026-12-20 10:30 UTC,Misr Technology Services,OK,5,5 jobs read,applytojob list 5 jobs
-2026-12-20 10:30 UTC,Himalayas: product entry,OK,12,12 jobs read,himalayas: 20 listed of 20; kept 12
-2026-12-20 10:30 UTC,Himalayas: analyst entry,OK,10,10 jobs read,himalayas: 20 listed of 26; kept 10
-2026-12-20 10:30 UTC,Himalayas: ai entry,OK,3,3 jobs read,himalayas: 20 listed of 125; kept 3
-2026-12-20 10:30 UTC,Himalayas: operations entry,OK,9,9 jobs read,himalayas: 20 listed of 36; kept 9
-2026-12-20 10:30 UTC,We Work Remotely: product,OK,3,3 jobs read,wwr: 188 listed; kept 3
-2026-12-20 10:30 UTC,Remotive: product and business,OK,0,site reports 13 in its list,remotive: 13 listed; kept 0
-2026-12-20 10:30 UTC,Jobicy: anywhere and EMEA,OK,0,site reports 100 in its list,jobicy: 15 listed; kept 0; jobicy: 100 listed; kept 0
 2026-12-20 10:30 UTC,RemoteOK,OK,0,site reports 99 in its list,remoteok: 99 listed; kept 0
 2026-12-20 10:30 UTC,Working Nomads,OK,0,site reports 38 in its list,workingnomads: 38 listed; kept 0
 2026-12-20 10:30 UTC,e& (Etisalat Misr),OK,125,125 jobs read,25 taleo rows
@@ -3499,3 +3410,92 @@ run,source,status,jobs_read,proof,why
 2026-12-31 22:20 UTC,Nestle,SKIPPED,0,none,not read: over the 65 minute budget
 2026-12-31 22:20 UTC,Orange Business,SKIPPED,0,none,not read: over the 65 minute budget
 2026-12-31 22:20 UTC,Odoo,SKIPPED,0,none,not read: over the 65 minute budget
+2027-01-01 05:17 UTC,LinkedIn: ai entry week,OK,60,60 jobs read,title: Ai Product OR Ai Analyst OR Generative Ai Jobs in
+2027-01-01 05:17 UTC,LinkedIn: product manager week,OK,76,76 jobs read,sign-up page for Giza; Egypt; guest list; 76 jobs; guest list; 10 jobs; guest list; no res
+2027-01-01 05:17 UTC,LinkedIn: product owner week,OK,10,10 jobs read,sign-up page for Egypt and Giza; Egypt; guest list; 10 jobs; guest list; no results
+2027-01-01 05:17 UTC,LinkedIn: associate product manager week,OK,33,33 jobs read,sign-up page for Egypt; guest list; 10 jobs; title: Associate Product Manager Jobs in Giza
+2027-01-01 05:17 UTC,LinkedIn: junior product manager week,OK,31,31 jobs read,sign-up page for Alexandria; Egypt; guest list; 31 jobs; guest list; 10 jobs; title: Junio
+2027-01-01 05:17 UTC,LinkedIn: technical product owner week,OK,59,59 jobs read,sign-up page for Giza; Egypt; title: Technical Product Owner Jobs in Egypt (176 Open Ro; g
+2027-01-01 05:17 UTC,LinkedIn: junior product owner week,OK,10,10 jobs read,sign-up page for Egypt and Giza; Egypt; guest list; 10 jobs; guest list; no results
+2027-01-01 05:17 UTC,LinkedIn: product analyst week,OK,107,107 jobs read,title: Product Analyst Jobs in Egypt (114 Open Roles) | L; title: Product Analyst Jobs in 
+2027-01-01 05:17 UTC,LinkedIn: product operations week,OK,11,11 jobs read,sign-up page for Giza; Egypt; guest list; 10 jobs; stopped at 10 by HTTP 429; guest list; 
+2027-01-01 05:17 UTC,LinkedIn: ai product week,OK,41,41 jobs read,sign-up page for Egypt; guest list; 40 jobs; title: Ai Product Jobs in Giza (40 Open Roles
+2027-01-01 05:17 UTC,LinkedIn: product intern week,OK,2,2 jobs read,sign-up page for Alexandria; Egypt; title: Product Intern Jobs in Egypt (2 Open Roles) | L
+2027-01-01 05:17 UTC,LinkedIn: product trainee week,OK,53,53 jobs read,sign-up page for Giza; Egypt; guest list; 53 jobs; stopped at 53 by HTTP 429; guest list; 
+2027-01-01 05:17 UTC,LinkedIn: digital product week,OK,10,10 jobs read,sign-up page for Egypt and Giza; Egypt; guest list; 10 jobs; guest list; no results
+2027-01-01 05:17 UTC,LinkedIn: product entry week,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Himalayas: product manager,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Himalayas: product owner,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Himalayas: product analyst,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Himalayas: associate product manager,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Remotive: product search,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,RemoteOK: product,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Working Nomads: product search,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Amazon,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Orascom,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Oracle (eeho),SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Vodafone,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Microsoft,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,valU,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Canonical,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Careem,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Dell Technologies,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Orascom (careers-page),SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Sarmad,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Octopus by RTG,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Infomineo,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Misr Technology Services,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Himalayas: product entry,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Himalayas: analyst entry,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Himalayas: ai entry,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Himalayas: operations entry,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,We Work Remotely: product,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Remotive: product and business,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Jobicy: anywhere and EMEA,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,RemoteOK,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Working Nomads,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Thndr,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Foodics,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Tamara,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Jumia,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Property Finder,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Dubizzle,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Nawy,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Tabby,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Brimore,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Geidea,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,e& (Etisalat Misr),SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,PwC ETIC,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Valeo,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,SAP,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,P&G,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Talabat,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Canonical (page check),SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,IBM,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Mastercard,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Unilever Egypt,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Accenture,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Google,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Noon,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Vezeeta,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,MNT-Halan,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Fawry,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Vertextech,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Rabbit,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Luciq,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,PayTabs,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Buckhill,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Bayzat,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,LinkedIn: business analyst week,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,LinkedIn: ba erp entry week,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,LinkedIn: odoo erp week,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,LinkedIn: graduate program week,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,LinkedIn: implementation consultant week,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,LinkedIn: customer success week,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,LinkedIn: business operations analyst week,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Capgemini,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Deloitte,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Deloitte,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Nestle,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Orange Business,SKIPPED,0,none,not read: run cancelled (SIGINT)
+2027-01-01 05:17 UTC,Odoo,SKIPPED,0,none,not read: run cancelled (SIGINT)
