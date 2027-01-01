@@ -2,11 +2,6 @@
 
 | Run | Source | Title | Location | Posted | Requirements | Link |
 |---|---|---|---|---|---|---|
-| 12-31 05:17 | LinkedIn | Sap Solution Manager/Jira Consultant | DXC Technology / Cairo, Egypt | 2026-12-29 | -  | https://eg.linkedin.com/jobs/view/sap-solution-manager-jira-consultant-at-dxc-technology-4507035109 |
-| 12-31 05:17 | LinkedIn | Program “SHINE” - Development Program for People with Disabilities | Procter & Gamble / 6th of October, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/program-%E2%80%9Cshine%E2%80%9D-%E2%80%93-development-program-for-people-with-disabilities-at-procter-gamble-4456316728 |
-| 12-31 05:17 | LinkedIn | Sales Engineer | NILEMED / Heliopolis, Cairo, Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/sales-engineer-at-nilemed-4505388870 |
-| 12-31 05:17 | LinkedIn | Specialist Product Specification | DöhlerGroup / Giza, Al Jizah, Egypt | 2026-12-30 | B  | https://eg.linkedin.com/jobs/view/specialist-product-specification-at-d%C3%B6hlergroup-4497464250 |
-| 12-31 05:17 | LinkedIn | PROGRAM MANAGER - PATIENT SUPPORT PROGRAM (PSP) | KAP Resources / Giza, Al Jizah, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/program-manager-%E2%80%93-patient-support-program-psp-at-kap-resources-4507545616 |
 | 12-31 13:08 | LinkedIn | Pasante en Inteligencia Artificial y Automatización - Caiman | Holcim Latinoamérica / Suez, As Suways, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/pasante-en-inteligencia-artificial-y-automatizaci%C3%B3n-caiman-at-holcim-latinoam%C3%A9rica-4506712072 |
 | 12-31 13:08 | LinkedIn | 01115300229 | Marketeers Research FZE / Cairo, Cairo, Egypt | 2026-12-31 | -  | https://eg.linkedin.com/jobs/view/01115300229-at-marketeers-research-fze-4507581886 |
 | 12-31 13:08 | LinkedIn | Product Manager | Takka / Cairo, Egypt | 2026-12-31 | B  | https://eg.linkedin.com/jobs/view/product-manager-at-takka-4505734667 |
@@ -59,3 +54,9 @@
 | 01-01 13:22 | LinkedIn | Assistant Product Manager - Pharma | Integra for Pharmaceutical Industries / Cairo, Egy | 2027-01-01 | B  | https://eg.linkedin.com/jobs/view/assistant-product-manager-pharma-at-integra-for-pharmaceutical-industries-4507900066 |
 | 01-01 13:22 | LinkedIn | Support Operations Engineer, EGYPT | nsave / Cairo, Cairo, Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/support-operations-engineer-egypt-at-nsave-4506790341 |
 | 01-01 13:22 | LinkedIn | Client Consulting Manager; Client Consulting | Visa / Cairo, Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/client-consulting-manager-client-consulting-at-visa-4500874590 |
+| 01-01 16:17 | LinkedIn | Agentic AI Engineer -Remote | 7Bots.ai / Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/agentic-ai-engineer-remote-at-7bots-ai-4507894749 |
+| 01-01 16:17 | LinkedIn | Advanced Project Engineer | Honeywell Technologies / Cairo, Cairo, Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/advanced-project-engineer-at-honeywell-technologies-4500849000 |
+| 01-01 16:17 | LinkedIn | Business Development Internship | InstaCódigo / Egypt | 2027-01-01 | B  | https://eg.linkedin.com/jobs/view/business-development-internship-at-instac%C3%B3digo-4507912059 |
+| 01-01 16:17 | LinkedIn | Student Marketeer - University of Canada | Red Bull / Cairo, Cairo, Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/student-marketeer-university-of-canada-at-red-bull-4484435776 |
+| 01-01 16:17 | LinkedIn | Student Marketeer - Zewail University | Red Bull / 6th of October, Al Jizah, Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/student-marketeer-zewail-university-at-red-bull-4279370395 |
+| 01-01 16:17 | LinkedIn | Student Marketeer - Helwan University - Fine Art | Red Bull / Helwan, Cairo, Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/student-marketeer-helwan-university-fine-art-at-red-bull-4448889176 |

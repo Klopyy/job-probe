@@ -1,78 +1,5 @@
 [
 {
-"run": "2026-12-31 05:17 UTC",
-"mode": "normal",
-"new": [
-{
-"src": "LinkedIn",
-"key": "4507035109",
-"title": "Sap Solution Manager/Jira Consultant",
-"loc": "DXC Technology | Cairo, Egypt",
-"posted": "2026-12-29",
-"posted_text": "2026-12-29",
-"url": "https://eg.linkedin.com/jobs/view/sap-solution-manager-jira-consultant-at-dxc-technology-4507035109",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4456316728",
-"title": "Program \u201cSHINE\u201d - Development Program for People with Disabilities",
-"loc": "Procter & Gamble | 6th of October, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/program-%E2%80%9Cshine%E2%80%9D-%E2%80%93-development-program-for-people-with-disabilities-at-procter-gamble-4456316728",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4505388870",
-"title": "Sales Engineer",
-"loc": "NILEMED | Heliopolis, Cairo, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/sales-engineer-at-nilemed-4505388870",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-},
-{
-"src": "LinkedIn",
-"key": "4497464250",
-"title": "Specialist Product Specification",
-"loc": "D\u00f6hlerGroup | Giza, Al Jizah, Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/specialist-product-specification-at-d%C3%B6hlergroup-4497464250",
-"info": "",
-"prio": "1",
-"fit_draft": "B",
-"fit_why": "requirements not read, check the link"
-},
-{
-"src": "LinkedIn",
-"key": "4507545616",
-"title": "PROGRAM MANAGER - PATIENT SUPPORT PROGRAM (PSP)",
-"loc": "KAP Resources | Giza, Al Jizah, Egypt",
-"posted": "2026-12-31",
-"posted_text": "2026-12-31",
-"url": "https://eg.linkedin.com/jobs/view/program-manager-%E2%80%93-patient-support-program-psp-at-kap-resources-4507545616",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-}
-],
-"req_read": 0,
-"req_tried": 0
-},
-{
 "run": "2026-12-31 13:08 UTC",
 "mode": "normal",
 "new": [
@@ -779,6 +706,92 @@
 "posted": "2027-01-01",
 "posted_text": "2027-01-01",
 "url": "https://eg.linkedin.com/jobs/view/client-consulting-manager-client-consulting-at-visa-4500874590",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+}
+],
+"req_read": 0,
+"req_tried": 0
+},
+{
+"run": "2027-01-01 16:17 UTC",
+"mode": "normal",
+"new": [
+{
+"src": "LinkedIn",
+"key": "4507894749",
+"title": "Agentic AI Engineer -Remote",
+"loc": "7Bots.ai | Egypt",
+"posted": "2027-01-01",
+"posted_text": "2027-01-01",
+"url": "https://eg.linkedin.com/jobs/view/agentic-ai-engineer-remote-at-7bots-ai-4507894749",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4500849000",
+"title": "Advanced Project Engineer",
+"loc": "Honeywell Technologies | Cairo, Cairo, Egypt",
+"posted": "2027-01-01",
+"posted_text": "2027-01-01",
+"url": "https://eg.linkedin.com/jobs/view/advanced-project-engineer-at-honeywell-technologies-4500849000",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4507912059",
+"title": "Business Development Internship",
+"loc": "InstaC\u00f3digo | Egypt",
+"posted": "2027-01-01",
+"posted_text": "2027-01-01",
+"url": "https://eg.linkedin.com/jobs/view/business-development-internship-at-instac%C3%B3digo-4507912059",
+"info": "",
+"prio": "3",
+"fit_draft": "B",
+"fit_why": "requirements not read, check the link"
+},
+{
+"src": "LinkedIn",
+"key": "4484435776",
+"title": "Student Marketeer - University of Canada",
+"loc": "Red Bull | Cairo, Cairo, Egypt",
+"posted": "2027-01-01",
+"posted_text": "2027-01-01",
+"url": "https://eg.linkedin.com/jobs/view/student-marketeer-university-of-canada-at-red-bull-4484435776",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4279370395",
+"title": "Student Marketeer - Zewail University",
+"loc": "Red Bull | 6th of October, Al Jizah, Egypt",
+"posted": "2027-01-01",
+"posted_text": "2027-01-01",
+"url": "https://eg.linkedin.com/jobs/view/student-marketeer-zewail-university-at-red-bull-4279370395",
+"info": "",
+"prio": "-",
+"fit_draft": "-",
+"fit_why": "not a target role"
+},
+{
+"src": "LinkedIn",
+"key": "4448889176",
+"title": "Student Marketeer - Helwan University - Fine Art",
+"loc": "Red Bull | Helwan, Cairo, Egypt",
+"posted": "2027-01-01",
+"posted_text": "2027-01-01",
+"url": "https://eg.linkedin.com/jobs/view/student-marketeer-helwan-university-fine-art-at-red-bull-4448889176",
 "info": "",
 "prio": "-",
 "fit_draft": "-",
