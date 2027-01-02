@@ -1,26 +1,5 @@
 [
 {
-"run": "2027-01-01 05:17 UTC",
-"mode": "normal",
-"new": [
-{
-"src": "LinkedIn",
-"key": "4475536878",
-"title": "Arabic Language Expert",
-"loc": "SME Careers | Egypt",
-"posted": "2026-12-30",
-"posted_text": "2026-12-30",
-"url": "https://eg.linkedin.com/jobs/view/arabic-language-expert-at-sme-careers-4475536878",
-"info": "",
-"prio": "-",
-"fit_draft": "-",
-"fit_why": "not a target role"
-}
-],
-"req_read": 0,
-"req_tried": 0
-},
-{
 "run": "2027-01-01 13:22 UTC",
 "mode": "normal",
 "new": [
@@ -1982,5 +1961,38 @@
 ],
 "req_read": 7,
 "req_tried": 7
+},
+{
+"run": "2027-01-02 11:46 UTC",
+"mode": "normal",
+"new": [
+{
+"src": "LinkedIn",
+"key": "4507985067",
+"title": "System Admin/ERP Implementer",
+"loc": "PMtech For water solutions | Giza, Al Jizah, Egypt",
+"posted": "2027-01-02",
+"posted_text": "2027-01-02",
+"url": "https://eg.linkedin.com/jobs/view/system-admin-erp-implementer-at-pmtech-for-water-solutions-4507985067",
+"info": "",
+"req": "Yrs: 3+ yrs | Degree: bachelor's; degree in computer science, it or a related field",
+"yrs": "3+ yrs",
+"yrs_min": 3,
+"yrs_hi": 3,
+"langs": "",
+"langs_req": "",
+"excerpt": "(please adjust) Bachelor's degree in Computer Science, IT or a related field. 3+ years of experience in IT infrastructure and ERP systems. Solid knowledge of ERPNext/Frappe, Python, JavaScript and REST APIs. Experience with VMware, MikroTik, Sophos and Flutter. Strong problem-solving and communication skills. Show more Show less",
+"req_status": "ok",
+"req_via": "page",
+"deg": "bachelor's; degree in computer science, it or a related field",
+"grad": "",
+"entry": false,
+"prio": "2",
+"fit_draft": "X",
+"fit_why": "needs 3+ years"
+}
+],
+"req_read": 1,
+"req_tried": 1
 }
 ]

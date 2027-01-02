@@ -2,7 +2,6 @@
 
 | Run | Source | Title | Location | Posted | Requirements | Link |
 |---|---|---|---|---|---|---|
-| 01-01 05:17 | LinkedIn | Arabic Language Expert | SME Careers / Egypt | 2026-12-30 | -  | https://eg.linkedin.com/jobs/view/arabic-language-expert-at-sme-careers-4475536878 |
 | 01-01 13:22 | LinkedIn | Assistant Product Manager - Pharma | Integra for Pharmaceutical Industries / Cairo, Egy | 2027-01-01 | B  | https://eg.linkedin.com/jobs/view/assistant-product-manager-pharma-at-integra-for-pharmaceutical-industries-4507900066 |
 | 01-01 13:22 | LinkedIn | Support Operations Engineer, EGYPT | nsave / Cairo, Cairo, Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/support-operations-engineer-egypt-at-nsave-4506790341 |
 | 01-01 13:22 | LinkedIn | Client Consulting Manager; Client Consulting | Visa / Cairo, Egypt | 2027-01-01 | -  | https://eg.linkedin.com/jobs/view/client-consulting-manager-client-consulting-at-visa-4500874590 |
@@ -88,3 +87,4 @@
 | 01-02 04:48 | Nestle | CTAG Packaging Expert Nutrition and Health Z-EUR | Konolfingen, CH | 2027-01-02 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Konolfingen-CTAG-Packaging-Expert-Nutrition-and-Health-Z-EUR/1463409533/ |
 | 01-02 04:48 | Nestle | Sales Automation Executive | Lahore, PK, 54750 | 2027-01-02 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Lahore-Sales-Automation-Executive-54750/1463377133/ |
 | 01-02 04:48 | Nestle | Manager Consumer Insights | Arlington, VA, US, 22209 | 2027-01-02 | - not read (title not in the target areas) | https://jobdetails.nestle.com/job/Arlington-Manager-Consumer-Insights-VA-22209/1463556433/ |
+| 01-02 11:46 | LinkedIn | System Admin/ERP Implementer | PMtech For water solutions / Giza, Al Jizah, Egypt | 2027-01-02 | X Yrs: 3+ yrs / Degree: bachelor's; degree in computer science, it or a related field | https://eg.linkedin.com/jobs/view/system-admin-erp-implementer-at-pmtech-for-water-solutions-4507985067 |

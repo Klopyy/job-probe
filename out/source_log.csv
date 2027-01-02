@@ -1,135 +1,4 @@
 run,source,status,jobs_read,proof,why
-2026-12-22 15:21 UTC,Himalayas: ai entry,OK,3,3 jobs read,himalayas: 20 listed of 126; kept 3
-2026-12-22 15:21 UTC,Himalayas: operations entry,OK,9,9 jobs read,himalayas: 20 listed of 36; kept 9
-2026-12-22 15:21 UTC,We Work Remotely: product,OK,3,3 jobs read,wwr: 184 listed; kept 3
-2026-12-22 15:21 UTC,Remotive: product and business,OK,0,site reports 13 in its list,remotive: 13 listed; kept 0
-2026-12-22 15:21 UTC,Jobicy: anywhere and EMEA,OK,1,1 jobs read,jobicy: 20 listed; kept 1; jobicy: 100 listed; kept 1
-2026-12-22 15:21 UTC,RemoteOK,OK,0,site reports 99 in its list,remoteok: 99 listed; kept 0
-2026-12-22 15:21 UTC,Working Nomads,OK,0,site reports 39 in its list,workingnomads: 39 listed; kept 0
-2026-12-22 15:21 UTC,e& (Etisalat Misr),OK,125,125 jobs read,25 taleo rows
-2026-12-22 15:21 UTC,PwC ETIC,SUSPICIOUS,0,page says no jobs,workday cards
-2026-12-22 15:21 UTC,Valeo,OK,17,17 jobs read,workday cards
-2026-12-22 15:21 UTC,SAP,UNREADABLE,0,none,TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to " on
-2026-12-22 15:21 UTC,P&G,SUSPICIOUS,0,page says no jobs,pg cards
-2026-12-22 15:21 UTC,Talabat,OK,5,5 jobs read,21 tiles on the page
-2026-12-22 15:21 UTC,Canonical (page check),OK,318,318 jobs read,318 titles on the page
-2026-12-22 15:21 UTC,IBM,OK,18,18 jobs read,ibm list loaded
-2026-12-22 15:21 UTC,Mastercard,OK,3,3 jobs read,mastercard cards
-2026-12-22 15:21 UTC,Unilever Egypt,OK,4,4 jobs read,unilever cards
-2026-12-22 15:21 UTC,Accenture,OK,4,4 jobs read,accenture cards (5 own links)
-2026-12-22 15:21 UTC,Google,OK,0,page says 0 jobs,0 jobs matched
-2026-12-22 15:21 UTC,Noon,OK,30,30 jobs read,noon cards
-2026-12-22 15:21 UTC,Vezeeta,OK,5,5 jobs read,vezeeta rows
-2026-12-22 15:21 UTC,MNT-Halan,OK,16,16 jobs read,halan cards
-2026-12-22 15:21 UTC,Fawry,OK,12,12 jobs read,fawry rows
-2026-12-22 15:21 UTC,Vertextech,OK,10,10 jobs read,vertextech cards
-2026-12-22 15:21 UTC,Rabbit,OK,5,5 jobs read,rabbit rows
-2026-12-22 15:21 UTC,Luciq,OK,7,7 jobs read,luciq lines (3 with their own link)
-2026-12-22 15:21 UTC,PayTabs,OK,2,2 jobs read,paytabs vacancies
-2026-12-22 15:21 UTC,Buckhill,OK,0,site reports 12 in its list,12 departments say No open positions (expected 12)
-2026-12-22 15:21 UTC,LinkedIn: product entry week,OK,48,48 jobs read,sign-up page for Alexandria; Egypt; guest list; 40 jobs
-2026-12-22 15:21 UTC,LinkedIn: product owner week,OK,48,48 jobs read,guest list; 40 jobs; title: Product Owner Jobs in Alexandria | LinkedIn
-2026-12-22 15:21 UTC,LinkedIn: product manager week,OK,48,48 jobs read,guest list; 40 jobs; title: Product Manager Jobs in Alexandria | LinkedIn
-2026-12-22 15:21 UTC,LinkedIn: business analyst week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 15:21 UTC,LinkedIn: ba erp entry week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 15:21 UTC,LinkedIn: associate product manager week,OK,39,39 jobs read,guest list; 40 jobs
-2026-12-22 15:21 UTC,LinkedIn: product analyst week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 15:21 UTC,LinkedIn: junior product owner week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 15:21 UTC,LinkedIn: odoo erp week,OK,39,39 jobs read,guest list; 39 jobs
-2026-12-22 15:21 UTC,LinkedIn: graduate program week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 15:21 UTC,LinkedIn: ai entry week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 15:21 UTC,LinkedIn: implementation consultant week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 15:21 UTC,LinkedIn: customer success week,OK,39,39 jobs read,guest list; 39 jobs
-2026-12-22 15:21 UTC,LinkedIn: business operations analyst week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 15:21 UTC,Deloitte,OK,40,40 jobs read,deloitte cards
-2026-12-22 15:21 UTC,Deloitte,OK,44,44 jobs read,deloitte cards
-2026-12-22 15:21 UTC,Nestle,UNREADABLE,0,none,TimeoutError('Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to " on
-2026-12-22 15:21 UTC,Orange Business,OK,68,68 jobs read,orange cards
-2026-12-22 15:21 UTC,Odoo,OK,10,10 jobs read,odoo cards (Egypt or remote or EMEA only)
-2026-12-22 21:32 UTC,Amazon,OK,77,77 jobs read,77 Egypt jobs reported
-2026-12-22 21:32 UTC,Capgemini,UNREADABLE,0,none,0 on
-2026-12-22 21:32 UTC,Orascom,OK,6,6 jobs read,6 jobs total
-2026-12-22 21:32 UTC,Oracle (eeho),OK,23,23 jobs read,23 jobs total
-2026-12-22 21:32 UTC,Vodafone,OK,31,31 jobs read,count 31
-2026-12-22 21:32 UTC,Microsoft,OK,5,5 jobs read,count 5
-2026-12-22 21:32 UTC,valU,OK,9,9 jobs read,9 total
-2026-12-22 21:32 UTC,Canonical,OK,319,319 jobs read,319 jobs on the board
-2026-12-22 21:32 UTC,Careem,OK,0,site reports 7 in its list,7 jobs on the board
-2026-12-22 21:32 UTC,Dell Technologies,OK,0,site reports 664 in its list,664 Dell jobs worldwide; 0 in Egypt
-2026-12-22 21:32 UTC,Orascom (careers-page),OK,10,10 jobs read,manatal feed 10 of 10 jobs
-2026-12-22 21:32 UTC,Sarmad,SUSPICIOUS,0,none,workable feed 0 jobs
-2026-12-22 21:32 UTC,Octopus by RTG,UNREADABLE,0,none,404 on
-2026-12-22 21:32 UTC,Infomineo,OK,11,11 jobs read,workable feed 11 jobs
-2026-12-22 21:32 UTC,Misr Technology Services,OK,5,5 jobs read,applytojob list 5 jobs
-2026-12-22 21:32 UTC,Himalayas: product entry,OK,12,12 jobs read,himalayas: 20 listed of 20; kept 12
-2026-12-22 21:32 UTC,Himalayas: analyst entry,OK,10,10 jobs read,himalayas: 20 listed of 26; kept 10
-2026-12-22 21:32 UTC,Himalayas: ai entry,OK,3,3 jobs read,himalayas: 20 listed of 126; kept 3
-2026-12-22 21:32 UTC,Himalayas: operations entry,OK,9,9 jobs read,himalayas: 20 listed of 36; kept 9
-2026-12-22 21:32 UTC,We Work Remotely: product,OK,3,3 jobs read,wwr: 180 listed; kept 3
-2026-12-22 21:32 UTC,Remotive: product and business,OK,0,site reports 13 in its list,remotive: 13 listed; kept 0
-2026-12-22 21:32 UTC,Jobicy: anywhere and EMEA,OK,1,1 jobs read,jobicy: 20 listed; kept 1; jobicy: 100 listed; kept 1
-2026-12-22 21:32 UTC,RemoteOK,OK,0,site reports 99 in its list,remoteok: 99 listed; kept 0
-2026-12-22 21:32 UTC,Working Nomads,OK,0,site reports 39 in its list,workingnomads: 39 listed; kept 0
-2026-12-22 21:32 UTC,e& (Etisalat Misr),OK,125,125 jobs read,25 taleo rows
-2026-12-22 21:32 UTC,PwC ETIC,OK,11,11 jobs read,workday cards
-2026-12-22 21:32 UTC,Valeo,OK,17,17 jobs read,workday cards
-2026-12-22 21:32 UTC,SAP,OK,2,2 jobs read,2 rows
-2026-12-22 21:32 UTC,P&G,OK,10,10 jobs read,pg cards
-2026-12-22 21:32 UTC,Talabat,OK,5,5 jobs read,21 tiles on the page
-2026-12-22 21:32 UTC,Canonical (page check),OK,318,318 jobs read,318 titles on the page
-2026-12-22 21:32 UTC,IBM,OK,18,18 jobs read,ibm list loaded
-2026-12-22 21:32 UTC,Mastercard,OK,3,3 jobs read,mastercard cards
-2026-12-22 21:32 UTC,Unilever Egypt,OK,4,4 jobs read,unilever cards
-2026-12-22 21:32 UTC,Accenture,OK,4,4 jobs read,accenture cards (5 own links)
-2026-12-22 21:32 UTC,Google,OK,0,page says 0 jobs,0 jobs matched
-2026-12-22 21:32 UTC,Noon,OK,30,30 jobs read,noon cards
-2026-12-22 21:32 UTC,Vezeeta,OK,5,5 jobs read,vezeeta rows
-2026-12-22 21:32 UTC,MNT-Halan,OK,16,16 jobs read,halan cards
-2026-12-22 21:32 UTC,Fawry,OK,12,12 jobs read,fawry rows
-2026-12-22 21:32 UTC,Vertextech,OK,10,10 jobs read,vertextech cards
-2026-12-22 21:32 UTC,Rabbit,OK,5,5 jobs read,rabbit rows
-2026-12-22 21:32 UTC,Luciq,OK,7,7 jobs read,luciq lines (3 with their own link)
-2026-12-22 21:32 UTC,PayTabs,OK,2,2 jobs read,paytabs vacancies
-2026-12-22 21:32 UTC,Buckhill,OK,0,site reports 12 in its list,12 departments say No open positions (expected 12)
-2026-12-22 21:32 UTC,LinkedIn: product entry week,OK,48,48 jobs read,sign-up page for Alexandria; Egypt; guest list; 40 jobs
-2026-12-22 21:32 UTC,LinkedIn: product owner week,OK,48,48 jobs read,guest list; 40 jobs; title: Product Owner Jobs in Alexandria | LinkedIn
-2026-12-22 21:32 UTC,LinkedIn: product manager week,OK,48,48 jobs read,guest list; 40 jobs; title: Product Manager Jobs in Alexandria | LinkedIn
-2026-12-22 21:32 UTC,LinkedIn: business analyst week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 21:32 UTC,LinkedIn: ba erp entry week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 21:32 UTC,LinkedIn: associate product manager week,OK,30,30 jobs read,guest list; 30 jobs
-2026-12-22 21:32 UTC,LinkedIn: product analyst week,OK,30,30 jobs read,guest list; 30 jobs
-2026-12-22 21:32 UTC,LinkedIn: junior product owner week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 21:32 UTC,LinkedIn: odoo erp week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 21:32 UTC,LinkedIn: graduate program week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 21:32 UTC,LinkedIn: ai entry week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 21:32 UTC,LinkedIn: implementation consultant week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 21:32 UTC,LinkedIn: customer success week,OK,30,30 jobs read,guest list; 30 jobs
-2026-12-22 21:32 UTC,LinkedIn: business operations analyst week,OK,40,40 jobs read,guest list; 40 jobs
-2026-12-22 21:32 UTC,Deloitte,OK,40,40 jobs read,deloitte cards
-2026-12-22 21:32 UTC,Deloitte,OK,44,44 jobs read,deloitte cards
-2026-12-22 21:32 UTC,Nestle,OK,19,19 jobs read,9 rows; 10 rows
-2026-12-22 21:32 UTC,Orange Business,OK,68,68 jobs read,orange cards
-2026-12-22 21:32 UTC,Odoo,OK,10,10 jobs read,odoo cards (Egypt or remote or EMEA only)
-2026-12-23 04:15 UTC,Amazon,OK,77,77 jobs read,77 Egypt jobs reported
-2026-12-23 04:15 UTC,Capgemini,UNREADABLE,0,none,0 on
-2026-12-23 04:15 UTC,Orascom,OK,6,6 jobs read,6 jobs total
-2026-12-23 04:15 UTC,Oracle (eeho),OK,23,23 jobs read,23 jobs total
-2026-12-23 04:15 UTC,Vodafone,OK,28,28 jobs read,count 28
-2026-12-23 04:15 UTC,Microsoft,OK,5,5 jobs read,count 5
-2026-12-23 04:15 UTC,valU,OK,9,9 jobs read,9 total
-2026-12-23 04:15 UTC,Canonical,OK,319,319 jobs read,319 jobs on the board
-2026-12-23 04:15 UTC,Careem,OK,0,site reports 7 in its list,7 jobs on the board
-2026-12-23 04:15 UTC,Dell Technologies,OK,0,site reports 655 in its list,655 Dell jobs worldwide; 0 in Egypt
-2026-12-23 04:15 UTC,Orascom (careers-page),OK,10,10 jobs read,manatal feed 10 of 10 jobs
-2026-12-23 04:15 UTC,Sarmad,SUSPICIOUS,0,none,workable feed 0 jobs
-2026-12-23 04:15 UTC,Octopus by RTG,UNREADABLE,0,none,404 on
-2026-12-23 04:15 UTC,Infomineo,OK,11,11 jobs read,workable feed 11 jobs
-2026-12-23 04:15 UTC,Misr Technology Services,OK,5,5 jobs read,applytojob list 5 jobs
-2026-12-23 04:15 UTC,Himalayas: product entry,OK,12,12 jobs read,himalayas: 20 listed of 20; kept 12
-2026-12-23 04:15 UTC,Himalayas: analyst entry,OK,10,10 jobs read,himalayas: 20 listed of 26; kept 10
-2026-12-23 04:15 UTC,Himalayas: ai entry,OK,3,3 jobs read,himalayas: 20 listed of 126; kept 3
-2026-12-23 04:15 UTC,Himalayas: operations entry,OK,10,10 jobs read,himalayas: 20 listed of 37; kept 10
-2026-12-23 04:15 UTC,We Work Remotely: product,OK,3,3 jobs read,wwr: 182 listed; kept 3
 2026-12-23 04:15 UTC,Remotive: product and business,OK,0,site reports 13 in its list,remotive: 13 listed; kept 0
 2026-12-23 04:15 UTC,Jobicy: anywhere and EMEA,OK,1,1 jobs read,jobicy: 17 listed; kept 1; jobicy: 100 listed; kept 1
 2026-12-23 04:15 UTC,RemoteOK,OK,0,site reports 100 in its list,remoteok: 100 listed; kept 0
@@ -3499,3 +3368,134 @@ run,source,status,jobs_read,proof,why
 2027-01-02 04:48 UTC,Nestle,OK,11,11 jobs read,1 rows; 10 rows
 2027-01-02 04:48 UTC,Orange Business,OK,68,68 jobs read,orange cards
 2027-01-02 04:48 UTC,Odoo,OK,10,10 jobs read,odoo cards (Egypt or remote or EMEA only)
+2027-01-02 11:46 UTC,LinkedIn: ai entry week,UNREADABLE,0,site reports 429 in its list,LinkedIn refused this search (; nothing read; stopped at 0 by HTTP 429)
+2027-01-02 11:46 UTC,LinkedIn: product manager week,OK,30,30 jobs read,guest list; nothing read; stopped at 0 by HTTP 429; guest list; 30 jobs; stopped at 30 by 
+2027-01-02 11:46 UTC,LinkedIn: product owner week,OK,10,10 jobs read,guest list; nothing read; stopped at 0 by HTTP 429; guest list; 10 jobs
+2027-01-02 11:46 UTC,LinkedIn: associate product manager week,OK,10,10 jobs read,guest list; nothing read; stopped at 0 by HTTP 429; guest list; 10 jobs
+2027-01-02 11:46 UTC,LinkedIn: junior product manager week,OK,10,10 jobs read,guest list; nothing read; stopped at 0 by HTTP 429; guest list; 10 jobs
+2027-01-02 11:46 UTC,LinkedIn: technical product owner week,OK,20,20 jobs read,guest list; 20 jobs; stopped at 20 by HTTP 429; guest list; 10 jobs; guest list; nothing r
+2027-01-02 11:46 UTC,LinkedIn: junior product owner week,OK,20,20 jobs read,guest list; 20 jobs; stopped at 20 by HTTP 429; guest list; 10 jobs; guest list; nothing r
+2027-01-02 11:46 UTC,LinkedIn: product analyst week,OK,60,60 jobs read,guest list; nothing read; stopped at 0 by HTTP 429; guest list; 60 jobs; stopped at 60 by 
+2027-01-02 11:46 UTC,LinkedIn: product operations week,OK,20,20 jobs read,guest list; 20 jobs; stopped at 20 by HTTP 429; guest list; 10 jobs; guest list; nothing r
+2027-01-02 11:46 UTC,LinkedIn: ai product week,OK,10,10 jobs read,guest list; 10 jobs; stopped at 10 by HTTP 429; guest list; nothing read; stopped at 0 by 
+2027-01-02 11:46 UTC,LinkedIn: product intern week,OK,2,2 jobs read,guest list; 2 jobs; stopped at 2 by HTTP 429; guest list; 1 jobs; guest list; nothing read
+2027-01-02 11:46 UTC,LinkedIn: product trainee week,OK,20,20 jobs read,guest list; 20 jobs; stopped at 20 by HTTP 429; guest list; 10 jobs; guest list; nothing r
+2027-01-02 11:46 UTC,LinkedIn: digital product week,OK,10,10 jobs read,guest list; nothing read; stopped at 0 by HTTP 429; guest list; 10 jobs; time share used; 
+2027-01-02 11:46 UTC,LinkedIn: product entry week,OK,10,10 jobs read,guest list; 10 jobs; stopped at 10 by HTTP 429; guest list; 10 jobs; guest list; nothing r
+2027-01-02 11:46 UTC,Himalayas: product manager,OK,9,9 jobs read,himalayas: 20 listed of 121; kept 9
+2027-01-02 11:46 UTC,Himalayas: product owner,OK,16,16 jobs read,himalayas: 17 listed of 17; kept 16
+2027-01-02 11:46 UTC,Himalayas: product analyst,OK,13,13 jobs read,himalayas: 17 listed of 17; kept 13
+2027-01-02 11:46 UTC,Himalayas: associate product manager,OK,1,1 jobs read,himalayas: 2 listed of 2; kept 1
+2027-01-02 11:46 UTC,Remotive: product search,OK,0,site reports 9 in its list,remotive: 9 listed; kept 0
+2027-01-02 11:46 UTC,RemoteOK: product,OK,5,5 jobs read,remoteok: 59 listed; kept 5; remoteok: 8 listed; kept 4
+2027-01-02 11:46 UTC,Working Nomads: product search,OK,5,5 jobs read,workingnomads search: 100 listed; kept 5
+2027-01-02 11:46 UTC,Himalayas: ai product owner; open to Egypt,OK,8,8 jobs read,himalayas: 8 listed of 8; kept 8
+2027-01-02 11:46 UTC,Himalayas: ai product owner; all countries,OK,0,site reports 587 in its list,himalayas: 20 listed of 587; kept 0
+2027-01-02 11:46 UTC,Himalayas: ai product manager; open to Egypt,OK,12,12 jobs read,himalayas: 20 listed of 48; kept 12
+2027-01-02 11:46 UTC,Himalayas: ai product manager; all countries,OK,0,site reports 2924 in its list,himalayas: 20 listed of 2924; kept 0
+2027-01-02 11:46 UTC,Himalayas: associate ai product manager; open to Egypt,UNVERIFIED,0,none,himalayas: 0 listed of 0; kept 0
+2027-01-02 11:46 UTC,Himalayas: associate ai product manager; all countries,OK,0,site reports 42 in its list,himalayas: 20 listed of 42; kept 0
+2027-01-02 11:46 UTC,Himalayas: generative ai product; open to Egypt,OK,2,2 jobs read,himalayas: 4 listed of 4; kept 2
+2027-01-02 11:46 UTC,Himalayas: generative ai product; all countries,OK,0,site reports 463 in its list,himalayas: 20 listed of 463; kept 0
+2027-01-02 11:46 UTC,Himalayas: llm product; open to Egypt,OK,7,7 jobs read,himalayas: 14 listed of 14; kept 7
+2027-01-02 11:46 UTC,Himalayas: llm product; all countries,OK,0,site reports 749 in its list,himalayas: 20 listed of 749; kept 0
+2027-01-02 11:46 UTC,Himalayas: ml product manager; open to Egypt,OK,9,9 jobs read,himalayas: 12 listed of 12; kept 9
+2027-01-02 11:46 UTC,Himalayas: ml product manager; all countries,OK,0,site reports 388 in its list,himalayas: 20 listed of 388; kept 0
+2027-01-02 11:46 UTC,Remotive: ai product,OK,0,site reports 9 in its list,remotive: 9 listed; kept 0
+2027-01-02 11:46 UTC,Jobicy: product and ai,OK,1,1 jobs read,jobicy: 100 listed; kept 0; jobicy: 100 listed; kept 1
+2027-01-02 11:46 UTC,RemoteOK: ai,OK,0,site reports 1 in its list,remoteok: 1 listed; kept 0
+2027-01-02 11:46 UTC,We Work Remotely: all other,OK,12,12 jobs read,wwr: 190 listed; kept 12
+2027-01-02 11:46 UTC,Working Nomads: ai product,OK,0,site reports 25 in its list,workingnomads search: 25 listed; kept 0
+2027-01-02 11:46 UTC,Remote First Jobs: product,OK,0,site reports 100 in its list,remotefirstjobs: 100 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: GitLab,OK,0,site reports 240 in its list,greenhouse board: 240 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Mozilla,OK,0,site reports 119 in its list,greenhouse board: 119 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Elastic,OK,0,site reports 293 in its list,greenhouse board: 293 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Grafana Labs,OK,0,site reports 93 in its list,greenhouse board: 93 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Vercel,OK,0,site reports 80 in its list,greenhouse board: 80 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Sourcegraph,OK,1,1 jobs read,greenhouse board: 8 listed; kept 1
+2027-01-02 11:46 UTC,Remote company: Wikimedia,OK,3,3 jobs read,greenhouse board: 17 listed; kept 3
+2027-01-02 11:46 UTC,Remote company: Airtable,OK,0,site reports 10 in its list,greenhouse board: 10 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Turing,OK,0,site reports 30 in its list,greenhouse board: 30 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: PostHog,OK,1,1 jobs read,ashby board: 7 listed; kept 1
+2027-01-02 11:46 UTC,Remote company: Supabase,OK,8,8 jobs read,ashby board: 76 listed; kept 8
+2027-01-02 11:46 UTC,Remote company: Linear,OK,0,site reports 31 in its list,ashby board: 31 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: n8n,OK,0,site reports 79 in its list,ashby board: 79 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Oyster,OK,1,1 jobs read,ashby board: 14 listed; kept 1
+2027-01-02 11:46 UTC,Remote company: Kraken,OK,0,site reports 44 in its list,ashby board: 44 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Zapier,OK,0,site reports 1 in its list,ashby board: 1 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Webflow,OK,0,site reports 17 in its list,ashby board: 17 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: 1Password,OK,0,site reports 65 in its list,ashby board: 65 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Buffer,OK,0,site reports 2 in its list,ashby board: 2 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Toptal,OK,0,site reports 10 in its list,lever board: 10 listed; kept 0
+2027-01-02 11:46 UTC,Remote company: Hugging Face,OK,0,site reports 7 in its list,workable board: 7 listed; kept 0
+2027-01-02 11:46 UTC,LinkedIn: remote ai product manager week,OK,18,18 jobs read,118 read; 18 open to Egypt; guest list; 40 jobs; stopped at 40 by HTTP 429; guest list; 20
+2027-01-02 11:46 UTC,LinkedIn: remote ai product owner week,OK,8,8 jobs read,30 read; 8 open to Egypt; guest list; nothing read; stopped at 0 by HTTP 429; guest list; 
+2027-01-02 11:46 UTC,LinkedIn: remote generative ai product week,OK,1,1 jobs read,10 read; 1 open to Egypt; guest list; nothing read; stopped at 0 by HTTP 429; guest list; 
+2027-01-02 11:46 UTC,Amazon,OK,73,73 jobs read,73 Egypt jobs reported
+2027-01-02 11:46 UTC,Orascom,OK,6,6 jobs read,6 jobs total
+2027-01-02 11:46 UTC,Oracle (eeho),OK,20,20 jobs read,20 jobs total
+2027-01-02 11:46 UTC,Vodafone,OK,20,20 jobs read,count 20
+2027-01-02 11:46 UTC,Microsoft,OK,4,4 jobs read,count 4
+2027-01-02 11:46 UTC,valU,OK,9,9 jobs read,9 total
+2027-01-02 11:46 UTC,Canonical,OK,320,320 jobs read,320 jobs on the board
+2027-01-02 11:46 UTC,Careem,OK,0,site reports 7 in its list,7 jobs on the board
+2027-01-02 11:46 UTC,Dell Technologies,OK,0,site reports 551 in its list,551 Dell jobs worldwide; 0 in Egypt
+2027-01-02 11:46 UTC,Orascom (careers-page),OK,10,10 jobs read,manatal feed 10 of 10 jobs
+2027-01-02 11:46 UTC,Sarmad,SUSPICIOUS,0,none,workable feed 0 jobs
+2027-01-02 11:46 UTC,Octopus by RTG,OK,51,51 jobs read,workable feed 70 jobs
+2027-01-02 11:46 UTC,Infomineo,OK,11,11 jobs read,workable feed 11 jobs
+2027-01-02 11:46 UTC,Misr Technology Services,OK,5,5 jobs read,applytojob list 5 jobs
+2027-01-02 11:46 UTC,Himalayas: product entry,OK,10,10 jobs read,himalayas: 19 listed of 19; kept 10
+2027-01-02 11:46 UTC,Himalayas: analyst entry,OK,10,10 jobs read,himalayas: 18 listed of 18; kept 10
+2027-01-02 11:46 UTC,Himalayas: ai entry,OK,5,5 jobs read,himalayas: 20 listed of 102; kept 5
+2027-01-02 11:46 UTC,Himalayas: operations entry,OK,10,10 jobs read,himalayas: 20 listed of 36; kept 10
+2027-01-02 11:46 UTC,We Work Remotely: product,OK,38,38 jobs read,wwr: 119 listed; kept 41
+2027-01-02 11:46 UTC,Remotive: product and business,OK,0,site reports 9 in its list,remotive: 9 listed; kept 0
+2027-01-02 11:46 UTC,Jobicy: anywhere and EMEA,OK,1,1 jobs read,jobicy: 7 listed; kept 1; jobicy: 100 listed; kept 1
+2027-01-02 11:46 UTC,RemoteOK,OK,1,1 jobs read,remoteok: 100 listed; kept 1
+2027-01-02 11:46 UTC,Working Nomads,OK,0,site reports 35 in its list,workingnomads: 35 listed; kept 0
+2027-01-02 11:46 UTC,Thndr,OK,10,10 jobs read,ashby feed 16 jobs
+2027-01-02 11:46 UTC,Foodics,OK,9,9 jobs read,workable feed 28 jobs
+2027-01-02 11:46 UTC,Tamara,OK,8,8 jobs read,44 jobs on the board
+2027-01-02 11:46 UTC,Jumia,OK,6,6 jobs read,25 jobs on the board
+2027-01-02 11:46 UTC,Property Finder,OK,21,21 jobs read,teamtailor feed 40 jobs
+2027-01-02 11:46 UTC,Dubizzle,OK,0,site reports 46 in its list,workable feed 46 jobs
+2027-01-02 11:46 UTC,Nawy,OK,59,59 jobs read,workable feed 60 jobs
+2027-01-02 11:46 UTC,Tabby,OK,6,6 jobs read,pinpoint feed 20 jobs
+2027-01-02 11:46 UTC,Brimore,OK,5,5 jobs read,5 total
+2027-01-02 11:46 UTC,Geidea,OK,0,site reports 1 in its list,1 rows
+2027-01-02 11:46 UTC,e& (Etisalat Misr),OK,125,125 jobs read,25 taleo rows
+2027-01-02 11:46 UTC,PwC ETIC,OK,11,11 jobs read,workday cards
+2027-01-02 11:46 UTC,Valeo,OK,16,16 jobs read,workday cards
+2027-01-02 11:46 UTC,SAP,OK,1,1 jobs read,1 rows
+2027-01-02 11:46 UTC,P&G,OK,10,10 jobs read,pg cards
+2027-01-02 11:46 UTC,Talabat,OK,8,8 jobs read,21 tiles on the page
+2027-01-02 11:46 UTC,Canonical (page check),OK,319,319 jobs read,319 titles on the page
+2027-01-02 11:46 UTC,IBM,OK,22,22 jobs read,ibm list loaded
+2027-01-02 11:46 UTC,Mastercard,OK,2,2 jobs read,mastercard cards
+2027-01-02 11:46 UTC,Unilever Egypt,OK,4,4 jobs read,unilever cards
+2027-01-02 11:46 UTC,Accenture,OK,3,3 jobs read,accenture cards (4 own links)
+2027-01-02 11:46 UTC,Google,OK,0,page says 0 jobs,0 jobs matched
+2027-01-02 11:46 UTC,Noon,OK,32,32 jobs read,noon cards
+2027-01-02 11:46 UTC,Vezeeta,OK,6,6 jobs read,vezeeta rows
+2027-01-02 11:46 UTC,MNT-Halan,OK,16,16 jobs read,halan cards
+2027-01-02 11:46 UTC,Fawry,OK,12,12 jobs read,fawry rows
+2027-01-02 11:46 UTC,Vertextech,OK,10,10 jobs read,vertextech cards
+2027-01-02 11:46 UTC,Rabbit,OK,5,5 jobs read,rabbit rows
+2027-01-02 11:46 UTC,Luciq,OK,7,7 jobs read,luciq lines (3 with their own link)
+2027-01-02 11:46 UTC,PayTabs,OK,2,2 jobs read,paytabs vacancies
+2027-01-02 11:46 UTC,Buckhill,OK,0,site reports 12 in its list,12 departments say No open positions (expected 12)
+2027-01-02 11:46 UTC,Bayzat,OK,6,6 jobs read,whitecarrot cards 13; whitecarrot cards 11
+2027-01-02 11:46 UTC,LinkedIn: business analyst week,UNREADABLE,0,none,title: Sign Up | LinkedIn (LinkedIn asked for a login; page not readable)
+2027-01-02 11:46 UTC,LinkedIn: ba erp entry week,OK,40,40 jobs read,guest list; 40 jobs
+2027-01-02 11:46 UTC,LinkedIn: odoo erp week,OK,40,40 jobs read,guest list; 40 jobs
+2027-01-02 11:46 UTC,LinkedIn: graduate program week,NOT DUE,0,none,already read in an earlier run today
+2027-01-02 11:46 UTC,LinkedIn: implementation consultant week,OK,40,40 jobs read,guest list; 40 jobs
+2027-01-02 11:46 UTC,LinkedIn: customer success week,OK,40,40 jobs read,guest list; 40 jobs
+2027-01-02 11:46 UTC,LinkedIn: business operations analyst week,NOT DUE,0,none,already read in an earlier run today
+2027-01-02 11:46 UTC,Capgemini,UNREADABLE,0,none,403 on
+2027-01-02 11:46 UTC,Deloitte,OK,39,39 jobs read,deloitte cards
+2027-01-02 11:46 UTC,Deloitte,OK,43,43 jobs read,deloitte cards
+2027-01-02 11:46 UTC,Nestle,OK,11,11 jobs read,1 rows; 10 rows
+2027-01-02 11:46 UTC,Orange Business,OK,68,68 jobs read,orange cards
+2027-01-02 11:46 UTC,Odoo,OK,10,10 jobs read,odoo cards (Egypt or remote or EMEA only)
